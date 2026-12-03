@@ -1,0 +1,1319 @@
+<?xml version="1.0"?>
+<gameList>
+	<game>
+		<path>./FBNEO FLY V/1941.zip</path>
+		<name>1 1941 反击战</name>
+		<image>./FBNEO FLY V/media/1941/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/1941/video.mp4</video>
+		<desc>《1941反击战》是卡普空公司于1990年发行在街机平台上的纵版飞行射击游戏。游戏的目标就是如其他飞行射击游戏一样沿途收集弹药击落敌人的飞机。游戏中玩家的飞机并不是像以往同类型的游戏那样有若干架飞机的生命，而是采取了生命值系统，每当玩家被击中时就损失一格生命，当生命值为0时则游戏结束，玩家可以选择是否continue。游戏中的保险大招会有强力的清屏效果，但代价是损失一格生命值。 游戏一共有六大关卡，关卡的场景分别为，北大西洋上空、欧洲港口、V3火箭基地、布兰登堡大门、大平原和敌方总基地。这款游戏虽然年代比1942要久远，但是游戏却是出来的晚，而且出现在CPS1基板上，而且游戏的内容似乎已经脱离二战体裁，已经走向未来战争的性质了。这款游戏很有自己的个性，机体是个特殊合金制成的似的，可以沿着周围的涯壁象个大风车一样滚动前进！游戏的蓄力系统和一些宝物POWER等方式和1942，1943系统一样，没有太大的改进，但是游戏的趣味性和难度设定上可是上了一个很大的台阶。虽然是个纵版游戏，但是空间范围的变化很大，我想主要是为了那个“机体可以沿壁滚动”而专门这样制作的吧关卡中的机关等设计的很是巧妙，如城市那关的反射激光的镜子，BOSS也都是战斗机，坦克，装甲车，一个个都是CAPCOM的STG关卡的招牌BOSS，足以看出这款STG作品十分的硬派。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/1942.zip</path>
+		<name>1 1942</name>
+		<image>./FBNEO FLY V/media/1942/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/1942/video.mp4</video>
+		<desc>卡普空1984年出品的飞机游戏。游戏以第二次世界大战为背景，玩家操纵美军的P-38闪电式战斗机，敌机则是日本风格的虚构机种。全部有32关，以太平洋战争的战场为主。另外《1942》在“炸弹”系统还没有广泛的被导入射击游戏时，率先加入了能够紧急回避敌人攻击的“空中回旋”，算是“炸弹”的前身</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/1943.zip</path>
+		<name>1 飞行空战 1943</name>
+		<image>./FBNEO FLY V/media/1943/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/1943/video.mp4</video>
+		<desc>《1943 中途岛海战》（日语：1943 ミッドウェイ海戦，英语：1943 The Battle of Midway）是CAPCOM在1987年6月推出的纵向卷轴射击游戏，平台是街机，也有移植到红白机的版本，除了日文版也有英文版，以下简称为《1943》。1943是CAPCOM“1942系列”的第2作，这次游戏的背景以太平洋战争的中途岛海战为主，玩家与1942一样操作美军的P-38闪电式战斗机，在中途岛与日本海军展开决战。前作1942最大的特色“空中回旋”、“子机”系统都有保留下来，1943更新加入了许多新武装，与最具特色的“能源系统”，打破了过去射击游戏的自机只能承受一次攻击的概念，加上受到了同年推出的究极虎的影响，加入了类似“炸弹系统”的“Mega Crash”。1943与1942最大的不同点就是1942并没有名确的指出游戏中的敌军是日本海军，只有暧昧的将游戏中出现的敌机以日本风格命名，但是1943除了部分的虚构武装，游戏中出现的所有战舰都是用史实存在的日本战舰去命名的。1943使用8方向摇杆来移动，两个按钮分别控制普通攻击与Mega Crash，游戏总共有16关。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/1943kai.zip</path>
+		<name>1 1943 改</name>
+		<image>./FBNEO FLY V/media/1943kai/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/1943kai/video.mp4</video>
+		<desc>街机游戏《1943》的改进版，其中包含经过调整的武器、更少的关卡和新的配乐。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/1943mii.zip</path>
+		<name>1 飞行空战 1943 中途岛海战 Mark II</name>
+		<image>./FBNEO FLY V/media/1943mii/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/1943mii/video.mp4</video>
+		<desc>本作是《1943》非官方美版街机游戏。游戏中的飞机来自 1943改，但背景画面来自1943，是款不折不扣的缝合怪。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/1945kiii.zip</path>
+		<name>D 飞行空战 打击者1945 3改</name>
+		<image>./FBNEO FLY V/media/1945kiii/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/1945kiii/video.mp4</video>
+		<desc>Oriental Soft于1999年推出的打击者1945续作。画面很华丽，操作手感也很好，蓄力攻击分为三个等级，等级越高，蓄力攻击的攻击力、持续时间也就越长，但同时蓄力的也越长，所以不要老想着用最高等级的蓄力攻击，该出手时就出手。游戏的加分道具也很有特色，都是赌博机上的一些符号，这些符号会不停变化，不同的符号加分不同，其中“7”符号加分多。游戏可选战机也很多，包括隐藏战机在内共10个，算是很多了，值得注意的是，该游戏可以选中国的苏—37战机，这在飞机游戏中倒是很少见的。选出隐藏战机“SE-11L”的方法：投币后，按住B键不放就会直接进入选人画面，迅速将光标移到问号处，在按A键确定隐藏战机“SE-11L”就会出现。在整个选人过程中，B键是一直按住不放的。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/19xx.zip</path>
+		<name>1 飞行空战 19XX 命运否决战</name>
+		<image>./FBNEO FLY V/media/19xx/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/19xx/video.mp4</video>
+		<desc>19XX命运否决战是一个垂直的滚动射击街机游戏，诞生于1995年（1996年版权），由Capcom卡普空出品。游戏是该公司的二战飞机射击游戏19系列的第四作。故事发生在一个虚构的战争中，一个孤独的飞行员试图打败引发核灾难的邪恶组织挑起的另一次世界大战。玩家将选择三个不同的飞机，在速度，力量不同的等级，攻击强度之一。当通过各级飞行，三个主要的武器可以拿起各自的项目，无论是用于火灾蔓延火神子弹，直发射激光器，或者多方位的导弹。通过举办消防按钮，玩家可以充电到一个特殊的火灾导弹。如果这种导弹击中一个大一点的敌人，玩家将锁定到该敌，并能快速归位弹火进一步损害。同时每架飞机还配有保险（三架飞机的保险都是一样的）可以蓄力也可以直接放出，直接放出是全屏攻击伤害较低时间较短，按住保险键不放则进入蓄力阶段，共有三条蓄能条，第一条如果未能读满就放出保险的话威力则跟直接放出一样，蓄力到第二阶段可升级为中范围爆炸攻击，蓄力到最高阶段可释放高伤害全屏攻击。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/acrobatm.zip</path>
+		<name>F 飞行空战 风云战机</name>
+		<image>./FBNEO FLY V/media/acrobatm/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/acrobatm/video.mp4</video>
+		<desc>TAITO出品的非常出色的游戏。游戏画面不错，在游戏中获得不同的弹药后，就会有蓄力的功能，威力和范围也随着子弹的升级而有所增加，其效果要比放保险来的实惠，升到MAX后效果非常震撼。蓄力的设定在当时非常前卫，这个设定在后来的彩京飞机游戏中发扬光大。飞机最多只能携带两颗保险，什么时候放一定要考虑清楚。还有飞机碰到敌人的机体时是不会挂的，这到和传统的飞机沾着就挂的设定有很大的区别。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/aerofgt.zip</path>
+		<name>S 飞行空战 四国战机</name>
+		<image>./FBNEO FLY V/media/aerofgt/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/aerofgt/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/agallet.zip</path>
+		<name>S 闯关冒险 石破天惊</name>
+		<image>./FBNEO FLY V/media/agallet/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/agallet/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/airass.zip</path>
+		<name>H 飞行空战 火爆战机</name>
+		<image>./FBNEO FLY V/media/airass/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/airass/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/airattck.zip</path>
+		<name>Z 飞行空战 致命空袭</name>
+		<image>./FBNEO FLY V/media/airattck/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/airattck/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/airduel.zip</path>
+		<name>K 飞行空战 空战双鹰</name>
+		<image>./FBNEO FLY V/media/airduel/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/airduel/video.mp4</video>
+		<desc>又名空战双鹰是1990年Irem发行的一款垂直滚动卷轴式飞行射击类游戏商场的伊瑞姆发表于的游戏时间。玩家可以选择战斗机也可以选择武装直升机，来打击空中和地面的敌方的单位。收集武器升级配件，最终打败BOSS。这个游戏的不同与其他游戏指出是每一个新关卡开始，玩家都可以选择使用战斗机还是武装直升机。这就大大提高了游戏自由度和可玩性。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/alcon.zip</path>
+		<name>D 飞行空战 电子作战</name>
+		<image>./FBNEO FLY V/media/alcon/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/alcon/video.mp4</video>
+		<desc>一款年代久远的射击游戏，和宇宙巡航机有一样的系统。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/androidp.zip</path>
+		<name>A 闯关冒险 安卓行动</name>
+		<image>./FBNEO FLY V/media/androidp/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/androidp/video.mp4</video>
+		<desc>Nasco出品的类太空侵略者和大蜜蜂的游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/arbalest.zip</path>
+		<name>J 飞行空战 劲弩战机</name>
+		<image>./FBNEO FLY V/media/arbalest/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/arbalest/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/arcadian.zip</path>
+		<name>A 闯关冒险 阿卡迪亚战机</name>
+		<image>./FBNEO FLY V/media/arcadian/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/arcadian/video.mp4</video>
+		<desc>NMK于1994年出品的纵版飞机游戏，手感还不错。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/argus.zip</path>
+		<name>A 闯关冒险 阿尔弋斯号</name>
+		<image>./FBNEO FLY V/media/argus/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/argus/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/armedf.zip</path>
+		<name>W 闯关冒险 武装编队</name>
+		<image>./FBNEO FLY V/media/armedf/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/armedf/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/ashura.zip</path>
+		<name>A 闯关冒险 阿修罗风暴</name>
+		<image>./FBNEO FLY V/media/ashura/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/ashura/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/aso.zip</path>
+		<name>Z 飞行空战 组合战机</name>
+		<image>./FBNEO FLY V/media/aso/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/aso/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/asuka.zip</path>
+		<name>F 闯关冒险 飞鸟&amp;飞鸟 汉化版</name>
+		<image>./FBNEO FLY V/media/asuka/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/asuka/video.mp4</video>
+		<desc>盛大汉化版</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/baryon.zip</path>
+		<name>Z 飞行空战 重子战机</name>
+		<image>./FBNEO FLY V/media/baryon/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/baryon/video.mp4</video>
+		<desc>Semicom/Tirano于1997年出品的纵版飞机游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/batriderhk.zip</path>
+		<name>B 飞行空战 蝙蝠骑警</name>
+		<image>./FBNEO FLY V/media/batriderhk/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/batriderhk/video.mp4</video>
+		<desc>《蝙蝠骑警》是由RAIZING发行的一款空战街机类游戏。说到RAIZING公司，由于在上世纪90年代制作的一批优秀作品，而在街机玩家们心目中拥有一定的地位。本作的剧情是为了对付那些法律无法制裁的大奸大恶，政府就招揽了一些犯罪者作为特工组织起来，并将其命名为零号警队。游戏的操作易上手但难度很大，游戏由于节奏较快，经常会来不及看清弹幕而被击中。不过游戏的可玩性性还是相当强，其中包含了聚气模式，玩家可通过长按攻击键来打出强力一击，并且游戏中的弹药种类也相当丰富，得到后会发展出各种模式的攻击方式，这些战斗模式中没有最强的一种，只有最合适关卡的一种，玩家可根据当时状况拟定战略。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/batsugun.zip</path>
+		<name>F 枪战射击 疯狂枪支</name>
+		<image>./FBNEO FLY V/media/batsugun/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/batsugun/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/bbakraid.zip</path>
+		<name>Z 飞行空战 战斗翔鹰</name>
+		<image>./FBNEO FLY V/media/bbakraid/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/bbakraid/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/bermudat.zip</path>
+		<name>B 闯关冒险 百慕大魔鬼三角</name>
+		<image>./FBNEO FLY V/media/bermudat/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/bermudat/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/bgaregga.zip</path>
+		<name>K 飞行空战 空战之路</name>
+		<image>./FBNEO FLY V/media/bgaregga/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/bgaregga/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/bgareggabl.zip</path>
+		<name>K 飞行空战 空战之路 1945II</name>
+		<image>./FBNEO FLY V/media/bgareggabl/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/bgareggabl/video.mp4</video>
+		<desc>\n1）自机拥有3格血量设定，初始自带2雷，初始拥有最大火力，阵亡获得1.5雷；\n2）原版切换僚机阵型的C键，在祖国版中不可切换阵型（默认跟踪型），但可以切换自机；\n3）原版的连射需要手动提升多个档次才能达到最快射速，祖国版只需提升一次就能达到最快射速（RANK也会相应提高）；\n4）祖国版有二周目，比原版难，更适合高手贪分。\n\n</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/bgareggabla.zip</path>
+		<name>K 飞行空战 空战之路 雷神传</name>
+		<image>./FBNEO FLY V/media/bgareggabla/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/bgareggabla/video.mp4</video>
+		<desc>\n1）自机只能选择来自《魔法大作战》中的4架飞机，自机初始自带2.5雷，阵亡补充1.5雷；\n2）原版的粒子效果在该版本中被清除，更容易看清敌方子弹；\n3）该版本Rank上升速度较原版快，该版本还拥有二周目（Extended）模式，难度非同寻常；\n4）自机子弹射速不再像原版一样需要多次执行快速连按两次A键进行逐渐升档，只需执行一次即可达到最高射速。\n\n</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/blastoff.zip</path>
+		<name>F 闯关冒险 发射</name>
+		<image>./FBNEO FLY V/media/blastoff/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/blastoff/video.mp4</video>
+		<desc>Blast Off 是一款纵版的飞行射击游戏。尽管游戏玩法截然不同，但 Blast Off 是八年前发布的 Bosconian 的续集。与许多其他同类纵版飞行射击游戏（包括 Namco 自己的 铁板阵）一样，玩家控制着一艘面向屏幕顶部的船，它可以在背景向下滚动时自由移动，将敌人带入视野；玩家可以消灭敌人以获得积分。该游戏使用两个按钮 - 一个用于让飞船发射圆形激光，而另一个用于循环显示其四种武器模式。红色图案是螺旋状的两束激光，蓝色图案是正前方一束激光，黄色图案是正前方一左一右各一束激光，绿色是斜前方两束激光（一束一个在左边，一个在右边），一个在后面。飞船还可以蓄力攻击。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/blswhstla.zip</path>
+		<name>B 飞行空战 兵蜂2 出击兵蜂</name>
+		<image>./FBNEO FLY V/media/blswhstla/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/blswhstla/video.mp4</video>
+		<desc>是一款由科乐美制作的卷轴射击类型街机游戏，游戏于1991年2月20日发行，后来移植至多个平台。与前作《兵蜂》相比，本作图像和声音进行了改善。这款游戏的画面非常Q版，并且游戏的音乐也是欢乐明快，玩起来也是非常有手感。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/bluehawk.zip</path>
+		<name>Y 飞行空战 鹰击蓝空</name>
+		<image>./FBNEO FLY V/media/bluehawk/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/bluehawk/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/cairblad.zip</path>
+		<name>K 闯关冒险 空刃</name>
+		<image>./FBNEO FLY V/media/cairblad/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/cairblad/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/chopper.zip</path>
+		<name>H 枪战射击 航空骑兵物语</name>
+		<image>./FBNEO FLY V/media/chopper/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/chopper/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/cosmogng.zip</path>
+		<name>W 闯关冒险 外星人趣味射击</name>
+		<image>./FBNEO FLY V/media/cosmogng/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/cosmogng/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/cybattlr.zip</path>
+		<name>Z 闯关冒险 战斗机械</name>
+		<image>./FBNEO FLY V/media/cybattlr/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/cybattlr/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/cyvern.zip</path>
+		<name>J 闯关冒险 机甲飞龙</name>
+		<image>./FBNEO FLY V/media/cyvern/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/cyvern/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/daioh.zip</path>
+		<name>D 飞行空战 大王</name>
+		<image>./FBNEO FLY V/media/daioh/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/daioh/video.mp4</video>
+		<desc>Athena于1993年推出的纵版飞机游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/dangar.zip</path>
+		<name>B 飞行空战 变形战机</name>
+		<image>./FBNEO FLY V/media/dangar/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/dangar/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/dblewing.zip</path>
+		<name>S 闯关冒险 双翼</name>
+		<image>./FBNEO FLY V/media/dblewing/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/dblewing/video.mp4</video>
+		<desc>Mitchell于1993制作的纵版飞机游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/ddonpach.zip</path>
+		<name>N 飞行空战 怒首领蜂</name>
+		<image>./FBNEO FLY V/media/ddonpach/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/ddonpach/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/ddp2.zip</path>
+		<name>N 飞行空战 怒首领蜂2 蜂暴</name>
+		<image>./FBNEO FLY V/media/ddp2/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/ddp2/video.mp4</video>
+		<desc>怒首领蜂2：蜂暴是2001年出品的怒首领蜂的二代，这次的制作公司换成了出品过《三国战记》、《傲剑狂刀》以及《龙虎榜》等一系列麻将游戏的IGS公司。怒首领蜂2蜂暴游戏的风格 和前作相比并没有多大的改动，游戏中设置了两种保命保险，一种是通常的雷，另一种是蓄力型保险，当气槽MAX后就可以使用。游戏的画面依然华丽，非常火 暴，COMBO连击的设定依然存在，操作手感也非常好。是一款制作精良的精品飞机游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/ddp2101c.zip</path>
+		<name>N 飞行空战 怒首领蜂2 蜂暴 中文版</name>
+		<image>./FBNEO FLY V/media/ddp2101c/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/ddp2101c/video.mp4</video>
+		<desc>怒首领蜂2：蜂暴是2001年出品的怒首领蜂的二代，这次的制作公司换成了出品过《三国战记》、《傲剑狂刀》以及《龙虎榜》等一系列麻将游戏的IGS公司。怒首领蜂2蜂暴游戏的风格 和前作相比并没有多大的改动，游戏中设置了两种保命保险，一种是通常的雷，另一种是蓄力型保险，当气槽MAX后就可以使用。游戏的画面依然华丽，非常火 暴，COMBO连击的设定依然存在，操作手感也非常好。是一款制作精良的精品飞机游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/ddp3.zip</path>
+		<name>D ddp3</name>
+		<image>./FBNEO FLY V/media/ddp3/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/ddp3/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/ddpdfk.zip</path>
+		<name>N 飞行空战 怒首领蜂4 大复活</name>
+		<image>./FBNEO FLY V/media/ddpdfk/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/ddpdfk/video.mp4</video>
+		<desc>怒首领蜂 大复活是CAVE在2008年出品的一款弹幕纵版飞机游戏。该作品是STG"怒首领蜂"系列的第4作，也是怒首领蜂3 大往生的续作。故事背景为大往生中Expert强化人偶的结局之后发生的一系列事情。本作在2008年5月首发在街机平台，同年6月推出1.5版本，之后相继推出了黑版以及在XBOX360家用机平台和智能手机平台推出移植和改编版本。相对于怒首领蜂3 大往生，本作增加了一系列设定：标明自机判定点、Hyper散枪消弹、自动雷机能等等。深受STG玩家喜爱。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/ddpdoj.zip</path>
+		<name>N 飞行空战 怒首领蜂3 大往生</name>
+		<image>./FBNEO FLY V/media/ddpdoj/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/ddpdoj/video.mp4</video>
+		<desc>《怒首领蜂大往生》是由日本Cave公司制作的经典卷屏弹幕式射击游戏，该作是系列第4作，也是1997年发售的《怒首领蜂》的正统续作。该作在2002年4月5日首发，之后移植了多个平台。系统方面依旧延续怒首领蜂的风格，将弹幕发挥到极致。在STG难度排行榜上位列第一，但这并不影响该作的人气。绝佳的STG游戏。漫天飞舞、色彩绚丽的弹幕效果成为了游戏的主要特色，也是最吸引玩家的地方。这次《怒首领蜂大往生》比以前更夸张，玩家可以选择三位美少女驾驶的先进战机，与1000年前被封印的古代文明展开战...</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/ddpdojp.zip</path>
+		<name>D ddpdojp</name>
+		<image>./FBNEO FLY V/media/ddpdojp/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/ddpdojp/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/ddpsdoj.zip</path>
+		<name>N 飞行空战 怒首领蜂5 最大往生</name>
+		<image>./FBNEO FLY V/media/ddpsdoj/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/ddpsdoj/video.mp4</video>
+		<desc>《怒首领蜂 最大往生》 (Dodonpachi Saidaioujou) 是CAVE在2012年发售的一款弹幕射击游戏(STG)，2013年发售Xbox360版。标题含有“完”一字，所以游戏也可称《怒首领蜂：最大往生完》，或许标志着该作为怒首领蜂系列的最后一作，甚至也可能代表着本作是CAVE的最后一款街机上的弹幕射击游戏，从此弹幕大厂CAVE完全沦落成为手游大厂。本作音乐由前作《怒首领蜂大往生》、《怒首领蜂大复活》音乐制作者并木学担当，人物设计由凪良担当，并请了许多有名的声优为游戏内的登场角色配音，弹幕演出效果一如既往的华丽。而本作也有新创意较少、爆分BUG、里隐藏BOSS难度不合理等缺点，使得该作作为怒首领蜂系列乃至CAVE街机STG的收官之作并不完美。此外，《怒首领蜂　一面番长》为IOS平台作品，人物版面等内容大体相同，可以看作为本作的手机版本。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/desertwr.zip</path>
+		<name>W 飞行空战 湾岸战争</name>
+		<image>./FBNEO FLY V/media/desertwr/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/desertwr/video.mp4</video>
+		<desc>一款垂直滚动的射击游戏，任务是从敌方战场上解救战俘。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/dfkbl.zip</path>
+		<name>N 飞行空战 怒首领蜂4 大复活 黑标</name>
+		<image>./FBNEO FLY V/media/dfkbl/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/dfkbl/video.mp4</video>
+		<desc>这是“怒首领蜂：大复活”的改进版本，具有以下改进：战斗机的选择已更改——玩家现在先选择战斗机类型，然后选择风格（炸弹、动力或强力）。这分别对应简单、中等和困难难度。然后，玩家可以选择是否使用自动炸弹。战斗机现在可以同时发射激光和射击。计分器的数字字母大小每 5 位增加一次，以便于查看添加了红色模式，右上角的一个小长条（或与两个玩家一起玩时的中上部），如果你同时发射激光和射击，它会增加。当它超过某个阈值时，仪表中的条变为红色，当它处于红色时，游戏变得更加困难。当玩家死亡时，该条将重置，或在玩家未同时发射激光和射击后减少。除非您将“红色模式”条变为红色，否则 Hyper 仪表的增加非常缓慢。此外，Hyper power本身在使用后消耗得更快。现在可以为 Power 风格“收集”Hypers。继续增加 Hyper 仪表，当仪表充满时它会像炸弹一样储存。现在激活 hyper 会显示 Hyper 效果的当前“等级”，并暂时阻挡子弹。阶段中的蜜蜂奖励项目功能不同。如果满足某些要求，Hibachi（真正的最终BOSS）现在可以出现在第一周目。此外，最终BOSS太煞钵（现已更名为地狱极灭至尊兵器-黄金灾厄）和真正的最终BOSS的难度/耐久度都大幅提升。命中连击现在以不同方式计算。也就是说，除非您将“红色模式”条变为红色，否则命中组合不会上升得那么快。所有的音乐都被替换了。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/dimahoo.zip</path>
+		<name>J 闯关冒险 疾风魔法大作战</name>
+		<image>./FBNEO FLY V/media/dimahoo/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/dimahoo/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/dogyuun.zip</path>
+		<name>L 飞行空战 雷射战机</name>
+		<image>./FBNEO FLY V/media/dogyuun/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/dogyuun/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/donpachi.zip</path>
+		<name>S 闯关冒险 首领蜂</name>
+		<image>./FBNEO FLY V/media/donpachi/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/donpachi/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/dragnblz.zip</path>
+		<name>F 闯关冒险 飞龙骑士</name>
+		<image>./FBNEO FLY V/media/dragnblz/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/dragnblz/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/drtoppel.zip</path>
+		<name>T 闯关冒险 托佩尔博士的冒险</name>
+		<image>./FBNEO FLY V/media/drtoppel/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/drtoppel/video.mp4</video>
+		<desc>本作是一款可爱画风的纵版飞行射击游戏。玩家在其中操纵一个可爱的绿色生物。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/dsaber.zip</path>
+		<name>L 闯关冒险 龙魂</name>
+		<image>./FBNEO FLY V/media/dsaber/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/dsaber/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/dspirit.zip</path>
+		<name>L 闯关冒险 龙魂</name>
+		<image>./FBNEO FLY V/media/dspirit/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/dspirit/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/earthjkr.zip</path>
+		<name>G 闯关冒险 国联防卫军</name>
+		<image>./FBNEO FLY V/media/earthjkr/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/earthjkr/video.mp4</video>
+		<desc>Visco于1993年出品的纵版飞机游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/eightfrc.zip</path>
+		<name>H 闯关冒险 号火力</name>
+		<image>./FBNEO FLY V/media/eightfrc/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/eightfrc/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/espgal.zip</path>
+		<name>C 飞行空战 长空超翼神1</name>
+		<image>./FBNEO FLY V/media/espgal/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/espgal/video.mp4</video>
+		<desc>本作是CAVE在2002年的“绊地狱”与“怒首领蜂 大往生”之后，于2003年推出的新作。游戏可以看作是1998年射击名作“长空超少年”的续作，这也是CAVE这家射击名厂9年以来在“首领蜂”系列之外唯一的系列化作品。游戏中除了传统的射击与保险外，新加入的觉圣系统是一大特色。进入觉圣死界时所有的敌方子弹都会变成紫色，速度也会变得很慢，而此时击破敌机能够获得大量的金块。这也使得游戏的画面极度华丽，充分展示了CAVE在2D平面技术领域坚持到底的信心。游戏的难度相比“怒首领蜂 大往生”，至少在初期来说并不算高，当然如果是追求高分的话另当别论，手感则依然保持了CAVE一贯的优良传统。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/espgal2.zip</path>
+		<name>C 飞行空战 长空超翼神2</name>
+		<image>./FBNEO FLY V/media/espgal2/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/espgal2/video.mp4</video>
+		<desc>Cave系又一硬派STG作品，本作为前作ESPGaluda的续作，又名圣战之翼，除了在系统上直接继承自前作外并加以改良，另外追加了第三名角色浅木Asagi，使得游戏的玩法更加多变。在XBOX360版中不仅保留了原来街机版的要素，黑标签模式中更追加了绝死眼系统以及前作1面以及5面Boss Seseri作为自机登场。另外改编模式和Omake模式使本作的可玩性再次提升。2023年，森罗国根据炼金术为基础的机械和产业革命推动其前进。但是，森罗国国王麝香希望成为千年的国王，在他的野心之下成功造出了用圣灵石封印的“圣灵机关”。森罗国迅速从一个中小国发展成为一个大国。凭借圣灵机关的强大力量，他踏平了许多国家。后来，麝香开始了更加可怕的Project·Espagaluda，凭借人和圣灵石的融合造就更加强大的肉体。于是男女主角“扬羽（Ageha）”和“楯羽（Tateha）”就这样作为GALUDA出生了。这时，圣灵计划中的一个大臣大概是良心发现，带着两个小孩子逃出了帝都。麝香没能将其抓回，但这也让他警觉起来，为了对抗自己研究出来的GALUDA的力量开始了新一轮的研究，最终凭借圣灵机关制造出了“机甲羽翼”，成为新一代的武器配备。而GALUDA兄妹在那位大臣的帮助下，在边境小国度过了无忧无虑的16个年头。但当森罗国的魔手最终伸向他们的住地时，两人体内犹如天真的孩子般的GALUDA的力量终于觉醒了……（以上为ESPGALUDA长空超翼神1的剧情，也是2代剧情的前提。）2025年，一个叫做苍间国（SOMA）的国家建立，而苍间国的国王依旧痴迷于圣灵力量的研究，他们制造出了比“机甲羽翼”更强大的“辉羽”，以及能够制造出真GALUDA的真·圣灵机关，准备兴起自己的国家。苍间国利用真·圣灵机关制造出的第三个GALUDA实验体浅木（Asagi），居住在苍间国的城堡里。后来她目睹了地下实验室里许多实验体的悲剧，决定兴起叛乱。在国王授予她“苍间国第一GALUDA”荣誉称号的仪式上，她完成了真觉圣，并杀死了苍间国王逃走，ESPGALUDA II的战斗便由此开始……</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/esprade.zip</path>
+		<name>C 闯关冒险 长空超少年</name>
+		<image>./FBNEO FLY V/media/esprade/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/esprade/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/explbrkr.zip</path>
+		<name>B 飞行空战 爆裂战机</name>
+		<image>./FBNEO FLY V/media/explbrkr/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/explbrkr/video.mp4</video>
+		<desc>Kaneko于1992年推出的一款纵版飞机游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/feversos.zip</path>
+		<name>T 飞行空战 弹铳</name>
+		<image>./FBNEO FLY V/media/feversos/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/feversos/video.mp4</video>
+		<desc>弹铳是CAVE于1998年推出的纵版飞机游戏，在游戏里可以选择各式各样的蓄力攻击，你可以选择慢性的导弹来对敌人进行蓄力攻击，也可以选择火力非常集中的子弹来进行蓄力攻击。游戏的保险炸弹也是非常独特的，后面几关难度比较大，喜欢挑战极限的朋友不妨去试试吧。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/fghtatck.zip</path>
+		<name>W 棋牌卡片 王牌战斗机</name>
+		<image>./FBNEO FLY V/media/fghtatck/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/fghtatck/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/fhawk.zip</path>
+		<name>Z 飞行空战 战斗猎鹰</name>
+		<image>./FBNEO FLY V/media/fhawk/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/fhawk/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/fireshrk.zip</path>
+		<name>J 枪战射击 鲛!鲛!鲛!</name>
+		<image>./FBNEO FLY V/media/fireshrk/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/fireshrk/video.mp4</video>
+		<desc>鲛!鲛!鲛!由Toaplan在1989年发售。它是该公司《飞翔鲛Flying Shark》（1987年）的续作，部分游戏系统沿用了《究极虎》（1987年）的系统。 标题名称暗含前日本军队在袭击珍珠港时使用的密码 "虎！虎！虎！"。在日本之外，该游戏由Romster发行，标题为《Fire Shark》。 由于难度问题，这款游戏在日本昙花一现，但在游戏杂志《Gamesto》的Toa计划特辑的采访中，它被披露在日本以外的地区相当受欢迎。1990年，该游戏被移植到Mega Drive上，并在游戏杂志《Famicom News》的 "Cross Review "部分入选银牌名人堂。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/flytiger.zip</path>
+		<name>F 飞行空战 飞虎队</name>
+		<image>./FBNEO FLY V/media/flytiger/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/flytiger/video.mp4</video>
+		<desc>Dooyong于1992年推出的一款纵版飞机游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/fshark.zip</path>
+		<name>F 闯关冒险 飞翔鲛</name>
+		<image>./FBNEO FLY V/media/fshark/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/fshark/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/fstarfrc.zip</path>
+		<name>Z 闯关冒险 最终星际武力</name>
+		<image>./FBNEO FLY V/media/fstarfrc/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/fstarfrc/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/futari15.zip</path>
+		<name>C 飞行空战 虫姬2 1.5版</name>
+		<image>./FBNEO FLY V/media/futari15/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/futari15/video.mp4</video>
+		<desc>2007年作品</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/futaribl.zip</path>
+		<name>C 飞行空战 虫姬2黑版</name>
+		<image>./FBNEO FLY V/media/futaribl/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/futaribl/video.mp4</video>
+		<desc>虫姬2的续作，玩家可以在上帝模式和新模式Boss Rush中挑战疯狂的敌人，体验挑战子弹地狱的快感！游戏添加了IAP商店，你可以购买子弹，自定义界面和设置，无限次续关和存档，获得更小的着弹面积等功能。当然整套下来，价格不菲。游戏提供了三种不同的模式和4个难度级别（初级，普通，高难度，地狱）供忠实的弹幕粉丝挑战！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/galaga88.zip</path>
+		<name>D 闯关冒险 大蜜蜂</name>
+		<image>./FBNEO FLY V/media/galaga88/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/galaga88/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/galaxygn.zip</path>
+		<name>X 闯关冒险 星系炮火</name>
+		<image>./FBNEO FLY V/media/galaxygn/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/galaxygn/video.mp4</video>
+		<desc>意大利公司1989年的作品。 游戏中玩家必须驾驶强大的宇宙飞船飞越外星城市和行星，与邪恶势力进行一场单人战争。游戏特别之处必须其背景的变化，有种滚动轮轴的感觉，应该是在模拟星球的表面。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/galmedes.zip</path>
+		<name>G 闯关冒险 高米达斯星战</name>
+		<image>./FBNEO FLY V/media/galmedes/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/galmedes/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/gametngk.zip</path>
+		<name>T 闯关冒险 天国</name>
+		<image>./FBNEO FLY V/media/gametngk/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/gametngk/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/gaplus.zip</path>
+		<name>D 闯关冒险 大蜜蜂加强版</name>
+		<image>./FBNEO FLY V/media/gaplus/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/gaplus/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/gekiridn.zip</path>
+		<name>N 闯关冒险 逆鳞弹</name>
+		<image>./FBNEO FLY V/media/gekiridn/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/gekiridn/video.mp4</video>
+		<desc>Taito于1995年出品的一款纵版飞机游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/gemini.zip</path>
+		<name>K 闯关冒险 昆虫世界</name>
+		<image>./FBNEO FLY V/media/gemini/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/gemini/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/grdnstrm.zip</path>
+		<name>S 闯关冒险 守护风暴</name>
+		<image>./FBNEO FLY V/media/grdnstrm/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/grdnstrm/video.mp4</video>
+		<desc>Afega于1998年推出的一款纵版飞机游戏，又名红狐战机2。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/gseeker.zip</path>
+		<name>Z 闯关冒险 栅幕巡航</name>
+		<image>./FBNEO FLY V/media/gseeker/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/gseeker/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/gstream.zip</path>
+		<name>L 闯关冒险 雷霆之翼G2020</name>
+		<image>./FBNEO FLY V/media/gstream/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/gstream/video.mp4</video>
+		<desc>雷霆之翼G2020（又称G暴风战机2020）是Oriental Soft Japan于2002年出品的一款飞机游戏。游戏的背景设置在未来时代，玩家将作为一名超级飞行员与侵略地球的外星人展开激战。游戏在画面上采用了非常绚丽的三维色调制作而来，而在玩法上则遵循了传统的战斗模式，并融合了弹药搭配系统，玩家只需通过拾取特定组合的弹药便可搭配出不同的效果，在关卡中根据BOSS与敌人的属性来合理使用该功能便是游戏的关键。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/gulfstrm.zip</path>
+		<name>H 闯关冒险 海湾风暴</name>
+		<image>./FBNEO FLY V/media/gulfstrm/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/gulfstrm/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/gulfwar2.zip</path>
+		<name>H 闯关冒险 海湾战争</name>
+		<image>./FBNEO FLY V/media/gulfwar2/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/gulfwar2/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/gunbird.zip</path>
+		<name>W 飞行空战 武装飞鸟</name>
+		<image>./FBNEO FLY V/media/gunbird/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/gunbird/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/gunbird2.zip</path>
+		<name>W 飞行空战 武装飞鸟2</name>
+		<image>./FBNEO FLY V/media/gunbird2/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/gunbird2/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/gunfront.zip</path>
+		<name>Q 枪战射击 枪之国度</name>
+		<image>./FBNEO FLY V/media/gunfront/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/gunfront/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/gunlock.zip</path>
+		<name>Q 枪战射击 枪锁</name>
+		<image>./FBNEO FLY V/media/gunlock/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/gunlock/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/gunnail.zip</path>
+		<name>P 闯关冒险 炮钉</name>
+		<image>./FBNEO FLY V/media/gunnail/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/gunnail/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/guwange.zip</path>
+		<name>Y 闯关冒险 狱门山物语</name>
+		<image>./FBNEO FLY V/media/guwange/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/guwange/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/halleysc.zip</path>
+		<name>H 飞行空战 哈雷彗星</name>
+		<image>./FBNEO FLY V/media/halleysc/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/halleysc/video.mp4</video>
+		<desc>rom运行不了。太空射击游戏。保护地球免受坠落的彗星和小行星的伤害。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/hamaway.zip</path>
+		<name>T 飞行空战 铁锤战机</name>
+		<image>./FBNEO FLY V/media/hamaway/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/hamaway/video.mp4</video>
+		<desc>Sega/Santos于1991年推出的纵版飞机游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/hotdogst.zip</path>
+		<name>X 闯关冒险 眩之风暴</name>
+		<image>./FBNEO FLY V/media/hotdogst/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/hotdogst/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/ibara.zip</path>
+		<name>Z 飞行空战 铸蔷薇</name>
+		<image>./FBNEO FLY V/media/ibara/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/ibara/video.mp4</video>
+		<desc>铸蔷薇是YGW入驻CAVE之后的又一STG三部曲第1个作品，但是游戏除了画面音乐外素质很差，版面乱，BOSS难度设计极不平衡，基本上就是空战之路的劣化版，游戏背景为 19 世纪蒸汽机技术颠峰时代的北欧虚构国家「艾尔德怀兹（ Edelweiss ）」，故事叙述原本担任「皇立机械式义肢研究所」所长，后辞职神秘失踪的年轻女科学家 泰蕾莎 ? 蔷薇（ Teresa Rose ），突然率领 5 名女性部下，以机械军团「蔷薇庭园」大举入侵，企图毁灭艾尔德怀兹。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/ibarablk.zip</path>
+		<name>Z 飞行空战 铸蔷薇黑</name>
+		<image>./FBNEO FLY V/media/ibarablk/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/ibarablk/video.mp4</video>
+		<desc>CAVE在铸蔷薇后重新调整制作了黑版，系统也稍倾向于CAVE风格，机体火力配置可自由搭配，途中拾取火力类型可切换，rank可见，放雷吃蔷薇道具可清rank，难度大大降低，游戏性也得到提升。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/imgfight.zip</path>
+		<name>M 飞行空战 梦幻战机</name>
+		<image>./FBNEO FLY V/media/imgfight/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/imgfight/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/ket.zip</path>
+		<name>J 飞行空战 决意 绊地狱</name>
+		<image>./FBNEO FLY V/media/ket/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/ket/video.mp4</video>
+		<desc>决意：绊地狱是2003年在日本推出的2D街机射击游戏，后移植NDS和Xbox360平台，该游戏以华丽的弹幕著称。本作拥有广大的大型机台死忠粉丝，推出6年以来人气一直不坠。从1900年破坏环境中产生的全球变暖近几年正在加速，导致全球水位上升。许多国家的陆地被海洋侵蚀从而导致海岸线变更，促使新的领土问题产生，各国之间的战争也日易激烈起来。而在年年白热化的战争背后，EVAC Industry(简称EI社)向世界各地出售军火，并从中获取了巨大的利益，成为了加剧战争的催化剂。为了打破这一局面，联合国与EI社进行了交涉，提出了“全面禁止出/进口武器”的提议。但是被完全拒绝了。经过反复谈判交涉，没有任何进展的联合国最后决定进行秘密的武装干涉，由一只表面上是无国籍的武装抵抗组织，实际上是联合国领导下的特别作战部队实施一次奇袭。最后，有四个年轻人决定参与并实施这个残酷的军事行动。堵上了自身的生命，为了各自的目的,以及——带着某种相互之间可以穿越一切的羁绊，决意踏入了地狱般的战场。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/kingdmgp.zip</path>
+		<name>J 闯关冒险 疾风魔法大作战1</name>
+		<image>./FBNEO FLY V/media/kingdmgp/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/kingdmgp/video.mp4</video>
+		<desc>疾风魔法大作战（疾風魔法大作戦，しんっぷまほうだいさくせん，Kingdom Grandprix）是由RAIZING所制作的纵向卷轴弹幕射击游戏，是RAIZING发布的第二作作品，于1994年发布。这个“哥布林战役”结束于哥布林国王之死，但是哥布林王国的余党还在战争结束的时候继续抢掠，就把哥布林王国的余党封印在地底除了哥布林国王的儿子Bashinet以及八大自机之一的BulGin哥布林将军和他的两位手下。卡德温尔国王为了振奋百姓，就在这胜利的第一年召开大型活动作为纪念。这个活动是“世界大型飞机比赛”。这个比赛没有什么规则限制，使用的武器也是没有限制的，只有最快以及最强的人在胜利后获得女神的拥抱。国王表示“胜者就可以许下任何愿望”，也招来了所有的强者来加入这场比赛。但是，谁也没有意识到这两大势力来干涉这个比赛...</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/kuhga.zip</path>
+		<name>K 飞行空战 空牙</name>
+		<image>./FBNEO FLY V/media/kuhga/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/kuhga/video.mp4</video>
+		<desc>DATA EAST公司于1991年推出的经典空战游戏，游戏采用了90年代常用的纵卷轴背景，画面与音效均是同类作品中的佼佼者，各关BOSS皆非常富有特色，且打法各异，背景音乐是采用当时的高保真乐队演奏是难得的精品。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/legion.zip</path>
+		<name>C 闯关冒险 超时迷宫</name>
+		<image>./FBNEO FLY V/media/legion/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/legion/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/lethalth.zip</path>
+		<name>Z 闯关冒险 致命因子</name>
+		<image>./FBNEO FLY V/media/lethalth/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/lethalth/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/lgtnfght.zip</path>
+		<name>H 闯关冒险 火龙</name>
+		<image>./FBNEO FLY V/media/lgtnfght/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/lgtnfght/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/lwings.zip</path>
+		<name>Y 闯关冒险 翼人传说</name>
+		<image>./FBNEO FLY V/media/lwings/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/lwings/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/macross.zip</path>
+		<name>C 闯关冒险 超时空要塞</name>
+		<image>./FBNEO FLY V/media/macross/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/macross/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/macrossp.zip</path>
+		<name>C 闯关冒险 超时空要塞</name>
+		<image>./FBNEO FLY V/media/macrossp/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/macrossp/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/madshark.zip</path>
+		<name>K 闯关冒险 狂鲨任务</name>
+		<image>./FBNEO FLY V/media/madshark/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/madshark/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/masterw.zip</path>
+		<name>M 飞行空战 魔幻兵器</name>
+		<image>./FBNEO FLY V/media/masterw/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/masterw/video.mp4</video>
+		<desc>一场为期七天的核风暴给地球带来了翻天覆地的变化。大地裂开，大海沸腾，生物发生变化。人类也不例外。在结束了被诅咒的7天战争后，剩下的人换了细胞，回归自然，以忍受剧烈的环境变化。然而，被选中的一部分人——他们被称为科学家——创造了一台计算机，它可以带领人们留下种子人类。这台计算机称为 N。这款游戏相当于是铁板阵的全面升级版，玩法非常类似，也可以攻击和破坏地面单位。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/mazinger.zip</path>
+		<name>T 闯关冒险 铁甲万能侠</name>
+		<image>./FBNEO FLY V/media/mazinger/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/mazinger/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/metafox.zip</path>
+		<name>S 闯关冒险 沙漠之狐</name>
+		<image>./FBNEO FLY V/media/metafox/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/metafox/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/misncrft.zip</path>
+		<name>X 闯关冒险 星际争霸战机</name>
+		<image>./FBNEO FLY V/media/misncrft/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/misncrft/video.mp4</video>
+		<desc>游戏是一个究极缝合怪风格的山寨作品。游戏中所有背景图案、选择界面、音效和关底动画，都抄袭自星际争霸母巢之战。而游戏中的BGM和主题音乐则来自魔兽争霸2。游戏中的爆炸效果和洛克人X4、X5、X6中的一模一样。游戏中的飞机和其他元素也显然是照抄彩京。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/mmpork.zip</path>
+		<name>Q 飞行空战 骑猪少女</name>
+		<image>./FBNEO FLY V/media/mmpork/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/mmpork/video.mp4</video>
+		<desc>骑猪少女是一款空战游戏。骑猪少女游戏不仅有着比较搞笑的风格，弹幕也十分华丽。在玩的时候只看到满屏的各色弹幕以及各种猪头金币什么的。喜欢轻松风格的玩家，可以下载骑猪少女玩玩。静止的小猪：增加蓄力槽。若蓄力槽满了，则获得1000分。降落伞小猪：增加蓄力槽。若蓄力槽满了，则获得1000分。小P：升级火力，最高为4级。满级时得5000分。大P：升至满级。死的时候才出现。B：增加保险槽。蓄力攻击摧毁地面敌人可得。保险槽满后，得到一个保险。最多拥有5个保险。猪头勋章：最小为100分，最高为1W分。连续吃勋章，会使分数递增。当漏吃打出的勋章且当前屏幕上没有勋章时，下一个打出的勋章分数会变为当前勋章分数的1/10。当松开Ｂ，按Ａ时会自动吸取勋章。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/nebulray.zip</path>
+		<name>X 飞行空战 星云战机</name>
+		<image>./FBNEO FLY V/media/nebulray/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/nebulray/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/neobattl.zip</path>
+		<name>S 闯关冒险 SD高达 新的战斗</name>
+		<image>./FBNEO FLY V/media/neobattl/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/neobattl/video.mp4</video>
+		<desc>SD高达主角的纵版飞行射击游戏。中规中矩。可以蓄力攻击。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/nost.zip</path>
+		<name>C 闯关冒险 超电磁炮</name>
+		<image>./FBNEO FLY V/media/nost/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/nost/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/omegaf.zip</path>
+		<name>O 飞行空战 欧米加战机</name>
+		<image>./FBNEO FLY V/media/omegaf/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/omegaf/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/phelios.zip</path>
+		<name>Y 枪战射击 翼人战士</name>
+		<image>./FBNEO FLY V/media/phelios/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/phelios/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/phoenix.zip</path>
+		<name>H 飞行空战 火凤凰</name>
+		<image>./FBNEO FLY V/media/phoenix/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/phoenix/video.mp4</video>
+		<desc>Jaleco于1985出品的一款纵版飞机游戏，有fc移植作，也曾移植到其他家用机平台。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/pinkswts.zip</path>
+		<name>Z 飞行空战 铸蔷薇 粉红甜心</name>
+		<image>./FBNEO FLY V/media/pinkswts/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/pinkswts/video.mp4</video>
+		<desc>铸蔷薇第三部作品。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/pinkswtssc.zip</path>
+		<name>Z 飞行空战 铸蔷薇 自杀俱乐部</name>
+		<image>./FBNEO FLY V/media/pinkswtssc/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/pinkswtssc/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/plusalph.zip</path>
+		<name>Q 飞行空战 趣味战机</name>
+		<image>./FBNEO FLY V/media/plusalph/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/plusalph/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/pollux.zip</path>
+		<name>L 闯关冒险 雷霆旋风</name>
+		<image>./FBNEO FLY V/media/pollux/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/pollux/video.mp4</video>
+		<desc>Dooyong于1991年推出的纵版飞机游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/raiden.zip</path>
+		<name>L 飞行空战 雷电</name>
+		<image>./FBNEO FLY V/media/raiden/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/raiden/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/raiden2.zip</path>
+		<name>L 飞行空战 雷电2</name>
+		<image>./FBNEO FLY V/media/raiden2/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/raiden2/video.mp4</video>
+		<desc>Seibu Kaihatsu（西武开发）于1993年出品的雷电续作，比原版的特效添加了许多，加入立体设计，新游戏也把敌人改成了红水晶【TRAOE】，也增加了难度，有着不小的挑战性，许多爱好者改成同人作品推向其他游戏，大家才真正认识雷电，认识到了弹幕射击游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/raidendx.zip</path>
+		<name>L 飞行空战 雷电DX</name>
+		<image>./FBNEO FLY V/media/raidendx/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/raidendx/video.mp4</video>
+		<desc>Seibu Kaihatsu（西武开发）于1994年继雷电1和2后出品的雷电第三部作品。相当于系列第3作。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/rdft.zip</path>
+		<name>L 飞行空战 雷电战机1</name>
+		<image>./FBNEO FLY V/media/rdft/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/rdft/video.mp4</video>
+		<desc>Seibu Kaihatsu（西武开发）于1996年出品的雷电的续作。相当于系列第4作。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/rdft2.zip</path>
+		<name>L 飞行空战 雷电战机2</name>
+		<image>./FBNEO FLY V/media/rdft2/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/rdft2/video.mp4</video>
+		<desc>雷电战机2 地狱俯射，是Seibu开发（西武开发）于1997年出品的雷电战机第2部作品。相当于系列第5作。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/retofinv.zip</path>
+		<name>R retofinv</name>
+		<image>./FBNEO FLY V/media/retofinv/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/retofinv/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/rfjet.zip</path>
+		<name>L 飞行空战 雷电战机喷射版</name>
+		<image>./FBNEO FLY V/media/rfjet/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/rfjet/video.mp4</video>
+		<desc>Seibu Kaihatsu（西武开发）于1998年继雷电战机1和2后出品的雷电战机第三部作品。相当于是系列第6作。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/rshark.zip</path>
+		<name>T 闯关冒险 太空飞鲨</name>
+		<image>./FBNEO FLY V/media/rshark/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/rshark/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/ryujin.zip</path>
+		<name>L 闯关冒险 龙神</name>
+		<image>./FBNEO FLY V/media/ryujin/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/ryujin/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/s1945.zip</path>
+		<name>D 飞行空战 打击者1945-I</name>
+		<image>./FBNEO FLY V/media/s1945/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/s1945/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/s1945ii.zip</path>
+		<name>D 飞行空战 打击者1945-II</name>
+		<image>./FBNEO FLY V/media/s1945ii/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/s1945ii/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/s1945iii.zip</path>
+		<name>D 飞行空战 打击者1945-III</name>
+		<image>./FBNEO FLY V/media/s1945iii/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/s1945iii/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/sandscrp.zip</path>
+		<name>S 闯关冒险 沙漠之蝎</name>
+		<image>./FBNEO FLY V/media/sandscrp/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/sandscrp/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/sbomber.zip</path>
+		<name>T 闯关冒险 太空轰炸机</name>
+		<image>./FBNEO FLY V/media/sbomber/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/sbomber/video.mp4</video>
+		<desc>彩京在1998年出品的纵版飞机游戏，知名度不高。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/sdojak.zip</path>
+		<name>N 飞行空战 怒首领蜂5 最大往生与纳克鲁斯</name>
+		<image>./FBNEO FLY V/media/sdojak/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/sdojak/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/sengekis.zip</path>
+		<name>S 闯关冒险 闪激</name>
+		<image>./FBNEO FLY V/media/sengekis/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/sengekis/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/silvmil.zip</path>
+		<name>Y 闯关冒险 银色千年</name>
+		<image>./FBNEO FLY V/media/silvmil/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/silvmil/video.mp4</video>
+		<desc>银色千年是Para于1995年出品的一款纵版飞机游戏，它其实是一款同人游戏，游戏的故事围绕着六位具有超能力的美少女拯救地球的精彩故事而展开，其中大量元素都取材自动漫原作。该游戏的背景发生在浩瀚的宇宙之中，玩家们在游戏中要做的便是通过战胜各种来袭的敌人让自己不断向最终BOSS靠近，而操作上这款游戏同样运用了经典的空战弹幕，玩家在其中要做的便是从容的应对各种战斗状况，同时游戏结合了大量魔幻RPG元素，对于空战爱好者来说绝对值得一试。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/skullfng.zip</path>
+		<name>K 飞行空战 空牙外传</name>
+		<image>./FBNEO FLY V/media/skullfng/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/skullfng/video.mp4</video>
+		<desc>空牙外传是Data East于1996年出品的纵版飞机游戏。这款游戏是当年名作《空牙》的正统续作，画面大幅升级，游戏流程适中，关底设计的也非常出色，难度也不小，可惜当年街机厅很少见到，导致国内流行度不高，确实有点遗憾。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/skyadvnt.zip</path>
+		<name>T 闯关冒险 天空大冒险</name>
+		<image>./FBNEO FLY V/media/skyadvnt/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/skyadvnt/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/skyalert.zip</path>
+		<name>T 飞行空战 天空防卫队</name>
+		<image>./FBNEO FLY V/media/skyalert/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/skyalert/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/skysmash.zip</path>
+		<name>K 飞行空战 空中打击</name>
+		<image>./FBNEO FLY V/media/skysmash/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/skysmash/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/slspirit.zip</path>
+		<name>G 飞行空战 孤独的灵魂</name>
+		<image>./FBNEO FLY V/media/slspirit/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/slspirit/video.mp4</video>
+		<desc>一款来自的韩国竖版飞行射击游戏。本作是后来山寨作品1945kIII 的早期版本。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/sngkace.zip</path>
+		<name>Z 飞行空战 战国ACE</name>
+		<image>./FBNEO FLY V/media/sngkace/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/sngkace/video.mp4</video>
+		<desc>《战国ACE》是著名的STG游戏制作家彩京的处女作，也叫《战国世纪》属于纵版空战射击类游戏。游戏一共提供了六名不同的角色让玩家挑选：女忍者-珍、僧侣-天外、超天才犬-犬王丸、巫女-小寄、独眼武士-AIn、发明家-源内。每名角色都有自己独特的座机，其攻击方式各不相同，游戏还设置有蓄力攻击。《战国ACE》是彩京历史作品的第一弹！ 游戏借用了《Sonic Wings》的一大创意(当然，这一创意还在彩京日后其他的游戏中得到延续)：那就是可选角色。游戏一共提供了六名不同的角色让玩家挑选。每名角色都有自己的座机，其攻击方式各不相同。敌人是饭纲制造的傀儡兵和用邪术控制的石像鬼等怪物。由于朴素的操作性和出人意表的世界设定，曾使本作获得1993年度「best拍摄奖」大奖。邪教首领饭纲为了统治世界，抓走公主后把公主关在了机器人机童神里面。怀有各自想法的六个人为了营救公主，他们与邪教展开了激烈的战斗。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/sonicbom.zip</path>
+		<name>Y 飞行空战 音速轰炸机</name>
+		<image>./FBNEO FLY V/media/sonicbom/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/sonicbom/video.mp4</video>
+		<desc>音速轰炸机是Sega于1987推出的一款古老的纵版飞机游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/spacedx.zip</path>
+		<name>Y 闯关冒险 宇宙侵略者</name>
+		<image>./FBNEO FLY V/media/spacedx/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/spacedx/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/spcinv95.zip</path>
+		<name>T 闯关冒险 太空侵略者95</name>
+		<image>./FBNEO FLY V/media/spcinv95/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/spcinv95/video.mp4</video>
+		<desc>太空侵略者95-月球的进攻，是Taito于1995年推出的太空侵略者新作，玩法还是太空侵略者的常规玩法，但画风为Q版可爱的风格，类似KONAMI的Q版沙罗曼蛇。画面和手感都不错的一款纵版飞机游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/srdarwin.zip</path>
+		<name>C 飞行空战 超真实达尔文战机</name>
+		<image>./FBNEO FLY V/media/srdarwin/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/srdarwin/video.mp4</video>
+		<desc>SRD: Super Real Darwin是由Data East开发发行的一款竖版卷轴射击街机游戏。它是 Data East 1986 年街机游戏 Darwin 4078 的续集。玩家控制一艘能够变异成不同形状的小型战斗机。随着玩家获得更多能量，飞船的外观将随着升级的武器而改变。故事始于 Lakya 星球，该星球上技术先进的居民不知不觉地释放了被称为 Evol 的星球生命力。随着释放的 Evol 从 Lakya 星球漂移，它被附近星球 Cokyo 的居民接收； Cokyo 的人民启动了 Shlohe 项目，该计划利用他们捕获的 Evol 开发先进的生物船和武器来入侵 Lakya 星球。 Lakya 的居民使用他们自己进化的战舰来报复 Cokyo 的入侵。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/ssi.zip</path>
+		<name>C 闯关冒险 超级太空侵略者</name>
+		<image>./FBNEO FLY V/media/ssi/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/ssi/video.mp4</video>
+		<desc>Taito于1990出品的太空侵略者续作。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/ssmissin.zip</path>
+		<name>S 飞行空战 SS任务特命编</name>
+		<image>./FBNEO FLY V/media/ssmissin/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/ssmissin/video.mp4</video>
+		<desc>Comad于1992年推出的纵版飞机游戏，游戏中玩家将扮演一名皇家飞行员，操控直升机前去执行难度最高的SS任务。机体在画面中占比很大，躲避子弹要非常小心。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/sspirits.zip</path>
+		<name>H 飞行空战 轰炸传说</name>
+		<image>./FBNEO FLY V/media/sspirits/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/sspirits/video.mp4</video>
+		<desc>世嘉的纵版飞行射击游戏，可以获得子机增强火力。游戏有那个时期stg游戏的优点，画面清新，音乐优美。阴影的利用也增强了立体感。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/sstriker.zip</path>
+		<name>M 闯关冒险 魔法大作战</name>
+		<image>./FBNEO FLY V/media/sstriker/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/sstriker/video.mp4</video>
+		<desc>Raizing于1993出品的纵版飞机游戏。这是Raizing的第一部作品，也可以看成是疾风魔法大作战的首部作品。后来Raizing又在1994年推出了续作疾风魔法大作战，2000年在cps2基板上推出了超级魔法大作战。这个系列是除了CAVE和彩京外的厂商制作的画面最出色的飞机游戏之一。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/stagger1.zip</path>
+		<name>H 飞行空战 红鹰</name>
+		<image>./FBNEO FLY V/media/stagger1/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/stagger1/video.mp4</video>
+		<desc>Afega于1998年推出的纵版飞机游戏。虽然是90年代后期的游戏，但是画面比较古老。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/starfigh.zip</path>
+		<name>X 闯关冒险 星球卫士</name>
+		<image>./FBNEO FLY V/media/starfigh/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/starfigh/video.mp4</video>
+		<desc>韩国山寨大王SunA的作品，有着不太协调的音效和音乐。玩家操纵的飞机与各种宇宙飞船、坦克和BOSS战斗。被摧毁的敌人有时会掉落道具。其中包括：辅助武器（漂浮火箭）、短周期护盾（漂浮环）、加速道具 (S) 和额外炸弹 (B)。游戏可供双人游玩。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/stg.zip</path>
+		<name>Z 飞行空战 重装战机S.T.G</name>
+		<image>./FBNEO FLY V/media/stg/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/stg/video.mp4</video>
+		<desc>Athena/Tecmo于1991出品的一款纵版飞机游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/stmblade.zip</path>
+		<name>L 闯关冒险 雷刃</name>
+		<image>./FBNEO FLY V/media/stmblade/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/stmblade/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/superx.zip</path>
+		<name>C 飞行空战 超级战机</name>
+		<image>./FBNEO FLY V/media/superx/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/superx/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/tcobra2.zip</path>
+		<name>J 闯关冒险 究极虎</name>
+		<image>./FBNEO FLY V/media/tcobra2/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/tcobra2/video.mp4</video>
+		<desc>A vertically scrolling shooter.</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/tdragon2.zip</path>
+		<name>L 飞行空战 雷龙2</name>
+		<image>./FBNEO FLY V/media/tdragon2/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/tdragon2/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/tdragonb.zip</path>
+		<name>L 闯关冒险 雷龙1</name>
+		<image>./FBNEO FLY V/media/tdragonb/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/tdragonb/video.mp4</video>
+		<desc>《雷龙》是雷龙系列街机游戏的第一代，游戏中共有四种火力，分别是数字1、2、3、4，一般第1种和第4种用得多些，另两种用得少些，子弹是各有优缺点，这个游戏中我方和敌方的飞机都设计得比较大，加上机身很是灵活，所以较被容易击中。如果在游戏中一币的飞机死完后，这时再续币打的话，会出现一个S，吃了后火力和炸弹全满...这个游戏在我们小时候的街机厅里是必备的一个射击游戏，难度相当大，通关了以后可以继续打，但是到第二轮也就是第9关开始难度非常大。1号弹是散弹,全屏攻击，面积大，攻击力一般。2号弹是直弹，直线攻击力强。3号弹是乱弹，攻击力一般。4号弹是从尾巴开始出弹的，攻击力强，但速度很慢。小星星，连续累计吃10颗奖一架飞机，中途挂了得重新开始累计，一般都是隐藏在左右两边。炸弹，攻击力强，最多吃8颗。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/terracre.zip</path>
+		<name>S 飞行空战 神鹰一号</name>
+		<image>./FBNEO FLY V/media/terracre/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/terracre/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/terracren.zip</path>
+		<name>S 飞行空战 神鹰一号</name>
+		<image>./FBNEO FLY V/media/terracren/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/terracren/video.mp4</video>
+		<desc>Nichibutsu于1985出品的一款纵版飞机游戏。《神鹰一号》在游戏中的设定与《1942》的“空中回旋”有着些许相似之处，但不同的是，玩家操控战斗机回避的同时，依旧保持着强有力的火力输出。凭借着出色的游戏设定，在一众80年代的STG游戏中，其游戏的可玩性丝毫不弱于卡普空的《1942》，被许多玩家称为是80年代STG佳作之一。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/tharrier.zip</path>
+		<name>Y 闯关冒险 鹞鹰战机</name>
+		<image>./FBNEO FLY V/media/tharrier/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/tharrier/video.mp4</video>
+		<desc>UPL于1989年出品的纵版飞机游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/tigerh.zip</path>
+		<name>L 飞行空战 老虎直升机</name>
+		<image>./FBNEO FLY V/media/tigerh/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/tigerh/video.mp4</video>
+		<desc>TOAPLAN于1985年发行的一款纵版直升机游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/tnextspc.zip</path>
+		<name>Y 枪战射击 异次元战机</name>
+		<image>./FBNEO FLY V/media/tnextspc/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/tnextspc/video.mp4</video>
+		<desc>一款1989年的竖版飞行射击游戏。驾驶你的飞船穿越深空，收集各种速度和武器物品来击落众多敌人，恢复银河系的和平！游戏特色是道具系统比较丰富。游戏提了供十种物品供您拾取，包括速度提升、激光武器、散弹枪、火焰喷射器、微型宇宙飞船助手和导弹。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/tokio.zip</path>
+		<name>H 飞行空战 轰炸东京</name>
+		<image>./FBNEO FLY V/media/tokio/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/tokio/video.mp4</video>
+		<desc>驾驶你的双翼飞机飞越东京市，你必须击落成群的敌机，同时避免他们的攻击。收集并控制多架双翼飞机来增强你的火力并帮助你取得胜利。游戏的卖点在于真实的东京地图。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/truxton.zip</path>
+		<name>D 闯关冒险 达人王</name>
+		<image>./FBNEO FLY V/media/truxton/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/truxton/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/truxton2.zip</path>
+		<name>D 闯关冒险 达人王</name>
+		<image>./FBNEO FLY V/media/truxton2/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/truxton2/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/turbofrc.zip</path>
+		<name>C 闯关冒险 超级空军</name>
+		<image>./FBNEO FLY V/media/turbofrc/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/turbofrc/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/twinbee.zip</path>
+		<name>B 飞行空战 兵蜂1</name>
+		<image>./FBNEO FLY V/media/twinbee/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/twinbee/video.mp4</video>
+		<desc>是一款由科乐美制作的卷轴射击类型街机游戏，游戏于1985年发行，后来移植至多个平台。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/twincobr.zip</path>
+		<name>J 闯关冒险 究极虎(世界版)</name>
+		<image>./FBNEO FLY V/media/twincobr/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/twincobr/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/twineag2.zip</path>
+		<name>S 飞行空战 双鹰2</name>
+		<image>./FBNEO FLY V/media/twineag2/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/twineag2/video.mp4</video>
+		<desc>Seta于1994年推出双鹰的续作。玩家控制直升机游玩，机体在画面上占比很高，需要小心躲避子弹。该作由于是在6年后推出的，画面和音效获得极大程度的提高，值得一玩。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/twineagl.zip</path>
+		<name>S 飞行空战 双鹰</name>
+		<image>./FBNEO FLY V/media/twineagl/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/twineagl/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/twinhawk.zip</path>
+		<name>D 闯关冒险 大旋风</name>
+		<image>./FBNEO FLY V/media/twinhawk/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/twinhawk/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/ultrax.zip</path>
+		<name>X 闯关冒险 咸蛋超人警备队</name>
+		<image>./FBNEO FLY V/media/ultrax/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/ultrax/video.mp4</video>
+		<desc>Banpresto/Tsuburaya Productions/Seta于1995年推出的纵版飞机游戏。手感和画面意外得好，伴随着昭和风的奥特曼主题曲进行游戏，非常有特色的一款飞机游戏，绝对值得一试。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/varth.zip</path>
+		<name>W 飞行空战 威虎战机-雷暴行动(世界版920714)</name>
+		<image>./FBNEO FLY V/media/varth/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/varth/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/vasara.zip</path>
+		<name>P 闯关冒险 婆裟罗</name>
+		<image>./FBNEO FLY V/media/vasara/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/vasara/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/vasara2.zip</path>
+		<name>P 闯关冒险 婆裟罗2</name>
+		<image>./FBNEO FLY V/media/vasara2/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/vasara2/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/vfive.zip</path>
+		<name>V 飞行空战 V5战机</name>
+		<image>./FBNEO FLY V/media/vfive/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/vfive/video.mp4</video>
+		<desc>V5战机又名飞鹰风暴，是Toaplan于1993年制作的纵版飞机游戏，该游戏的背景设置在外星，玩家将扮演一名外星战将，为了自己星球在未来的和平从而前去摧毁邪恶的外星人星球，一场大战一触即发。游戏画面给人一种艳丽的感觉，无论是海洋基地、荒漠要塞、还是太空堡垒等关卡场景都更有一种立体的感觉。各种武器攻击和爆炸的光影效果同样非常华丽炫目。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/vimana.zip</path>
+		<name>Y 飞行空战 银河战机</name>
+		<image>./FBNEO FLY V/media/vimana/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/vimana/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/viprp1.zip</path>
+		<name>D 飞行空战 毒蛇任务</name>
+		<image>./FBNEO FLY V/media/viprp1/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/viprp1/video.mp4</video>
+		<desc>Seibu Kaihatsu（西武开发）于1995年推出的纵版飞机游戏。有别于雷电系列的空战作品，本游戏的主线很分明，场景完全是太空战斗模式，和地球没任何关系，描述的是我方基地被围后，秘密潜派两架飞机突出重围，最后摧毁敌方大本营的情节。后面的PC上的假雷电系列都受这款游戏很深的影响。本游戏系统设置的很精致，伪3D的太空和基地烘托背景，光源延迟效果和其他特殊效果的应用，使这款游戏的太空场景被体现的淋漓尽致，当然战斗也是很激烈的，敌方子弹特点:虽然不多，但是很快，设计的几何效果很巧妙，而且没几个子弹是无用的，而且命中率很精准来，攻击AI很高。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/vmetal.zip</path>
+		<name>G 飞行空战 钢铁任务</name>
+		<image>./FBNEO FLY V/media/vmetal/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/vmetal/video.mp4</video>
+		<desc>Excellent System于1995年出品的纵版飞机游戏。玩家可选用男女两名角色。作为一款1995年的飞机游戏，画面和音乐可以说是中规中矩。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/wingforc.zip</path>
+		<name>F 闯关冒险 飞翼力量</name>
+		<image>./FBNEO FLY V/media/wingforc/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/wingforc/video.mp4</video>
+		<desc>A.I (Atlus授权)于1993年推出的一款纵版飞机游戏。画面和音效相当不错，不过敌机子弹很快，游戏难度比较高。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/wivernwg.zip</path>
+		<name>T 飞行空战 铁翼飞龙</name>
+		<image>./FBNEO FLY V/media/wivernwg/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/wivernwg/video.mp4</video>
+		<desc>SemiCom于2001出品的纵版飞机游戏，由于是2000年以后新出的游戏，画面非常好，可惜目前模拟器对声音仍不能完美模拟，导致声音像噪音一样难听，如果体验的话，建议把音量调小或关闭。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/wrofaero.zip</path>
+		<name>K 闯关冒险 空战 冥王计划</name>
+		<image>./FBNEO FLY V/media/wrofaero/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/wrofaero/video.mp4</video>
+		<desc>Yang Cheng于1993出品的纵版飞机游戏。手感一般，难度较高，死亡后不能原地复活。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/x2222.zip</path>
+		<name>X 闯关冒险 X2222</name>
+		<image>./FBNEO FLY V/media/x2222/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/x2222/video.mp4</video>
+		<desc>X2222是一款未发售的太空飞行射击游戏，由于未完成，所以没有声音。本作是由东方软件开发，曾计划于2000年左右发售。</desc>
+	</game>
+	<game>
+		<path>./FBNEO FLY V/zingzip.zip</path>
+		<name>Z 闯关冒险 真真急炮</name>
+		<image>./FBNEO FLY V/media/zingzip/boxFront.jpg</image>
+		<video>./FBNEO FLY V/media/zingzip/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+</gameList>

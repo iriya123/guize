@@ -1,0 +1,989 @@
+<?xml version="1.0"?>
+<gameList>
+	<game id="37386">
+		<path>./19xx.zip</path>
+		<name>19XX-命运否决战</name>
+		<desc>《19XX：战争命运》是由 Capcom 在 1995 年制作的一款垂直滚动射击街机游戏（1996 年获得版权）。这款游戏是 Capcom 制作的二战垂直射击系列游戏中的第四款。故事发生在一场虚构的战争之前（因此被称为 19XX），一名孤独的飞行员试图打败另一场世界大战的整个军队/邪恶组织，这很快升级为核战争。</desc>
+		<image>./images/19xx-image.png</image>
+		<video>./videos/19xx-video.mp4</video>
+		<marquee>./images/19xx-marquee.png</marquee>
+		<thumbnail>./images/19xx-thumb.png</thumbnail>
+		<boxback>./images/19xx-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/19xx-fanart.jpg</fanart>
+		<manual>./manuals/19xx-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em up / Vertical</genre>
+		<players>1-2</players>
+		<md5>948747a700fb4efa5cd9a1868f209df7</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185616" />
+	</game>
+	<game id="37387">
+		<path>./armwar.zip</path>
+		<name>装甲战士 / 机甲战士</name>
+		<desc>在2281年，一场持续了半个世纪的战争终于结束了。这场战争是在联合世界部队和雷安王国之间关于领土的战争。但是，和平并没有持续多久。在两方签署停战协议一年后，前雷安军队上校阿兹雷尔将自己改造成了半机器人，试图成为“完美的战士”。他集结了数千名其他半机器人，宣布对雷安王国宣战。从军队中抢夺移动武器，这伙恶棍入侵了雷安的首都梅尔基德，并开始绑架平民。联合世界政府收到来自雷亚星球的紧急信息，只有一个选择：组织并派遣一支以精锐部队为核心的军队，这支队伍被称为“血腥装甲”，以消灭敌军和拯救平民。于是，在2282年10月，联合世界部队开始对雷亚星球发动攻击。人类历史上最激烈的战斗即将开始……</desc>
+		<image>./images/armwar-image.png</image>
+		<video>./videos/armwar-video.mp4</video>
+		<marquee>./images/armwar-marquee.png</marquee>
+		<thumbnail>./images/armwar-thumb.png</thumbnail>
+		<boxback>./images/armwar-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/armwar-fanart.jpg</fanart>
+		<manual>./manuals/armwar-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>19940916T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-3</players>
+		<md5>ace48ef6930a72bc198b0071ea155845</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185635" />
+	</game>
+	<game id="37388">
+		<path>./avsp.zip</path>
+		<name>异形对铁血战士</name>
+		<desc>在加利福尼亚的San Drad，外星人已占领了这里，经过了神经网络强化的Major Dutch Schaefer和Lieutenant Linn Kurosawa被上级抛弃，被一群外星无人机围攻。在他们被杀死之前，一对掠夺者出现并摧毁了外星人。掠夺者向这两个人类提出联盟，以阻止外星人的侵扰。玩家可以控制四个角色中的三个：Dutch、Linn、一个掠夺者猎人和一个掠夺者战士，通过多个环境与外星人作战。在这个过程中，角色们发现地球上的外星人存在是美国殖民地海军的一名叛徒将军Bush与Weyland-Yutani公司合作进行实验的结果。他们通过将一艘军舰撞入San Drad引发大爆炸，摧毁了外星人的蜂巢。掠夺者战士随后将他的腕刀送给Dutch和Linn，以表彰他们作为战士的技能，然后掠夺者们返回太空。</desc>
+		<image>./images/avsp-image.png</image>
+		<video>./videos/avsp-video.mp4</video>
+		<marquee>./images/avsp-marquee.png</marquee>
+		<thumbnail>./images/avsp-thumb.png</thumbnail>
+		<boxback>./images/avsp-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/avsp-fanart.jpg</fanart>
+		<manual>./manuals/avsp-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>19940520T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-3</players>
+		<md5>bb5cee46d06f3e1d807cfe75919165ca</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185653" />
+	</game>
+	<game id="37389">
+		<path>./batcir.zip</path>
+		<name>战斗回路</name>
+		<desc>《战区回路》发生在一个另类的未来地球上，游戏围绕着一群赏金猎人展开，他们必须抓住疯狂的科学家博士土星，并保护一个携带被称为“湿婆系统”的程序的精密计算机磁盘。作为卡普空在街机上的最后一款打斗游戏，《战区回路》包含漫画风格的未来科幻角色，被一些人视为经典之作。</desc>
+		<image>./images/batcir-image.png</image>
+		<video>./videos/batcir-video.mp4</video>
+		<marquee>./images/batcir-marquee.png</marquee>
+		<thumbnail>./images/batcir-thumb.png</thumbnail>
+		<boxback>./images/batcir-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/batcir-fanart.jpg</fanart>
+		<manual>./manuals/batcir-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>19970319T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-4</players>
+		<md5>076a437b7347504f5238d7bd2b2c5f14</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185707" />
+	</game>
+	<game id="40548">
+		<path>./choko.zip</path>
+		<name>长江</name>
+		<desc>这是来自米切尔的一款成人上海游戏。游戏的目标是在计时器用完之前清除所有匹配的瓷砖。每个级别都由两个或更多列的瓷砖和墙壁组成，这些墙壁会慢慢向棋盘中心移动。每次从棋盘上清除一对匹配的瓷砖时，两列瓷砖都会暂时远离中心。如果两列瓷砖相互碰撞或撞到墙壁，游戏就会失败。为了合法地移除匹配的瓷砖，在匹配的瓷砖之间，不能有墙壁或其他瓷砖，也不能只有两个或更少的弯曲路径。每个阶段，玩家可以请求帮助，两列瓷砖将移回起始位置，匹配的瓷砖将短暂突出显示。如果玩家无法合法地移除更多瓷砖，那么棋盘就会“死锁”，游戏就会失败。如果玩家在计时器用完之前清除了棋盘，背景女孩将变成更暴露的脱衣状态，而她新的形象将成为下一阶段的背景。如果计时器达到零，玩家仍然可以尝试清除棋盘，但背景图像不会改变。游戏有四个女孩，每个女孩都有两个背景图像和一个顶视图图像，该图像在限时内击败女孩的第二阶段后才会显示出来。如果游戏失败，在继续游戏时，玩家可以选择尝试清除同一棋盘或尝试新的瓷砖棋盘。</desc>
+		<image>./images/choko-image.png</image>
+		<video>./videos/choko-video.mp4</video>
+		<marquee>./images/choko-marquee.png</marquee>
+		<thumbnail>./images/choko-thumb.png</thumbnail>
+		<boxback>./images/choko-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/choko-fanart.jpg</fanart>
+		<manual />
+		<rating>0.8</rating>
+		<releasedate>20010101T000000</releasedate>
+		<developer>Mitchell Corporation</developer>
+		<publisher>Mitchell</publisher>
+		<genre>Puzzle-Game / Equalize</genre>
+		<players>1</players>
+		<md5>6b916fdfe389946df5b293b4fc3d8532</md5>
+		<lang>jp</lang>
+		<region>jp</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185723" />
+	</game>
+	<game id="37390">
+		<path>./csclub.zip</path>
+		<name>卡普空运动俱乐部</name>
+		<desc>卡普空体育俱乐部是一款由卡普空公司在1997年发布的游戏。它是一款包含多种运动项目的游戏，包括粉碎明星（网球）、扣篮明星（篮球）和踢球明星（足球）。</desc>
+		<image>./images/csclub-image.png</image>
+		<video>./videos/csclub-video.mp4</video>
+		<marquee>./images/csclub-marquee.png</marquee>
+		<thumbnail>./images/csclub-thumb.png</thumbnail>
+		<boxback>./images/csclub-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/csclub-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19970822T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Sports / Multisports</genre>
+		<players>1-2</players>
+		<md5>a0acd5fdcc04a854dc5bc7c3e8857256</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185738" />
+	</game>
+	<game id="37391">
+		<path>./cybots.zip</path>
+		<name>机甲战士-全金属狂潮</name>
+		<desc>在21世纪末，地球开始过度拥挤，导致许多人生活在人造的太空殖民地。地球的主要军队被称为“地球部队”，一直在进行邪恶的实验，他们的工作以及游戏角色的行动将决定地球的未来。</desc>
+		<image>./images/cybots-image.png</image>
+		<video>./videos/cybots-video.mp4</video>
+		<marquee>./images/cybots-marquee.png</marquee>
+		<thumbnail>./images/cybots-thumb.png</thumbnail>
+		<boxback>./images/cybots-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/cybots-fanart.jpg</fanart>
+		<manual />
+		<rating>0.75</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>b27b3ffc54907a7623634027a88eedfa</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185751" />
+	</game>
+	<game id="37392">
+		<path>./ddsom.zip</path>
+		<name>龙与地下城2-暗黑秘影</name>
+		<desc>《龙与地下城：迷之阴影》是一款由卡普空（Capcom）在1996年开发和发布的街机游戏，作为《龙与地下城：恶魔之塔》的续作。它还被发布在世嘉土星（Sega Saturn）上，与《恶魔之塔》一同打包，标题为《龙与地下城合集》。该游戏设定在《龙与地下城》的战役背景“迷之大陆（Mystara）”中。它是卡普空制作的最后一批2D横版卷轴游戏之一，只有《战斗回路》（1997年）在《迷之阴影》之后发布。</desc>
+		<image>./images/ddsom-image.png</image>
+		<video>./videos/ddsom-video.mp4</video>
+		<marquee>./images/ddsom-marquee.png</marquee>
+		<thumbnail>./images/ddsom-thumb.png</thumbnail>
+		<boxback>./images/ddsom-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/ddsom-fanart.jpg</fanart>
+		<manual>./manuals/ddsom-manual.pdf</manual>
+		<rating>0.6</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-4</players>
+		<md5>831dcacdeea08095c45edad826d3dbb7</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185809" />
+	</game>
+	<game id="37393">
+		<path>./ddtod.zip</path>
+		<name>龙与地下城-毁灭之塔</name>
+		<desc>《龙与地下城：毁灭之塔》是卡普空基于桌面角色扮演游戏《龙与地下城》所制作的两个电子游戏之一。游戏也发布了世嘉土星版本，和续作《龙与地下城：谜城之影》一起，标题为《龙与地下城合集》，尽管土星版本将游戏人数限制为2人。游戏设定在Mystara战役背景中。</desc>
+		<image>./images/ddtod-image.png</image>
+		<video>./videos/ddtod-video.mp4</video>
+		<marquee>./images/ddtod-marquee.png</marquee>
+		<thumbnail>./images/ddtod-thumb.png</thumbnail>
+		<boxback>./images/ddtod-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/ddtod-fanart.jpg</fanart>
+		<manual>./manuals/ddtod-manual.pdf</manual>
+		<rating>0.6</rating>
+		<releasedate>19930101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-4</players>
+		<md5>105a397b6d0d2317ec38e9c813145464</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185825" />
+	</game>
+	<game id="37394">
+		<path>./dimahoo.zip</path>
+		<name>魔法大作战</name>
+		<desc>这款游戏设定的未来世界里，有龙、背部带有激光的小海龟、以及红眼绿色的小妖精。玩家可以选择四个角色中的一个进行游戏。两个角色在游戏关卡中飞行并收集物品。每个物品都有一定的分数，分数用于在游戏结束时填满图表。物品包括：食物、剑、盔甲、靴子等。在游戏接近尾声时，boss变得极其难打。快速的背景让玩家感到困惑。</desc>
+		<image>./images/dimahoo-image.png</image>
+		<video>./videos/dimahoo-video.mp4</video>
+		<marquee>./images/dimahoo-marquee.png</marquee>
+		<thumbnail>./images/dimahoo-thumb.png</thumbnail>
+		<boxback>./images/dimahoo-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/dimahoo-fanart.jpg</fanart>
+		<manual />
+		<rating>0.9</rating>
+		<releasedate>20000101T000000</releasedate>
+		<developer>Raizing</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em up / Vertical</genre>
+		<players>1-2</players>
+		<md5>4258c35920fb1bde345950931b324aa0</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185841" />
+	</game>
+	<game id="41049">
+		<path>./dstlk.zip</path>
+		<name>恶魔战士-午夜战士</name>
+		<desc>人们害怕这些怪物而颤抖。一股神秘的力量唤醒了他们长久的沉睡。’起来，展示你的獠牙！’夜晚的寂静被这些从远方召唤出来的邪恶灵体的咆哮和怒吼打破。他们正在到来...就在今晚！DarkStalkers - 夜的战士！DarkStalkers具有壮观的超自然怪物之间的战斗，其图形是SFII的4倍（其15,000个动画模式使它远远超过SSFII Turbo，从而实现平滑动画的真实动作）。具有无限的玩性，您永远不会厌倦，用人类无法做到的特殊攻击和致命一击等令人难以置信的动作与对手进行较量。我们谈论的是无限制的攻击种类！释放了无法想象的黑暗力量！</desc>
+		<image>./images/dstlk-image.png</image>
+		<video>./videos/dstlk-video.mp4</video>
+		<marquee>./images/dstlk-marquee.png</marquee>
+		<thumbnail>./images/dstlk-thumb.png</thumbnail>
+		<boxback>./images/dstlk-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/dstlk-fanart.jpg</fanart>
+		<manual />
+		<rating>0.8</rating>
+		<releasedate>19940712T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>58abd9c7c7909a5b15768cb7af756a7f</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185858" />
+	</game>
+	<game id="37395">
+		<path>./ecofghtr.zip</path>
+		<name>ECO战士 / 环保战士</name>
+		<desc>《Eco Fighters》是一款横版射击游戏，玩家控制着一艘装有旋转炮的飞船。正如游戏名称所示，这款游戏以“环保”为主题。它也是由来自《洛克人》街机游戏的两个团队开发的，《洛克人》是一款具有环保主题的横版射击游戏。</desc>
+		<image>./images/ecofghtr-image.png</image>
+		<video>./videos/ecofghtr-video.mp4</video>
+		<marquee>./images/ecofghtr-marquee.png</marquee>
+		<thumbnail>./images/ecofghtr-thumb.png</thumbnail>
+		<boxback>./images/ecofghtr-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/ecofghtr-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19930101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em up / Horizontal</genre>
+		<players>1-2</players>
+		<md5>d0f480b13f8d9df40cb03cb1ae0d3609</md5>
+		<lang>en</lang>
+		<region>wr</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185913" />
+	</game>
+	<game id="41446">
+		<path>./gigawing.zip</path>
+		<name>雷鸟之翼</name>
+		<desc>“徽章”是神秘的天降石头，给人类技术带来了进步，并为军火库带来了巨大的进步。为了获得“石头”所承诺的胜利的力量，许多国家都争夺着神秘石头，使世界再次陷入战争。在所有的“石头”中，有“智慧徽章”，被称为所有神秘石头的能量源，它有足够的能量来终止人类。整个世界陷入了绝望。现在，四个勇敢的战士挺身而出，直飞战场！这四个人有不同的理由，但他们的最终目标是相同的：摧毁智慧徽章！战斗拯救人类！《Giga Wing》是一款虚构战争中的射击游戏。玩家控制着四架不同的未来派飞机中的一架，必须使用飞机上的枪和导弹以及有限的炸弹供应来摧毁敌机、坦克、船只和建筑物。当使用时，炸弹会伤害或摧毁屏幕上的所有敌人。</desc>
+		<image>./images/gigawing-image.png</image>
+		<video>./videos/gigawing-video.mp4</video>
+		<marquee>./images/gigawing-marquee.png</marquee>
+		<thumbnail>./images/gigawing-thumb.png</thumbnail>
+		<boxback>./images/gigawing-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/gigawing-fanart.jpg</fanart>
+		<manual />
+		<rating>0.85</rating>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Takumi</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em up / Vertical</genre>
+		<players>1-2</players>
+		<md5>3a68cdeae2320c569d7c4c7ab0c47012</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185930" />
+	</game>
+	<game id="149430">
+		<path>./hsf2.zip</path>
+		<name>超级街头霸王2-15周年纪念版</name>
+		<desc>《Hyper Street Fighter II：周年纪念版》是一款由 Capcom 开发的竞技格斗游戏，最初于 2003 年在日本发布，2004 年在北美和亚洲发布。这款游戏是为了纪念《街头霸王》系列 15 周年而发布的，是《超级街头霸王 II：加速版》的修改版，玩家可以控制之前在街机上发布的五款《街头霸王 II》游戏中的任何版本的主角。尽管最初作为家用游戏机游戏发布，但不久之后限量发行了街机版，成为第六款也是最后一款街机版本。</desc>
+		<image>./images/hsf2-image.png</image>
+		<video>./videos/hsf2-video.mp4</video>
+		<marquee>./images/hsf2-marquee.png</marquee>
+		<thumbnail>./images/hsf2-thumb.png</thumbnail>
+		<boxback>./images/hsf2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/hsf2-fanart.jpg</fanart>
+		<manual />
+		<rating>0.8</rating>
+		<releasedate>20040101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>00eccfd89aacd2e60f0325307c11f617</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185946" />
+	</game>
+	<game id="41934">
+		<path>./jyangoku.zip</path>
+		<name>雀国志-霸王的采牌</name>
+		<desc>《Jangokushi：Haou no Saihai》是 Capcom 的另一款麻将游戏。</desc>
+		<image>./images/jyangoku-image.png</image>
+		<video>./videos/jyangoku-video.mp4</video>
+		<marquee>./images/jyangoku-marquee.png</marquee>
+		<thumbnail>./images/jyangoku-thumb.png</thumbnail>
+		<boxback>./images/jyangoku-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/jyangoku-fanart.jpg</fanart>
+		<manual />
+		<rating />
+		<releasedate>19990101T000000</releasedate>
+		<developer />
+		<publisher>Capcom</publisher>
+		<genre>Asiatic board game / Mahjong</genre>
+		<players>1</players>
+		<md5>3da45fa781f765c4a38c2c5b4a27d5ed</md5>
+		<lang>jp</lang>
+		<region>jp</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185958" />
+	</game>
+	<game id="78893">
+		<path>./megaman2.zip</path>
+		<name>洛克人2-力量对决</name>
+		<desc>基于前作，你必须借助梅加曼、普罗托曼、巴斯和杜奥与邪恶的机器人罪犯作战。本作具有酷炫的2D图形和与《洛克人》系列相同经典的操作。只要听从莱特博士的建议，你就有可能到达威利博士的堡垒并获得胜利！</desc>
+		<image>./images/megaman2-image.png</image>
+		<video>./videos/megaman2-video.mp4</video>
+		<marquee>./images/megaman2-marquee.png</marquee>
+		<thumbnail>./images/megaman2-thumb.png</thumbnail>
+		<boxback>./images/megaman2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/megaman2-fanart.jpg</fanart>
+		<manual />
+		<rating>0.65</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Co-op</genre>
+		<players>1-2</players>
+		<md5>3ca0557903b9ee89a8cef5221fbc6c82</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190014" />
+	</game>
+	<game id="150815">
+		<path>./mmancp2u.zip</path>
+		<name>洛克人大战-力量之战</name>
+		<desc>威利博士再次心怀不轨，这次带着 18 个复苏并改进的机器人大师卷土重来。Mega Man 和 Proto Man 继续阻止他，而 Bass 摧毁了低级的机器人，以向威利表明他只需要一个机器人。</desc>
+		<image>./images/mmancp2u-image.png</image>
+		<video>./videos/mmancp2u-video.mp4</video>
+		<marquee>./images/mmancp2u-marquee.png</marquee>
+		<thumbnail>./images/mmancp2u-thumb.png</thumbnail>
+		<boxback>./images/mmancp2u-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/mmancp2u-fanart.jpg</fanart>
+		<manual />
+		<rating>0.8</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight</genre>
+		<players>1-2</players>
+		<md5>cae5a623d0e2fdc8492b887a2e5ea7ed</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190028" />
+	</game>
+	<game id="37399">
+		<path>./mmatrix.zip</path>
+		<name>火星任务-超固体射击</name>
+		<desc>一个预测是，在人类文明之前，火星上曾经存在一个先进的文明。一个女巫摧毁了那个文明以及所有关于它的记忆，除了一个名为“INFINITY”的芯片。在2100年，由于大规模的粮食短缺，数百万人饿死，并在世界各地引发了内战。然而，几个世纪后，世界政府向火星派遣了殖民者，开始解决这些问题。在附近的一个农场，发现了Infinity芯片，揭示了先进文明的所有技术。在2309年，向地球发送了一份《独立宣言》。在火星上集结了大量军队，一支庞大的舰队正在等待来自地球的任何攻击。地球政府派出了一支由战舰组成的舰队，后面跟着一个名为ACID的特殊空袭部队；ACID配备了一种名为蚊子（Mosquito）的新型战斗机。他们的任务是进入火星，制止叛乱暴力，找到并摧毁叛乱领导人，无论他是谁或是什么。</desc>
+		<image>./images/mmatrix-image.png</image>
+		<video>./videos/mmatrix-video.mp4</video>
+		<marquee>./images/mmatrix-marquee.png</marquee>
+		<thumbnail>./images/mmatrix-thumb.png</thumbnail>
+		<boxback>./images/mmatrix-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/mmatrix-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>20000101T000000</releasedate>
+		<developer>Takumi</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em up / Vertical</genre>
+		<players>1-2</players>
+		<md5>c6d4939ecaec1346f5c59dfc00f8031f</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190046" />
+	</game>
+	<game id="37400">
+		<path>./mpang.zip</path>
+		<name>超强魔法泡泡</name>
+		<desc>棒! 邦是《超级棒! 邦》系列游戏的第四部作品。虽然艺术设计已经发生了翻天覆地的变化，但《棒! 邦》保留了其前作相同的游戏玩法。游戏具有三种模式：恐慌、旅行和专家模式。</desc>
+		<image>./images/mpang-image.png</image>
+		<video>./videos/mpang-video.mp4</video>
+		<marquee>./images/mpang-marquee.png</marquee>
+		<thumbnail>./images/mpang-thumb.png</thumbnail>
+		<boxback>./images/mpang-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/mpang-fanart.jpg</fanart>
+		<manual />
+		<rating>0.75</rating>
+		<releasedate>20000101T000000</releasedate>
+		<developer>Mitchell</developer>
+		<publisher>Mitchell</publisher>
+		<genre>Puzzle-Game</genre>
+		<players>1-2</players>
+		<md5>3cd0400e5427ddd71690b309a80a69e4</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190104" />
+	</game>
+	<game id="37401">
+		<path>./msh.zip</path>
+		<name>超级漫画英雄</name>
+		<desc>扮演你最喜欢的漫威角色：金刚狼、蜘蛛侠、绿巨人、美国队长、钢铁侠、赛博洛克、修玛-戈拉斯、黑心、巨人或者万磁王。获得一颗无限宝石以提升你的超能治愈能力，超级攻击力以及增加的力量。</desc>
+		<image>./images/msh-image.png</image>
+		<video>./videos/msh-video.mp4</video>
+		<marquee>./images/msh-marquee.png</marquee>
+		<thumbnail>./images/msh-thumb.png</thumbnail>
+		<boxback>./images/msh-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/msh-fanart.jpg</fanart>
+		<manual>./manuals/msh-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>008624a1d61e04c8b71c5ff3c2ae365b</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190124" />
+	</game>
+	<game id="37402">
+		<path>./mshvsf.zip</path>
+		<name>超级漫画英雄对街头霸王</name>
+		<desc>《漫威超级英雄大战街头霸王》是Capcom制作的第四款获得漫威漫画授权的格斗游戏，也是《漫威 vs. 卡普空》系列的第二部作品。作为《X战警 vs. 街头霸王》的续作，本作将大部分X战警角色替换为漫威超级英雄角色。为了平衡前作的问题，虽然游戏的引擎被修改了，但在视觉上保持一致，这正是该游戏受到批评的原因。该游戏于1997年在街机上发布。《漫威超级英雄大战街头霸王》拥有17名可玩角色，其中包括9名来自《街头霸王》宇宙的角色和8名来自《漫威宇宙》的角色。游戏采用之前在《X战警 vs. 街头霸王》中采用的相同一对一团队对战格式。玩家选择两个角色的队伍，每个角色都有自己的生命计量表。比赛开始时，首先选择的第一名角色由玩家控制，而第二名角色则在屏幕外充当支援角色。</desc>
+		<image>./images/mshvsf-image.png</image>
+		<video>./videos/mshvsf-video.mp4</video>
+		<marquee>./images/mshvsf-marquee.png</marquee>
+		<thumbnail>./images/mshvsf-thumb.png</thumbnail>
+		<boxback>./images/mshvsf-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/mshvsf-fanart.jpg</fanart>
+		<manual>./manuals/mshvsf-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>c0fbee2a952b01639c80862c4bb986ba</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190141" />
+	</game>
+	<game id="37403">
+		<path>./mvsc.zip</path>
+		<name>超级漫画英雄对卡普空-超级英雄的碰撞</name>
+		<desc>《Marvel vs. Capcom: Clash of Super Heroes》是Capcom制作的第五部获得漫威漫画授权的格斗游戏，也是《Marvel vs. Capcom》系列的第三部作品。与《X-Men vs. Street Fighter》和《Marvel Super Heroes vs. Street Fighter》不同的是，这款游戏引入了来自Capcom旗下众多游戏系列的角色，如《Mega Man》和《Strider》，而不仅仅是《Street Fighter》系列的角色。游戏的故事情节发生在漫威漫画的连续剧情中，查尔斯·Xavier教授呼吁英雄们阻止他，以免他与磁力的意识融合，成为被称为“Onslaught”的最终BOSS。这款游戏于1997年底开发，并于1998年1月首次发布。</desc>
+		<image>./images/mvsc-image.png</image>
+		<video>./videos/mvsc-video.mp4</video>
+		<marquee>./images/mvsc-marquee.png</marquee>
+		<thumbnail>./images/mvsc-thumb.png</thumbnail>
+		<boxback>./images/mvsc-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/mvsc-fanart.jpg</fanart>
+		<manual />
+		<rating>0.85</rating>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>adff46d93ea0f8f4cc8e506fbad691b0</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190158" />
+	</game>
+	<game id="44387">
+		<path>./nwarr.zip</path>
+		<name>吸血鬼猎人-恶魔的复仇</name>
+		<desc>《夜行神龙：黑暗狩猎者的复仇》是哥特式恐怖格斗游戏《黑暗狩猎者》系列的第二款游戏。该游戏于1995年发行，是原版游戏的升级版，对游戏进行了几项玩法上的改动。游戏中新增了两个可玩角色：多诺万·贝恩和慧仙子，他们都是为了追捕其他黑暗狩猎者（因此日本标题为《吸血鬼猎人》）而来的。前作中的两个BOSS角色雨奇和派朗现在也可以作为可玩角色。该游戏最初在街机上发布，后来移植到了世嘉土星。角色艺术由Ikeno完成。</desc>
+		<image>./images/nwarr-image.png</image>
+		<video>./videos/nwarr-video.mp4</video>
+		<marquee>./images/nwarr-marquee.png</marquee>
+		<thumbnail>./images/nwarr-thumb.png</thumbnail>
+		<boxback>./images/nwarr-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/nwarr-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>ccba4b06cb6948e997d6701b8bafceff</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190217" />
+	</game>
+	<game id="37404">
+		<path>./progear.zip</path>
+		<name>逆转之岚</name>
+		<desc>在工业化刚刚起步的时代，各种发明不断涌现，改变了和平王国的命运。其中之一就是一种由风力驱动的螺旋桨，利用产生的电力再次旋转，进化为“专业齿轮”，或简称“Progear”。这项发明是征服广阔天空的关键。另一项发现使古代的不朽之梦成为现实。但只有一些富有的老年人能够负担得起。他们组建了一个名为“Motorouin”的新委员会，宣称当前政府腐败贪婪，希望通过新的教育系统来纠正它，以创造新的人类种族。于是他们建立了一支军队来实现他们计划的第一步，即接管王国。政府决定通过调动自己的军队来制止侵略。这是一场可怕的战役，造成了许多伤亡。但被Motorouin赢得了胜利。这场战役在历史书籍中被提及为“圣人的惩罚”。一群年轻的飞行员，实际上是战争中失去亲人的孩子，最后决定反击。他们秘密开发了一种成年人无法使用的强大新武器。他们称之为“Gun Flyer”并将其安装在他们所有的飞机上。Progear的风暴即将开始！</desc>
+		<image>./images/progear-image.png</image>
+		<video>./videos/progear-video.mp4</video>
+		<marquee>./images/progear-marquee.png</marquee>
+		<thumbnail>./images/progear-thumb.png</thumbnail>
+		<boxback>./images/progear-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/progear-fanart.jpg</fanart>
+		<manual>./manuals/progear-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>20010101T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em up / Horizontal</genre>
+		<players>1-2</players>
+		<md5>8ab192b7d23d507dd6ac30e8d381a8cb</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190236" />
+	</game>
+	<game id="37405">
+		<path>./pzloop2.zip</path>
+		<name>智力循环2</name>
+		<desc>游戏玩法与前作《Puzz Loop》完全相同，玩家需要消除屏幕上所有彩色球，直到它们全部消失。</desc>
+		<image>./images/pzloop2-image.png</image>
+		<video>./videos/pzloop2-video.mp4</video>
+		<marquee>./images/pzloop2-marquee.png</marquee>
+		<thumbnail>./images/pzloop2-thumb.png</thumbnail>
+		<boxback>./images/pzloop2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/pzloop2-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>20010101T000000</releasedate>
+		<developer>Mitchell</developer>
+		<publisher>Mitchell</publisher>
+		<genre>Puzzle-Game / Throw</genre>
+		<players>1-2</players>
+		<md5>4937e19252ec58b1149e7c0c4d76bc4d</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190250" />
+	</game>
+	<game id="42597">
+		<path>./qndream.zip</path>
+		<name>七彩梦-虹色町的奇迹</name>
+		<desc>Quiz Nanairo Dreams - Nijiirochou no Kiseki 是一款问答游戏，玩家的目标是与多名女性角色建立友好关系，并获取用于击败恶魔王的晶体。</desc>
+		<image>./images/qndream-image.png</image>
+		<video>./videos/qndream-video.mp4</video>
+		<marquee>./images/qndream-marquee.png</marquee>
+		<thumbnail>./images/qndream-thumb.png</thumbnail>
+		<boxback>./images/qndream-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart />
+		<manual />
+		<rating>0.9</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Quiz / Japanese</genre>
+		<players>1-2</players>
+		<md5>8ed1827eb02145393614c1e9a2f0b64e</md5>
+		<lang>jp</lang>
+		<region>jp</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190301" />
+	</game>
+	<game id="42766">
+		<path>./ringdest.zip</path>
+		<name>超级摔角霸王2-连环爆裂</name>
+		<desc>《毁灭之环：Slam Masters II》是《周六夜摔跤大师》的1994年续作，也是该系列的第二款游戏。这款游戏并没有移植到家用游戏机上。与第一代游戏相比，其玩法更像是一款传统摔跤游戏，《毁灭之环》的玩法被改为更像一款传统的2D格斗游戏（类似于《超级街头霸王II》），且所有动作都只在一个平面上进行。该游戏的按键配置也发生了变化，变成了五键设置（两个拳头键、两个脚踢键和一个抓取键）。每一场比赛的目标是在三局两胜中耗尽对手的生命值。玩家不再需要将对手压制在地面上才能赢得比赛，尽管其他所有动作都得以保留。</desc>
+		<image>./images/ringdest-image.png</image>
+		<video>./videos/ringdest-video.mp4</video>
+		<marquee>./images/ringdest-marquee.png</marquee>
+		<thumbnail>./images/ringdest-thumb.png</thumbnail>
+		<boxback>./images/ringdest-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/ringdest-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19940101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight</genre>
+		<players>1-2</players>
+		<md5>64eae97a1f1c774cd599f01d36388227</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190315" />
+	</game>
+	<game id="42986">
+		<path>./sfa.zip</path>
+		<name>少年街霸-斗士的梦想</name>
+		<desc>《街头霸王》一直是你记忆中的样子，只不过增加了一些新招式、新角色和连击系统，以及更加精良的外观和感觉。每个角色的新招式被称为“超级招式”，可以释放出非常强大的攻击。屏幕底部的能量条代表了发动攻击所需的能量。每轮开始时，能量条为0，每进行一次攻击，能量条就会增加。一旦达到第三级，就可以释放特殊攻击，有时甚至可以击败对手。与《街头霸王2》系列相比，另一个重大变化是Alpha反击。这些反击可以在阻挡后用来反击即将到来的攻击。</desc>
+		<image>./images/sfa-image.png</image>
+		<video>./videos/sfa-video.mp4</video>
+		<marquee>./images/sfa-marquee.png</marquee>
+		<thumbnail>./images/sfa-thumb.png</thumbnail>
+		<boxback>./images/sfa-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart />
+		<manual>./manuals/sfa-manual.pdf</manual>
+		<rating>0.75</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>f79942cc2772289057f1a942752b6a7b</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190330" />
+	</game>
+	<game id="37408">
+		<path>./sfa2.zip</path>
+		<name>少年街霸2</name>
+		<desc>《街头霸王阿尔法2》（Street Fighter Alpha 2）在日本、亚洲和南美洲又被称为《街头霸王零2》（Street Fighter Zero 2），是一款1996年发行的街机格斗游戏，由Capcom公司使用CPS II街机硬件推出。这款游戏既是前一年发布的《街头霸王阿尔法：勇士之梦》（Street Fighter Alpha: Warriors’ Dreams）的续作，同时也是其重制版。而《街头霸王阿尔法：勇士之梦》在剧情和设定方面，又是《街头霸王II》系列的前传。</desc>
+		<image>./images/sfa2-image.png</image>
+		<video>./videos/sfa2-video.mp4</video>
+		<marquee>./images/sfa2-marquee.png</marquee>
+		<thumbnail>./images/sfa2-thumb.png</thumbnail>
+		<boxback>./images/sfa2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/sfa2-fanart.jpg</fanart>
+		<manual>./manuals/sfa2-manual.pdf</manual>
+		<rating>0.75</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>f6956e958fe69e976de08efd3e7603c6</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190352" />
+	</game>
+	<game id="37409">
+		<path>./sfa3.zip</path>
+		<name>少年街霸3</name>
+		<desc>《街头霸王阿尔法3》是阿尔法系列中的第三款游戏，共有31名战斗人员，是目前系列中最多的。新角色包括一些老熟人，如本田、布兰卡、维加、卡米、鹰、迪杰、朱尼和朱莉。街区上一些最新的战士包括前《终极街头霸王》角色（科迪，自上一款终极街头霸王游戏以来一直被关在监狱中，或者他的衣服表明是这样），还有Karin Kanzuki和Rainbow Mika。与前两款Alpha的主要区别在于新的游戏模式，包括世界巡回赛、街机、VS、训练和参赛。</desc>
+		<image>./images/sfa3-image.png</image>
+		<video>./videos/sfa3-video.mp4</video>
+		<marquee>./images/sfa3-marquee.png</marquee>
+		<thumbnail>./images/sfa3-thumb.png</thumbnail>
+		<boxback>./images/sfa3-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/sfa3-fanart.jpg</fanart>
+		<manual />
+		<rating>0.85</rating>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>ca5eefdddd0ccfb24cd78d664f53bc6e</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190406" />
+	</game>
+	<game id="43009">
+		<path>./sfz2al.zip</path>
+		<name>少年街霸Zero2</name>
+		<desc>《街头霸王ZERO 2 ALPHA》是日本、东南亚、巴西和西班牙地区街机中发行的《街头霸王ZERO 2》的增强版。在北美和欧洲，其前身被称为《街头霸王ALPHA 2》，这个增强版只在家用游戏机上出现。</desc>
+		<image>./images/sfz2al-image.png</image>
+		<video>./videos/sfz2al-video.mp4</video>
+		<marquee>./images/sfz2al-marquee.png</marquee>
+		<thumbnail>./images/sfz2al-thumb.png</thumbnail>
+		<boxback>./images/sfz2al-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/sfz2al-fanart.jpg</fanart>
+		<manual />
+		<rating>0.8</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>0956c63e74755b2f1f16372403c4ca27</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190422" />
+	</game>
+	<game id="37411">
+		<path>./spf2t.zip</path>
+		<name>超级方块战士2</name>
+		<desc>跳入激动人心的益智游戏，享受将Capcom的知名角色与令人欲罢不能的乐趣结合在一起的过程。通过策略性的模式和颜色组合，一个接一个地堆叠方块，抢在对手之前出击。首先将对手的屏幕堆满方块，将对方击败，你就能赢得胜利！但是请做好准备，因为你不能只玩一次。</desc>
+		<image>./images/spf2t-image.png</image>
+		<video>./videos/spf2t-video.mp4</video>
+		<marquee>./images/spf2t-marquee.png</marquee>
+		<thumbnail>./images/spf2t-thumb.png</thumbnail>
+		<boxback>./images/spf2t-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/spf2t-fanart.jpg</fanart>
+		<manual />
+		<rating>0.75</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Puzzle-Game / Fall</genre>
+		<players>1-2</players>
+		<md5>1c262dcc495e9d9a5bab713800241378</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190455" />
+	</game>
+	<game id="43304">
+		<path>./ssf2.zip</path>
+		<name>超级街头霸王2-新的挑战者</name>
+		<desc>《超级街头霸王2：新的挑战者》是《街头霸王》系列游戏中《街头霸王2》子系列的第四部作品，继《街头霸王2：超快战斗》之后。除了对前几部作品中现有的角色阵容进行精炼和平衡外，《超级街头霸王2》还推出了四位新角色。当四个机台连接起来进行锦标赛模式时，这款游戏也被称为《超级街头霸王2：锦标赛之战》。</desc>
+		<image>./images/ssf2-image.png</image>
+		<video>./videos/ssf2-video.mp4</video>
+		<marquee>./images/ssf2-marquee.png</marquee>
+		<thumbnail>./images/ssf2-thumb.png</thumbnail>
+		<boxback>./images/ssf2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/ssf2-fanart.jpg</fanart>
+		<manual>./manuals/ssf2-manual.pdf</manual>
+		<rating>0.85</rating>
+		<releasedate>19930101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>19ab710c821ff4eeca4003fa90aa584b</md5>
+		<lang>en</lang>
+		<region>wr</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190512" />
+	</game>
+	<game id="37413">
+		<path>./ssf2t.zip</path>
+		<name>超级街头霸王2加强版</name>
+		<desc>《超级街头霸王II Turbo》是Capcom于1994年在街机上发布的竞技格斗游戏，在日本以《超级街头霸王II X：大师挑战》的名称发布。它是《街头霸王》系列中的《街头霸王II》子系列的第五部街机作品，继《超级街头霸王II》之后。与前作一样，它在CP System II硬件上运行。《超级Turbo》在游戏系统中引入了几种新的游戏机制，其中包括被称为超级组合的增强特殊动作的增加。它还引入了隐藏角色Akuma，他后来成为《街头霸王》后续版本和其他Capcom格斗游戏中的常驻角色。</desc>
+		<image>./images/ssf2t-image.png</image>
+		<video>./videos/ssf2t-video.mp4</video>
+		<marquee>./images/ssf2t-marquee.png</marquee>
+		<thumbnail>./images/ssf2t-thumb.png</thumbnail>
+		<boxback>./images/ssf2t-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/ssf2t-fanart.jpg</fanart>
+		<manual>./manuals/ssf2t-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>19940223T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>d46eaf160222fdbfb1775ae79e272217</md5>
+		<lang>en</lang>
+		<region>wr</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190532" />
+	</game>
+	<game id="37415">
+		<path>./vhunt2.zip</path>
+		<name>吸血鬼猎人2-恶魔的复仇</name>
+		<desc>来自地狱的十四只栩栩如生的生物撕裂、撕扯并战斗，以争夺对阴间领域的控制权。</desc>
+		<image>./images/vhunt2-image.png</image>
+		<video>./videos/vhunt2-video.mp4</video>
+		<marquee>./images/vhunt2-marquee.png</marquee>
+		<thumbnail>./images/vhunt2-thumb.png</thumbnail>
+		<boxback>./images/vhunt2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/vhunt2-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>06a0692f945b91a2bb9ef3db1803eb9c</md5>
+		<lang>jp</lang>
+		<region>jp</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190551" />
+	</game>
+	<game id="37418">
+		<path>./vsav2.zip</path>
+		<name>恶魔战士2-恶魔救世主</name>
+		<desc>十五位角色为结束吸血鬼救世主杰达的统治并拯救自己的灵魂而战！</desc>
+		<image>./images/vsav2-image.png</image>
+		<video>./videos/vsav2-video.mp4</video>
+		<marquee>./images/vsav2-marquee.png</marquee>
+		<thumbnail>./images/vsav2-thumb.png</thumbnail>
+		<boxback>./images/vsav2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/vsav2-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>1d3a65ebc33e0bcb26c2c85c03dcdf63</md5>
+		<lang>jp</lang>
+		<region>jp</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190631" />
+	</game>
+	<game id="37419">
+		<path>./xmcota.zip</path>
+		<name>X战警-磁场原子人</name>
+		<desc>《X战警》启动！来了！终极战斗！变种人大闹！X能量！特殊动作！空中动作！大角色！炽热的画面！就像你在街机里玩的一样！你需要所有的变种人力量，所有的速度，所有的力量...因为这是终极战斗！你有足够的实力打败万磁王、欧米茄红和哨兵吗？你足够坚韧对抗金刚狼吗？你有足够的实力对抗独眼吗？你有足够的冷静对抗冰人吗？你有足够的实力加入新一届的变种人英雄吗？《X战警》原子之子-终结一切的格斗游戏！</desc>
+		<image>./images/xmcota-image.png</image>
+		<video>./videos/xmcota-video.mp4</video>
+		<marquee>./images/xmcota-marquee.png</marquee>
+		<thumbnail>./images/xmcota-thumb.png</thumbnail>
+		<boxback>./images/xmcota-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/xmcota-fanart.jpg</fanart>
+		<manual />
+		<rating>0.6</rating>
+		<releasedate>19940101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>121e4c84d5fed030e61e45026aaebc6b</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190649" />
+	</game>
+	<game id="37420">
+		<path>./xmvsf.zip</path>
+		<name>X战警对街头霸王</name>
+		<desc>《X-Men vs. Street Fighter》是一款将漫威的强大变种人与Capcom的传奇战士们以史诗般规模的混战为背景的游戏。现在你可以执行离谱的动作，并连接在一起惊人的连锁组合。X-Men vs. Street Fighter... 在世界上最惊人的幻想战士中碰撞两个爆炸性的宇宙！</desc>
+		<image>./images/xmvsf-image.png</image>
+		<video>./videos/xmvsf-video.mp4</video>
+		<marquee>./images/xmvsf-marquee.png</marquee>
+		<thumbnail>./images/xmvsf-thumb.png</thumbnail>
+		<boxback>./images/xmvsf-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/xmvsf-fanart.jpg</fanart>
+		<manual>./manuals/xmvsf-manual.pdf</manual>
+		<rating>0.85</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight</genre>
+		<players>1-2</players>
+		<md5>86f39a3df1969c5651c226a135e778a1</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T190711" />
+	</game>
+	<game id="37385">
+		<path>./1944.zip</path>
+		<name>1944-空翻大师</name>
+		<desc>游戏发生在1944年二战的激烈战斗中，作为超级王牌飞行员，试图打败整个军队。游戏操作和玩法与大多数标准射击游戏类似。每个关卡的目的是射击敌机、坦克、火车、炮塔、战舰，并在每个关卡后击败boss。与前作《19XX：命运之战》不同，这款游戏更像系列中的早期游戏。</desc>
+		<image>./images/1944-image.png</image>
+		<video>./videos/1944-video.mp4</video>
+		<marquee>./images/1944-marquee.png</marquee>
+		<thumbnail>./images/1944-thumb.png</thumbnail>
+		<fanart>./images/1944-fanart.jpg</fanart>
+		<manual>./manuals/1944-manual.pdf</manual>
+		<boxback>./images/1944-boxback.png</boxback>
+		<mix>false</mix>
+		<rating>0.9</rating>
+		<releasedate>20000620T000000</releasedate>
+		<developer>8ing</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em up / Vertical</genre>
+		<players>1-2</players>
+		<hidden />
+		<playcount>1</playcount>
+		<lastplayed>20240220T200930</lastplayed>
+		<md5>5ac2e589c7c49d650a2b5d61d47d2c0d</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="ScreenScraper" date="20240220T185553" />
+	</game>
+	<game id="37410">
+		<path>./sgemf.zip</path>
+		<name>超级口袋战士</name>
+		<desc>超级宝石战斗机：迷你混战 / 口袋战士是一款精妙绝伦、抽象且幽默的格斗游戏，其中再现了Capcom旗下几款格斗游戏的迷你版角色，包括传奇的《街头霸王》系列，以及《暗黑破坏神》和鲜为人知的《地球战士》。在比赛中，玩家可以从成功攻击对手以及定期出现的木箱中释放出彩色宝石。收集这些宝石将使玩家角色“升级”，赋予他们更强大的攻击力。界面中有两个主条和三个子条。两个主要条是生命条和超级条；第一个指示玩家的健康状况，第二个显示他们发动超级连击的能力。超级条本身可以填满九个级别，让玩家能够执行更多超级连击。每个超级连击都有一个等级，并根据它来使用超级条。</desc>
+		<image>./images/sgemf-image.png</image>
+		<video>./videos/sgemf-video.mp4</video>
+		<marquee>./images/sgemf-marquee.png</marquee>
+		<thumbnail>./images/sgemf-thumb.png</thumbnail>
+		<fanart>./images/sgemf-fanart.jpg</fanart>
+		<boxback>./images/sgemf-boxback.png</boxback>
+		<mix>false</mix>
+		<rating>0.85</rating>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<hidden />
+		<crc32>F1347FD0</crc32>
+		<md5>857c317f1bfb0cd6e675678a66096dc8</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="ScreenScraper" date="20240220T190440" />
+	</game>
+	<game id="37417">
+		<path>./vsav.zip</path>
+		<name>恶魔战士-恶魔救世主</name>
+		<desc>杰达，黑暗领域的三位古代领主之一已经回归。您将扮演黑暗猎人中的一位，打败杰达并坐上黑暗之王的宝座。</desc>
+		<image>./images/vsav-image.png</image>
+		<video>./videos/vsav-video.mp4</video>
+		<marquee>./images/vsav-marquee.png</marquee>
+		<thumbnail>./images/vsav-thumb.png</thumbnail>
+		<fanart>./images/vsav-fanart.jpg</fanart>
+		<boxback>./images/vsav-boxback.png</boxback>
+		<mix>false</mix>
+		<rating>0.8</rating>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<playcount>1</playcount>
+		<lastplayed>20240728T153820</lastplayed>
+		<md5>9bc1e850a92b78ffa17daa0e20a24cf9</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<scrap name="ScreenScraper" date="20240220T190611" />
+	</game>
+</gameList>

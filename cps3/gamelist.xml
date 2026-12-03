@@ -1,0 +1,173 @@
+<?xml version="1.0"?>
+<gameList>
+	<game id="37422">
+		<path>./jojo.zip</path>
+		<name>乔乔奇妙冒险</name>
+		<desc>《JOJO的奇妙冒险：星之战士》是一款基于热门日本漫画系列《JOJO的奇妙冒险》（以暴力、错综复杂的情节和众多西方摇滚音乐为特色）的2D格斗游戏。</desc>
+		<emulator>libretro</emulator>
+		<core>fbneo</core>
+		<image>./images/jojo-image.png</image>
+		<video>./videos/jojo-video.mp4</video>
+		<marquee>./images/jojo-marquee.png</marquee>
+		<thumbnail>./images/jojo-thumb.png</thumbnail>
+		<fanart>./images/jojo-fanart.jpg</fanart>
+		<boxback>./images/jojo-boxback.png</boxback>
+		<mix>false</mix>
+		<rating>0.75</rating>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<hidden />
+		<playcount>1</playcount>
+		<lastplayed>20240309T113603</lastplayed>
+		<md5>49c59a4f29ea3e9b580655dd13d29fbf</md5>
+		<gametime>16</gametime>
+		<lang>en</lang>
+		<region>eu</region>
+		<scrap name="ScreenScraper" date="20240220T190727" />
+	</game>
+	<game id="37421">
+		<path>./jojoba.zip</path>
+		<name>乔乔奇妙冒险-未来的遗产</name>
+		<desc>基于同名日本漫画/动画，由卡普空制作的《JOJO的奇妙冒险》是一款2D格斗游戏。你可以扮演18个角色中的一个，与你的朋友进行对战，或者扮演乔乔·久作和他的朋友们在超级故事模式中，他们将击败邪恶的吸血鬼迪奥·布兰多，拯救世界！</desc>
+		<emulator>libretro</emulator>
+		<core>mame</core>
+		<image>./images/jojoba-image.png</image>
+		<video>./videos/jojoba-video.mp4</video>
+		<marquee>./images/jojoba-marquee.png</marquee>
+		<thumbnail>./images/jojoba-thumb.png</thumbnail>
+		<fanart>./images/jojoba-fanart.jpg</fanart>
+		<manual>./manuals/jojoba-manual.pdf</manual>
+		<boxback>./images/jojoba-boxback.png</boxback>
+		<mix>false</mix>
+		<rating>0.8</rating>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<hidden />
+		<playcount>3</playcount>
+		<lastplayed>20240309T113902</lastplayed>
+		<md5>a3aaf121085b102bf7abc885aa7f2603</md5>
+		<gametime>17</gametime>
+		<lang>en</lang>
+		<region>eu</region>
+		<scrap name="ScreenScraper" date="20240220T190748" />
+	</game>
+	<game id="37425">
+		<path>./sfiii.zip</path>
+		<name>街头霸王3-新纪元</name>
+		<desc>新一代的街头战士！其特色在于，角色精灵比之前的街头战士游戏更大，且在发布时拥有最平滑、最细致的2D动画，其品质水平在2004年之前尚未被街头战士III系列之外的任何其他2D游戏所超越；有人抱怨说太多的东西都进行了动画处理，每个动画都包含太多的帧，导致游戏速度变慢。</desc>
+		<emulator>libretro</emulator>
+		<core>fbneo</core>
+		<image>./images/sfiii-image.png</image>
+		<video>./videos/sfiii-video.mp4</video>
+		<marquee>./images/sfiii-marquee.png</marquee>
+		<thumbnail>./images/sfiii-thumb.png</thumbnail>
+		<fanart>./images/sfiii-fanart.jpg</fanart>
+		<manual>./manuals/sfiii-manual.pdf</manual>
+		<boxback>./images/sfiii-boxback.png</boxback>
+		<mix>false</mix>
+		<rating>0.85</rating>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<hidden />
+		<playcount>1</playcount>
+		<lastplayed>20240309T114458</lastplayed>
+		<md5>3f8a6a4083c2d07b9c676fb5bbe7163d</md5>
+		<gametime>11</gametime>
+		<lang>en</lang>
+		<region>eu</region>
+		<scrap name="ScreenScraper" date="20240220T190803" />
+	</game>
+	<game id="37423">
+		<path>./sfiii2.zip</path>
+		<name>街头霸王3-二度冲击</name>
+		<desc>《街头霸王3-2nd Impact- 巨人攻势》是《街头霸王3-新一代》的续作。除了原有的《街头霸王3》角色之外，还新增了雨果、Urien和老角色阿库玛（日版名为Gouki）。其他改进包括速度提升、新招式以及一些与伤害相关的调整。</desc>
+		<emulator>libretro</emulator>
+		<core>fbneo</core>
+		<image>./images/sfiii2-image.png</image>
+		<video>./videos/sfiii2-video.mp4</video>
+		<marquee>./images/sfiii2-marquee.png</marquee>
+		<thumbnail>./images/sfiii2-thumb.png</thumbnail>
+		<fanart>./images/sfiii2-fanart.jpg</fanart>
+		<boxback>./images/sfiii2-boxback.png</boxback>
+		<mix>false</mix>
+		<rating>0.85</rating>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<hidden />
+		<playcount>1</playcount>
+		<lastplayed>20240309T114514</lastplayed>
+		<md5>8723759e5f26bcd04b3f958a1d866c85</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<scrap name="ScreenScraper" date="20240220T190818" />
+	</game>
+	<game id="37426">
+		<path>./warzard.zip</path>
+		<name>赤色大地</name>
+		<desc>《红地球》的故事发生在1999年的一个平行地球，讲述了四位英雄对抗Scion释放的神话怪兽军队，以防止他们摧毁世界的故事。你可以选择扮演Leo狮王、Mai-Ling武术家、Tessa女巫或Kenji忍者，他们将穿越全球，击败铁巨人Scion。</desc>
+		<emulator>libretro</emulator>
+		<core>fbalpha2012_cps3</core>
+		<image>./images/warzard-image.png</image>
+		<video>./videos/warzard-video.mp4</video>
+		<marquee>./images/warzard-marquee.png</marquee>
+		<thumbnail>./images/warzard-thumb.png</thumbnail>
+		<fanart>./images/warzard-fanart.jpg</fanart>
+		<boxback>./images/warzard-boxback.png</boxback>
+		<mix>false</mix>
+		<rating>0.8</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Co-op</genre>
+		<players>1-2</players>
+		<hidden />
+		<playcount>1</playcount>
+		<lastplayed>20240309T114230</lastplayed>
+		<md5>63836cd5eb6616fe90e049803f7f8fa8</md5>
+		<lang>jp</lang>
+		<region>jp</region>
+		<scrap name="ScreenScraper" date="20240220T190857" />
+	</game>
+	<game id="37424">
+		<path>./sfiii3.zip</path>
+		<name>街头霸王3-三度冲击 为未来而战</name>
+		<desc>“3rd Strike”增加了五位新角色，包括传说中的春丽，还有雷米、真琴、Q和十二号。这使得可玩角色总数达到二十个。重新引入了深受粉丝喜爱的“破坏汽车”奖励关卡。在“3rd Strike”中引入的新游戏机制之一是防御招架，也被称为“红色招架”，允许玩家在防御眩晕期间进行招架，只要时机正确。另一个新功能是比赛后的玩家评估，其中两人比赛的胜者将根据进攻、防守、技术和额外技能进行评分。在单人街机模式中，玩家总是会被评估，即使在失败的情况下也是如此。评分范围从E（最低）到MSF，或街头霸王大师（最高）。</desc>
+		<emulator>libretro</emulator>
+		<core>fbneo</core>
+		<image>./images/sfiii3-image.png</image>
+		<video>./videos/sfiii3-video.mp4</video>
+		<marquee>./images/sfiii3-marquee.png</marquee>
+		<thumbnail>./images/sfiii3-thumb.png</thumbnail>
+		<fanart>./images/sfiii3-fanart.jpg</fanart>
+		<manual>./manuals/sfiii3-manual.pdf</manual>
+		<boxback>./images/sfiii3-boxback.png</boxback>
+		<mix>false</mix>
+		<rating>0.9</rating>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<hidden></hidden>
+		<playcount>2</playcount>
+		<lastplayed>20240728T153901</lastplayed>
+		<crc32>6BDA005A</crc32>
+		<md5>184352851f4b9b938da46189a1511e7e</md5>
+		<gametime>23</gametime>
+		<lang>en</lang>
+		<region>eu</region>
+		<scrap name="ScreenScraper" date="20240220T190839" />
+	</game>
+</gameList>

@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<gameList>
+	<game>
+		<path>./超级街头霸王 IIX.chd</path>
+		<name>超级街头霸王 IIX</name>
+		<image>./images/超级街头霸王 IIX.png</image>
+		<playcount>37</playcount>
+		<lastplayed>20261203T154637</lastplayed>
+		<crc32>3952CC04</crc32>
+		<gametime>3897</gametime>
+		<lang>en</lang>
+		<cheevosHash>E856B9AB4618A203490D615DC0B1CC01</cheevosHash>
+	</game>
+</gameList>

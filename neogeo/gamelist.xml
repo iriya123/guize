@@ -1,0 +1,3945 @@
+<?xml version="1.0"?>
+<gameList>
+	<game id="37561">
+		<path>./2020bb.zip</path>
+		<name>2020超级棒球</name>
+		<desc>2020年，棒球终于取得了进展。在2020年，已经不再有传统的职业棒球。超级棒球协会设计的棒球非常受欢迎，是最好的运动。然而，事实上，该协会花费了巨额资金将超级棒球作为娱乐业进行推广。他们使用控制计算机操纵每个球员的能力，秘密地决定每场比赛的胜负。知道这一点的球员们拆除了计算机的连接部件，打自己的棒球比赛。最后，一场公平的比赛将在Cyber Egg体育场举行。在2020年，超级棒球是一种快节奏的游戏，具有新规则，您可以从12名男女或机器人选手中选择1名。在比赛过程中，您可以使用赢得的奖励使您的球队变得更强大。</desc>
+		<image>./images/2020bb-image.png</image>
+		<video>./videos/2020bb-video.mp4</video>
+		<marquee>./images/2020bb-marquee.png</marquee>
+		<thumbnail>./images/2020bb-thumb.png</thumbnail>
+		<boxback>./images/2020bb-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/2020bb-fanart.jpg</fanart>
+		<manual>./manuals/2020bb-manual.pdf</manual>
+		<rating>0.6</rating>
+		<releasedate>19911025T000000</releasedate>
+		<developer>Pallas</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Baseball</genre>
+		<players>1-2</players>
+		<md5>22b7bb3a213dd4072d0375c539b10c63</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T165803" />
+	</game>
+	<game id="13937">
+		<path>./3countb.zip</path>
+		<name>三回合较量</name>
+		<desc>3 Count Bout 是一款一对一的格斗游戏。玩家可以从十位摔跤手中选择一位，每位摔跤手都有自己的强力攻击。游戏共有十轮，每一轮都需要玩家与比前一轮更强大的其他摔跤手进行战斗。玩家通过咬、踢和其他动作击败对手，直到他们的伤害计量器为空。但仅仅因为伤害计量器为空并不意味着玩家获胜。玩家需要将他压制在著名的三计数上。此外，游戏还具有竞技和标签匹配战斗功能。</desc>
+		<image>./images/3countb-image.png</image>
+		<video>./videos/3countb-video.mp4</video>
+		<marquee>./images/3countb-marquee.png</marquee>
+		<thumbnail>./images/3countb-thumb.png</thumbnail>
+		<boxback>./images/3countb-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/3countb-fanart.jpg</fanart>
+		<manual />
+		<rating>0.6</rating>
+		<releasedate>19930423T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / 2D</genre>
+		<players>1-2</players>
+		<md5>faed71b8e34c2b0f8da2d6fb44184e68</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T165824" />
+	</game>
+	<game id="37563">
+		<path>./alpham2.zip</path>
+		<name>阿尔法任务2</name>
+		<desc>在“原始”ALPHA MISSION中，人们以为长达200年的血腥太空战争的噩梦已经结束。但如今，随着技术更先进的武器的出现，邪恶的“Fulvar”和他的“七星联盟”又回来了，他们要摧毁所有阻挡他们通往终极目标的星球……地球！现在是2525年！作为SYD-FX战斗机的新飞行员，你的任务是使用你手头的所有武器，一劳永逸地清除现在统治和威胁地球的邪恶势力。所以，穿好装备，屏住呼吸，准备好迎接令人难以置信的图形和立体声音效，它们将把你吸引到遥远的深邃黑暗的宇宙空间。做好准备……你可能再也回不来了！</desc>
+		<image>./images/alpham2-image.png</image>
+		<video>./videos/alpham2-video.mp4</video>
+		<marquee>./images/alpham2-marquee.png</marquee>
+		<thumbnail>./images/alpham2-thumb.png</thumbnail>
+		<boxback>./images/alpham2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/alpham2-fanart.jpg</fanart>
+		<manual>./manuals/alpham2-manual.pdf</manual>
+		<rating>0.65</rating>
+		<releasedate>19910701T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em up / Vertical</genre>
+		<players>1-2</players>
+		<md5>db1aa6fc388cc61c16c51ca3145334b9</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T165843" />
+	</game>
+	<game id="13927">
+		<path>./androdun.zip</path>
+		<name>勇者之击</name>
+		<desc>未知生命体的入侵越来越严重。没有人知道防御线或敌人基地的心脏哪一个会先被破坏。随着人们的希望，最先进的战斗机将被派遣到多滚动空间。在这款横向滚动游戏中，你需要在七个阶段中一路闯关，并在每个阶段的末尾击败一个boss。游戏开始时，你有四种主要武器，可以通过点击按钮进行切换。其中一些武器比其他武器更强大。如果你的主要武器等级为2或更高，只需按住射击按钮约两秒钟，就可以发射蓄力射击。使用蓄力射击可以对敌舰造成更大的伤害。如果你不幸死亡，你将失去所有四种武器的全部能量级别。如果你失去所有生命值并被迫继续，你将从第二能量级别重新开始使用你的主要武器，以及第一能量级别的所有三种副武器。</desc>
+		<image>./images/androdun-image.png</image>
+		<video>./videos/androdun-video.mp4</video>
+		<marquee>./images/androdun-marquee.png</marquee>
+		<thumbnail>./images/androdun-thumb.png</thumbnail>
+		<boxback>./images/androdun-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/androdun-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19920717T000000</releasedate>
+		<developer>Visco</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em up / Horizontal</genre>
+		<players>1-2</players>
+		<md5>6fc148cf334de80f3d6f792a49b072ff</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T165900" />
+	</game>
+	<game id="37564">
+		<path>./aodk.zip</path>
+		<name>痛快进行曲</name>
+		<desc>《黑暗格斗士》是Neo-Geo无尽的战斗者库中的另一款一对一街头战斗游戏。在东京街头的一场锦标赛中，8名不同风格和实力的战士互相较量，看谁是最强壮的。和往常一样，你的目标是在时间限制内通过使用基本攻击和特殊动作（通过特定的控制器动作触发）来消耗对手的生命值，同时避免他的动作和攻击。黑暗格斗士的独特之处在于它结合了传统的横版街机战斗元素，这意味着角色可以在等距空间中自由移动，而不是被限制在一个单一的移动平面上。武器和可投掷物品通常由观众投掷到舞台上，你可以捡起来并使用它们以增加伤害。此外，比赛只有一轮，拥有扩展的多层生命值条，使得回合时间比平时更长。</desc>
+		<image>./images/aodk-image.png</image>
+		<video>./videos/aodk-video.mp4</video>
+		<marquee>./images/aodk-marquee.png</marquee>
+		<thumbnail>./images/aodk-thumb.png</thumbnail>
+		<boxback>./images/aodk-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/aodk-fanart.jpg</fanart>
+		<manual />
+		<rating>0.6</rating>
+		<releasedate>19940101T000000</releasedate>
+		<developer>ADK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>72c0271a7b34b9da155765e3d4cf3102</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T165916" />
+	</game>
+	<game id="37565">
+		<path>./aof.zip</path>
+		<name>龙虎之拳</name>
+		<desc>《龙虎之拳》的故事发生于1978年。Ryo Sakazaki和Robert Garcia出发去寻找被Mr. Big绑架的Ryo的妹妹Yuri。Mr. Big绑架Yuri是为了引诱Ryo的父亲、空手道创始人Takuma Sakazaki，也是因为Ryo拒绝为Big工作。在Ryo &amp; Robert打败Mr. Big之后，他们面对神秘的Mr. Karate。最后留下悬念，Yuri正要揭露Mr. Karate的真实身份，他是他们的父亲Takuma。</desc>
+		<image>./images/aof-image.png</image>
+		<video>./videos/aof-video.mp4</video>
+		<marquee>./images/aof-marquee.png</marquee>
+		<thumbnail>./images/aof-thumb.png</thumbnail>
+		<boxback>./images/aof-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/aof-fanart.jpg</fanart>
+		<manual>./manuals/aof-manual.pdf</manual>
+		<rating>0.75</rating>
+		<releasedate>19921211T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>1e4956057ab61e040d4ea89358005deb</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T165937" />
+	</game>
+	<game id="37566">
+		<path>./aof2.zip</path>
+		<name>龙虎之拳2</name>
+		<desc>在这款《街头霸王》系列续作中，同时也是《饿狼传说》前传中，我们了解到《街头霸王》原版游戏最终关底面具人其实就是隆和由利的父亲，名叫不知火刚的男人。不知火刚曾被霍华德利用。此外，还揭示了是“老大”绑架了由利。这款游戏中解决了原版游戏中存在的一些问题（比如，特殊动作更容易发出，单人模式中不只有隆和查理两个人可以选择等）。游戏中角色阵容丰富，除了《街头霸王》系列原有角色外，还新增了不知火刚、隆和由利的父亲；由利不知火，不知火刚的女儿，隆的妹妹；结城铁心，不知火家的宿敌；特姆金，一名蒙古货车司机；还有霍华德年轻时候的版本，如果你一局不输通关的话，他将成为你的最终BOSS。</desc>
+		<image>./images/aof2-image.png</image>
+		<video>./videos/aof2-video.mp4</video>
+		<marquee>./images/aof2-marquee.png</marquee>
+		<thumbnail>./images/aof2-thumb.png</thumbnail>
+		<boxback>./images/aof2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/aof2-fanart.jpg</fanart>
+		<manual>./manuals/aof2-manual.pdf</manual>
+		<rating>0.6</rating>
+		<releasedate>19940311T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>b98a1638454b31426fdd6caf773a8e22</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170001" />
+	</game>
+	<game id="37567">
+		<path>./aof3.zip</path>
+		<name>龙虎之拳3-斗士的征程</name>
+		<desc>《格斗的艺术》系列第三部也是最后一部作品，故事从坂崎良转到他的好友兼劲敌罗伯特·加西亚身上，他冒险前往墨西哥，试图找到儿时好友弗雷亚·劳伦斯，她曾请求他的帮助。然而，他并未得到加西亚基金会的同意就离开了，基金会派出了一名名为卡曼·科尔的特工来将他带回。但事情并非看起来那么简单……因为寻找弗雷亚的人不止罗伯特一个。《格斗的艺术3：勇士之路》拥有十个可玩角色，他们拥有不同的战斗风格，基于操纵杆和按钮组合的全新战斗系统，以及极其详细的图形和动画。</desc>
+		<image>./images/aof3-image.png</image>
+		<video>./videos/aof3-video.mp4</video>
+		<marquee>./images/aof3-marquee.png</marquee>
+		<thumbnail>./images/aof3-thumb.png</thumbnail>
+		<boxback>./images/aof3-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/aof3-fanart.jpg</fanart>
+		<manual />
+		<rating>0.65</rating>
+		<releasedate>19960426T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>1296a91b381af63a43354d4fb1697a4a</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170018" />
+	</game>
+	<game id="87605">
+		<path>./b2b.zip</path>
+		<name>爆炸克星</name>
+		<desc>在选择你最爱的角色（懒人或雷菲雅）之后，你将看到一段可爱的动画，我们的英雄们乘坐飞船降落在帕鲁亚星球。七个区域等待着玩家，每个区域又分为多个级别。冰原、绿色森林、高耸的瀑布、城堡、险峻的山脉、埃及金字塔……多么美妙的世界！如此丰富的多样性，无需多说，背景丰富多彩，图像充满异国情调！</desc>
+		<image>./images/b2b-image.png</image>
+		<video>./videos/b2b-video.mp4</video>
+		<marquee>./images/b2b-marquee.png</marquee>
+		<thumbnail>./images/b2b-thumb.png</thumbnail>
+		<boxback>./images/b2b-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/b2b-fanart.jpg</fanart>
+		<manual />
+		<rating>0.75</rating>
+		<releasedate>20110328T000000</releasedate>
+		<developer>Visco</developer>
+		<publisher>Neo Conception International</publisher>
+		<genre>Platform / Run Jump</genre>
+		<players>1-2</players>
+		<md5>a76379f47b349b748a70ceffb0cfc737</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170034" />
+	</game>
+	<game id="108950">
+		<path>./bakatono.zip</path>
+		<name>麻雀漫游记</name>
+		<desc>Bakatonosama Mahjong Manyuki 是一款Neo-Geo麻将游戏。它由Monolith公司在1991年开发，由SNK发行。</desc>
+		<image>./images/bakatono-image.png</image>
+		<video>./videos/bakatono-video.mp4</video>
+		<marquee>./images/bakatono-marquee.png</marquee>
+		<thumbnail>./images/bakatono-thumb.png</thumbnail>
+		<boxback>./images/bakatono-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/bakatono-fanart.jpg</fanart>
+		<manual />
+		<rating>0.25</rating>
+		<releasedate>19911220T000000</releasedate>
+		<developer>Monolith</developer>
+		<publisher>SNK</publisher>
+		<genre>Asiatic board game / Mahjong</genre>
+		<players>1</players>
+		<md5>780e7387939f2573b452704f5ebb5881</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170049" />
+	</game>
+	<game id="37568">
+		<path>./bangbead.zip</path>
+		<name>碰碰球大战</name>
+		<desc>“Bang Bead”，在日本称为“Bang Beads”，是 Visco 公司于2001年开发并发布的弹珠与挡板游戏，专为 SNK Neo-Geo MVS 硬件的街机机台而设计。该游戏融合了 Magnavox Odyssey 的“Tennis”游戏、Atari 的“Pong”和“Breakout”街机、以及 Nintendo 的 Game &amp; Watch 系列中的“Spitball Sparky”。玩家可以从9个角色中选择，与另一名玩家或电脑进行对战。击败对手后面的星星，然后将弹跳的球穿过，即可赢得回合。</desc>
+		<image>./images/bangbead-image.png</image>
+		<video>./videos/bangbead-video.mp4</video>
+		<marquee>./images/bangbead-marquee.png</marquee>
+		<thumbnail>./images/bangbead-thumb.png</thumbnail>
+		<boxback>./images/bangbead-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/bangbead-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>20000101T000000</releasedate>
+		<developer>Visco</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports</genre>
+		<players>1-2</players>
+		<md5>2558c293d7538c1d4f7748d9a6ff84d5</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170105" />
+	</game>
+	<game id="37569">
+		<path>./bjourney.zip</path>
+		<name>蓝色之旅</name>
+		<desc>拉古伊星球曾经美丽而和平，但当它被达鲁玛部落入侵时，一切都乱了套。污染开始蔓延到城市。蓝色被召唤去摆脱达鲁玛部落，并从将居民变成奴隶的达鲁玛帝国中拯救拉古伊。你控制着蓝色，他只有一个武器来对付达鲁玛。你可以用他的叶子把敌人倒挂起来，然后把这些敌人扔向别人。一路上，你可以得到花朵，在商店里用来购买一路上会帮助你的物品。这些物品包括花蜜（增加耐力）、游泳鳍（更容易游泳）、安全灯（保护你所有的物品）、刺、和奥卡利那笛。在游戏的后期，你还可以让店主给你唱首歌。这可以帮助你打破一个女巫放在你身上的诅咒。一路上你还会与其他角色互动，如果你说实话，他们也会帮助你。每个阶段结束后，你都会跳上一个巨大的植物。你在这个植物上跳得越高，你得到的分数就越多。每隔两到三个阶段，你就得打败一个老板，然后一个穿魔鬼套装的人就会给你一些东西。你可以拒绝或接受。如果你接受了这个提议，你必须拉一个会给你生命球、更多耐力、30朵花、虫茧或5朵花的四根线中的一根。你在时间限制之内。如果你用完了时间，一个黑色的生物不知从哪里冒出来，开始向你发射“鸟”导弹。</desc>
+		<image>./images/bjourney-image.png</image>
+		<video>./videos/bjourney-video.mp4</video>
+		<marquee>./images/bjourney-marquee.png</marquee>
+		<thumbnail>./images/bjourney-thumb.png</thumbnail>
+		<boxback>./images/bjourney-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/bjourney-fanart.jpg</fanart>
+		<manual />
+		<rating>0.5</rating>
+		<releasedate>19910701T000000</releasedate>
+		<developer>ADK</developer>
+		<publisher>SNK</publisher>
+		<genre>Platform / Fighter Scrolling</genre>
+		<players>1-2</players>
+		<md5>784c7246c300a9ce652450ead2c0b3d2</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170121" />
+	</game>
+	<game id="13893">
+		<path>./blazstar.zip</path>
+		<name>闪亮之星</name>
+		<desc>《Blazing Star》是《Pulstar》的非官方续作，同样是一款横版卷轴射击游戏。一名或两名玩家在关卡中前进，每个关卡的末尾都有一个boss敌人，试图挽救人类。有六艘飞船可供选择，每艘飞船都有自己的飞行员（其中四名是女性）、武器和移动特性。每艘飞船都有自己的射击类型，但也有标准射击、蓄力射击（更强大）和分裂射击（一个蓄力射击可以分成更多的子弹，降低每颗子弹的威力，同时扩大射程）。</desc>
+		<image>./images/blazstar-image.png</image>
+		<video>./videos/blazstar-video.mp4</video>
+		<marquee>./images/blazstar-marquee.png</marquee>
+		<thumbnail>./images/blazstar-thumb.png</thumbnail>
+		<boxback>./images/blazstar-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/blazstar-fanart.jpg</fanart>
+		<manual>./manuals/blazstar-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Yumekobo</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em up / Horizontal</genre>
+		<players>1-2</players>
+		<md5>fe8087667dc4cc4465eeff4ba4f50dd6</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170141" />
+	</game>
+	<game id="13877">
+		<path>./breakers.zip</path>
+		<name>爆裂者</name>
+		<desc>在《破碎连击》中，你可以选择八个拥有各自动作和特殊攻击的战士之一。游戏共有八个关卡，每个关卡有两场战斗。每场战斗的目标是耗尽对手的能量以赢得战斗。如果打平，将进行第三场战斗。如果时间耗尽，能量更少的一方将输掉战斗。一旦你完成了所有八个关卡，你将面对一个比之前的对手更难对付的对手。根据你选择的角色，你可以看到不同的结局和游戏内的对话。</desc>
+		<image>./images/breakers-image.png</image>
+		<video>./videos/breakers-video.mp4</video>
+		<marquee>./images/breakers-marquee.png</marquee>
+		<thumbnail>./images/breakers-thumb.png</thumbnail>
+		<boxback>./images/breakers-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/breakers-fanart.jpg</fanart>
+		<manual>./manuals/breakers-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Visco</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>0139bfa9cf33977a4537178952fbbb8a</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170200" />
+	</game>
+	<game id="37570">
+		<path>./breakrev.zip</path>
+		<name>爆裂者复仇</name>
+		<desc>最初可选择的角色们相互对抗，成为了跆拳道大师！打败了荒诞的跆拳道大师 Taekuk 后，他也可以作为可选择角色对抗最终 BOSS 空手道 Kenji。</desc>
+		<image>./images/breakrev-image.png</image>
+		<video>./videos/breakrev-video.mp4</video>
+		<marquee>./images/breakrev-marquee.png</marquee>
+		<thumbnail>./images/breakrev-thumb.png</thumbnail>
+		<boxback>./images/breakrev-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/breakrev-fanart.jpg</fanart>
+		<manual />
+		<rating>0.75</rating>
+		<releasedate>19980703T000000</releasedate>
+		<developer>Visco</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>95d63f0311be00b45144d682ecb88473</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170219" />
+	</game>
+	<game id="37571">
+		<path>./bstars.zip</path>
+		<name>职业棒球明星</name>
+		<desc>《棒球明星职业联赛》是《棒球明星》的续作，为任天堂娱乐系统开发，具有漫画风格的图像。你可以从各种队伍中选择，包括天体行星队、天体队、阴影恶魔队、战斗骑士队、梦幻超级明星队等等。然后选择比赛场地：SNK体育场或SNK穹顶。每个场地都有相同的尺寸，但容量不同。游戏玩法与普通棒球相同。具有VS模式，其中两个玩家可以相互比赛。</desc>
+		<image>./images/bstars-image.png</image>
+		<video>./videos/bstars-video.mp4</video>
+		<marquee>./images/bstars-marquee.png</marquee>
+		<thumbnail>./images/bstars-thumb.png</thumbnail>
+		<boxback>./images/bstars-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/bstars-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19900101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Baseball</genre>
+		<players>1-2</players>
+		<md5>01d4efa3c62b2bc65f881884078f0c33</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170235" />
+	</game>
+	<game id="13951">
+		<path>./bstars2.zip</path>
+		<name>棒球明星2</name>
+		<desc>这款《棒球明星专业版》的续作是一款快节奏的街机风格棒球游戏，拥有六支虚构的球队，每支球队都有自己的优点和缺点。游戏设有两种难度：初学者难度会自动接球，而刺激难度则由玩家手动接球。此外，游戏还有两种主要模式：单人模式中，玩家将参加一个由15支球队组成的锦标赛，或在多人模式中与朋友进行一对一的对战。棒球的标准规则仍然适用，但增加了玩家可以在游戏中捡起并使用的能量提升道具，例如让投手投掷更快或击球手击打更好的能力。玩家还可以在比赛中替换球员，但每场比赛只能替换三名球员。游戏通过2D图形和漫画风格的过场动画来展示动作，例如在比赛中弹出戏剧性的接球和本垒打。</desc>
+		<image>./images/bstars2-image.png</image>
+		<video>./videos/bstars2-video.mp4</video>
+		<marquee>./images/bstars2-marquee.png</marquee>
+		<thumbnail>./images/bstars2-thumb.png</thumbnail>
+		<boxback>./images/bstars2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/bstars2-fanart.jpg</fanart>
+		<manual>./manuals/bstars2-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>19920428T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Baseball</genre>
+		<players>1-2</players>
+		<md5>4b5b48684237ffca67bba7d3c7d6135d</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170251" />
+	</game>
+	<game id="37572">
+		<path>./burningf.zip</path>
+		<name>热血快打</name>
+		<desc>来自大都会城的Castella家族与日本暴力组织“Heiwa-gumi”一起破坏了大阪市的和平。为了阻止这场战斗，地铁警察派遣了两个危险人物Duke和Billy来到日本。在著名日本侦探Ryu的支持下，他们决定冲进敌人的堡垒。在无情的暴力下，大阪的霓虹灯照亮了街道。这场战争会有结束的时候吗？《Burning Fight》是一款类似《Final Fight》的横向卷轴街头战斗游戏。作为Duke、Billy或Ryu，你必须通过大阪的各种地点进行战斗。在游戏开始时，你只能用拳头对付帮派，但通过打破电话亭和路标等物品，你可以获得新武器和更多的生命值。在每个地点的最后，你必须打败一个头目才能继续执行任务。</desc>
+		<image>./images/burningf-image.png</image>
+		<video>./videos/burningf-video.mp4</video>
+		<marquee>./images/burningf-marquee.png</marquee>
+		<thumbnail>./images/burningf-thumb.png</thumbnail>
+		<boxback>./images/burningf-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/burningf-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19910101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-2</players>
+		<md5>04727115898607cad131d34dc5263e4d</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170311" />
+	</game>
+	<game id="13924">
+		<path>./crsword.zip</path>
+		<name>圣十字剑</name>
+		<desc>作为一名骑士，你必须穿梭在乡间，用你的剑和盾与怪物和强盗进行战斗。当你进入战斗时，视角会变成伪第一人称视角，你的骑士身体被勾勒出来，让你能看到你正在战斗的生物。当敌人被打败时，他们会掉下金钱和能量提升。游戏共有七个章节，每个章节（除了一个）开始时，你都会进入商人的商店，用你迄今为止收集到的钱购买武器。还有备选路径可以带你到游戏的不同部分。在游戏开始时，你可以选择你想开始的章节（只能从一到三）。</desc>
+		<image>./images/crsword-image.png</image>
+		<video>./videos/crsword-video.mp4</video>
+		<marquee>./images/crsword-marquee.png</marquee>
+		<thumbnail>./images/crsword-thumb.png</thumbnail>
+		<boxback>./images/crsword-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/crsword-fanart.jpg</fanart>
+		<manual>./manuals/crsword-manual.pdf</manual>
+		<rating>0.6</rating>
+		<releasedate>19910101T000000</releasedate>
+		<developer>ADK</developer>
+		<publisher>SNK</publisher>
+		<genre>Adventure</genre>
+		<players>1-2</players>
+		<md5>35220fa05a4a520cd93b2422447b660d</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170332" />
+	</game>
+	<game id="13938">
+		<path>./ctomaday.zip</path>
+		<name>番茄超人</name>
+		<desc>一款垂直卷轴射击游戏，主角是一只变异的番茄，它会打敌人，还能变成其他奇怪的角色。</desc>
+		<image>./images/ctomaday-image.png</image>
+		<video>./videos/ctomaday-video.mp4</video>
+		<marquee>./images/ctomaday-marquee.png</marquee>
+		<thumbnail>./images/ctomaday-thumb.png</thumbnail>
+		<boxback>./images/ctomaday-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/ctomaday-fanart.jpg</fanart>
+		<manual />
+		<rating>0.6</rating>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Visco</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em up / Vertical</genre>
+		<players>1-2</players>
+		<md5>2a89a7400b39125453745fa2fcbc39f7</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170351" />
+	</game>
+	<game id="13931">
+		<path>./cyberlip.zip</path>
+		<name>战斗边缘</name>
+		<desc>Cyber-Lip是一款1-2人横向卷轴游戏，玩家需要打败多个关卡，并在每个关卡结束时击败boss。沿途，你可以捡到各种武器并用来攻击敌人。摧毁某些敌人后，你将获得一个“核心机器人”，这是一个环绕你的光环，当它接触到敌人时，它们就会被摧毁。时间在倒计时。时间一到，你就失去一条命。</desc>
+		<image>./images/cyberlip-image.png</image>
+		<video>./videos/cyberlip-video.mp4</video>
+		<marquee>./images/cyberlip-marquee.png</marquee>
+		<thumbnail>./images/cyberlip-thumb.png</thumbnail>
+		<boxback>./images/cyberlip-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/cyberlip-fanart.jpg</fanart>
+		<manual />
+		<rating>0.65</rating>
+		<releasedate>19901107T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Platform / Shooter Scrolling</genre>
+		<players>1-2</players>
+		<md5>3a2c84ff1c8a9a265ba119cabdca7df3</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170405" />
+	</game>
+	<game id="108981">
+		<path>./diggerma.zip</path>
+		<name>挖地先生</name>
+		<desc>游戏信息：游戏名称：Digger Man (c) 1999 The Game Room- 杂谈 - 此游戏盗用了很多来自《Gururin》的精灵和声音。- 制作人员 - 设计者：Kyle Hodgets- 来源 - 游戏rom。</desc>
+		<image>./images/diggerma-image.png</image>
+		<video>./videos/diggerma-video.mp4</video>
+		<marquee>./images/diggerma-marquee.png</marquee>
+		<thumbnail>./images/diggerma-thumb.png</thumbnail>
+		<boxback>./images/diggerma-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/diggerma-fanart.jpg</fanart>
+		<manual />
+		<rating>0.4</rating>
+		<releasedate>20000101T000000</releasedate>
+		<developer>Kyle Hodgetts</developer>
+		<publisher>Homebrew</publisher>
+		<genre>Action / Labyrinth</genre>
+		<players>1-2</players>
+		<md5>53b87a20a85e385996b03242de4356b3</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170422" />
+	</game>
+	<game id="108982">
+		<path>./dragonsh.zip</path>
+		<name>龙之天堂</name>
+		<desc>未发布格斗游戏，包含10个可选角色。本游戏应具有一个独特的系统，称为“对齐系统”（合法，中立和混乱），其中角色的属性将根据玩家在每次战斗结束后的选择路径而变化。本游戏应该在每个回合（上午，中午，傍晚，晚上）改变时间。在中午时，合法会变得更强大，并能够使用额外的动作，而在另一方面，在晚上变得更弱。混乱正好相反，在晚上变得强大，在中午变弱。中立在任何时候都保持不变。</desc>
+		<image>./images/dragonsh-image.png</image>
+		<video>./videos/dragonsh-video.mp4</video>
+		<marquee>./images/dragonsh-marquee.png</marquee>
+		<thumbnail>./images/dragonsh-thumb.png</thumbnail>
+		<boxback>./images/dragonsh-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/dragonsh-fanart.jpg</fanart>
+		<manual />
+		<rating />
+		<releasedate>19970101T000000</releasedate>
+		<developer>FACE</developer>
+		<publisher>FACE</publisher>
+		<genre>Fight</genre>
+		<players />
+		<md5>106979b6b1203cb23b7614d1297d7e0d</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170454" />
+	</game>
+	<game id="37574">
+		<path>./eightman.zip</path>
+		<name>八超人</name>
+		<desc>超级英雄必须阻止一个巨大的机器人及其制造者对城市的破坏。游戏的目标是，以Eightman（或Nineman）的身份向左或向右移动，击打敌人，并在关卡结束时与Boss进行战斗。在某些关卡中，您需要追逐一辆载有敌人的车辆，同时敌人会跳出来攻击您。沿途可以收集能量增强道具，收集后会使您的踢打更加强大，并为您提供炸弹，用于摧毁所有敌人。如果正在进行双人游戏，则他们之间会出现火花，并且他们的炸弹威力会增加。</desc>
+		<image>./images/eightman-image.png</image>
+		<video>./videos/eightman-video.mp4</video>
+		<marquee>./images/eightman-marquee.png</marquee>
+		<thumbnail>./images/eightman-thumb.png</thumbnail>
+		<boxback>./images/eightman-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/eightman-fanart.jpg</fanart>
+		<manual />
+		<rating>0.65</rating>
+		<releasedate>19910101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Platform / Fighter Scrolling</genre>
+		<players>1-2</players>
+		<md5>41e208e320c90bfb4cffa9d35719cda1</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170512" />
+	</game>
+	<game id="37575">
+		<path>./fatfursp.zip</path>
+		<name>饿狼传说特别版</name>
+		<desc>《FATAL FURY SPECIAL》是SNK的2D一对一战斗游戏《FATAL FURY 2》的改进版。它是1993年同名街机游戏的移植版。目标仍然是打败包括最终BOSS沃尔夫冈·克劳萨在内的所有其他战士，赢得比赛。 《FATAL FURY SPECIAL》拥有相当大的战士选择。新计数模式（在3分钟内击败尽可能多的对手）。每个角色的额外配色方案。全新的和改进的背景图形。杜比环绕声支持。</desc>
+		<image>./images/fatfursp-image.png</image>
+		<video>./videos/fatfursp-video.mp4</video>
+		<marquee>./images/fatfursp-marquee.png</marquee>
+		<thumbnail>./images/fatfursp-thumb.png</thumbnail>
+		<boxback>./images/fatfursp-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/fatfursp-fanart.jpg</fanart>
+		<manual>./manuals/fatfursp-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>19930101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>a62d9be63f43427136ffda44211ef126</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170536" />
+	</game>
+	<game id="37576">
+		<path>./fatfury1.zip</path>
+		<name>饿狼传说-宿命之战</name>
+		<desc>南镇市举办了《拳皇》大赛。安迪和特里·波加德参加了这次比赛，因为赢得比赛是他们唯一能打败吉斯·霍华德的方法。吉斯·霍华德控制着南镇市，并在几年前杀害了他们的父亲。此外，还有日本跆拳道选手乔·日花。选择乔、安迪或特里，访问南镇市的几个地点，赢得比赛！《饿狼传说》是一款2D格斗游戏，也是SNK一系列一对一格斗游戏中的第一款。它是原版《饿狼传说》街机游戏的改编版。这款游戏尚未采用该系列标志性的伪3D模式（该模式允许你在战斗中前后移动）。包括两个玩家的对战模式。</desc>
+		<image>./images/fatfury1-image.png</image>
+		<video>./videos/fatfury1-video.mp4</video>
+		<marquee>./images/fatfury1-marquee.png</marquee>
+		<thumbnail>./images/fatfury1-thumb.png</thumbnail>
+		<boxback>./images/fatfury1-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/fatfury1-fanart.jpg</fanart>
+		<manual>./manuals/fatfury1-manual.pdf</manual>
+		<rating>0.5</rating>
+		<releasedate>19910101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>dd9e31512445ceea93aed41cdc1aa652</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170554" />
+	</game>
+	<game id="37577">
+		<path>./fatfury2.zip</path>
+		<name>饿狼传说2</name>
+		<desc>再次，孤独的狼群归来！虽然鹅霍华德（Geese Howard）已被击败，但这并不意味着一切都和平。一个新对手，沃尔夫冈·克劳泽（Wolfgang Krauser）出现，开始了一场新的“铁拳”锦标赛。孤独的狼群带着新面孔归来。然而，只有一个人能被宣布为胜者。</desc>
+		<image>./images/fatfury2-image.png</image>
+		<video>./videos/fatfury2-video.mp4</video>
+		<marquee>./images/fatfury2-marquee.png</marquee>
+		<thumbnail>./images/fatfury2-thumb.png</thumbnail>
+		<boxback>./images/fatfury2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/fatfury2-fanart.jpg</fanart>
+		<manual>./manuals/fatfury2-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>19921202T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>9e225be02ac5b4d06acf15075f99ad31</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170614" />
+	</game>
+	<game id="37578">
+		<path>./fatfury3.zip</path>
+		<name>饿狼传说3-胜利之路</name>
+		<desc>新Neo-Geo格斗游戏的改编版。2D滚动式一对一战斗，带有伪3D元素（允许玩家“逃脱”抓取、投掷和其他攻击）。SNK格斗游戏系列中的人气作品之一...</desc>
+		<image>./images/fatfury3-image.png</image>
+		<video>./videos/fatfury3-video.mp4</video>
+		<marquee>./images/fatfury3-marquee.png</marquee>
+		<thumbnail>./images/fatfury3-thumb.png</thumbnail>
+		<boxback>./images/fatfury3-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/fatfury3-fanart.jpg</fanart>
+		<manual>./manuals/fatfury3-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>3aaa4850210217421166c0ed4837a9cb</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170633" />
+	</game>
+	<game id="13966">
+		<path>./fbfrenzy.zip</path>
+		<name>疯狂美式足球</name>
+		<desc>在你玩了《Football Frenzy》之后，你就再也不会玩其他足球游戏了！《Football Frenzy》有持续的实时解说，它展现了最震撼的动作！你将听到，在全立体声中，每一个摧毁骨头的截球和头盔对头盔的碰撞，金属对金属的撞击。球员们为了团队牺牲自己的身体发出的刺耳的咕噜声和呻吟声，让你仿佛就在场上与他们并肩作战！摄像机的缩放让你看到了最令人眼花缭乱的特写镜头。所以，带上你的护具和头盔！锦标赛模式、电影式的显示以及超过10支队伍供你选择，让这个足球游戏完整无缺。在这场46兆骨头的令人震惊的橄榄球大赛中，与电脑或朋友对战...《Football Frenzy》！</desc>
+		<image>./images/fbfrenzy-image.png</image>
+		<video>./videos/fbfrenzy-video.mp4</video>
+		<marquee>./images/fbfrenzy-marquee.png</marquee>
+		<thumbnail>./images/fbfrenzy-thumb.png</thumbnail>
+		<boxback>./images/fbfrenzy-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/fbfrenzy-fanart.jpg</fanart>
+		<manual />
+		<rating>0.5</rating>
+		<releasedate>19920101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Football</genre>
+		<players>1-2</players>
+		<md5>42dd7658a207ec6a4c28a8832162f231</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170649" />
+	</game>
+	<game id="37579">
+		<path>./fightfev.zip</path>
+		<name>狂热格斗</name>
+		<desc>游戏中有8个可选角色和两个boss角色（第一个boss角色仅在双人模式下可用）。游戏的目标是三局两胜。每个角色都有一套动作，除了两个基本的拳打脚踢。每个角色还有一个被称为“危险动作”的超级动作，类似于《饿狼传说2》中的“绝望动作”。玩家还有嘲讽他人的能力，但与《格斗之魂》等游戏不同，这没有任何效果，实际上会让玩家容易受到攻击。</desc>
+		<image>./images/fightfev-image.png</image>
+		<video>./videos/fightfev-video.mp4</video>
+		<marquee>./images/fightfev-marquee.png</marquee>
+		<thumbnail>./images/fightfev-thumb.png</thumbnail>
+		<boxback>./images/fightfev-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/fightfev-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19940101T000000</releasedate>
+		<developer>Viccom</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>e3fb0c37047e4009721ac449e29712cb</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170705" />
+	</game>
+	<game id="13917">
+		<path>./flipshot.zip</path>
+		<name>盾牌碰碰球</name>
+		<desc>《战斗弹珠》是一款结合了乒乓球元素和日本角色设计的街机游戏。</desc>
+		<image>./images/flipshot-image.png</image>
+		<video>./videos/flipshot-video.mp4</video>
+		<marquee>./images/flipshot-marquee.png</marquee>
+		<thumbnail>./images/flipshot-thumb.png</thumbnail>
+		<boxback>./images/flipshot-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/flipshot-fanart.jpg</fanart>
+		<manual />
+		<rating>0.6</rating>
+		<releasedate>19981208T000000</releasedate>
+		<developer>Visco</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports</genre>
+		<players>1-2</players>
+		<md5>73b76b9c3415a550429915b18ada3f4b</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170722" />
+	</game>
+	<game id="37580">
+		<path>./galaxyfg.zip</path>
+		<name>银河快打-宇宙战士</name>
+		<desc>人们向上帝祈祷，但是恶魔从天而降。你的任务是打败地下的统治者费尔登·克莱泽。这场激烈的挑战在八个不同的星球上展开。屏幕图像根据战斗的展开而实时变化，可以放大或缩小。发挥你最大的优势，穿越无限的战场。</desc>
+		<image>./images/galaxyfg-image.png</image>
+		<video>./videos/galaxyfg-video.mp4</video>
+		<marquee>./images/galaxyfg-marquee.png</marquee>
+		<thumbnail>./images/galaxyfg-thumb.png</thumbnail>
+		<boxback>./images/galaxyfg-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/galaxyfg-fanart.jpg</fanart>
+		<manual />
+		<rating>0.75</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Sunsoft</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>5b4e785d0cce39f4a6883b7b2c9904bc</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170742" />
+	</game>
+	<game id="13945">
+		<path>./ganryu.zip</path>
+		<name>武藏严流记</name>
+		<desc>自武藏击败他的宿敌佐佐木小次郎以来已经过去了一个月。武藏在前往京都的途中，那里他的挚爱小津正在等待着他。这时，一群神秘的忍者发起了多次绑架，小津也是失踪者之一。这些忍者的真正目的是什么？对武藏来说，战斗的时间再次来临！你必须引导武藏或他的妹妹苏珊米在几个地点仅用剑击败一群忍者。沿途可以收集武器升级和生命奖励。你可以跳得很高，使用你的抓钩附着并爬上一些天花板，以及附着到远处的物体上。在每个地点的尽头，你必须击败守护者才能继续游戏。地点之间可以看到过场动画。</desc>
+		<image>./images/ganryu-image.png</image>
+		<video>./videos/ganryu-video.mp4</video>
+		<marquee>./images/ganryu-marquee.png</marquee>
+		<thumbnail>./images/ganryu-thumb.png</thumbnail>
+		<boxback>./images/ganryu-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/ganryu-fanart.jpg</fanart>
+		<manual />
+		<rating>0.5</rating>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Visco</developer>
+		<publisher>SNK</publisher>
+		<genre>Platform / Fighter Scrolling</genre>
+		<players>1-2</players>
+		<md5>418e30a4ad64722b1b5b389b9609ffa1</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170756" />
+	</game>
+	<game id="37581">
+		<path>./garou.zip</path>
+		<name>饿狼传说-狼之烙记</name>
+		<desc>自从瑞秋·霍华德被一个想要为他父亲报仇的年轻人特里·波加德击败后已经好几年了。当瑞秋从他的办公室阳台摔下，不是求救以脱离死亡，他决定死去，留下了他的小儿子洛克。特里把洛克带回家，像哥哥一样照顾他，抚养他长大。现在洛克已经是个青少年了，而特里已经30多岁了，他们即将再次相遇……新面孔和旧面孔聚集在一起，进行前所未有的大战！</desc>
+		<image>./images/garou-image.png</image>
+		<video>./videos/garou-video.mp4</video>
+		<marquee>./images/garou-marquee.png</marquee>
+		<thumbnail>./images/garou-thumb.png</thumbnail>
+		<boxback>./images/garou-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/garou-fanart.jpg</fanart>
+		<manual>./manuals/garou-manual.pdf</manual>
+		<rating>0.95</rating>
+		<releasedate>19990101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>8c10bec884e527fe953dfc64b9c1117f</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170818" />
+	</game>
+	<game id="37582">
+		<path>./ghostlop.zip</path>
+		<name>幽灵球 / 鬼精灵投球手</name>
+		<desc>《幽灵猎手》是一款由Data East于1996年开发的以《捉鬼敢死队》为主题的解谜游戏。它结合了《Arkanoid》风格的快速行动和解谜游戏《Bust-A-Move》类型的快速思考。这款游戏在2001年曾重新考虑发行，但由于SNK在同一年遭遇了不测之灾，这可能终结了发行的可能性。Data East以其《Chain Reaction / Magical Drop》系列解谜游戏而闻名，甚至后来还把《幽灵猎手》中的角色放在了后来为现代家用游戏机发布的作品中。</desc>
+		<image>./images/ghostlop-image.png</image>
+		<video>./videos/ghostlop-video.mp4</video>
+		<marquee>./images/ghostlop-marquee.png</marquee>
+		<thumbnail>./images/ghostlop-thumb.png</thumbnail>
+		<boxback>./images/ghostlop-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/ghostlop-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Data East</developer>
+		<publisher>Data East</publisher>
+		<genre>Puzzle-Game / Throw</genre>
+		<players>1-2</players>
+		<md5>97a1304835464b8bb676c8b80f70f3cd</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170834" />
+	</game>
+	<game id="13906">
+		<path>./goalx3.zip</path>
+		<name>射门!射门!射门!</name>
+		<desc>一场拥有所有正确要素的足球比赛，包括技巧、才华、激情，当然还有进球！从28支国家队中选择一支，参加一场比赛，成为世界上最棒的足球国家。越过小组赛阶段，继续进行循环淘汰赛阶段，失败不是一种选择。为了帮助你前进，按住射门按钮，直到力量条充满，你就可以进行一个强大的超级射门！</desc>
+		<image>./images/goalx3-image.png</image>
+		<video>./videos/goalx3-video.mp4</video>
+		<marquee>./images/goalx3-marquee.png</marquee>
+		<thumbnail>./images/goalx3-thumb.png</thumbnail>
+		<boxback>./images/goalx3-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/goalx3-fanart.jpg</fanart>
+		<manual />
+		<rating>0.5</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Visco</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Soccer</genre>
+		<players>1-2</players>
+		<md5>b079f33dd7ad94fdacc3cf3a1e8ba5ba</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170849" />
+	</game>
+	<game id="37583">
+		<path>./gowcaizr.zip</path>
+		<name>高压战士-超人学园</name>
+		<desc>终极战士准备战斗！自动缩放功能让你深入了解炽热的战斗！使用新的“特殊攻击追踪系统”复制你击败敌人的特殊能力，并从100多种组合中打造你自己的战士！</desc>
+		<image>./images/gowcaizr-image.png</image>
+		<video>./videos/gowcaizr-video.mp4</video>
+		<marquee>./images/gowcaizr-marquee.png</marquee>
+		<thumbnail>./images/gowcaizr-thumb.png</thumbnail>
+		<boxback>./images/gowcaizr-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/gowcaizr-fanart.jpg</fanart>
+		<manual>./manuals/gowcaizr-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Technos Japan Corp.</developer>
+		<publisher>Tecmo</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>081e054de20c75e54208bfe2d16ce12a</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170909" />
+	</game>
+	<game id="37584">
+		<path>./gpilots.zip</path>
+		<name>魔鬼飞行员</name>
+		<desc>《幽灵飞行员》是一款俯视角的军事飞机射击游戏，你需要用子弹或炸弹击落战斗机。一旦你击落了足够的战斗机，你必须击败一架BOSS战斗机才能继续游戏。在某些关卡中，你必须选择一条路线继续你的旅程。可以收集增强火力道具，获得星星可以获得额外分数。</desc>
+		<image>./images/gpilots-image.png</image>
+		<video>./videos/gpilots-video.mp4</video>
+		<marquee>./images/gpilots-marquee.png</marquee>
+		<thumbnail>./images/gpilots-thumb.png</thumbnail>
+		<boxback>./images/gpilots-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/gpilots-fanart.jpg</fanart>
+		<manual>./manuals/gpilots-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>19910101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em up / Vertical</genre>
+		<players>1-2</players>
+		<md5>f9547d4261d0b4beadc10cab7ba09c99</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170925" />
+	</game>
+	<game id="37585">
+		<path>./gururin.zip</path>
+		<name>梦幻天</name>
+		<desc>你的目标是将三个相同颜色的人排成一排然后消失——但要做到这一点，当他们落下时，你不能翻转他们，而是当他们落地后，你需要旋转整个坑。就像在烘干机里的衣服一样，你必须翻转整个游戏场，并试图将他们滑到底部屏幕时匹配起来，同时重新整理自己。</desc>
+		<image>./images/gururin-image.png</image>
+		<video>./videos/gururin-video.mp4</video>
+		<marquee>./images/gururin-marquee.png</marquee>
+		<thumbnail>./images/gururin-thumb.png</thumbnail>
+		<boxback>./images/gururin-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/gururin-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19940101T000000</releasedate>
+		<developer>FACE</developer>
+		<publisher>FACE</publisher>
+		<genre>Puzzle-Game / Fall</genre>
+		<players>1-2</players>
+		<md5>03e8fb4712b2ef207a4a43abe7067813</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170939" />
+	</game>
+	<game id="87607">
+		<path>./ironclad.zip</path>
+		<name>超铁战机</name>
+		<desc>《铁甲飞龙》是一款由Saurus公司于1996年开发的横向卷轴射击游戏。该游戏首次以MVS卡带格式在1996年3月的佛罗里达州奥兰多ACME展会上亮相。我在展会上看到了并试玩了这款游戏。因此，我们一直知道至少有一款原型游戏是可以在MVS格式上运行的。尽管这款游戏在NEOGEO CD系统上发行，但从未正式发布在MVS或HOME卡带格式上。《铁甲飞龙》是所有CD-protos中最受欢迎的游戏，因为它吸引了射击游戏迷。这很可能是为什么它偶然地引发了最多的虚假声明，比任何其他原型卡带都要多！13年后，2009年11月，SNK终于发布了游戏的原生ROM数据，因此我们终于得到了这款游戏，现在可以永远享受它了！</desc>
+		<image>./images/ironclad-image.png</image>
+		<video>./videos/ironclad-video.mp4</video>
+		<marquee>./images/ironclad-marquee.png</marquee>
+		<thumbnail>./images/ironclad-thumb.png</thumbnail>
+		<boxback>./images/ironclad-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/ironclad-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Saurus</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em up / Horizontal</genre>
+		<players>1-2</players>
+		<md5>4e96dc9e92a9dd7927f23108360e2fda</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T170955" />
+	</game>
+	<game id="37587">
+		<path>./irrmaze.zip</path>
+		<name>刺激迷宫</name>
+		<desc>Neo Geo的《迷宫之困》是一款控制金属球穿越迷宫的游戏。玩家的目标是在不碰到带电的边缘的情况下，到达终点。为了给玩家增加难度，游戏的3个关卡中都增加了各种陷阱，并且时间有限。</desc>
+		<image>./images/irrmaze-image.png</image>
+		<video>./videos/irrmaze-video.mp4</video>
+		<marquee>./images/irrmaze-marquee.png</marquee>
+		<thumbnail>./images/irrmaze-thumb.png</thumbnail>
+		<boxback>./images/irrmaze-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/irrmaze-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Saurus</developer>
+		<publisher>SNK</publisher>
+		<genre>Action / Labyrinth</genre>
+		<players>1-2</players>
+		<md5>a0305cbe2d5eaab8e85eb594e88a18cd</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171010" />
+	</game>
+	<game id="87608">
+		<path>./janshin.zip</path>
+		<name>雀神传说</name>
+		<desc>考验你的耐心和技巧，与电脑对手对战，尝试在令人惊叹的古老中国麻将游戏中击败它。在梦幻般的《Janshin Densetsu：Mahjong大师的传说》中，你必须保持坚定不移，与地下麻将巡回赛的最强大玩家一决高下。比拼技巧，智胜对手，赢得丰厚的奖金！</desc>
+		<image>./images/janshin-image.png</image>
+		<video>./videos/janshin-video.mp4</video>
+		<marquee>./images/janshin-marquee.png</marquee>
+		<thumbnail>./images/janshin-thumb.png</thumbnail>
+		<boxback>./images/janshin-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart />
+		<manual />
+		<rating>0.6</rating>
+		<releasedate>19940101T000000</releasedate>
+		<developer>Aicom</developer>
+		<publisher>SNK</publisher>
+		<genre>Asiatic board game / Mahjong</genre>
+		<players>1</players>
+		<md5>7ca0a370f3a04a562f69348361999f2c</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171021" />
+	</game>
+	<game id="13969">
+		<path>./jockeygp.zip</path>
+		<name>超级赌马</name>
+		<desc>Neo Geo上的Jockey Grand Prix是一款特殊的赛马游戏，因为它只涉及预测。所以你可以在比赛中为一只或多只马下注，并祈祷它赢得胜利。该游戏为每匹马引入了一个评级系统，以确定它赢得比赛的几率。</desc>
+		<image>./images/jockeygp-image.png</image>
+		<video>./videos/jockeygp-video.mp4</video>
+		<marquee>./images/jockeygp-marquee.png</marquee>
+		<thumbnail>./images/jockeygp-thumb.png</thumbnail>
+		<boxback>./images/jockeygp-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/jockeygp-fanart.jpg</fanart>
+		<manual />
+		<rating />
+		<releasedate>20010101T000000</releasedate>
+		<developer>BrezzaSoft</developer>
+		<publisher>BrezzaSoft</publisher>
+		<genre>Sports with Animals / Horses race</genre>
+		<players>1-2</players>
+		<md5>d92f49749075beb294b70258fd34b66d</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171038" />
+	</game>
+	<game id="37588">
+		<path>./joyjoy.zip</path>
+		<name>阳光方块</name>
+		<desc>这款游戏是《俄罗斯方块》和《打砖块》（或《Arkanoid》）的结合体，你的气球被困在谜题底部，你必须击碎足够多的方块，给气球一条通向顶部的清晰通道。 打开一片空间，你的气球（如果你选择男孩角色，气球形状为鲨鱼）就会浮到顶部，然后继续挑战塔的下一层。 听起来很简单？ 确实...一开始是这样。 这座塔被分成多个楼层，每个楼层有10个阶段（谜题）。 这里有超过50个谜题，游戏过程相当激烈。</desc>
+		<image>./images/joyjoy-image.png</image>
+		<video>./videos/joyjoy-video.mp4</video>
+		<marquee>./images/joyjoy-marquee.png</marquee>
+		<thumbnail>./images/joyjoy-thumb.png</thumbnail>
+		<boxback>./images/joyjoy-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/joyjoy-fanart.jpg</fanart>
+		<manual />
+		<rating>0.5</rating>
+		<releasedate>19910107T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Puzzle-Game / Fall</genre>
+		<players>1-2</players>
+		<md5>d794feeb597f9a51485894b7c620070b</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171057" />
+	</game>
+	<game id="37589">
+		<path>./kabukikl.zip</path>
+		<name>天外魔境真传-东方伊甸园</name>
+		<desc>《Kabuki Klash》是一款2D格斗游戏，以著名的日本角色扮演系列《Tengai Makyou》（也称为《Far East of Eden》）中的角色为特色。前三部《Tengai Makyou》游戏中的英雄必须参加一场锦标赛，以找出魔法之地Jipang（与中世纪日本非常相似）中最技艺高超的战士。角色包括众所周知的《Far East of Eden》英雄，如Ziria、Manjimaru、Kabuki、Orochimaru等——总共有8个可玩的角色。在战斗中，您可以选择拳打、脚踢或使用特殊攻击，这需要精确地使用按钮，并且会消耗您的魔法计量器。在战斗场上会有随机物品（如治疗药水）掉落，您可以捡起它们。</desc>
+		<image>./images/kabukikl-image.png</image>
+		<video>./videos/kabukikl-video.mp4</video>
+		<marquee>./images/kabukikl-marquee.png</marquee>
+		<thumbnail>./images/kabukikl-thumb.png</thumbnail>
+		<boxback>./images/kabukikl-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/kabukikl-fanart.jpg</fanart>
+		<manual>./manuals/kabukikl-manual.pdf</manual>
+		<rating>0.6</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Racdym</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>f4090525452f156129970ee0e79f6f0b</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171119" />
+	</game>
+	<game id="37590">
+		<path>./karnovr.zip</path>
+		<name>卡诺夫的复仇 / 卡洛夫的复仇</name>
+		<desc>《卡诺夫的复仇》是来自Data East的一款2D《街头霸王II》的克隆游戏。玩家可以从全球13位选手中选择一位进行扮演，每位选手都有独特的动作和特殊攻击。与往常一样，每个阶段有两轮，每轮的目标是耗尽对手的能量以赢得战斗。如果两轮之后出现平局，则进行第三轮比赛。有时间限制，如果时间耗尽，能量较少的玩家将输掉比赛。</desc>
+		<image>./images/karnovr-image.jpg</image>
+		<video>./videos/karnovr-video.mp4</video>
+		<marquee>./images/karnovr-marquee.png</marquee>
+		<thumbnail>./images/karnovr-thumb.png</thumbnail>
+		<boxback>./images/karnovr-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/karnovr-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19940101T000000</releasedate>
+		<developer>Data East</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>14a9488f3ac62bb51d4d88f06aced521</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171138" />
+	</game>
+	<game id="13878">
+		<path>./kf2k3pcb.zip</path>
+		<name>拳皇2003-PCB版</name>
+		<desc>就像《拳皇2002》一样，本游戏恢复了从《拳皇94》到《拳皇98》所使用的3对3的旧模式。对于老派《拳皇》粉丝来说，本游戏的新特性可能会让他们感到不适应，那就是新的可互换队伍系统。在比赛开始前，你仍然需要选择三个角色并决定他们的出场顺序，但现在你可以在比赛中选择换人。你可以在比赛中的任何时间换人，但不能在两名队友被击败、只剩一名替补队员时换人。</desc>
+		<image>./images/kf2k3pcb-image.png</image>
+		<video>./videos/kf2k3pcb-video.mp4</video>
+		<marquee>./images/kf2k3pcb-marquee.png</marquee>
+		<thumbnail>./images/kf2k3pcb-thumb.png</thumbnail>
+		<boxback>./images/kf2k3pcb-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/kf2k3pcb-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>20040101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>c46277217af6be81020245582e713d01</md5>
+		<lang>jp</lang>
+		<region>jp</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171152" />
+	</game>
+	<game id="13920">
+		<path>./kizuna.zip</path>
+		<name>风云默示录-超级组战队</name>
+		<desc>独自战斗！个人对战或团队对战。一生中的塔格战斗开始了！或与朋友并肩作战！你为何而战？！为了金钱？为了荣誉？还是为了其他？！世界上十位最强战士的命运，就掌握在狮子国王的宏大野心之中！</desc>
+		<image>./images/kizuna-image.png</image>
+		<video>./videos/kizuna-video.mp4</video>
+		<marquee>./images/kizuna-marquee.png</marquee>
+		<thumbnail>./images/kizuna-thumb.png</thumbnail>
+		<boxback>./images/kizuna-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/kizuna-fanart.jpg</fanart>
+		<manual>./manuals/kizuna-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>42c4ed150613a1f5f263ddc6aa6f39e4</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171211" />
+	</game>
+	<game id="13857">
+		<path>./kof10th.zip</path>
+		<name>拳皇十周年纪念版</name>
+		<desc>《拳皇》系列中的第二场无剧情“梦之对决”，本作拥有39个普通角色和5个隐藏角色，其中一些角色自《拳皇98》之后就没有出现过。在X-Box、PS2和Dreamcast系统上，《拳皇2002》还有五个独占角色：矢吹真吾、草薙京、高尼茨、莉欧波尔德·古恩尼茨。矢吹和草薙京可在所有非Neo Geo系统上使用，而高尼茨和其他角色只能在PS2和X-Box平台上使用。游戏系统也发生了变化。在最后三部《拳皇》作品中出现的三击者系统和四角色队伍已被完全移除。取而代之的是老派的三人队伍和《拳皇97》和《拳皇98》中的“高级系统”。</desc>
+		<image>./images/kof10th-image.png</image>
+		<video>./videos/kof10th-video.mp4</video>
+		<marquee>./images/kof10th-marquee.png</marquee>
+		<thumbnail>./images/kof10th-thumb.png</thumbnail>
+		<boxback>./images/kof10th-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/kof10th-fanart.jpg</fanart>
+		<manual />
+		<rating>0.8</rating>
+		<releasedate>20020101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>b603d626410ec8b9c162f5c17cca753e</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171226" />
+	</game>
+	<game id="13879">
+		<path>./kof2000.zip</path>
+		<name>拳皇2000</name>
+		<desc>《拳皇2000》是SNK发布的最后一款原版《拳皇》游戏，它在《拳皇99》的故事和玩法基础上进行了扩展。今年的比赛由伊卡利战士赞助，试图发现更多关于NESTS组织的信息，并破坏潜在的NESTS特工K和Maxima的计划。然而，事情并不像通常那样简单，甚至伊卡利战士本身也有在比赛结束时被背叛的风险。</desc>
+		<image>./images/kof2000-image.png</image>
+		<video>./videos/kof2000-video.mp4</video>
+		<marquee>./images/kof2000-marquee.png</marquee>
+		<thumbnail>./images/kof2000-thumb.png</thumbnail>
+		<boxback>./images/kof2000-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/kof2000-fanart.jpg</fanart>
+		<manual>./manuals/kof2000-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>20000101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>a70f603c87e725bc8ff299deeebf5a56</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171246" />
+	</game>
+	<game id="37591">
+		<path>./kof2001.zip</path>
+		<name>拳皇2001</name>
+		<desc>在《拳皇》系列的第八部作品中，十个不同的团队再次在不同的国家中展开激战，以决定哪支团队将成为今年的“拳皇”。然而，NESTS组织再次阻挡了参赛者的道路；他们已经部署了自己的四名战士团队，由NESTS内部两名高官领导：一个声称是原版零和Igniz的人，他是NESTS的首席执行官。在该系列的最新版本中，角色名单已经再次更新。</desc>
+		<image>./images/kof2001-image.png</image>
+		<video>./videos/kof2001-video.mp4</video>
+		<marquee>./images/kof2001-marquee.png</marquee>
+		<thumbnail>./images/kof2001-thumb.png</thumbnail>
+		<boxback>./images/kof2001-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/kof2001-fanart.jpg</fanart>
+		<manual />
+		<rating>0.65</rating>
+		<releasedate>20020101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>e741a11313806ce2e91c12a6ac1a5d71</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171303" />
+	</game>
+	<game id="13857">
+		<path>./kof2002.zip</path>
+		<name>拳皇2002</name>
+		<desc>第二场无剧情“梦幻对决”在《拳皇》系列中，本场比赛有39个普通角色和5个隐藏角色，其中一些自《拳皇98》以来就没有出现过。 《拳皇2002》还有五个角色专属于Xbox、PS2和/或Dreamcast系统：Shingo Yabuki、King、Geese Howard、“Riot of the Blood”Iori和Leopold Goenitz。Shingo和King可在所有非Neo Geo系统上使用，而Geese和其他角色仅在PS2和Xbox平台上可用。游戏系统也发生了变化。在最后三款KOF游戏中发现的击球手系统和四人团队已被完全删除。取而代之的是老派的三人团队和来自《拳皇’97》和《拳皇’98》的“高级系统”。</desc>
+		<image>./images/kof2002-image.png</image>
+		<video>./videos/kof2002-video.mp4</video>
+		<marquee>./images/kof2002-marquee.png</marquee>
+		<thumbnail>./images/kof2002-thumb.png</thumbnail>
+		<boxback>./images/kof2002-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/kof2002-fanart.jpg</fanart>
+		<manual />
+		<rating>0.8</rating>
+		<releasedate>20020101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>fb1aa9feadf1f89e86e63d336a9eb8ff</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171320" />
+	</game>
+	<game id="13878">
+		<path>./kof2003.zip</path>
+		<name>拳皇2003</name>
+		<desc>与《拳皇2002》一样，本作恢复了从《拳皇94》到《拳皇98》所使用的3对3的对战模式。对于老派《拳皇》粉丝来说，这款游戏的新特性可能是他们需要适应的地方，那就是新的可交换队伍系统。在比赛开始前，玩家依然需要选择三个角色并决定他们的出场顺序，但现在他们可以在比赛中更换角色。玩家可以在比赛的任何时候更换角色，但不能在队友被击败只剩下一个预备队员的时候更换。</desc>
+		<image>./images/kof2003-image.png</image>
+		<video>./videos/kof2003-video.mp4</video>
+		<marquee>./images/kof2003-marquee.png</marquee>
+		<thumbnail>./images/kof2003-thumb.png</thumbnail>
+		<boxback>./images/kof2003-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/kof2003-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>20040101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>74bb96a7a017de8208ddc7de6960c815</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171338" />
+	</game>
+	<game id="37592">
+		<path>./kof95.zip</path>
+		<name>拳皇95</name>
+		<desc>1995年夏天，世界最强的斗士们再次联手参加最高规格的比赛。一群杰出的格斗明星聚集在历史上最壮观的比赛中！在激烈的战斗中，他们面对着前所未有的挑战……战斗之王的荣誉之战即将开始！在原版团队编辑模式下，体验格斗游戏的新时代！从24个角色中选择！从丰富的选择中挑选，创造历史上最棒的纯拳击团队。通过选择你最喜欢的斗士，创建你自己的3人原创拳击团队！</desc>
+		<image>./images/kof95-image.png</image>
+		<video>./videos/kof95-video.mp4</video>
+		<marquee>./images/kof95-marquee.png</marquee>
+		<thumbnail>./images/kof95-thumb.png</thumbnail>
+		<boxback>./images/kof95-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/kof95-fanart.jpg</fanart>
+		<manual />
+		<rating>0.75</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>c2cdf06349e770135b890441bcc33322</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171416" />
+	</game>
+	<game id="37593">
+		<path>./kof96.zip</path>
+		<name>拳皇96</name>
+		<desc>SNK的旗舰系列又回来了。今年KOF版本中的许多变化体现在改进的图形、音效、音乐以及完全重做的角色精灵上。系统的游戏玩法也发生了变化，增加了“Rush”多击连击和几乎每个角色的新动作。该系列的故事情节在本版本中得到了重点关注，Orochi传奇进入了高潮。从去年延续下来的其他功能包括在默认的“团队战斗”模式或传统的“单人战斗”游戏风格之间进行选择的能力，以及“Versus”和“Survival”游戏模式。</desc>
+		<image>./images/kof96-image.png</image>
+		<video>./videos/kof96-video.mp4</video>
+		<marquee>./images/kof96-marquee.png</marquee>
+		<thumbnail>./images/kof96-thumb.png</thumbnail>
+		<boxback>./images/kof96-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/kof96-fanart.jpg</fanart>
+		<manual>./manuals/kof96-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>a5e81a1c1d51d6fd9b40d317885a8413</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171431" />
+	</game>
+	<game id="37595">
+		<path>./kof98.zip</path>
+		<name>拳皇98-梦战斗未结束</name>
+		<desc>对于所有《拳皇》粉丝来说，SNK为你带来了终极的《拳皇》续作！总共有38位你最爱的战士，他们来自《拳皇94》至《拳皇97》版本中的所有角色。怀旧的美国运动队、Lugal，以及Heidern、Takuma、Saishu Kusanagi和其他期待已久的人物都回来了！终极重聚即将在《拳皇98》中上演！</desc>
+		<image>./images/kof98-image.png</image>
+		<video>./videos/kof98-video.mp4</video>
+		<marquee>./images/kof98-marquee.png</marquee>
+		<thumbnail>./images/kof98-thumb.png</thumbnail>
+		<boxback>./images/kof98-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/kof98-fanart.jpg</fanart>
+		<manual>./manuals/kof98-manual.pdf</manual>
+		<rating>0.9</rating>
+		<releasedate>19980101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>60344e3c402ff52ef37e2917f7c30619</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171505" />
+	</game>
+	<game id="37596">
+		<path>./kof99.zip</path>
+		<name>拳皇99-千年之战</name>
+		<desc>全新的英雄和出人意料的剧情转折提供了白热化的刺激！现在是拳皇的季节！传奇的新篇章开始了！这个故事围绕着新英雄K’ (K Prime)展开，同时游戏系统也进行了全面革新，4人小队间的对战将会提升兴奋度到极点。新的战斗从这里开始！除了K’之外，还有六位新角色和两位草薙京克隆人以编辑模式角色出现。这意味着玩家可以从总计30位角色中挑选他们最喜欢的角色！四个人为可怕的战斗而团结一心3对3已经过时了。从现在开始，就是4对4，各位。每个团队由三名参赛者组成，还有一位打击手（擅长组队攻击并为战斗策略带来新可能性）。在战斗中，同时按下B和C按钮可以随时召唤打击手（在一场比赛中最多可以召唤五次），但别太过分了！在正确的时间使用打击手是获胜的关键！增加你的能量计量器能量当能量计量器能量超过一定点时，玩家可以储备最多三个独立的能量计量器。当计量器被充分储备时，使用它们来激活超特殊移动和令人惊叹的壮举，如防御取消紧急回避和防御取消击飞攻击。选择你的力量提升模式同时使用最多三个能量计量器来进入计时力量提升模式！有两种类型的力量提升模式可供选择，通过输入特殊的按钮命令：计数器模式（按下A + B + C以随时使用超特殊移动；还可以将普通特殊移动链接为超级取消攻击）或装甲模式（按下B + C + D以显著增加你的防御力；在此模式下无法使用超特殊移动）。</desc>
+		<image>./images/kof99-image.png</image>
+		<video>./videos/kof99-video.mp4</video>
+		<marquee>./images/kof99-marquee.png</marquee>
+		<thumbnail>./images/kof99-thumb.png</thumbnail>
+		<boxback>./images/kof99-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/kof99-fanart.jpg</fanart>
+		<manual />
+		<rating>0.9</rating>
+		<releasedate>19990101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>1ca0c402bb83882f988f048f5e5a2206</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171522" />
+	</game>
+	<game id="37597">
+		<path>./kotm.zip</path>
+		<name>怪兽之王</name>
+		<desc>《怪兽之王》是一款双人（或单人vs电脑）格斗游戏，玩家可以操控两只巨型怪兽（比如哥斯拉）在不同的城市地点进行战斗。随着两只生物的激战，城市会逐渐被摧毁。玩家还可以通过拿起船只等物品与场景互动，用作对付另一玩家的武器。</desc>
+		<image>./images/kotm-image.png</image>
+		<video>./videos/kotm-video.mp4</video>
+		<marquee>./images/kotm-marquee.png</marquee>
+		<thumbnail>./images/kotm-thumb.png</thumbnail>
+		<boxback>./images/kotm-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/kotm-fanart.jpg</fanart>
+		<manual />
+		<rating>0.65</rating>
+		<releasedate>19910101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-2</players>
+		<md5>9cc5b67eed69ced58ed18c853a6fee47</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171537" />
+	</game>
+	<game id="37598">
+		<path>./kotm2.zip</path>
+		<name>怪兽之王2-下一个目标</name>
+		<desc>《King of the Monsters 2》的游戏目标与前作相似。玩家可从三只怪兽中选择一只，包括一只大型蜥蜴、一只大型机器人猿和一只巨大的变异人。然后穿越每个城市，确保摧毁所有可见的物体，包括飞机、建筑物和其他生物。摧毁某些建筑物后，会出现增强能力，使角色变得更强大。在每个城市的末尾，玩家会与头目生物进行一对一的战斗。游戏中有一些小型关卡，玩家需要与第二只怪物战斗以获得额外分数，或者从空中掉落并落入水中，在掉落过程中收集分数和增强能力。</desc>
+		<image>./images/kotm2-image.png</image>
+		<video>./videos/kotm2-video.mp4</video>
+		<marquee>./images/kotm2-marquee.png</marquee>
+		<thumbnail>./images/kotm2-thumb.png</thumbnail>
+		<boxback>./images/kotm2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/kotm2-fanart.jpg</fanart>
+		<manual>./manuals/kotm2-manual.pdf</manual>
+		<rating>0.75</rating>
+		<releasedate>19920101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-2</players>
+		<md5>86a713847c732d911fb78ee2759ee2c6</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171600" />
+	</game>
+	<game id="37599">
+		<path>./lastblad.zip</path>
+		<name>月华的剑士</name>
+		<desc>在游戏中，玩家可以选择多个角色中的一个进行战斗，每个角色都有自己独特的动作和特殊攻击。每个阶段都有两场战斗，每场战斗的目标都是消耗对手的能量以完成战斗。如果玩家能完成两场战斗，就可以完成这个阶段。如果出现平局，则进行第三场战斗。游戏有时间限制，时间结束后，拥有最多能量的玩家将赢得战斗。</desc>
+		<image>./images/lastblad-image.png</image>
+		<video>./videos/lastblad-video.mp4</video>
+		<marquee>./images/lastblad-marquee.png</marquee>
+		<thumbnail>./images/lastblad-thumb.png</thumbnail>
+		<boxback>./images/lastblad-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/lastblad-fanart.jpg</fanart>
+		<manual>./manuals/lastblad-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>19980129T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>83c03a7e32c03eccd6233ede57c7edeb</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171619" />
+	</game>
+	<game id="37600">
+		<path>./lastbld2.zip</path>
+		<name>月华的剑士2</name>
+		<desc>《幕末浪漫第二部：剑客异闻录 最后的刀锋2》是一款2D格斗游戏，其特色在于采用动漫风格的角色设定，玩家可以操控角色使用剑、棍棒，甚至是钓鱼竿进行战斗。这些角色能通过“四分之一圆转半圆”和“双半圆”的控制器操作来施展出自己的特殊技能，让人不禁联想到《街头霸王》。</desc>
+		<image>./images/lastbld2-image.png</image>
+		<video>./videos/lastbld2-video.mp4</video>
+		<marquee>./images/lastbld2-marquee.png</marquee>
+		<thumbnail>./images/lastbld2-thumb.png</thumbnail>
+		<boxback>./images/lastbld2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/lastbld2-fanart.jpg</fanart>
+		<manual>./manuals/lastbld2-manual.pdf</manual>
+		<rating>0.85</rating>
+		<releasedate>19990128T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>2b3f34ad69cfb02d9e2ab87b639e8c0f</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171637" />
+	</game>
+	<game id="13976">
+		<path>./lbowling.zip</path>
+		<name>保龄球联盟</name>
+		<desc>每天晚上，这里都有高手投球手在投掷大力球。你可以自己决定选择左撇子投球手还是右撇子投球手。自己决定球的重量，在练习各种投掷技巧的同时，提升自己的技能。所以，准备一些饮料，沉浸在这个你从未见过的室内运动中吧！</desc>
+		<image>./images/lbowling-image.png</image>
+		<video>./videos/lbowling-video.mp4</video>
+		<marquee>./images/lbowling-marquee.png</marquee>
+		<thumbnail>./images/lbowling-thumb.png</thumbnail>
+		<boxback>./images/lbowling-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/lbowling-fanart.jpg</fanart>
+		<manual>./manuals/lbowling-manual.pdf</manual>
+		<rating>0.65</rating>
+		<releasedate>19900101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Bowling</genre>
+		<players>1-4</players>
+		<md5>43e9e51fdf322ecd7cd604c936c6d29d</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171655" />
+	</game>
+	<game id="37601">
+		<path>./legendos.zip</path>
+		<name>拳手乔的成功传说</name>
+		<desc>Joe Yabuki 是一个小混混，整天在街头闲逛。一个拳击教练从赛场退休后发现了他，认为他未来会成为冠军，于是决定培养他。这就是这款 Neo Geo 拳击游戏的剧情，改编自七十年代由 Tetsuya Chiba 和 Asao Takamori 创作的漫画《明日之丈》。</desc>
+		<image>./images/legendos-image.png</image>
+		<video>./videos/legendos-video.mp4</video>
+		<marquee>./images/legendos-marquee.png</marquee>
+		<thumbnail>./images/legendos-thumb.png</thumbnail>
+		<boxback>./images/legendos-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/legendos-fanart.jpg</fanart>
+		<manual />
+		<rating>0.3</rating>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Wave Corp</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / 2D</genre>
+		<players>1-2</players>
+		<md5>5ddf500a390fbe5cfb1c685fdcf72992</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171707" />
+	</game>
+	<game id="13957">
+		<path>./lresort.zip</path>
+		<name>终极手段</name>
+		<desc>《Last Resort》是一款1-2人的水平射击游戏，玩家驾驶太空船穿越水平滚动的城市风景和荒地，同时摧毁成群的敌方太空船，无论是金属还是有机物，包括巨大的中后期守护者。获得能量舱可以给飞船提供可移动的无人机，无人机可以充电和发射，或者锁定位置作为额外的枪或“冲撞锤”/盾牌。游戏与《R-Type》（一代和二代）相似，但图形和声音有较大改进。</desc>
+		<image>./images/lresort-image.png</image>
+		<video>./videos/lresort-video.mp4</video>
+		<marquee>./images/lresort-marquee.png</marquee>
+		<thumbnail>./images/lresort-thumb.png</thumbnail>
+		<boxback>./images/lresort-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/lresort-fanart.jpg</fanart>
+		<manual>./manuals/lresort-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>19920101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em up / Horizontal</genre>
+		<players>1-2</players>
+		<md5>5e3398fe8551b2210abdb848f48ded9f</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171727" />
+	</game>
+	<game id="13904">
+		<path>./magdrop2.zip</path>
+		<name>魔法汽泡2</name>
+		<desc>在《Magical Drop II》中，玩家需要控制一个可以抓取和扔出气球的丑角。玩家需要将三个或更多相同颜色的气球垂直匹配，才能将它们弹出并清除屏幕。玩家可以一次抓取相同颜色的多个气球，并连续造成碰撞。还有特殊的气球，它们不能轻易被移除，还有增强道具，可以清除整行或提供额外的帮助。根据不同的游戏区域，有不同的游戏模式：1.生存模式：尽可能长时间地玩游戏——不断出现的气球以迅速增加的速度出现，而你向上移动。2.拼图模式：在时间用完之前，你有有限的时间来清除一组固定的气球。3.对战模式：与CPU或另一名玩家进行直接的分割屏幕对战。在游戏中，每个角色都有特定的道具气球。</desc>
+		<image>./images/magdrop2-image.png</image>
+		<video>./videos/magdrop2-video.mp4</video>
+		<marquee>./images/magdrop2-marquee.png</marquee>
+		<thumbnail>./images/magdrop2-thumb.png</thumbnail>
+		<boxback>./images/magdrop2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/magdrop2-fanart.jpg</fanart>
+		<manual />
+		<rating>0.55</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Data East</developer>
+		<publisher>SNK</publisher>
+		<genre>Puzzle-Game / Throw</genre>
+		<players>1-2</players>
+		<md5>4212f892a9ee1892be37aa9b807ddcda</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171741" />
+	</game>
+	<game id="13883">
+		<path>./magdrop3.zip</path>
+		<name>魔法汽泡3</name>
+		<desc>这是《疯狂拼图》系列的第三部作品《Magical Drop》。在游戏中，你控制着一个将彩球、岩石和水晶投到屏幕上的小丑。目标是将三个或更多相同颜色的彩球消除，但你还可以一次抓取多个彩球，创造长连击并获得屏幕上方的更好“特殊”方块。你可以在单人模式或与朋友的对战模式下玩游戏。在对战模式下，你可以选择角色，就像在格斗游戏中一样，每个角色都有自己的反击和技能。对于PSX版本，第一部《Magical Drop》被放在了另一张光盘上。</desc>
+		<image>./images/magdrop3-image.png</image>
+		<video>./videos/magdrop3-video.mp4</video>
+		<marquee>./images/magdrop3-marquee.png</marquee>
+		<thumbnail>./images/magdrop3-thumb.png</thumbnail>
+		<boxback>./images/magdrop3-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/magdrop3-fanart.jpg</fanart>
+		<manual>./manuals/magdrop3-manual.pdf</manual>
+		<rating>0.65</rating>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Data East</developer>
+		<publisher>Data East</publisher>
+		<genre>Puzzle-Game / Throw</genre>
+		<players>1-2</players>
+		<md5>5181c70729fbd05e530c3c0cb0b9ce19</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171757" />
+	</game>
+	<game id="37602">
+		<path>./maglord.zip</path>
+		<name>幻魔大战</name>
+		<desc>Magician Lord 让你来掌控 Elta，这位巫师的任务是从 Az Atorse（毁灭之神）那里收集八本智慧之书。沿途收集正确的能量增强道具，你可以变身为不同的角色，包括 Rajin、Samurai、Waterman、Shinobi、Poseidon 和 Dragon Warrior。每个角色都有不同的能力。游戏共有八个区域，每个关卡结束时，你需要打败守护者和区域末端的 BOSS（基本上是 Atorse 的化身）。这是 Neo-Geo 首次展示图形能力的游戏之一。</desc>
+		<image>./images/maglord-image.png</image>
+		<video>./videos/maglord-video.mp4</video>
+		<marquee>./images/maglord-marquee.png</marquee>
+		<thumbnail>./images/maglord-thumb.png</thumbnail>
+		<boxback>./images/maglord-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/maglord-fanart.jpg</fanart>
+		<manual>./manuals/maglord-manual.pdf</manual>
+		<rating>0.6</rating>
+		<releasedate>19900101T000000</releasedate>
+		<developer>ADK</developer>
+		<publisher>SNK</publisher>
+		<genre>Platform / Shooter Scrolling</genre>
+		<players>1-2</players>
+		<md5>86cef5d62d699b50713885b3532f672c</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171819" />
+	</game>
+	<game id="108990">
+		<path>./mahretsu.zip</path>
+		<name>麻雀狂烈传</name>
+		<desc>你可以在麻将游戏中创建自己的角色形象！</desc>
+		<image>./images/mahretsu-image.png</image>
+		<video>./videos/mahretsu-video.mp4</video>
+		<marquee>./images/mahretsu-marquee.png</marquee>
+		<thumbnail>./images/mahretsu-thumb.png</thumbnail>
+		<boxback>./images/mahretsu-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/mahretsu-fanart.jpg</fanart>
+		<manual />
+		<rating />
+		<releasedate>19900101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Asiatic board game / Mahjong</genre>
+		<players>1</players>
+		<md5>874a5285c2da9a6ff093e7aeee105dd1</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171834" />
+	</game>
+	<game id="108951">
+		<path>./marukodq.zip</path>
+		<name>樱桃小丸子智力问答</name>
+		<desc>基于漫画/动画系列的日本益智游戏！</desc>
+		<image>./images/marukodq-image.png</image>
+		<video>./videos/marukodq-video.mp4</video>
+		<marquee>./images/marukodq-marquee.png</marquee>
+		<thumbnail>./images/marukodq-thumb.png</thumbnail>
+		<boxback>./images/marukodq-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/marukodq-fanart.jpg</fanart>
+		<manual />
+		<rating>0.8</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Takara</developer>
+		<publisher>SNK</publisher>
+		<genre>Quiz / Japanese</genre>
+		<players>1-2</players>
+		<md5>dce50285e1cb114b7ce4ad7f160ff096</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171850" />
+	</game>
+	<game id="37914">
+		<path>./matrim.zip</path>
+		<name>新豪血寺一族-斗婚</name>
+		<desc>某个国家的国王想为自己的小女儿找一个值得的继承人以及理想的丈夫，或者为自己的大儿子找一个美丽、坚强的女人。于是，国王举行了一场比赛，奖品是公主的手以及王位继承权。</desc>
+		<image>./images/matrim-image.png</image>
+		<video>./videos/matrim-video.mp4</video>
+		<marquee>./images/matrim-marquee.png</marquee>
+		<thumbnail>./images/matrim-thumb.png</thumbnail>
+		<boxback>./images/matrim-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/matrim-fanart.jpg</fanart>
+		<manual />
+		<rating>0.85</rating>
+		<releasedate>20020101T000000</releasedate>
+		<developer>Noise Factory</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>f3a93378458b0c6204ba9ca9cbf9b4f1</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171909" />
+	</game>
+	<game id="37603">
+		<path>./miexchng.zip</path>
+		<name>金钱游戏</name>
+		<desc>MPE 将 Magical Drop 系列游戏的玩法机制与一些闪电般快速的硬币计数加法相结合，称之为“Mathical Drop”。在 MPE 中，玩家（大多数为穿着淡彩色幻想服装的学童）会堆叠硬币，这些硬币组合在一起会形成更高的面额——五个 1 硬币会变成一个 5，两个 5 会变成一个 10，五个 10 会变成 50，以此类推，最高可达 500（其中两个将完全消失）。单人游戏提供单独的持久战轮次或与 CPU 对手的阶梯赛，但与 MD 一样，双人模式使游戏更加有趣。</desc>
+		<image>./images/miexchng-image.png</image>
+		<video>./videos/miexchng-video.mp4</video>
+		<marquee>./images/miexchng-marquee.png</marquee>
+		<thumbnail>./images/miexchng-thumb.png</thumbnail>
+		<boxback>./images/miexchng-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/miexchng-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19970101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Puzzle-Game / Throw</genre>
+		<players>1-2</players>
+		<md5>b7e4e1809f3242cd7874ce52ffb4ea42</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171928" />
+	</game>
+	<game id="87611">
+		<path>./minasan.zip</path>
+		<name>麻雀大富翁</name>
+		<desc>这是一款麻将游戏，角色和棋盘元素都非常奇特。这款游戏基于日本电视喜剧节目《Minasan no Okage Desu》，该节目由日本喜剧二人组“Tunnels”创作，1988-97年在富士电视台播出。游戏中的许多角色都出自该节目。</desc>
+		<image>./images/minasan-image.png</image>
+		<video>./videos/minasan-video.mp4</video>
+		<marquee>./images/minasan-marquee.png</marquee>
+		<thumbnail>./images/minasan-thumb.png</thumbnail>
+		<boxback>./images/minasan-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart />
+		<manual />
+		<rating>0.2</rating>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Monolith (Japan)</developer>
+		<publisher>Monolith (Japan)</publisher>
+		<genre>Asiatic board game</genre>
+		<players>1</players>
+		<md5>262c69f27a65b719367b69a2a71f21cd</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171939" />
+	</game>
+	<game id="108993">
+		<path>./mosyougi.zip</path>
+		<name>将棋的达人</name>
+		<desc>《将棋大师》于1995年9月在日本发布。这款游戏的标题是从日语翻译而来的，意为“将棋大师”。这里的“将棋”是一种日本象棋游戏。</desc>
+		<image>./images/mosyougi-image.png</image>
+		<video>./videos/mosyougi-video.mp4</video>
+		<marquee>./images/mosyougi-marquee.png</marquee>
+		<thumbnail>./images/mosyougi-thumb.png</thumbnail>
+		<boxback>./images/mosyougi-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart />
+		<manual />
+		<rating>0.45</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>ADK</developer>
+		<publisher>SNK</publisher>
+		<genre>Thinking / Shougi</genre>
+		<players>1-2</players>
+		<md5>1403c156ebbd875c1cae1dd1d3a93a56</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T171954" />
+	</game>
+	<game id="13871">
+		<path>./ms5pcb.zip</path>
+		<name>合金弹头5-PCB版</name>
+		<desc>最著名的街机射击系列最新作带来了许多变化：这次，你不再像以前的游戏那样面对摩登军队，而是面对新的一群敌人，即前面提到的托勒密军队。这个标题中还有更多的内容，来自过去游戏的3支枪和2辆车被重新合并，以及所有全新的3辆车。最重要的添加是滑动动作：按下B按钮时蹲下会使你的角色在短时间内滑行。你将无法投掷手榴弹，但你的枪可以正常开火。</desc>
+		<image>./images/ms5pcb-image.png</image>
+		<video>./videos/ms5pcb-video.mp4</video>
+		<marquee>./images/ms5pcb-marquee.png</marquee>
+		<thumbnail>./images/ms5pcb-thumb.png</thumbnail>
+		<boxback>./images/ms5pcb-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/ms5pcb-fanart.jpg</fanart>
+		<manual />
+		<rating>0.85</rating>
+		<releasedate>20030101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Platform / Shooter Scrolling</genre>
+		<players>1-2</players>
+		<md5>6ebccafa163b7de2df0dc3d67fc5e74c</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172010" />
+	</game>
+	<game id="37604">
+		<path>./mslug.zip</path>
+		<name>合金弹头</name>
+		<desc>《合金弹头》最初在Neo Geo平台上发布，是一款横版射击游戏。玩家扮演士兵（或两名士兵）对抗一支庞大的军队。每个关卡都需要向前冲刺，摧毁一切活动的物体，沿途收集增强能力的道具（游戏中还有丰富的武器选择）。在每个关卡的末尾，玩家需要对抗一个巨大的头目。PlayStation版增加了一些额外功能：战斗学校，玩家可以在每个关卡与其他玩家一决高下，争夺最佳成绩；艺术画廊。</desc>
+		<image>./images/mslug-image.png</image>
+		<video>./videos/mslug-video.mp4</video>
+		<marquee>./images/mslug-marquee.png</marquee>
+		<thumbnail>./images/mslug-thumb.png</thumbnail>
+		<boxback>./images/mslug-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/mslug-fanart.jpg</fanart>
+		<manual />
+		<rating>0.9</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Nazca Corporation</developer>
+		<publisher>SNK</publisher>
+		<genre>Platform / Shooter Scrolling</genre>
+		<players>1-2</players>
+		<md5>e378b15e0e287bb484454e489181c71d</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172028" />
+	</game>
+	<game id="37605">
+		<path>./mslug2.zip</path>
+		<name>合金弹头2</name>
+		<desc>作为马可、艾瑞、塔玛或费奥，你必须打败邪恶的莫登将军和他的手下。要做到这一点，你必须打败挡在你路上的各种敌人。在整个游戏中，你可以收集新的武器，包括重机枪、散弹枪、火箭发射器、火焰喷射器、激光枪、火焰瓶和穿甲弹。此外，你还可以在游戏中驾驶四种不同的车辆（又名：鼻涕虫），如金属鼻涕虫、鼻涕虫飞行器、骆驼鼻涕虫和鼻涕虫机器人。通过使用这些车辆，你可以对莫登的邪恶军队造成巨大的破坏。其他物品，如能量、额外弹药和食物（吃太多会让你的角色增重）也可以在整个游戏中找到。</desc>
+		<image>./images/mslug2-image.png</image>
+		<video>./videos/mslug2-video.mp4</video>
+		<marquee>./images/mslug2-marquee.png</marquee>
+		<thumbnail>./images/mslug2-thumb.png</thumbnail>
+		<boxback>./images/mslug2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/mslug2-fanart.jpg</fanart>
+		<manual />
+		<rating>0.85</rating>
+		<releasedate>19980101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Platform / Shooter Scrolling</genre>
+		<players>1-2</players>
+		<md5>a4a0dce6d2e54c9c4f2e3e8d4c8cc249</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172045" />
+	</game>
+	<game id="13852">
+		<path>./mslug3.zip</path>
+		<name>合金弹头3</name>
+		<desc>在《Metal Slug》系列的第三部作品中，莫登将军回归并计划建立新的世界秩序。玩家将扮演马可、塔玛、艾瑞或费奥，通过独特的横版关卡，面对数不尽的敌人与困难重重的头目。在关卡中，玩家需解救人质，并能骑乘骆驼、大象、坦克和机器人等奇特载具。在Xbox版本中，完成五个街机关卡后，玩家可以解锁额外的游戏模式，如“攻击母舰”和“小岛天堂”。本作加入了合作模式，但并未支持在线多人游戏。唯一可用的Xbox Live功能是让玩家比较单人分数。</desc>
+		<image>./images/mslug3-image.png</image>
+		<video>./videos/mslug3-video.mp4</video>
+		<marquee>./images/mslug3-marquee.png</marquee>
+		<thumbnail>./images/mslug3-thumb.png</thumbnail>
+		<boxback>./images/mslug3-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/mslug3-fanart.jpg</fanart>
+		<manual>./manuals/mslug3-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>20000101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Platform / Shooter Scrolling</genre>
+		<players>1-2</players>
+		<md5>11e3b304ff12177a7168b301d4a138fa</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172108" />
+	</game>
+	<game id="37606">
+		<path>./mslug4.zip</path>
+		<name>合金弹头4</name>
+		<desc>《街头霸王》系列中最著名的第五部作品带来原汁原味的经典游戏玩法，一款新武器、6款新载具以及2名新士兵加入万神殿。该系列最引人注目的新元素是“金属系统”，为玩家提供了获得更多分数的新可能性：在捡起某些盾形徽章后，屏幕上将显示一个计时器。在这段时间内，你必须迅速击败尽可能多的敌人，根据你的表现，你将获得相应的徽章奖励，完成挑战后将计入你的得分。如果你死亡，奖励就会消失。</desc>
+		<image>./images/mslug4-image.png</image>
+		<video>./videos/mslug4-video.mp4</video>
+		<marquee>./images/mslug4-marquee.png</marquee>
+		<thumbnail>./images/mslug4-thumb.png</thumbnail>
+		<boxback>./images/mslug4-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/mslug4-fanart.jpg</fanart>
+		<manual />
+		<rating>0.8</rating>
+		<releasedate>20020101T000000</releasedate>
+		<developer>MEGA Enterprise</developer>
+		<publisher>SNK</publisher>
+		<genre>Platform / Shooter Scrolling</genre>
+		<players>1-2</players>
+		<md5>2c6ffbfaae186f414a1ac77777990cd6</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172126" />
+	</game>
+	<game id="13871">
+		<path>./mslug5.zip</path>
+		<name>合金弹头5</name>
+		<desc>最著名的街机射击系列的最新作品带来了许多变化：这次，你不再像在之前的游戏中那样面对摩登的军队，而是面对已提及的托勒密军队组成的新敌人。此版本中还重新整合了来自过去游戏的3把枪和2辆车，以及3辆全新的车。最重要的新增功能是滑行：按下B按钮时，当你蹲下时，你的角色将在短时间内滑行。你不能扔手榴弹，但你的枪可以正常射击。</desc>
+		<image>./images/mslug5-image.png</image>
+		<video>./videos/mslug5-video.mp4</video>
+		<marquee>./images/mslug5-marquee.png</marquee>
+		<thumbnail>./images/mslug5-thumb.png</thumbnail>
+		<boxback>./images/mslug5-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/mslug5-fanart.jpg</fanart>
+		<manual />
+		<rating>0.85</rating>
+		<releasedate>20030101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Platform / Shooter Scrolling</genre>
+		<players>1-2</players>
+		<md5>cd34f44a70cc9b2c17ea04b84f2354e7</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172143" />
+	</game>
+	<game id="37607">
+		<path>./mslugx.zip</path>
+		<name>合金弹头X</name>
+		<desc>跳! 射! 闪! 测试你的反应力的时刻再次来临! 用三倍的火力击散蜂拥而至的敌人(与过去的SNK游戏相比)。一场炫目的毁灭盛宴，如果你敢的话，就挑战金属弹壳的世界吧!</desc>
+		<image>./images/mslugx-image.png</image>
+		<video>./videos/mslugx-video.mp4</video>
+		<marquee>./images/mslugx-marquee.png</marquee>
+		<thumbnail>./images/mslugx-thumb.png</thumbnail>
+		<boxback>./images/mslugx-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/mslugx-fanart.jpg</fanart>
+		<manual>./manuals/mslugx-manual.pdf</manual>
+		<rating>0.9</rating>
+		<releasedate>19990101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Platform / Shooter Scrolling</genre>
+		<players>1-2</players>
+		<md5>eaac17b225b66c4bc1f051228b49d790</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172203" />
+	</game>
+	<game id="13896">
+		<path>./mutnat.zip</path>
+		<name>变异公园格斗 / 外星游龙</name>
+		<desc>贫民区...一个被遗忘的小镇区域。没有人能想象到无辜的人们因基因实验变成了可怕的突变生物所遭受的残忍。他们无处不在，完全控制了整个城镇。突变国家是一个1-2人的动作游戏，你必须控制你的英雄，打败任何挡在你路上的突变生物，要么用你的拳头，要么用四种特殊攻击中的一种。如果你想进一步玩游戏，每个区域结束时都需要打败一个老板。</desc>
+		<image>./images/mutnat-image.png</image>
+		<video>./videos/mutnat-video.mp4</video>
+		<marquee>./images/mutnat-marquee.png</marquee>
+		<thumbnail>./images/mutnat-thumb.png</thumbnail>
+		<boxback>./images/mutnat-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/mutnat-fanart.jpg</fanart>
+		<manual />
+		<rating>0.65</rating>
+		<releasedate>19920101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-2</players>
+		<md5>7d379c2ff0237185d3987baf4ca8e65e</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172221" />
+	</game>
+	<game id="13892">
+		<path>./nam1975.zip</path>
+		<name>越战1975</name>
+		<desc>作为一名士兵，你和/或一个朋友必须穿越越南以阻止这位科学家和他的破坏世界的激光机器。在游戏中，你必须用机关枪光标瞄准并射击敌人，包括士兵、坦克、直升机、吉普车等等。在每个地点，你可以捡到更强大的武器，如机关枪和火焰喷射器，但这些武器的弹药供应有限。按下操纵杆的同时跑步会让你的角色翻跟头，并在一秒钟内变得无敌。在每个地点的结束，你需要打败一系列的boss，每个玩家所遇到的boss都不同。游戏间的剧情画面包含戏剧化的数字对话。</desc>
+		<image>./images/nam1975-image.png</image>
+		<video>./videos/nam1975-video.mp4</video>
+		<marquee>./images/nam1975-marquee.png</marquee>
+		<thumbnail>./images/nam1975-thumb.png</thumbnail>
+		<boxback>./images/nam1975-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/nam1975-fanart.jpg</fanart>
+		<manual>./manuals/nam1975-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>19900101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Shooter / 3rd person</genre>
+		<players>1-2</players>
+		<md5>bdef42f65dc84751973763b50d92bf06</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172239" />
+	</game>
+	<game id="37608">
+		<path>./ncombat.zip</path>
+		<name>忍者格斗</name>
+		<desc>忍者战斗将你带入一场忍者入侵之中！ Kage Ichizoku 家族在城市中间制造了一座巨塔，而我们的英雄乔（玩家一）和隼（玩家二）的任务就是将他们击败。这两个角色可以使用 Shuriken（飞镖）攻击迎面而来的敌人，它还可以进行升级，同时他们还可以释放出相当强大的特殊攻击，它可以在屏幕上消灭许多敌人，或者对老板造成大量伤害，但它会消耗你四分之一的生命。</desc>
+		<image>./images/ncombat-image.png</image>
+		<video>./videos/ncombat-video.mp4</video>
+		<marquee>./images/ncombat-marquee.png</marquee>
+		<thumbnail>./images/ncombat-thumb.png</thumbnail>
+		<boxback>./images/ncombat-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/ncombat-fanart.jpg</fanart>
+		<manual />
+		<rating>0.75</rating>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Alpha Denshi</developer>
+		<publisher>SNK</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-2</players>
+		<md5>84763c67bd09cef94f532079c612e43f</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172259" />
+	</game>
+	<game id="13934">
+		<path>./ncommand.zip</path>
+		<name>忍者指令</name>
+		<desc>火星公司已经引起了时间连续性的问题，而忍者突击队要追捕MC的首领蜘蛛，阻止他的邪恶行为。作为三名忍者突击队之一，你必须通过不同的时期（如原始时代、埃及时代和日本内战时期）与对手作战。每个忍者突击队都有自己独特的攻击方式和特殊的“忍者技巧”超级力量。箱子和其他储物箱可以被打碎，以揭示升级武器的能量。老板是超级历史人物，包括恐龙、中世纪武士和埃及法老等。不同时期之间会发生剪辑场景。</desc>
+		<image>./images/ncommand-image.png</image>
+		<video>./videos/ncommand-video.mp4</video>
+		<marquee>./images/ncommand-marquee.png</marquee>
+		<thumbnail>./images/ncommand-thumb.png</thumbnail>
+		<boxback>./images/ncommand-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/ncommand-fanart.jpg</fanart>
+		<manual />
+		<rating>0.8</rating>
+		<releasedate>19920101T000000</releasedate>
+		<developer>ADK</developer>
+		<publisher>SNK</publisher>
+		<genre>Shooter / Run and Gun</genre>
+		<players>1-2</players>
+		<md5>2858ce4b67b7261a350b881c43cfbb7e</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172317" />
+	</game>
+	<game id="37609">
+		<path>./neocup98.zip</path>
+		<name>机皇杯98-胜利之路</name>
+		<desc>《Neo Geo Cup’98》是一款基于1998年世界杯的足球模拟游戏。这款游戏是《超级足球小将》系列的新作，并更新了所有数据以聚焦于该届世界杯。在资格赛阶段或淘汰赛期间，带领64支可用球队中的一支取得胜利。</desc>
+		<image>./images/neocup98-image.png</image>
+		<video>./videos/neocup98-video.mp4</video>
+		<marquee>./images/neocup98-marquee.png</marquee>
+		<thumbnail>./images/neocup98-thumb.png</thumbnail>
+		<boxback>./images/neocup98-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/neocup98-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19980101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Soccer</genre>
+		<players>1-2</players>
+		<md5>256f4f68c41890cffcee15a3e9815c28</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172348" />
+	</game>
+	<game id="37610">
+		<path>./neodrift.zip</path>
+		<name>Neo 拉力赛车-新的技术</name>
+		<desc>《Neo Drift Out》是一款拉力赛游戏，包含3辆车（丰田Celica、斯巴鲁Impreza和三菱Lancer）和6种赛道，适用于多种环境。驾驶方式只有漂移，每条赛道必须在规定时间内完成，以进入下一关。</desc>
+		<image>./images/neodrift-image.png</image>
+		<video>./videos/neodrift-video.mp4</video>
+		<marquee>./images/neodrift-marquee.png</marquee>
+		<thumbnail>./images/neodrift-thumb.png</thumbnail>
+		<boxback>./images/neodrift-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/neodrift-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Race, Driving / Race</genre>
+		<players>1</players>
+		<md5>36214a70cb951f01a5428c031ed2ce01</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172404" />
+	</game>
+	<game id="37611">
+		<path>./neomrdo.zip</path>
+		<name>Neo 嘟先生</name>
+		<desc>Neo Do!先生! 是一款增强版的Do!先生!，具有更出色的图形效果、立体声音和插曲，当某个区域完成后可以观看。你还可以前往奖励关卡，目标是小心地放下苹果，创造一条路，然后前往出口。这些奖励关卡可以通过消灭屏幕上所有的敌人，而不是收集所有成组的物品来达到。</desc>
+		<image>./images/neomrdo-image.png</image>
+		<video>./videos/neomrdo-video.mp4</video>
+		<marquee>./images/neomrdo-marquee.png</marquee>
+		<thumbnail>./images/neomrdo-thumb.png</thumbnail>
+		<boxback>./images/neomrdo-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart />
+		<manual />
+		<rating>0.9</rating>
+		<releasedate>19970926T000000</releasedate>
+		<developer>Visco</developer>
+		<publisher>SNK</publisher>
+		<genre>Action / Labyrinth</genre>
+		<players>1-2</players>
+		<md5>11b1ec7bc835732884d61093e28b9067</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172416" />
+	</game>
+	<game id="108996">
+		<path>./neonopon.zip</path>
+		<name>Neo 智力方块</name>
+		<desc>这是自制版的俄罗斯方块游戏。</desc>
+		<image>./images/neonopon-image.png</image>
+		<video>./videos/neonopon-video.mp4</video>
+		<marquee>./images/neonopon-marquee.png</marquee>
+		<thumbnail>./images/neonopon-thumb.png</thumbnail>
+		<boxback>./images/neonopon-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart />
+		<manual />
+		<rating>0.4</rating>
+		<releasedate>20020101T000000</releasedate>
+		<developer>Blastar</developer>
+		<publisher>Homebrew</publisher>
+		<genre>Puzzle-Game</genre>
+		<players>1-2</players>
+		<md5>c9d1afa8ee691aea915196f1d0ddc7f4</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172427" />
+	</game>
+	<game id="108997">
+		<path>./neopong.zip</path>
+		<name>Neo 弹球</name>
+		<desc>Neo Pong 是 Atari 在 1972 年发布的乒乓球游戏 Pong 的克隆版本。它由 NeoDev Corporation 团队于 2002 年为 Neo-Geo 系统发布。在每一边都有一个“拍子”，您可以用它来保护球，使其不会离开屏幕。在顶部是双方的分数。如果球从一侧屏幕中弹出，另一侧将得一分。</desc>
+		<image>./images/neopong-image.png</image>
+		<video>./videos/neopong-video.mp4</video>
+		<marquee>./images/neopong-marquee.png</marquee>
+		<thumbnail>./images/neopong-thumb.png</thumbnail>
+		<boxback>./images/neopong-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart />
+		<manual />
+		<rating />
+		<releasedate>20020101T000000</releasedate>
+		<developer>NeoDev</developer>
+		<publisher>Homebrew</publisher>
+		<genre>Action / Breakout games</genre>
+		<players>1-2</players>
+		<md5>58390503f3041d97c517a3a3b607a3a3</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172438" />
+	</game>
+	<game id="37612">
+		<path>./ninjamas.zip</path>
+		<name>霸王忍法贴</name>
+		<desc>《忍者大师》的舞台设在虚构的“日本”。玩家可以从10个不同的忍者和战士中选择角色，来测试自己的实力。这款游戏的主要特点是每个角色都有能力使用各种各样的武器。而且，由于每个角色的超级攻击都会根据他们是否携带武器而发生变化，玩家需要根据不同的情况做出不同的应对。随着超级力量计量的增加，伤害也会相应增加。游戏中还有许多令人惊叹的必杀技，如“超级死亡一击”、“终极超级模式”、“黑暗超级力量”和“黑暗组合”！</desc>
+		<image>./images/ninjamas-image.png</image>
+		<video>./videos/ninjamas-video.mp4</video>
+		<marquee>./images/ninjamas-marquee.png</marquee>
+		<thumbnail>./images/ninjamas-thumb.png</thumbnail>
+		<boxback>./images/ninjamas-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/ninjamas-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>ADK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>9330b0611d352856e0cd2240563e0df9</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172451" />
+	</game>
+	<game id="13956">
+		<path>./nitd.zip</path>
+		<name>午夜噩梦</name>
+		<desc>很久以前，人们相信巫术，偏远地区有个小村庄，村里有个守墓人。他长相丑陋，远离村民，过着孤独的生活。有一天，他发现墓地遭到了抢劫，尸体被盗。他不想让村民们发现，于是决定自己消除盗墓贼。于是，他每晚都会在墓地巡逻。游戏共有五个阶段，每个阶段有五个关卡。每个关卡中，你都要向妖魔鬼怪、僵尸扔火球。当你不断向这些敌人扔火球时，他们会变成巨大的火球，你可以将火球扔向其他敌人来消灭他们，然后获取剩下的宝藏，进入下一关。在第五关的最后，必须打败一个头目才能继续游戏。</desc>
+		<image>./images/nitd-image.png</image>
+		<video>./videos/nitd-video.mp4</video>
+		<marquee>./images/nitd-marquee.png</marquee>
+		<thumbnail>./images/nitd-thumb.png</thumbnail>
+		<boxback>./images/nitd-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/nitd-fanart.jpg</fanart>
+		<manual />
+		<rating>0.6</rating>
+		<releasedate>20010127T000000</releasedate>
+		<developer>AM Factory</developer>
+		<publisher>SNK</publisher>
+		<genre>Platform / Run Jump</genre>
+		<players>1-2</players>
+		<md5>b3b60dfbcb0b00bf6f3ea902ef7a91a2</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172506" />
+	</game>
+	<game id="13948">
+		<path>./overtop.zip</path>
+		<name>飞越巅峰</name>
+		<desc>1991年，ADK（当时名为Alpha团队）为Neo Geo平台发布了《Thrash Rally》。虽然游戏很好玩，但最引人注目的是其糟糕的图形。五年后，ADK发布了另一款“小心下一个弯道！”的游戏，名为《Overtop》。这一次，他们几乎做得对：出色的图形、良好的音效、大量的车辆，并保留了前作的优秀可玩性。</desc>
+		<image>./images/overtop-image.png</image>
+		<video>./videos/overtop-video.mp4</video>
+		<marquee>./images/overtop-marquee.png</marquee>
+		<thumbnail>./images/overtop-thumb.png</thumbnail>
+		<boxback>./images/overtop-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/overtop-fanart.jpg</fanart>
+		<manual />
+		<rating>0.9</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>ADK</developer>
+		<publisher>SNK</publisher>
+		<genre>Race, Driving / Race</genre>
+		<players>1-2</players>
+		<md5>e3b8599bebc52258afbada40335149fe</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172523" />
+	</game>
+	<game id="13933">
+		<path>./panicbom.zip</path>
+		<name>炸弹人方块</name>
+		<desc>这款单人游戏需要通过单屏与九个对手进行对战。在每个游戏区域中，玩家需要堆放由三种不同颜色的头盔组成的方块。与俄罗斯方块类似，可以旋转、左右移动或加速这些方块的掉落。从三个水平、垂直或对角线排列的相同头盔开始，它们会爆炸并在游戏区域中生成炸弹。当它们消失时，它们可以引发连锁反应，例如使上面的方块掉落。在移除一定数量的方块后，会出现一个激活的炸弹：玩家必须将其放置在桌子上，以充分利用这些炸弹在桌子上爆炸的机会。</desc>
+		<image>./images/panicbom-image.png</image>
+		<video>./videos/panicbom-video.mp4</video>
+		<marquee>./images/panicbom-marquee.png</marquee>
+		<thumbnail>./images/panicbom-thumb.png</thumbnail>
+		<boxback>./images/panicbom-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/panicbom-fanart.jpg</fanart>
+		<manual />
+		<rating>0.65</rating>
+		<releasedate>19950118T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>Hudson</publisher>
+		<genre>Puzzle-Game / Fall</genre>
+		<players>1-2</players>
+		<md5>590c1a19c4200a42d98fe1c1431a60d4</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172541" />
+	</game>
+	<game id="37613">
+		<path>./pbobbl2n.zip</path>
+		<name>泡泡龙2</name>
+		<desc>巴布和鲍勃又回来了！就像反向的俄罗斯方块一样，你在不断下降的天花板上射击一系列不同颜色的气泡，试图将它们三个三个地配对起来，让它们消失。这个版本包含拼图挑战、多人游戏和正常渐进阶段。</desc>
+		<image>./images/pbobbl2n-image.png</image>
+		<video>./videos/pbobbl2n-video.mp4</video>
+		<marquee>./images/pbobbl2n-marquee.png</marquee>
+		<thumbnail>./images/pbobbl2n-thumb.png</thumbnail>
+		<boxback>./images/pbobbl2n-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/pbobbl2n-fanart.jpg</fanart>
+		<manual />
+		<rating>0.75</rating>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Taito</developer>
+		<publisher>Taito</publisher>
+		<genre>Puzzle-Game / Throw</genre>
+		<players>1-2</players>
+		<md5>e1974956f47cfa208ab827a6f15048b2</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172555" />
+	</game>
+	<game id="37614">
+		<path>./pbobblen.zip</path>
+		<name>泡泡龙</name>
+		<desc>《泡泡龙》（Puzzle Bobble，日本以外地区称为 Bust-A-Move）是《泡泡龙》系列的一个衍生游戏，沿用了原版游戏的主题（例如，被可爱的恐龙二人组 Bub 和 Bob 困在泡泡里的敌人，必须将其戳破）。玩家们尝试清除带有色彩的泡泡盘，方法是将其他泡泡以一定的角度射出，同时使相同颜色的多个泡泡配对。其典型的可爱的日本动画和音乐，以及其游戏机制和关卡设计，使其成为街机游戏中的佼佼者，并催生了多个续作和家用游戏系统的移植版本。</desc>
+		<image>./images/pbobblen-image.png</image>
+		<video>./videos/pbobblen-video.mp4</video>
+		<marquee>./images/pbobblen-marquee.png</marquee>
+		<thumbnail>./images/pbobblen-thumb.png</thumbnail>
+		<boxback>./images/pbobblen-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/pbobblen-fanart.jpg</fanart>
+		<manual />
+		<rating>0.8</rating>
+		<releasedate>19941221T000000</releasedate>
+		<developer>Taito</developer>
+		<publisher>Taito</publisher>
+		<genre>Puzzle-Game / Throw</genre>
+		<players>1-2</players>
+		<md5>9da8416d9adad0f52977f7c0fa7ec252</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172612" />
+	</game>
+	<game id="37615">
+		<path>./pgoal.zip</path>
+		<name>快乐五人足球</name>
+		<desc>《快乐足球》是萨卢斯于1996年发布的一款Neo Geo足球游戏，也是萨卢斯唯一一款足球游戏。该游戏包含16支球队，旨在争夺“萨卢斯杯”。玩家需要带领自己的球队与其他球队进行对抗，然后进入淘汰赛的半决赛和决赛，最终赢得奖杯。值得一提的是，《快乐足球》的规则几乎不基于五人制足球，而是一种五对五的室内足球风格。</desc>
+		<image>./images/pgoal-image.png</image>
+		<video>./videos/pgoal-video.mp4</video>
+		<marquee>./images/pgoal-marquee.png</marquee>
+		<thumbnail>./images/pgoal-thumb.png</thumbnail>
+		<boxback>./images/pgoal-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/pgoal-fanart.jpg</fanart>
+		<manual />
+		<rating>0.75</rating>
+		<releasedate>19960719T000000</releasedate>
+		<developer>Saurus</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Soccer</genre>
+		<players>1-2</players>
+		<md5>07b285c65b418406e40a211ea55fd380</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172625" />
+	</game>
+	<game id="37616">
+		<path>./pnyaa.zip</path>
+		<name>帕青方块</name>
+		<desc>一个很好的益智游戏，与超级拼图战斗机非常相似，但质量水平却无法与之相提并论！</desc>
+		<image>./images/pnyaa-image.png</image>
+		<video>./videos/pnyaa-video.mp4</video>
+		<marquee>./images/pnyaa-marquee.png</marquee>
+		<thumbnail>./images/pnyaa-thumb.png</thumbnail>
+		<boxback>./images/pnyaa-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/pnyaa-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>20031224T000000</releasedate>
+		<developer>Aiky</developer>
+		<publisher>Taito</publisher>
+		<genre>Puzzle-Game / Fall</genre>
+		<players>1-2</players>
+		<md5>d7a8f12d0674cca014cb04869d46b31f</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172645" />
+	</game>
+	<game id="37617">
+		<path>./popbounc.zip</path>
+		<name>动物方块</name>
+		<desc>Pop’n Bounce 是一款类似于 Break Out 的益智游戏，玩家必须用拍子反弹球，以击倒一堵由各种生物组成的墙。然而，在 Pop’n Bounce 中，这些生物是由各种砖块组成的，而不是由砖块组成的。</desc>
+		<image>./images/popbounc-image.png</image>
+		<video>./videos/popbounc-video.mp4</video>
+		<marquee>./images/popbounc-marquee.png</marquee>
+		<thumbnail>./images/popbounc-thumb.png</thumbnail>
+		<boxback>./images/popbounc-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/popbounc-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19970101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Action / Breakout games</genre>
+		<players>1-2</players>
+		<md5>3d7b3013d9265833ebd3ebc8ac910b1a</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172702" />
+	</game>
+	<game id="13922">
+		<path>./preisle2.zip</path>
+		<name>原始岛2</name>
+		<desc>不同类型的恐龙出现了：大的、小的，有些甚至还有翅膀！你的任务是从城市中消灭这些原始的野兽。拯救并帮助所有被困的市民！无论是一个还是两个玩家，驾驶一架战斗直升机，消灭这些史前怪物。游戏由水平滚动的多种环境组成，包括城市、海洋和丛林。只要可能，你还必须拯救遇险的平民。</desc>
+		<image>./images/preisle2-image.png</image>
+		<video>./videos/preisle2-video.mp4</video>
+		<marquee>./images/preisle2-marquee.png</marquee>
+		<thumbnail>./images/preisle2-thumb.png</thumbnail>
+		<boxback>./images/preisle2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/preisle2-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19990927T000000</releasedate>
+		<developer>Yumekobo</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em up / Horizontal</genre>
+		<players>1-2</players>
+		<md5>1876d75972acb8df0f711cadd866c3a4</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172718" />
+	</game>
+	<game id="37618">
+		<path>./pspikes2.zip</path>
+		<name>超级排球2</name>
+		<desc>《Neo Geo上的Power Spikes 2》是一款运动游戏，玩家可以控制三类排球队伍：男性或女性国际队和未来主义队。比赛分为三个阶段：进攻、防守和发球。通过各种特殊动作来改变攻击，预测对手，赢得各种锦标赛的胜利。</desc>
+		<image>./images/pspikes2-image.png</image>
+		<video>./videos/pspikes2-video.mp4</video>
+		<marquee>./images/pspikes2-marquee.png</marquee>
+		<thumbnail>./images/pspikes2-thumb.png</thumbnail>
+		<boxback>./images/pspikes2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/pspikes2-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19941019T000000</releasedate>
+		<developer>Video System</developer>
+		<publisher>Taito</publisher>
+		<genre>Sports / Volleyball</genre>
+		<players>1-2</players>
+		<md5>a697cbd3bae0cda1966dfd27daff577d</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172734" />
+	</game>
+	<game id="13876">
+		<path>./pulstar.zip</path>
+		<name>惑星战机</name>
+		<desc>一个外星威胁笼罩在银河系之上，只有你和你的可信赖的星际战斗机才能击败他们。 Pulstar是一个2D的横向卷轴射击游戏，在游戏中，你需要控制你的飞船穿过充满一波又一波的敌人的关卡。你可以通过收集能量提升和充电来升级你的主要武器，而释放充能攻击则会消耗能量提升。此外，你的飞船还配备了一个始终存在的“选项”枪吊舱，它可以围绕你的飞船漂浮，并可以配置成几种不同的配置，以帮助保护飞船或增加其火力。虽然游戏完全采用2D，但它使用了预渲染的3D精灵，并在每个级别之间包括完全动画化的过场动画。另外，游戏还支持两名玩家一起玩。</desc>
+		<image>./images/pulstar-image.png</image>
+		<video>./videos/pulstar-video.mp4</video>
+		<marquee>./images/pulstar-marquee.png</marquee>
+		<thumbnail>./images/pulstar-thumb.png</thumbnail>
+		<boxback>./images/pulstar-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/pulstar-fanart.jpg</fanart>
+		<manual />
+		<rating>0.85</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Aicom</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em up / Horizontal</genre>
+		<players>1-2</players>
+		<md5>b97989f6332886266867dcd3e6217003</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172750" />
+	</game>
+	<game id="37620">
+		<path>./puzzledp.zip</path>
+		<name>解谜汽泡</name>
+		<desc>玩家通过将同色的球击向其他同色球来清除屏幕上的彩色球，游戏的目的是不将屏幕上的球全部清除。而是清除掉所有围绕水平形状的球，这个水平形状被称为“落点标记”。一旦这个形状被释放，它就会爆炸，玩家将进入下一关。游戏共有39关，分为三组。前两关的形状是通用的；第三关的形状是星座标志，直到第36关（因为共有12个标志）。第39关的形状是太阳符号。</desc>
+		<image>./images/puzzledp-image.png</image>
+		<video>./videos/puzzledp-video.mp4</video>
+		<marquee>./images/puzzledp-marquee.png</marquee>
+		<thumbnail>./images/puzzledp-thumb.png</thumbnail>
+		<boxback>./images/puzzledp-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/puzzledp-fanart.jpg</fanart>
+		<manual />
+		<rating>0.85</rating>
+		<releasedate>19951128T000000</releasedate>
+		<developer>Visco</developer>
+		<publisher>SNK</publisher>
+		<genre>Puzzle-Game / Throw</genre>
+		<players>1-2</players>
+		<md5>8e46df62d18ffb6ab6f0a28c75d3c07f</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172806" />
+	</game>
+	<game id="109004">
+		<path>./quizdai2.zip</path>
+		<name>问答大搜查线2-问答迷侦探</name>
+		<desc>好的，以下是对”Japanese Quiz”的中文翻译：日本问答游戏</desc>
+		<image>./images/quizdai2-image.png</image>
+		<video>./videos/quizdai2-video.mp4</video>
+		<marquee>./images/quizdai2-marquee.png</marquee>
+		<thumbnail>./images/quizdai2-thumb.png</thumbnail>
+		<boxback>./images/quizdai2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/quizdai2-fanart.jpg</fanart>
+		<manual />
+		<rating>0.6</rating>
+		<releasedate>19920101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Quiz / Japanese</genre>
+		<players>1</players>
+		<md5>092fb9625c7535fd2d460a4bdd28904b</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172821" />
+	</game>
+	<game id="109002">
+		<path>./quizdais.zip</path>
+		<name>问答大搜查线-最后倒计时</name>
+		<desc>日本问答游戏</desc>
+		<image>./images/quizdais-image.png</image>
+		<video>./videos/quizdais-video.mp4</video>
+		<marquee>./images/quizdais-marquee.png</marquee>
+		<thumbnail>./images/quizdais-thumb.png</thumbnail>
+		<boxback>./images/quizdais-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/quizdais-fanart.jpg</fanart>
+		<manual />
+		<rating>0.55</rating>
+		<releasedate>19910701T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Quiz / Japanese</genre>
+		<players>1-2</players>
+		<md5>8fca159271a8e6f2673964c81000c973</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172835" />
+	</game>
+	<game id="109003">
+		<path>./quizkof.zip</path>
+		<name>拳皇问答</name>
+		<desc>拳皇传奇的日语知识问答。</desc>
+		<image>./images/quizkof-image.png</image>
+		<video>./videos/quizkof-video.mp4</video>
+		<marquee>./images/quizkof-marquee.png</marquee>
+		<thumbnail>./images/quizkof-thumb.png</thumbnail>
+		<boxback>./images/quizkof-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart />
+		<manual />
+		<rating>0.6</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Saurus</developer>
+		<publisher>SNK</publisher>
+		<genre>Quiz / Japanese</genre>
+		<players>1-2</players>
+		<md5>f779e5f7f27aef68d0324b976c837344</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172849" />
+	</game>
+	<game id="37621">
+		<path>./ragnagrd.zip</path>
+		<name>神凰拳</name>
+		<desc>这是一部3D设计的格斗游戏，同时也有2D图像转换（即电脑图形，简称CG），像《超级马里奥》和《普拉斯特拉》。故事背景设定在神明统治的世界，即猎户座之弧的神明所在的世界。他决定通过一场由八位神明参与的比赛来选择继承者。胜者将有机会登上猎户座之弧的神明宝座。一场神明间的斗争即将展开。</desc>
+		<image>./images/ragnagrd-image.png</image>
+		<video>./videos/ragnagrd-video.mp4</video>
+		<marquee>./images/ragnagrd-marquee.png</marquee>
+		<thumbnail>./images/ragnagrd-thumb.png</thumbnail>
+		<boxback>./images/ragnagrd-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/ragnagrd-fanart.jpg</fanart>
+		<manual>./manuals/ragnagrd-manual.pdf</manual>
+		<rating>0.75</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Saurus</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>e5c3bfc0dea9179214cbc3937ca33349</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172910" />
+	</game>
+	<game id="37622">
+		<path>./rbff1.zip</path>
+		<name>真饿狼传说</name>
+		<desc>《真·三国无双》系列第四部作品。现在，你可以破坏战斗场景中的物体，而《真·三国无双2》中的角色也重新回到了这个列表中：特瑞·博加德、安迪·博加德、乔·希加西、弗兰科·巴什、舞·史蓝、鲍勃·威尔逊、吉斯·霍华德、比利·凯恩、洪福、山崎龙二、墨迹半藏、布鲁·玛丽、金·卡普温、金春雷、金春秀和鸭王。</desc>
+		<image>./images/rbff1-image.png</image>
+		<video>./videos/rbff1-video.mp4</video>
+		<marquee>./images/rbff1-marquee.png</marquee>
+		<thumbnail>./images/rbff1-thumb.png</thumbnail>
+		<boxback>./images/rbff1-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/rbff1-fanart.jpg</fanart>
+		<manual />
+		<rating>0.9</rating>
+		<releasedate>19960126T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>e7aac43997ec759ab30a39750baf5586</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172932" />
+	</game>
+	<game id="37623">
+		<path>./rbff2.zip</path>
+		<name>真饿狼传说2-新来者</name>
+		<desc>SNK的《FATAL FURY》系列迎来了第7部作品，带来了许多“创新”和重大改变，首先从角色说起：前作中的20名战士带着全新的艺术作品和完全重绘的战斗场景回归，还对一些招式进行了重塑（或新增）。传统的战斗系统也进行了合理的修改，例如移除了“等级系统”（SSS、SS、S、AAA等）和可破坏的地面物体。使用两个战斗计划（前台/后台）的比赛系统保持半完整，因为现在一些战场（如程心禅的舞台）使用单一平面，迫使玩家只能使用基本防御来躲避攻击。但本作的主要新增内容（也是副标题“The Newcomers”的原因）是两位新角色加入《FATAL FURY》的主角阵容：里克·斯特劳德，一个拥有特殊战斗风格的神秘战士；以及李香菲，一位年轻的中国女武术家。</desc>
+		<image>./images/rbff2-image.png</image>
+		<video>./videos/rbff2-video.mp4</video>
+		<marquee>./images/rbff2-marquee.png</marquee>
+		<thumbnail>./images/rbff2-thumb.png</thumbnail>
+		<boxback>./images/rbff2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/rbff2-fanart.jpg</fanart>
+		<manual />
+		<rating>0.9</rating>
+		<releasedate>19980429T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>a79d463c561aed86f0437b119d643fc2</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T172948" />
+	</game>
+	<game id="37624">
+		<path>./rbffspec.zip</path>
+		<name>真饿狼传说特别版</name>
+		<desc>这是《Real Bout Fatal Fury》的续作，这款游戏的第六版刚刚上市，本次有20位角色可供选择（特瑞·伯格，安迪·伯格，乔·日向，梅伊·里兰妮，东·富利，郑真善，劳伦斯·布德，沃尔夫冈·克劳萨，鸭王，金·卡普凡，蓝玛丽，洪福，鲍勃·威尔逊，望月草，弗朗哥·巴什，山崎龙二，神尘崇，神尘真雷，比利·凯恩和吉斯·霍华德），他们的外观都经过了100%的重新设计。此外，游戏还保留了破坏战斗区域某些东西的能力。</desc>
+		<image>./images/rbffspec-image.png</image>
+		<video>./videos/rbffspec-video.mp4</video>
+		<marquee>./images/rbffspec-marquee.png</marquee>
+		<thumbnail>./images/rbffspec-thumb.png</thumbnail>
+		<boxback>./images/rbffspec-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/rbffspec-fanart.jpg</fanart>
+		<manual>./manuals/rbffspec-manual.pdf</manual>
+		<rating>0.9</rating>
+		<releasedate>19970228T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>255524bacab0a7bf4a63373c6e5230aa</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173016" />
+	</game>
+	<game id="37625">
+		<path>./ridhero.zip</path>
+		<name>摩托英豪</name>
+		<desc>《Riding Hero》是一款摩托车赛车游戏，有三种游戏模式：W.G.P.模式、R.P.G.（故事）模式和多人游戏模式。在W.G.P.模式下，玩家可以选择自己想用的摩托车，然后参加最多十个世界赛道的比赛，包括法国、德国、意大利、美国、西班牙、瑞典等。玩家要与顶尖的骑手比赛，努力达到顶峰。R.P.G.模式是互动的。玩家在各个地点之间旅行，探索它们，并与任何当地人交谈。玩家开始时没有摩托车，所以必须去自行车店购买一辆。然后，在店主的帮助下，玩家可以与最多六名对手比赛。赢得的比赛越多，赚的钱就越多。不断获胜，你将能够参加铃木8小时耐力赛。在这个模式下，一个计时器会倒计时。如果计时器过期，你必须投入一枚硬币才能继续比赛。多人游戏模式让玩家将游戏机柜“连接”在一起，这样两个玩家可以并排进行比赛。</desc>
+		<image>./images/ridhero-image.png</image>
+		<video>./videos/ridhero-video.mp4</video>
+		<marquee>./images/ridhero-marquee.png</marquee>
+		<thumbnail>./images/ridhero-thumb.png</thumbnail>
+		<boxback>./images/ridhero-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/ridhero-fanart.jpg</fanart>
+		<manual />
+		<rating>0.9</rating>
+		<releasedate>19900101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Race, Driving / Motorcycle Race, 3rd Pers.</genre>
+		<players>1-2</players>
+		<md5>0e89b689a7a9b92aa9d559cbb316fd80</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173038" />
+	</game>
+	<game id="13918">
+		<path>./roboarmy.zip</path>
+		<name>机甲部队</name>
+		<desc>一个疯狂的科学家决定制造一支机器人军队来摧毁城市，抓住所有市民，并利用他们的脑子制造更多的机器人来接管世界。你控制着两个机器人中的一个，使用它的拳头和特殊攻击来对抗整个丛林地区和被摧毁的城市中的各种建筑物的军队。机器人和机器狗有时会留下手臂或金属棒，可以用作武器。在每个区域的末尾，你需要打败一个老板才能进入下一个区域。</desc>
+		<image>./images/roboarmy-image.png</image>
+		<video>./videos/roboarmy-video.mp4</video>
+		<marquee>./images/roboarmy-marquee.png</marquee>
+		<thumbnail>./images/roboarmy-thumb.png</thumbnail>
+		<boxback>./images/roboarmy-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/roboarmy-fanart.jpg</fanart>
+		<manual>./manuals/roboarmy-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>19910101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-2</players>
+		<md5>7f6680ec485734082e8c9502a541441b</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173100" />
+	</game>
+	<game id="37626">
+		<path>./rotd.zip</path>
+		<name>龙吼</name>
+		<desc>《怒之拳》最初由Evoga设计，作为1995年格斗游戏《双截龙》的续作（在未能获得该系列知识产权后，将其改为致敬之作）。《怒之拳》是一款2对2的组队格斗游戏，与Noise Factory早期推出的《战国3》拥有相同的艺术风格。故事涉及多对武术家和拥有超自然力量的人物，每个人在阳光城都有自己的战斗动机。其中一些战士驾驭龙灵的力量（比利和吉米·刘易斯兄弟控制蓝龙和红龙，主要反派人物约翰控制黑龙）。</desc>
+		<image>./images/rotd-image.png</image>
+		<video>./videos/rotd-video.mp4</video>
+		<marquee>./images/rotd-marquee.png</marquee>
+		<thumbnail>./images/rotd-thumb.png</thumbnail>
+		<boxback>./images/rotd-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/rotd-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>20020101T000000</releasedate>
+		<developer>Evoga / Playmore</developer>
+		<publisher>Playmore</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>febe75f47b862fd4d708c72f720f0537</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173118" />
+	</game>
+	<game id="37627">
+		<path>./s1945p.zip</path>
+		<name>打击者1945加强版</name>
+		<desc>玩家从六架飞机中选择一架，也可以选择随机选择。前四个阶段是随机顺序，而后四个是顺序。玩家收集武器升级、炸弹和金条以获得分数。每架飞机都有一个独特的“超级射击”，通过伤害敌人来充电，并通过按住然后释放射击按钮来发射。超级射击可以存储，尽管数量因飞机而异。使用炸弹会导致一个大型友军战斗机俯冲到屏幕上，并在返回射击的同时阻挡几秒钟的射击。在玩家击败最终boss后，游戏会重新开始，尽管难度要高得多。所有级别都类似于《Strikers 1945 II》中的级别。四个随机选择的boss中只有一个和第六个boss发生了变化。</desc>
+		<image>./images/s1945p-image.png</image>
+		<video>./videos/s1945p-video.mp4</video>
+		<marquee>./images/s1945p-marquee.png</marquee>
+		<thumbnail>./images/s1945p-thumb.png</thumbnail>
+		<boxback>./images/s1945p-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/s1945p-fanart.jpg</fanart>
+		<manual />
+		<rating>0.9</rating>
+		<releasedate>19991224T000000</releasedate>
+		<developer>Psikyo</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em up / Vertical</genre>
+		<players>1-2</players>
+		<md5>d6b27bb961d6a120fca1bc905d1e6838</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173140" />
+	</game>
+	<game id="37628">
+		<path>./samsh5sp.zip</path>
+		<name>侍魂零特别版</name>
+		<desc>28位凶猛的武士举行了神圣的集会，为随后的一系列生死决斗做准备。这些人将自己的命运交给了自己的技能和武器。对于那些不能胜任这项任务的人，在战斗中获得一个宝贵的结局是他们唯一的希望。这28位武士角色在一个史诗般的标题中展开对决。</desc>
+		<image>./images/samsh5sp-image.png</image>
+		<video>./videos/samsh5sp-video.mp4</video>
+		<marquee>./images/samsh5sp-marquee.png</marquee>
+		<thumbnail>./images/samsh5sp-thumb.png</thumbnail>
+		<boxback>./images/samsh5sp-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/samsh5sp-fanart.jpg</fanart>
+		<manual />
+		<rating>0.9</rating>
+		<releasedate>20040101T000000</releasedate>
+		<developer>Yuki Enterprise</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>be510bb77f704376d0f58b56659a2cc6</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173157" />
+	</game>
+	<game id="37629">
+		<path>./samsho.zip</path>
+		<name>侍魂-十二剑客录</name>
+		<desc>在早期的日本，一个名叫Shiro Tokisada Amakusa的人宣扬异端宗教。然而，很少有人知道Amakusa实际上是邪恶的Ambrosia的仆人，他占据了Amakusa的身体。Ambrosia希望将世界笼罩在黑暗中。现在，在12位战士（和3位奖励角色）之间进行选择，为摧毁Amakusa并完成任务而战。</desc>
+		<image>./images/samsho-image.png</image>
+		<video>./videos/samsho-video.mp4</video>
+		<marquee>./images/samsho-marquee.png</marquee>
+		<thumbnail>./images/samsho-thumb.png</thumbnail>
+		<boxback>./images/samsho-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/samsho-fanart.jpg</fanart>
+		<manual>./manuals/samsho-manual.pdf</manual>
+		<rating>0.75</rating>
+		<releasedate>19930811T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>2d114c8d03417e51cb1609e6b67415cc</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173216" />
+	</game>
+	<game id="37630">
+		<path>./samsho2.zip</path>
+		<name>真侍魂-霸王丸地狱变</name>
+		<desc>SNK的传奇格斗游戏系列之一已经回归！在《Samurai Shodown II》中，你可以扮演15位战士中的一位，奋力战斗，穿越大陆，击败邪恶的Mizuki！将对手一分为二、踢、切……不惜一切代价……活在剑下，死于剑刃之下。</desc>
+		<image>./images/samsho2-image.png</image>
+		<video>./videos/samsho2-video.mp4</video>
+		<marquee>./images/samsho2-marquee.png</marquee>
+		<thumbnail>./images/samsho2-thumb.png</thumbnail>
+		<boxback>./images/samsho2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/samsho2-fanart.jpg</fanart>
+		<manual>./manuals/samsho2-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>19941202T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>bc6d83397d41c0db7cf6dc5829e9de10</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173237" />
+	</game>
+	<game id="37631">
+		<path>./samsho3.zip</path>
+		<name>侍魂3-斩红郎无双剑</name>
+		<desc>这12位武士（和忍者）精英回来了，这次是为了应对恶魔赞库罗和月读的威胁。这位被附身的剑士残忍地杀害了无辜的人，但在听到无辜婴儿的哭声时，却无法举起他的剑。他发誓再也不让无辜者流血，他把目标对准了那些以剑为生的人……但现在，猎人变成了猎物。第三部《侍魂》系列为每个角色引入了两种不同的技巧。 “斩”技巧是大多数角色的原始动作，而“爆”技巧可能是每个角色的“暗黑”版本。</desc>
+		<image>./images/samsho3-image.png</image>
+		<video>./videos/samsho3-video.mp4</video>
+		<marquee>./images/samsho3-marquee.png</marquee>
+		<thumbnail>./images/samsho3-thumb.png</thumbnail>
+		<boxback>./images/samsho3-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/samsho3-fanart.jpg</fanart>
+		<manual>./manuals/samsho3-manual.pdf</manual>
+		<rating>0.85</rating>
+		<releasedate>19951201T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>0046d621f064995f73ea15a9eaddc8ce</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173256" />
+	</game>
+	<game id="37632">
+		<path>./samsho4.zip</path>
+		<name>侍魂4-天草降临</name>
+		<desc>为 SNK 的剑士战斗系列注入新的气息，这一第四部作品标志着 3 个经典角色（柳生 Jubei、夏洛特和 Tam Tam，现在有更新内容）的回归，为诸神带来了 2 个新人（兄弟二人 Sogetsu Kazama 和 Kazuki Kazama），并带来了一些新的背景。尽管这些改进不大，但该游戏保留（并改进了很多）前作《Samurai Shodown III: Blades of Blood》相当受欢迎的元素，例如躲避动作和在两个版本的战斗者之间选择的机会：标准版和另一种黑暗风格版（分别为 SLASH 和 BUST）。为了在战斗中提供更多动作，引入了“无比赛”动作：在类似方式（并在某些条件下）下工作与许多《Mortal Kombat》系列游戏，您的战斗者将在被击晕的对手中执行终极屠杀动作。</desc>
+		<image>./images/samsho4-image.png</image>
+		<video>./videos/samsho4-video.mp4</video>
+		<marquee>./images/samsho4-marquee.png</marquee>
+		<thumbnail>./images/samsho4-thumb.png</thumbnail>
+		<boxback>./images/samsho4-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/samsho4-fanart.jpg</fanart>
+		<manual>./manuals/samsho4-manual.pdf</manual>
+		<rating>0.95</rating>
+		<releasedate>19961129T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>5bacc8c957bb0c831682fe93950e902b</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173315" />
+	</game>
+	<game id="37633">
+		<path>./samsho5.zip</path>
+		<name>侍魂零</name>
+		<desc>系列第四作后的七年，Samurai Shodown回归了。在本游戏的时间线里，这是最早的一作，因此采用了日文标题Samurai Spirits Zero。故事发生在1786年的年初到盛夏，因此这款游戏被视为系列的前传。整体的游戏玩法稍有改动。游戏速度稍快，Slash/Bust系统被移除。每个角色现在只有一个版本，或者Bust模式被一个配置非常相似的全新角色所取代。连击斩击、侧步和致命一击也消失了。基础动作是仿照系列的第一作设计的。它们包括三种类型的斩击、一次踢击以及各种与Samurai Shodown II类似的闪避动作。有24个角色，一些熟悉的面孔和一些新面孔。与之前的游戏不同，玩家无法杀死对手。</desc>
+		<image>./images/samsho5-image.png</image>
+		<video>./videos/samsho5-video.mp4</video>
+		<marquee>./images/samsho5-marquee.png</marquee>
+		<thumbnail>./images/samsho5-thumb.png</thumbnail>
+		<boxback>./images/samsho5-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/samsho5-fanart.jpg</fanart>
+		<manual />
+		<rating>0.9</rating>
+		<releasedate>20030101T000000</releasedate>
+		<developer>Yuki Enterprise</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>1ac56ea0361a35bc5ccca0a182e4b54e</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173333" />
+	</game>
+	<game id="37634">
+		<path>./savagere.zip</path>
+		<name>风云默示录</name>
+		<desc>邪恶的狮子王自封为 Fuun-Ken 的大师，这是一种新的武术风格，除了肉搏战之外还包括投掷武器。这并没有得到全世界其他 Fuun-Ken 战士的认可，所以他们决定以经典的两轮比赛互相击败，以决定谁能与狮子王一较高下。《野蛮统治》是一款一对一的2D格斗游戏，玩家选择角色并尝试使用基本攻击和特殊动作击败所有挑战者。游戏中有两个不同的水平面，角色可以自由跳跃以躲避攻击，就像《Fatal Fury》一样。然而，玩家并不能完全逃避攻击，因为所有角色都有可以以不同方式使用的投掷武器，无论他们在哪里都能互相攻击。</desc>
+		<image>./images/savagere-image.png</image>
+		<video>./videos/savagere-video.mp4</video>
+		<marquee>./images/savagere-marquee.png</marquee>
+		<thumbnail>./images/savagere-thumb.png</thumbnail>
+		<boxback>./images/savagere-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/savagere-fanart.jpg</fanart>
+		<manual>./manuals/savagere-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>b269f98eae5811bcf38f51a7c7bcb5e8</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173353" />
+	</game>
+	<game id="42909">
+		<path>./sbp.zip</path>
+		<name>超级泡泡</name>
+		<desc>Neo Geo MVS 硬件上发布的最后一批游戏之一，Vektorlogic 开发的《超级泡泡龙》是一款让人想起《泡泡龙》的益智游戏，不过没有《泡泡龙》那么刺激。</desc>
+		<image>./images/sbp-image.png</image>
+		<video />
+		<marquee>./images/sbp-marquee.png</marquee>
+		<thumbnail>./images/sbp-thumb.png</thumbnail>
+		<boxback>./images/sbp-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart />
+		<manual />
+		<rating />
+		<releasedate>20040101T000000</releasedate>
+		<developer />
+		<publisher>Vektorlogic</publisher>
+		<genre>Puzzle-Game / Throw</genre>
+		<players>1-2</players>
+		<md5>57c2db1c59a9edbd819af2cf0bae768c</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173403" />
+	</game>
+	<game id="37635">
+		<path>./sdodgeb.zip</path>
+		<name>超级躲避球</name>
+		<desc>《超级躲避球》沿用了系列其他游戏的基本玩法，但有一些微小的差异。游戏中，你需要控制由3名角色组成的队伍（控制当前持球的角色或队长），必须打败其他队伍，才能成为冠军。这一次，队伍全部由《热血硬派》系列中的角色组成，他们分别代表东京的不同郊区，在游乐园争夺最终的冠军。每个角色都有独特的属性和特殊技能，现在可以通过同时按住两个攻击按钮来蓄力。</desc>
+		<image>./images/sdodgeb-image.png</image>
+		<video>./videos/sdodgeb-video.mp4</video>
+		<marquee>./images/sdodgeb-marquee.png</marquee>
+		<thumbnail>./images/sdodgeb-thumb.png</thumbnail>
+		<boxback>./images/sdodgeb-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/sdodgeb-fanart.jpg</fanart>
+		<manual />
+		<rating>0.65</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Tecmo</developer>
+		<publisher>Tecmo</publisher>
+		<genre>Sports / Dodgeball</genre>
+		<players>1-2</players>
+		<md5>73d98b15b053a1fdeed2117576a2d408</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173422" />
+	</game>
+	<game id="13874">
+		<path>./sengoku.zip</path>
+		<name>战国传承</name>
+		<desc>2D横版卷轴式动作游戏《战国》，你将和好友扮演两名叛乱战士，去打败威胁末日未来城市的众多不同帮派。不幸的是，他们也陷入了由邪恶的织田信长引发的时空扭曲计划中，他试图与来自日本战国时期的神秘战士和邪恶生物入侵这个时期。因此，游戏会带你从城市进入一个神秘领域，在这里你必须与各种日本神话人物战斗，并释放三个能帮你战斗的幽灵。从击败的敌人那里收集能量球可以恢复生命值、获得武器和能量攻击，还可以召唤你释放的灵魂的战士形态，这会改变你的角色形态，并给你一套新的攻击和力量。</desc>
+		<image>./images/sengoku-image.png</image>
+		<video>./videos/sengoku-video.mp4</video>
+		<marquee>./images/sengoku-marquee.png</marquee>
+		<thumbnail>./images/sengoku-thumb.png</thumbnail>
+		<boxback>./images/sengoku-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/sengoku-fanart.jpg</fanart>
+		<manual />
+		<rating>0.5</rating>
+		<releasedate>19910101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>6ca0c96326fea8267e23008724ecacb6</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173438" />
+	</game>
+	<game id="37636">
+		<path>./sengoku2.zip</path>
+		<name>战国传承2</name>
+		<desc>《战国无双2》是《战国无双》的续作，再次让你扮演两个街头混混，不巧遭遇日本战国时期邪恶的织田信长不死军团的超自然攻击。虽然这一次游戏将你传送到几个不同的时间和地点去与邪恶势力战斗，从封建日本到二战欧洲。和原版一样，游戏采用标准的2D横版卷轴式战斗模式，你必须通过每个阶段，杀死所有挡在你路上的敌人，打败关卡BOSS才能过关。新版本加入了剑作为你的默认武器，现在可以执行高攻击和低攻击，以及一个格挡动作，可以让你挡住敌人的攻击。收集光球可以升级武器和能量攻击，以及变形成为在原版中释放的三个灵魂中的任何一个，为你提供新的动作和力量。</desc>
+		<image>./images/sengoku2-image.png</image>
+		<video>./videos/sengoku2-video.mp4</video>
+		<marquee>./images/sengoku2-marquee.png</marquee>
+		<thumbnail>./images/sengoku2-thumb.png</thumbnail>
+		<boxback>./images/sengoku2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/sengoku2-fanart.jpg</fanart>
+		<manual>./manuals/sengoku2-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>19930101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / 2D</genre>
+		<players>1-2</players>
+		<md5>ec8ef4af4d660d8f7afae5f96c52974f</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173455" />
+	</game>
+	<game id="37637">
+		<path>./sengoku3.zip</path>
+		<name>战国传承3</name>
+		<desc>战国系列的第三款动作游戏《战国3》再次让你和好友对抗织田信长的亡灵部队。然而，这次你可以从一群不同角色中自由选择，每个角色都有自己的武器和能力。而且，无论何时你想，你都可以选择世界（或关卡）的哪个位置去挑战。游戏采用了更复杂的战斗系统，类似于一对一的格斗游戏，玩家可以发动不同的攻击按钮、基于方向输入的特殊移动、连击，甚至还有超级条用来发动毁灭性的超级动作。你不能像前几款游戏那样更换武器或变身成其他角色，但你可以获得不同的远程武器以进行额外的攻击，以及解锁特定的老板以增加可用的角色。</desc>
+		<image>./images/sengoku3-image.png</image>
+		<video>./videos/sengoku3-video.mp4</video>
+		<marquee>./images/sengoku3-marquee.png</marquee>
+		<thumbnail>./images/sengoku3-thumb.png</thumbnail>
+		<boxback>./images/sengoku3-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/sengoku3-fanart.jpg</fanart>
+		<manual>./manuals/sengoku3-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>20011025T000000</releasedate>
+		<developer>Noise Factory</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / 2D</genre>
+		<players>1-2</players>
+		<md5>1f7c6e9669b98e7951fcd8d7b4b54d85</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173515" />
+	</game>
+	<game id="37638">
+		<path>./shocktr2.zip</path>
+		<name>突击奇兵2</name>
+		<desc>作为四个可玩角色之一，每个角色都有独特的攻击方式和能量提升，玩家要穿过关卡，摧毁挡在你路上的任何敌人，并在该区域的末尾击败boss。当完成第一个区域后，玩家需要选择一条路径继续游戏。 Shock Troopers系列的第二款游戏实现了射击锁定、近距离攻击和规避动作，允许玩家灵活操作。除了四个角色外，游戏还具有使用强大车辆和特殊射击的多种攻击模式。在整个游戏中可以收集构成某些关键词的字母，通过收集每个字母，你将获得高分。</desc>
+		<image>./images/shocktr2-image.png</image>
+		<video>./videos/shocktr2-video.mp4</video>
+		<marquee>./images/shocktr2-marquee.png</marquee>
+		<thumbnail>./images/shocktr2-thumb.png</thumbnail>
+		<boxback>./images/shocktr2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/shocktr2-fanart.jpg</fanart>
+		<manual>./manuals/shocktr2-manual.pdf</manual>
+		<rating>0.75</rating>
+		<releasedate>19990624T000000</releasedate>
+		<developer>Saurus</developer>
+		<publisher>SNK</publisher>
+		<genre>Shooter / Run and Gun</genre>
+		<players>1-2</players>
+		<md5>692e13eb37f127041b8d240f8605329c</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173537" />
+	</game>
+	<game id="37639">
+		<path>./shocktro.zip</path>
+		<name>突击奇兵</name>
+		<desc>《冲锋队员》是一款1-2人游戏，玩家可以选择8个角色中的一个进行游戏。每个角色都有自己的攻击方式。玩家还必须选择三条路线中的一条。游戏的目标是到达关卡的终点并击败关底的BOSS，通常是一辆巨大的战车。散布在关卡中的箱子可以被打碎，以揭示新的武器和能量提升。还有团队模式，玩家必须选择三个角色。在游戏中，角色可以随时切换，这在他们其中一人受伤严重时非常有用。玩家可以使用其他队友，直到找到生命提升。</desc>
+		<image>./images/shocktro-image.png</image>
+		<video>./videos/shocktro-video.mp4</video>
+		<marquee>./images/shocktro-marquee.png</marquee>
+		<thumbnail>./images/shocktro-thumb.png</thumbnail>
+		<boxback>./images/shocktro-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/shocktro-fanart.jpg</fanart>
+		<manual />
+		<rating>0.8</rating>
+		<releasedate>19971111T000000</releasedate>
+		<developer>Saurus</developer>
+		<publisher>SNK</publisher>
+		<genre>Shooter / Run and Gun</genre>
+		<players>1-2</players>
+		<md5>dfc31a355056b3874e12bc643d481418</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173553" />
+	</game>
+	<game id="37640">
+		<path>./socbrawl.zip</path>
+		<name>机器人足球大赛</name>
+		<desc>控制论球员使用特殊的踢球和内置手臂光束来摧毁其他球员。确保在执行这些残酷战术时，您的力量计是满的。两个体育场都是磁性封闭的，使您能够踢球或传球……离墙！在这个联赛中没有犯规，所以小心你的背后，否则你会被对方球队击败！在这里，你会发现世界上最先进的足球运动……足球混战！</desc>
+		<image>./images/socbrawl-image.png</image>
+		<video>./videos/socbrawl-video.mp4</video>
+		<marquee>./images/socbrawl-marquee.png</marquee>
+		<thumbnail>./images/socbrawl-thumb.png</thumbnail>
+		<boxback>./images/socbrawl-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/socbrawl-fanart.jpg</fanart>
+		<manual />
+		<rating>0.8</rating>
+		<releasedate>19910101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Soccer</genre>
+		<players>1-2</players>
+		<md5>b10b3727720fd43ebd4fdc79138ea610</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173607" />
+	</game>
+	<game id="37642">
+		<path>./sonicwi3.zip</path>
+		<name> 四国战机3</name>
+		<desc>《空中格斗家3》是一款垂直滚动射击游戏，与《1942》和类似游戏风格相似。它支持最多两名玩家，并有10架不同的飞机可供选择，每架飞机都配备了独特的主武器和副武器。通过提升力量，可以提升外观、力量、大小和射击的形状。炸弹可以激活一种特殊力量，通常可以清除屏幕上的敌人。游戏共有8个阶段，分布在几个国家（日本、德国、利比亚、埃及、太平洋、美国、英国、法国、巴拿马、泰国、乌克兰、大西洋和太空），每个国家都有一场Boss战。</desc>
+		<image>./images/sonicwi3-image.png</image>
+		<video>./videos/sonicwi3-video.mp4</video>
+		<marquee>./images/sonicwi3-marquee.png</marquee>
+		<thumbnail>./images/sonicwi3-thumb.png</thumbnail>
+		<boxback>./images/sonicwi3-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/sonicwi3-fanart.jpg</fanart>
+		<manual>./manuals/sonicwi3-manual.pdf</manual>
+		<rating>0.75</rating>
+		<releasedate>19951117T000000</releasedate>
+		<developer>Video System</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em up / Vertical</genre>
+		<players>1-2</players>
+		<md5>297c641d1cf03abfe0fefb5fccc82af8</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173644" />
+	</game>
+	<game id="37643">
+		<path>./spinmast.zip</path>
+		<name>强尼大冒险</name>
+		<desc>一个邪恶的医生绑架了John和Tom的朋友Mary，并且偷走了他们的宝藏地图。解救Mary并找回所有地图碎片需要他们通过5个级别的街机风格的跳跃射击动作游戏。有几种可以获得的武器，从溜溜球（标准武器）到炸弹、冰柱、导弹等等。武器的射程、射击频率和力量各不相同，可以向所有方向射击。每种武器还有独特的蓄力攻击以及超级攻击（使用一个炸弹图标）。还可以跳到敌人身上或进行滑动攻击。</desc>
+		<image>./images/spinmast-image.png</image>
+		<video>./videos/spinmast-video.mp4</video>
+		<marquee>./images/spinmast-marquee.png</marquee>
+		<thumbnail>./images/spinmast-thumb.png</thumbnail>
+		<boxback>./images/spinmast-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/spinmast-fanart.jpg</fanart>
+		<manual />
+		<rating>0.65</rating>
+		<releasedate>19931216T000000</releasedate>
+		<developer>Data East</developer>
+		<publisher>Data East</publisher>
+		<genre>Platform / Shooter Scrolling</genre>
+		<players>1-2</players>
+		<md5>f0a698071dec1465cd91e6dd428e73a5</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173703" />
+	</game>
+	<game id="37644">
+		<path>./ssideki.zip</path>
+		<name>得点王</name>
+		<desc>体验人声鼎沸的球场和激情四溢的氛围。 SNK 的真人足球游戏正式上线！与你的王牌前锋和他的滑行、头顶、跳水射门一起，带领你的队伍取得胜利，夺取珍贵的 SNK 杯。观看球员们完成神奇的头顶和跳水射门，用挑战重力的运球让对手眼花缭乱。避开滑行防守球员和破坏性的封堵。被眼前真实的激烈对抗所淹没，当你结束时，你会洗掉衣服上的草渍！</desc>
+		<image>./images/ssideki-image.png</image>
+		<video>./videos/ssideki-video.mp4</video>
+		<marquee>./images/ssideki-marquee.png</marquee>
+		<thumbnail>./images/ssideki-thumb.png</thumbnail>
+		<boxback>./images/ssideki-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/ssideki-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19930219T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Soccer</genre>
+		<players>1-2</players>
+		<md5>f7da6b534f41fa65575577d76716cd77</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173721" />
+	</game>
+	<game id="37645">
+		<path>./ssideki2.zip</path>
+		<name>得点王2-世界杯</name>
+		<desc>这是Neo-Geo上的一个足球游戏。当您开始游戏时，您将进入与来自您所在地区的另一支球队进行的“地区预选赛决赛”。击败对手后，您的球队将进入世界（杯）锦标赛，您将与另外三个国家组成一个循环赛。在战胜所有对手后，您将进入淘汰赛：四分之一决赛、半决赛和世界杯决赛。这种类型的锦标赛更让人想起现实生活中的世界杯。如果比赛以平局结束，您还可以选择重播整场比赛，进行点球决胜，或进行突然死亡赛。</desc>
+		<image>./images/ssideki2-image.png</image>
+		<video>./videos/ssideki2-video.mp4</video>
+		<marquee>./images/ssideki2-marquee.png</marquee>
+		<thumbnail>./images/ssideki2-thumb.png</thumbnail>
+		<boxback>./images/ssideki2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/ssideki2-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19940419T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Soccer</genre>
+		<players>1-2</players>
+		<md5>d454f1c7d25a95153b7cd0e6300cfbc7</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173736" />
+	</game>
+	<game id="37646">
+		<path>./ssideki3.zip</path>
+		<name>得点王3-下一个荣誉</name>
+		<desc>满载世界级的激情！拥有6种比赛模式，如64支全球球队参加的世界杯。采用数字化轨迹动画和3D摄像头角度拍摄，实现真实的实时动作图形爆炸。有8种不同的比赛模式，包括速度和耐力等选项，您可以将512种不同的团队配置进行混合和匹配。在头对头的游戏中，事故可能会阻碍或增强一支球队的能力，为您带来终极的超级真实足球体验！</desc>
+		<image>./images/ssideki3-image.png</image>
+		<video>./videos/ssideki3-video.mp4</video>
+		<marquee>./images/ssideki3-marquee.png</marquee>
+		<thumbnail>./images/ssideki3-thumb.png</thumbnail>
+		<boxback>./images/ssideki3-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/ssideki3-fanart.jpg</fanart>
+		<manual>./manuals/ssideki3-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Soccer</genre>
+		<players>1-2</players>
+		<md5>3639e8dc2daf638a5cfee78c308c3372</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173757" />
+	</game>
+	<game id="37647">
+		<path>./ssideki4.zip</path>
+		<name>得点王4-终极十一人</name>
+		<desc>《超级棒球明星4》也被称为《终极11：SNK足球锦标赛》，是一款为Neo Geo街机系统制作的体育复古街机足球（或称为足球）游戏，也是受欢迎的《超级棒球明星》系列的第四部作品。游戏有80个国家队，分为全球8个地区。你持球的时间越长，你的力量就越大。保持你的运球并防止敌人偷球。积攒足够的脚力，将球踢进球门！</desc>
+		<image>./images/ssideki4-image.png</image>
+		<video>./videos/ssideki4-video.mp4</video>
+		<marquee>./images/ssideki4-marquee.png</marquee>
+		<thumbnail>./images/ssideki4-thumb.png</thumbnail>
+		<boxback>./images/ssideki4-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/ssideki4-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Soccer</genre>
+		<players>1-2</players>
+		<md5>15ee04c7eda38db938c1c4359fb3c205</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173813" />
+	</game>
+	<game id="37648">
+		<path>./stakwin.zip</path>
+		<name>赛马冠军</name>
+		<desc>《赛马大亨》是一款2D赛马游戏。玩家扮演马匹骑师，必须使用游戏中的八匹可选马匹赢得一系列比赛。每匹马在力量、速度和耐力方面都有评级，使得每匹马在操控上都有所不同。在游戏中，通过完成奖励关卡可以提升马的评级。每匹马都有一个耐力条显示在屏幕底部，旁边是马的头部图片，显示其当前健康状况。当马奔跑时，耐力条会减少，当它耗尽时，那匹马的比赛就结束了。</desc>
+		<image>./images/stakwin-image.png</image>
+		<video>./videos/stakwin-video.mp4</video>
+		<marquee>./images/stakwin-marquee.png</marquee>
+		<thumbnail>./images/stakwin-thumb.png</thumbnail>
+		<boxback>./images/stakwin-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/stakwin-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Saurus</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports with Animals / Horses race</genre>
+		<players>1-2</players>
+		<md5>a056a514f37d840fd73689cc0fedb9dc</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173829" />
+	</game>
+	<game id="13978">
+		<path>./stakwin2.zip</path>
+		<name>赛马冠军2</name>
+		<desc>《赌马赛2》是一款体育游戏，玩家将骑上马鞍，在欧洲和美国参加马赛。适时加速和冲刺，同时管理好马的疲劳程度，是取得良好成绩的关键。如果你赢了，用你的奖金购买配件，让自己更上一层楼。与第一部相比，该作的操控更加流畅。尽管游戏与第一部非常相似，但游戏中的马赛还是更加精彩一些。</desc>
+		<image>./images/stakwin2-image.png</image>
+		<video>./videos/stakwin2-video.mp4</video>
+		<marquee>./images/stakwin2-marquee.png</marquee>
+		<thumbnail>./images/stakwin2-thumb.png</thumbnail>
+		<boxback>./images/stakwin2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/stakwin2-fanart.jpg</fanart>
+		<manual />
+		<rating>0.55</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Saurus</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports with Animals / Horses race</genre>
+		<players>1-2</players>
+		<md5>90152e901db6c844d3ab73c92242f216</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173846" />
+	</game>
+	<game id="37649">
+		<path>./strhoop.zip</path>
+		<name>街头篮球</name>
+		<desc>哪个队伍最适合玩3对3？从十个国家中选择一个，找出答案。投篮根据投篮距离变化。假扣篮，高冷——多种技巧可供选择！快速！强大！跟随嘻哈说唱音乐的节奏舞动身体。当力量计达到最大值时，超级扣篮闪耀全场！</desc>
+		<image>./images/strhoop-image.png</image>
+		<video>./videos/strhoop-video.mp4</video>
+		<marquee>./images/strhoop-marquee.png</marquee>
+		<thumbnail>./images/strhoop-thumb.png</thumbnail>
+		<boxback>./images/strhoop-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/strhoop-fanart.jpg</fanart>
+		<manual>./manuals/strhoop-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>19941209T000000</releasedate>
+		<developer>Data East</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Basketball</genre>
+		<players>1-2</players>
+		<md5>59541225335b610ce223be7266a566f2</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173904" />
+	</game>
+	<game id="13935">
+		<path>./superspy.zip</path>
+		<name>超级间谍</name>
+		<desc>罗伊·赫特已被中央情报局请求消灭在一家大型汽车制造商大楼的恐怖分子。你需要利用自己的拳头、刀子或枪支，在各层之间乘电梯消灭那些试图消灭你的恐怖分子。每种武器都有其缺点。例如，枪支在每条命里只有一定数量的子弹，而刀子在每次使用后都会变弱。在执行任务期间，你还会获得经验点，并沿途解救和释放人质。这些人质会治愈你，修理你的刀子，并给你一挺机关枪。有些楼层以你打败老板结束，而其他楼层则以电梯结束。你必须到达大楼的顶部，在那里你会面对领导者。</desc>
+		<image>./images/superspy-image.png</image>
+		<video>./videos/superspy-video.mp4</video>
+		<marquee>./images/superspy-marquee.png</marquee>
+		<thumbnail>./images/superspy-thumb.png</thumbnail>
+		<boxback>./images/superspy-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/superspy-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19910101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1</players>
+		<md5>344f1401d33a4435e2284269a615cd89</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173919" />
+	</game>
+	<game id="13853">
+		<path>./svc.zip</path>
+		<name>SNK对街头霸王</name>
+		<desc>SVC Chaos：Neo Geo上的SNK vs. Capcom是一款格斗游戏，它集结了两个著名系列《街头霸王》和《拳皇》的战士。这款游戏提供了一个街机模式，玩家可以按照自己英雄的故事来玩，还有对战、挑战和生存模式。</desc>
+		<image>./images/svc-image.png</image>
+		<video>./videos/svc-video.mp4</video>
+		<marquee>./images/svc-marquee.png</marquee>
+		<thumbnail>./images/svc-thumb.png</thumbnail>
+		<boxback>./images/svc-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/svc-fanart.jpg</fanart>
+		<manual />
+		<rating>0.9</rating>
+		<releasedate>20030701T000000</releasedate>
+		<developer>SNK Playmore</developer>
+		<publisher>SNK Playmore</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>7710f3906dc2df7e412aafe6287a012f</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173939" />
+	</game>
+	<game id="13853">
+		<path>./svcpcb.zip</path>
+		<name>SNK对街头霸王-PCB版</name>
+		<desc>SVC Chaos：SNK vs. Capcom on Neo Geo是一款格斗游戏，以著名的《街头霸王》系列和《拳皇》系列中的战士为特色。游戏提供了一个街机模式，玩家可以跟随自己英雄的故事，以及与他人对战、挑战和生存的模式。</desc>
+		<image>./images/svcpcb-image.png</image>
+		<video>./videos/svcpcb-video.mp4</video>
+		<marquee>./images/svcpcb-marquee.png</marquee>
+		<thumbnail>./images/svcpcb-thumb.png</thumbnail>
+		<boxback>./images/svcpcb-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/svcpcb-fanart.jpg</fanart>
+		<manual />
+		<rating>0.9</rating>
+		<releasedate>20030701T000000</releasedate>
+		<developer>SNK Playmore</developer>
+		<publisher>SNK Playmore</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>5770df5601be1c4400413fbc0ab48f04</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T173955" />
+	</game>
+	<game id="37650">
+		<path>./tophuntr.zip</path>
+		<name>顶尖猎人</name>
+		<desc>打扫干净太空海盗！时间：太空殖民主义的黄金时期。可怖的克拉普顿人在肆意横行，把和平的居住地变成鬼城。为了抓住克拉普顿的赏金，宇宙赏金猎人罗迪和凯西前来寻找。这两个人是否具备拯救宇宙的能力？他们能否齐心协力，不为奖励而争斗？他们的命运，以及自由宇宙的命运掌握在您的手中——那就是传奇团队TOP HUNTER！</desc>
+		<image>./images/tophuntr-image.png</image>
+		<video>./videos/tophuntr-video.mp4</video>
+		<marquee>./images/tophuntr-marquee.png</marquee>
+		<thumbnail>./images/tophuntr-thumb.png</thumbnail>
+		<boxback>./images/tophuntr-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/tophuntr-fanart.jpg</fanart>
+		<manual>./manuals/tophuntr-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>19940101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Platform / Fighter Scrolling</genre>
+		<players>1-2</players>
+		<md5>72a2169918b4f4934542da50c39f8cb4</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T174016" />
+	</game>
+	<game id="87614">
+		<path>./totc.zip</path>
+		<name>加勒比的财宝</name>
+		<desc>《加勒比宝藏》是一款益智游戏：你需要将三个或更多的相同颜色的幽灵组合在一起。组合的幽灵数量超过三个，会以坟墓的形式发送给对手。当然，如果它们靠近三个彩色幽灵的组合，也可以转回。当然，速度也会增加，但还不足以使游戏变得像Puyo Puyo或Tetris那样不可能。</desc>
+		<image>./images/totc-image.png</image>
+		<video>./videos/totc-video.mp4</video>
+		<marquee>./images/totc-marquee.png</marquee>
+		<thumbnail>./images/totc-thumb.png</thumbnail>
+		<boxback>./images/totc-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart />
+		<manual />
+		<rating />
+		<releasedate>20110101T000000</releasedate>
+		<developer>Le Cortex / Face</developer>
+		<publisher>Neo Conception International</publisher>
+		<genre>Puzzle-Game</genre>
+		<players>1-2</players>
+		<md5>366036489de55b70ad02a1c62b0570c4</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T174029" />
+	</game>
+	<game id="13977">
+		<path>./tpgolf.zip</path>
+		<name>顶级高尔夫球</name>
+		<desc>一流的比赛！ 在美丽的赛道上，无声的比赛即将开始。 从四个单独的玩家中选择。 打一场拿骚比赛，体验不同的转折。 享受真实的高尔夫激动！</desc>
+		<image>./images/tpgolf-image.png</image>
+		<video>./videos/tpgolf-video.mp4</video>
+		<marquee>./images/tpgolf-marquee.png</marquee>
+		<thumbnail>./images/tpgolf-thumb.png</thumbnail>
+		<boxback>./images/tpgolf-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/tpgolf-fanart.jpg</fanart>
+		<manual />
+		<rating>0.95</rating>
+		<releasedate>19910701T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Golf</genre>
+		<players>1-2</players>
+		<md5>ddf9840ab2ab01ced9e5e6577ae809f7</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T174045" />
+	</game>
+	<game id="13962">
+		<path>./trally.zip</path>
+		<name>拉力赛车</name>
+		<desc>Thrash Rally 是一款快节奏的赛车游戏，类似于 Neo Drift Out 和 Overtop，但采用俯瞰视角。你可以参加世界锦标赛或完成一次巴黎达喀尔拉力赛。使用基本控制：加速、刹车和漂移组合，你需要沿着预定的路线前进。在世界锦标赛中，每个地点由多个需要一次性完成的阶段组成。有一个严格的时间限制，完成部分后会获得时间奖励。达喀尔模式是一条不停歇的赛道。锦标赛使用普通汽车，但在达喀尔比赛中，你还可以选择沙滩车、越野自行车或卡车。在比赛过程中会保持全球排名，但排名基于你的时间，而不是在比赛中超越的车辆数量。除了对手之外，你还会遇到水、动物、山丘、桥梁、灌木和道路上的其他障碍物。</desc>
+		<image>./images/trally-image.png</image>
+		<video>./videos/trally-video.mp4</video>
+		<marquee>./images/trally-marquee.png</marquee>
+		<thumbnail>./images/trally-thumb.png</thumbnail>
+		<boxback>./images/trally-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/trally-fanart.jpg</fanart>
+		<manual />
+		<rating>0.55</rating>
+		<releasedate>19911220T000000</releasedate>
+		<developer>ADK</developer>
+		<publisher>ADK</publisher>
+		<genre>Race, Driving / Race</genre>
+		<players>1</players>
+		<md5>150f7c49dde4efb740c21cbb6bbd4595</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T174103" />
+	</game>
+	<game id="37651">
+		<path>./turfmast.zip</path>
+		<name>高尔夫大赛</name>
+		<desc>《Neo Turf Masters》是一款高尔夫游戏，提供了三个不同国家的比赛场地。玩家可以在美国、德国和日本三个国家进行比赛。每个场地有18个球洞，和现实中的高尔夫球场一样，总共是54个球洞。游戏设有双人对抗模式和三种单人模式。玩家可以从六个不同的角色中选择一个，每个角色都有自己的优势和劣势。和其他高尔夫游戏一样，玩家需要准确点击屏幕，选择击球点，然后调整钩球、切球和力量。在“对战”模式中，玩家可以获得只能使用一次的“超级俱乐部”。这些道具也可以和朋友交换。</desc>
+		<image>./images/turfmast-image.png</image>
+		<video>./videos/turfmast-video.mp4</video>
+		<marquee>./images/turfmast-marquee.png</marquee>
+		<thumbnail>./images/turfmast-thumb.png</thumbnail>
+		<boxback>./images/turfmast-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/turfmast-fanart.jpg</fanart>
+		<manual />
+		<rating>0.9</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Nazca Corporation</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Golf</genre>
+		<players>1-2</players>
+		<md5>94592ad1126ac22f3767c46ad06dbe19</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T174119" />
+	</game>
+	<game id="37652">
+		<path>./twinspri.zip</path>
+		<name>梦幻小妖精</name>
+		<desc>射击游戏，融合了Galaga、格斗游戏和《美少女战士》的元素。</desc>
+		<image>./images/twinspri-image.png</image>
+		<video>./videos/twinspri-video.mp4</video>
+		<marquee>./images/twinspri-marquee.png</marquee>
+		<thumbnail>./images/twinspri-thumb.png</thumbnail>
+		<boxback>./images/twinspri-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/twinspri-fanart.jpg</fanart>
+		<manual>./manuals/twinspri-manual.pdf</manual>
+		<rating>0.65</rating>
+		<releasedate>19970131T000000</releasedate>
+		<developer>ADK</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em up / Vertical</genre>
+		<players>1-2</players>
+		<md5>9c2f52aed5a185e8e19fab591d444da5</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T174135" />
+	</game>
+	<game id="37653">
+		<path>./tws96.zip</path>
+		<name>Temco 世界杯足球96</name>
+		<desc>《Tecmo世界足球96》是一款2D足球游戏。游戏共有32支可玩队伍，每支队伍都有自己的起始阵型以及在速度、力量和压迫三个属性上的评分。这32支队伍被分为八个世界区域：欧洲I-IV区、北美、南美、非洲、亚洲和大洋洲。在进攻时，你可以用A和C键分别进行短传和长传，而B键则用于射门。在防守时，你可以用B键手动切换球员控制，或者用A键对对方控球球员进行铲球。大多数时候，游戏的玩法都像传统的2D足球游戏，但当控球球员和防守球员面对面时，游戏会切换到假动作界面。</desc>
+		<image>./images/tws96-image.png</image>
+		<video>./videos/tws96-video.mp4</video>
+		<marquee>./images/tws96-marquee.png</marquee>
+		<thumbnail>./images/tws96-thumb.png</thumbnail>
+		<boxback>./images/tws96-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/tws96-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Tecmo</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Soccer</genre>
+		<players>1-2</players>
+		<md5>5f60d8bdb36f57ef879719a92de29001</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T174152" />
+	</game>
+	<game id="13929">
+		<path>./viewpoin.zip</path>
+		<name>视觉战机</name>
+		<desc>《Viewpoint》是一款传统的自上而下的正交视角游戏，类似于《Zaxxon》。PlayStation和Saturn版本采用了3D渲染的纹理贴图，与其他主要采用阴影多边形的版本不同。一名或两名玩家（在热座或合作模式下）控制着一艘装备了激光炮的飞船，该激光炮可以通过按住射击按钮进行充电以获得更强的爆炸力。除了主武器外，还有三种特殊武器可用：一排火焰，以波浪状清除屏幕；类似新星的爆炸；以及一排球形绿色寻的导弹。</desc>
+		<image>./images/viewpoin-image.png</image>
+		<video>./videos/viewpoin-video.mp4</video>
+		<marquee>./images/viewpoin-marquee.png</marquee>
+		<thumbnail>./images/viewpoin-thumb.png</thumbnail>
+		<boxback>./images/viewpoin-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/viewpoin-fanart.jpg</fanart>
+		<manual>./manuals/viewpoin-manual.pdf</manual>
+		<rating>0.65</rating>
+		<releasedate>19921211T000000</releasedate>
+		<developer>Aicom</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em up / Diagonal</genre>
+		<players>1-2</players>
+		<md5>d958b71c5aa132258880668143f23972</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T174215" />
+	</game>
+	<game id="87615">
+		<path>./vliner.zip</path>
+		<name>水果机</name>
+		<desc>V-Liner就是一款简单的金钱游戏（虚拟的），就像真实的赌场里的老虎机一样！</desc>
+		<image>./images/vliner-image.png</image>
+		<video>./videos/vliner-video.mp4</video>
+		<marquee>./images/vliner-marquee.png</marquee>
+		<thumbnail>./images/vliner-thumb.png</thumbnail>
+		<boxback>./images/vliner-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart />
+		<manual />
+		<rating />
+		<releasedate>20010101T000000</releasedate>
+		<developer>Dyna</developer>
+		<publisher>SNK</publisher>
+		<genre>Casino / Slot machine</genre>
+		<players>1</players>
+		<md5>8f595c228009dbbba28940c021d63844</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T174227" />
+	</game>
+	<game id="13947">
+		<path>./wakuwak7.zip</path>
+		<name>火热火热7</name>
+		<desc>七颗魔法汪汪球再次现身，少数知道其存在的角色决定彼此战斗，以收集所有汪汪球。如果他们能够击败被囚禁在汪汪球中的强大怪物，汪汪球将实现他们所渴望的任何愿望。这款游戏是对动画系列的一种模仿，WW7汇集了该类型的所有主流角色，并让他们相互战斗。从毛茸茸的猫女孩和柔弱的超级酷精灵到可爱的类似神奇宝贝的生物和愚蠢而吵闹的英雄。</desc>
+		<image>./images/wakuwak7-image.png</image>
+		<video>./videos/wakuwak7-video.mp4</video>
+		<marquee>./images/wakuwak7-marquee.png</marquee>
+		<thumbnail>./images/wakuwak7-thumb.png</thumbnail>
+		<boxback>./images/wakuwak7-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/wakuwak7-fanart.jpg</fanart>
+		<manual>./manuals/wakuwak7-manual.pdf</manual>
+		<rating>0.9</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Sunsoft</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>6e12eb749c206523847c74fc850fcd3e</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T174246" />
+	</game>
+	<game id="37654">
+		<path>./wh1.zip</path>
+		<name>世界英雄</name>
+		<desc>在3091年，一个被称为盖格斯的外星实体威胁着地球。由于地球上的所有力量都被击败，一位科学家使用他最近建造的时间机器，寻找不同时代的最伟大的战士来与盖格斯抗衡。角色阵容包括忍者、生化超人、机械超人等，你将通过一对一的比赛或死亡竞赛来战斗，其中带刺的墙壁和地雷增加了危险。</desc>
+		<image>./images/wh1-image.png</image>
+		<video>./videos/wh1-video.mp4</video>
+		<marquee>./images/wh1-marquee.png</marquee>
+		<thumbnail>./images/wh1-thumb.png</thumbnail>
+		<boxback>./images/wh1-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/wh1-fanart.jpg</fanart>
+		<manual>./manuals/wh1-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>19920728T000000</releasedate>
+		<developer>ADK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>f04d6bdd73cdc200aa42f65f5e24e0de</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T174306" />
+	</game>
+	<game id="13942">
+		<path>./wh2.zip</path>
+		<name>世界英雄2</name>
+		<desc>时光旅行的格斗家们又回来了！这款受欢迎的街机游戏的八个原始角色回归，同时还有六个从不同时代和地点精心挑选的新角色。但一个新的老板在等待着胜者…这个新比赛背后的人或物是谁？你必须要找到他才能知道！这款续作具有全新的舞台和音乐，以及改进的动画和图形。你现在可以反射对手的投射动作，如果时机正好，你甚至可以逆转正常的投掷！原始游戏的死亡竞赛模式也回归了，但有一个新功能-生命值会随着你造成或受到的伤害而增加或减少。让你的生命值达到100%，你的敌人就会输。</desc>
+		<image>./images/wh2-image.png</image>
+		<video>./videos/wh2-video.mp4</video>
+		<marquee>./images/wh2-marquee.png</marquee>
+		<thumbnail>./images/wh2-thumb.png</thumbnail>
+		<boxback>./images/wh2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/wh2-fanart.jpg</fanart>
+		<manual>./manuals/wh2-manual.pdf</manual>
+		<rating>0.8</rating>
+		<releasedate>19930101T000000</releasedate>
+		<developer>ADK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>ba9e1a5bcd3cb7c7e2aaf1cac03af092</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T174330" />
+	</game>
+	<game id="37655">
+		<path>./wh2j.zip</path>
+		<name>世界英雄2喷射版</name>
+		<desc>《世界英雄2 JET》是《世界英雄》系列的第三款游戏。第三届全球（包括不同时期）武将大混战已经开始，而您要做的就是一直战斗到最后，找出幕后组织者。这款游戏是《世界英雄2》的升级版/微调版。</desc>
+		<image>./images/wh2j-image.png</image>
+		<video>./videos/wh2j-video.mp4</video>
+		<marquee>./images/wh2j-marquee.png</marquee>
+		<thumbnail>./images/wh2j-thumb.png</thumbnail>
+		<boxback>./images/wh2j-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/wh2j-fanart.jpg</fanart>
+		<manual />
+		<rating>0.6</rating>
+		<releasedate>19940426T000000</releasedate>
+		<developer>ADK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>f3d8651db423a7f4304cea027fe07f33</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T174347" />
+	</game>
+	<game id="13902">
+		<path>./whp.zip</path>
+		<name>世界英雄完美版</name>
+		<desc>在世界英雄传说的最后一章中，前作中的16位战士再次回归参加另一场锦标赛。新特性包括：1. 一个全新的攻击模式，让你用所有四个按钮攻击敌人。2. 一个能量条，根据你的角色赋予你特殊能力。3. 所有新的场景和音乐都设在地球过去和未来的不同地点。4. 有三个秘密角色可供选择，其中包括系列中的新角色。</desc>
+		<image>./images/whp-image.png</image>
+		<video>./videos/whp-video.mp4</video>
+		<marquee>./images/whp-marquee.png</marquee>
+		<thumbnail>./images/whp-thumb.png</thumbnail>
+		<boxback>./images/whp-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/whp-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19950825T000000</releasedate>
+		<developer>ADK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>ebda270423154e632033bbb33233b30a</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T174401" />
+	</game>
+	<game id="37656">
+		<path>./wjammers.zip</path>
+		<name>狂野碰球</name>
+		<desc>《Windjammers》基于现实生活中的运动，称为飞盘网球或飞盘网球。你和对手在一个有低网的竞技场中对决。通过将飞盘投进对手身后或当对手未能及时接住飞盘时，可以获得分数。有两种动作：普通投掷和挑高球。通过使用四分之一圆运动，您还可以为投掷添加效果。要抓住困难的飞盘，您可以滑动以更快地移动。有六个角色可供选择，每个角色都有特定的技能和适合自己的球场的技能。单场比赛由短暂的30秒组成。在两场胜利的比赛或两场平局后的突然死亡后，比赛获胜。</desc>
+		<image>./images/wjammers-image.png</image>
+		<video>./videos/wjammers-video.mp4</video>
+		<marquee>./images/wjammers-marquee.png</marquee>
+		<thumbnail>./images/wjammers-thumb.png</thumbnail>
+		<boxback>./images/wjammers-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/wjammers-fanart.jpg</fanart>
+		<manual>./manuals/wjammers-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>19940101T000000</releasedate>
+		<developer>Data East</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports</genre>
+		<players>1-2</players>
+		<md5>33852eead43a21fc1ac328bf2bf16ad7</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T174415" />
+	</game>
+	<game id="37657">
+		<path>./zedblade.zip</path>
+		<name>刀锋战机</name>
+		<desc>你或者你的朋友必须选择其中一个角色，每个角色控制飞船的速度都不同。然后为你的飞船的前部和后部选择三件武器。在游戏中，你必须前往太阳系中的每个星球，并在接近星球末尾的地方击败各种敌舰和BOSS。你的武器可以在战斗中升级，你还可以收集超能炸弹，如果你想造成最大伤害的话。此外，游戏还包含一个让人回想起20世纪90年代早期“狂欢”音乐的配乐。</desc>
+		<image>./images/zedblade-image.png</image>
+		<video>./videos/zedblade-video.mp4</video>
+		<marquee>./images/zedblade-marquee.png</marquee>
+		<thumbnail>./images/zedblade-thumb.png</thumbnail>
+		<boxback>./images/zedblade-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/zedblade-fanart.jpg</fanart>
+		<manual />
+		<rating>0.75</rating>
+		<releasedate>19940913T000000</releasedate>
+		<developer>NMK</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em up / Horizontal</genre>
+		<players>1-2</players>
+		<md5>c9824ceb9aa2745ad88d89fb792133d3</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T174428" />
+	</game>
+	<game id="13952">
+		<path>./zintrckb.zip</path>
+		<name>决战平推方块</name>
+		<desc>然而又是一款Neo-Geo上的益智游戏！每四年，Asgard都会举办“Tournament Zintrick”比赛。在比赛中，来自世界各地的参赛者将为荣誉、荣耀和财富而战。</desc>
+		<image>./images/zintrckb-image.png</image>
+		<video>./videos/zintrckb-video.mp4</video>
+		<marquee>./images/zintrckb-marquee.png</marquee>
+		<thumbnail>./images/zintrckb-thumb.png</thumbnail>
+		<boxback>./images/zintrckb-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart />
+		<manual />
+		<rating>0.65</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>ADK</developer>
+		<publisher>SNK</publisher>
+		<genre>Puzzle-Game / Throw</genre>
+		<players>1-2</players>
+		<md5>fb38821b2cd5736f7033e8562fa3d3c8</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T174445" />
+	</game>
+	<game id="13913">
+		<path>./zupapa.zip</path>
+		<name>星星大战</name>
+		<desc>《魔域 A》是SNK于2001年发行的一款街机游戏。这是一款益智/清屏游戏，具有明亮且多彩的视觉效果和简单的游戏玩法。</desc>
+		<image>./images/zupapa-image.png</image>
+		<video>./videos/zupapa-video.mp4</video>
+		<marquee>./images/zupapa-marquee.png</marquee>
+		<thumbnail>./images/zupapa-thumb.png</thumbnail>
+		<boxback>./images/zupapa-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/zupapa-fanart.jpg</fanart>
+		<manual />
+		<rating>0.8</rating>
+		<releasedate>20010901T000000</releasedate>
+		<developer>FACE</developer>
+		<publisher>SNK</publisher>
+		<genre>Platform / Run Jump</genre>
+		<players>1-2</players>
+		<md5>cd0a12ab3ef9e4f18f69ca36af6f2fba</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T174504" />
+	</game>
+	<game id="108984">
+		<path>./from2.zip</path>
+		<name>麻雀最终浪漫史2</name>
+		<desc>《Taisen Idol-Mahjong Final Romance 2》是一款脱衣麻将游戏，共有九个不同女孩，每个女孩有三种脱衣顺序。</desc>
+		<image>./images/from2-image.png</image>
+		<video>./videos/from2-video.mp4</video>
+		<marquee>./images/from2-marquee.png</marquee>
+		<thumbnail>./images/from2-thumb.png</thumbnail>
+		<boxback>./images/from2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/from2-fanart.jpg</fanart>
+		<manual />
+		<rating>0.75</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Hack</developer>
+		<publisher>Hack</publisher>
+		<genre>Asiatic board game / Mahjong</genre>
+		<players>1-2</players>
+		<md5>f9aafac8d0c3e5303b81ba1690913eac</md5>
+		<lang>en</lang>
+		<region />
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T175635" />
+	</game>
+	<game id="37641">
+		<path>./sonicwi2.zip</path>
+		<name> 四国战机2</name>
+		<desc>《空中霸王2》是一款垂直卷轴射击游戏，与《1942》和同类游戏风格类似。该游戏支持最多两名玩家，拥有8种不同的飞机供玩家选择，每架飞机都配备有独特的主武器和副武器。升级道具可以提升射击的外观、威力、大小和形状。炸弹可以激活特殊能力，通常可以清除屏幕上的敌人。游戏共有10个关卡（日本、巴西、大西洋、美国、法国、澳大利亚、喜马拉雅山、墨西哥、夏威夷和太空），每个关卡都设有Boss战。</desc>
+		<image>./images/sonicwi2-image.png</image>
+		<video>./videos/sonicwi2-video.mp4</video>
+		<marquee>./images/sonicwi2-marquee.png</marquee>
+		<thumbnail>./images/sonicwi2-thumb.png</thumbnail>
+		<fanart>./images/sonicwi2-fanart.jpg</fanart>
+		<manual>./manuals/sonicwi2-manual.pdf</manual>
+		<boxback>./images/sonicwi2-boxback.png</boxback>
+		<mix>false</mix>
+		<rating>0.75</rating>
+		<releasedate>19940826T000000</releasedate>
+		<developer>Video System</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em up / Vertical</genre>
+		<players>1-2</players>
+		<hidden />
+		<playcount>2</playcount>
+		<lastplayed>20240222T130127</lastplayed>
+		<crc32>473E2A48</crc32>
+		<md5>96fdfcb2d4f8105b06e593b6b534a9e5</md5>
+		<gametime>43</gametime>
+		<lang>en</lang>
+		<scrap name="ScreenScraper" date="20240220T173627" />
+	</game>
+	<game id="13894">
+		<path>./kof94.zip</path>
+		<name>拳皇94</name>
+		<desc>《拳皇94》在游戏史上具有显著地位，它是最早的已知的格斗游戏之一，该游戏让玩家在单打独斗中对抗其他团队。每个团队由每个玩家的三个战士组成，获胜者是能够首先消除对方团队的玩家。每个活跃角色可以充能“战斗艺术”风格，以获得“绝望之举”，或“DMs”（类似于《街头霸王》的超级连击）。在与计算机对战时，玩家必须击败游戏中的所有8个团队才能到达最终boss Rugal Bernstein。</desc>
+		<image>./images/kof94-image.png</image>
+		<video>./videos/kof94-video.mp4</video>
+		<marquee>./images/kof94-marquee.png</marquee>
+		<thumbnail>./images/kof94-thumb.png</thumbnail>
+		<fanart>./images/kof94-fanart.jpg</fanart>
+		<manual>./manuals/kof94-manual.pdf</manual>
+		<boxback>./images/kof94-boxback.png</boxback>
+		<mix>false</mix>
+		<rating>0.75</rating>
+		<releasedate>19941001T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<hidden />
+		<playcount>1</playcount>
+		<lastplayed>20240309T125853</lastplayed>
+		<md5>b9e0a02df53322a2e6d915850d96dcb4</md5>
+		<gametime>14</gametime>
+		<lang>en</lang>
+		<scrap name="ScreenScraper" date="20240220T171400" />
+	</game>
+	<game id="37594">
+		<path>./kof97.zip</path>
+		<name>拳皇97</name>
+		<desc>又一年，又是拳皇。今年的新增内容包括略微改进的图形和声音，新招式和新游戏模式。游戏剧情更加强调，因为你的中层头目会根据你的选择而变化。此外，还有几个特殊的结局，只有在选择特定的“编辑队伍”组合时才会显示。新角色包括新面孔队、非法斗技队（以“蓝”玛丽·瑞安和山崎龙二的拳皇首秀为特色）和比利·凯恩的回归，以及Kyo的学生Shingo Yabuki。总的来说，《拳皇’97》共有29个独立角色。</desc>
+		<image>./images/kof97-image.png</image>
+		<video>./videos/kof97-video.mp4</video>
+		<marquee>./images/kof97-marquee.png</marquee>
+		<thumbnail>./images/kof97-thumb.png</thumbnail>
+		<fanart>./images/kof97-fanart.jpg</fanart>
+		<boxback>./images/kof97-boxback.png</boxback>
+		<mix>false</mix>
+		<rating>0.85</rating>
+		<releasedate>19970101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<hidden />
+		<playcount>1</playcount>
+		<lastplayed>20240309T125912</lastplayed>
+		<md5>05825a8230e5c3d2d6f38dd6caf3da62</md5>
+		<gametime>15</gametime>
+		<lang>en</lang>
+		<scrap name="ScreenScraper" date="20240220T171446" />
+	</game>
+	<game id="13861">
+		<path>./neobombe.zip</path>
+		<name>Neo 炸弹人</name>
+		<desc>作为轰炸机人，您必须先消灭关卡中的所有敌人，然后才能进入下一关。要做到这一点，您需要清除一条由炸弹炸开的路径，这些炸弹会在几秒钟后爆炸，然后用这些炸弹消灭敌人。有些方块会揭示能量提升，根据您收集的能量提升，您将获得更多的炸弹、更多的生命、更多的时间、手动引爆炸弹、扩大爆炸区域以及更快的移动速度。在某些关卡中，一些方块会揭示出蛋，您可以孵化这些蛋来产生一只鸟，您可以在鸟上骑行，这样您就可以在敌人或炸弹爆炸时承受额外的攻击而不失去生命。</desc>
+		<genre>Action / Labyrinth</genre>
+		<image>./images/neobombe-image.png</image>
+		<video>./videos/neobombe-video.mp4</video>
+		<marquee>./images/neobombe-marquee.png</marquee>
+		<thumbnail>./images/neobombe-thumb.png</thumbnail>
+		<fanart>./images/neobombe-fanart.jpg</fanart>
+		<boxback>./images/neobombe-boxback.png</boxback>
+		<mix>false</mix>
+		<rating>0.75</rating>
+		<releasedate>19970101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>Hudson</publisher>
+		<players>1-2</players>
+		<playcount>1</playcount>
+		<lastplayed>20261203T145618</lastplayed>
+		<md5>4d7a21551ff441f1c565af443b20b529</md5>
+		<gametime>65</gametime>
+		<lang>en</lang>
+		<scrap name="ScreenScraper" date="20240220T172331" />
+	</game>
+	<game id="37573">
+		<path>./doubledr.zip</path>
+		<name>双截龙格斗</name>
+		<desc>与同名的电影同时发布，并且基于其故事情节，这个双截龙系列的新作也远离了传统的街头漫游战斗，而转向纯一对一的战斗。游戏中有十个角色可供选择，包括比利和吉米。游戏还具有丰富多彩的互动背景、屏幕缩放、过顶特殊动作，并加入了双跳、连击、为失败者充电和反击等元素，为高级战斗策略提供了广阔的空间。</desc>
+		<genre>Fight / Versus</genre>
+		<image>./images/doubledr-image.png</image>
+		<video>./videos/doubledr-video.mp4</video>
+		<marquee>./images/doubledr-marquee.png</marquee>
+		<thumbnail>./images/doubledr-thumb.png</thumbnail>
+		<fanart>./images/doubledr-fanart.jpg</fanart>
+		<boxback>./images/doubledr-boxback.png</boxback>
+		<mix>false</mix>
+		<rating>0.65</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Technos Japan Corp.</developer>
+		<publisher>SNK</publisher>
+		<players>1-2</players>
+		<playcount>1</playcount>
+		<lastplayed>20261203T145715</lastplayed>
+		<md5>57ed77568940d259142558f8914c7aab</md5>
+		<gametime>48</gametime>
+		<lang>en</lang>
+		<scrap name="ScreenScraper" date="20240220T170438" />
+	</game>
+</gameList>

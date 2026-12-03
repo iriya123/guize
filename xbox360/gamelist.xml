@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<gameList>
+	<game>
+		<path>./Naruto Shippuuden Narutimate Accel 2.iso</path>
+		<name>火影忍者疾风传：究极觉醒2</name>
+		<sortname>11 =-  火影忍者疾风传：究极觉醒2</sortname>
+		<image>./images/火影忍者疾风传究极觉醒2.jpg</image>
+		<video>./videos/火影忍者疾风传究极觉醒2.mp4</video>
+		<rating>0</rating>
+		<releasedate>19700101T080000</releasedate>
+		<playcount>2</playcount>
+		<lastplayed>20261203T152634</lastplayed>
+		<gametime>26</gametime>
+		<lang>en</lang>
+		<genreid>0</genreid>
+	</game>
+	<game id="16182">
+		<path>./Street Fighter X Tekken .iso</path>
+		<name>街头霸王X铁拳</name>
+		<desc>Xbox 360上的《街头霸王X铁拳》是一款基于《超级街头霸王IV》引擎和游戏性的格斗游戏。这款游戏的特殊性在于融合了《铁拳》系列中的角色。在这个跨界游戏中，你会发现像柳、李纯和赞吉夫这样的战斗机，以及三岛和也和妮娜·威廉姆斯，都是按照SF IV角色的风格重新设计的。</desc>
+		<genre>Fight, Fight / Versus</genre>
+		<sortname>12 =-  街头霸王X铁拳</sortname>
+		<image>./images/Halo Combat Evolved-thumb.jpg</image>
+		<video>./videos/街头霸王X铁拳.mp4</video>
+		<cartridge>./downloaded_images/Street Fighter X Tekken -cartridge.png</cartridge>
+		<boxart>./downloaded_images/Street Fighter X Tekken -boxart.png</boxart>
+		<wheel>./downloaded_images/Street Fighter X Tekken -wheel.png</wheel>
+		<mix>./downloaded_images/Street Fighter X Tekken -image.png</mix>
+		<rating>0.6</rating>
+		<releasedate>20120306T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<players>2</players>
+		<playcount>2</playcount>
+		<lastplayed>20261203T152639</lastplayed>
+		<gametime>14</gametime>
+		<lang>en</lang>
+		<genreid>262</genreid>
+		<screenshot>./downloaded_images/Street Fighter X Tekken -screenshot.png</screenshot>
+	</game>
+</gameList>

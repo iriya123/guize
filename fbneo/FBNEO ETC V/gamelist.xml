@@ -1,0 +1,143 @@
+<?xml version="1.0"?>
+<gameList>
+	<game>
+		<path>./FBNEO ETC V/angelkds.zip</path>
+		<name>T 闯关冒险 天使奇妙冒险</name>
+		<image>./FBNEO ETC V/media/angelkds/boxFront.jpg</image>
+		<video>./FBNEO ETC V/media/angelkds/video.mp4</video>
+		<desc>Angel Kids 是一款打砖块类型的攀爬游戏，玩家轮流控制两个拿着绳子蹦床的孩子。游戏需要双摇杆操作。目标是把被弹起的小孩送上高空。</desc>
+	</game>
+	<game>
+		<path>./FBNEO ETC V/arkanoid.zip</path>
+		<name>D 打砖块1</name>
+		<image>./FBNEO ETC V/media/arkanoid/boxFront.jpg</image>
+		<video>./FBNEO ETC V/media/arkanoid/video.mp4</video>
+		<desc>最初的 Breakout 概念是控制屏幕底部的球棒，并用它接球并指挥球击中屏幕顶部的所有砖块。它在十多年来一直不受欢迎，直到 Taito 在这款街机游戏中通过一些新创意使其复兴。游戏的情节将球棒重新定义为 Vaus 宇宙飞船，将球重新定义为能量螺栓，而砖块则定位为一堵神秘的墙，阻止飞船驶向安全地带。在80 年代中期，道具系统在大多数类型的街机游戏中都很流行，而《打砖块》就是其中的代表。当道具掉落时，将球棒放在他们下方，道具就会被抓住（这意味着如果玩家在错误的时间去接道具，有可能会错过球）。道具包括激光器（安装在球棒的两侧，让你可以射出激光）、一个接球发球装置（这样每次击球时都能以不同的角度发射球）还有一个可以减慢球速度的道具。</desc>
+	</game>
+	<game>
+		<path>./FBNEO ETC V/arkatour.zip</path>
+		<name>A arkatour</name>
+		<image>./FBNEO ETC V/media/arkatour/boxFront.jpg</image>
+		<video>./FBNEO ETC V/media/arkatour/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO ETC V/arknoid2.zip</path>
+		<name>D 益智游戏 打砖块</name>
+		<image>./FBNEO ETC V/media/arknoid2/boxFront.jpg</image>
+		<video>./FBNEO ETC V/media/arknoid2/video.mp4</video>
+		<desc>一个很耐完的小游戏</desc>
+	</game>
+	<game>
+		<path>./FBNEO ETC V/block.zip</path>
+		<name>Q 闯关冒险 敲砖块</name>
+		<image>./FBNEO ETC V/media/block/boxFront.jpg</image>
+		<video>./FBNEO ETC V/media/block/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO ETC V/firetrap.zip</path>
+		<name>L 闯关冒险 烈焰陷阱</name>
+		<image>./FBNEO ETC V/media/firetrap/boxFront.jpg</image>
+		<video>./FBNEO ETC V/media/firetrap/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO ETC V/ghox.zip</path>
+		<name>D 闯关冒险 打砖块飞行台</name>
+		<image>./FBNEO ETC V/media/ghox/boxFront.jpg</image>
+		<video>./FBNEO ETC V/media/ghox/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO ETC V/gigas.zip</path>
+		<name>D 益智游戏 打砖块战斗台1</name>
+		<image>./FBNEO ETC V/media/gigas/boxFront.jpg</image>
+		<video>./FBNEO ETC V/media/gigas/video.mp4</video>
+		<desc>世嘉1986年的街机游戏。本作是传统的打砖块游戏，画面比太东版略微提升了一些。</desc>
+	</game>
+	<game>
+		<path>./FBNEO ETC V/gigasm2.zip</path>
+		<name>D 益智游戏 打砖块战斗台2</name>
+		<image>./FBNEO ETC V/media/gigasm2/boxFront.jpg</image>
+		<video>./FBNEO ETC V/media/gigasm2/video.mp4</video>
+		<desc>世嘉打砖块游戏的第二作，增加了敌人系统。</desc>
+	</game>
+	<game>
+		<path>./FBNEO ETC V/gnbarich.zip</path>
+		<name>C 闯关冒险 彩京砖块物语</name>
+		<image>./FBNEO ETC V/media/gnbarich/boxFront.jpg</image>
+		<video>./FBNEO ETC V/media/gnbarich/video.mp4</video>
+		<desc>彩京在2001年推出的一款打砖块的益智游戏，手感不错。同时它也是一款弹幕射击游戏，因为融合了经典的打砖块玩法，所以是一款比较特别的游戏。你除了能自己发射子弹外，还能够将敌人的子弹反弹回去。</desc>
+	</game>
+	<game>
+		<path>./FBNEO ETC V/goindol.zip</path>
+		<name>Z 闯关冒险 砖块弹珠台</name>
+		<image>./FBNEO ETC V/media/goindol/boxFront.jpg</image>
+		<video>./FBNEO ETC V/media/goindol/video.mp4</video>
+		<desc>有弹珠台元素的打砖块游戏。游戏有100关，另外有16张奖励图片可供解锁。</desc>
+	</game>
+	<game>
+		<path>./FBNEO ETC V/horekid.zip</path>
+		<name>T 闯关冒险 太空宝宝大作战</name>
+		<image>./FBNEO ETC V/media/horekid/boxFront.jpg</image>
+		<video>./FBNEO ETC V/media/horekid/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO ETC V/mofflott.zip</path>
+		<name>S 闯关冒险 赛车迷宫</name>
+		<image>./FBNEO ETC V/media/mofflott/boxFront.jpg</image>
+		<video>./FBNEO ETC V/media/mofflott/video.mp4</video>
+		<desc>游戏是典型的迷宫冒险游戏——这类游戏的代表作应该是吃豆人。本作有着类似的规则，需要玩家操作小汽车穿越高楼林立的城市收集钥匙。游戏相对复杂，但游戏中的规则都很容易理解。玩家的汽车可以开往任意方向，还可以原地180度掉头。</desc>
+	</game>
+	<game>
+		<path>./FBNEO ETC V/nitrobal.zip</path>
+		<name>D 闯关冒险 地狱英雄弹珠门</name>
+		<image>./FBNEO ETC V/media/nitrobal/boxFront.jpg</image>
+		<video>./FBNEO ETC V/media/nitrobal/video.mp4</video>
+		<desc>未来派、速度和激情的垂直动作游戏，它是一种“Smash T.V.”在弹球环境中。</desc>
+	</game>
+	<game>
+		<path>./FBNEO ETC V/omega.zip</path>
+		<name>D 益智游戏 打砖块Ω</name>
+		<image>./FBNEO ETC V/media/omega/boxFront.jpg</image>
+		<video>./FBNEO ETC V/media/omega/video.mp4</video>
+		<desc>砖块机系统类似世嘉打砖块，不过不属于同一厂商。</desc>
+	</game>
+	<game>
+		<path>./FBNEO ETC V/ooparts.zip</path>
+		<name>O 益智游戏 欧帕兹</name>
+		<image>./FBNEO ETC V/media/ooparts/boxFront.jpg</image>
+		<video>./FBNEO ETC V/media/ooparts/video.mp4</video>
+		<desc>Success公司为世嘉系统 C-2 制作的未发布的打砖块类型游戏。有美少女元素。球棒不会没接到球就死亡，而是减去一格血量并继续游戏。堪称打砖块游戏的集大成之作。游戏名中所谓的欧帕兹（OOPARTS），就是Out Of Place ARTifactS的简称，也就是在不应该出现的地方出土的加工品之意。此名称时由一位专门研究奇怪现象的美国动物学家桑达逊（1911-1973年）在他1967年著的《以为未收邀请的来访者——幽浮》中提出的。它指的是由古老底层中所掘出的，如动植物化石般的人造物品。</desc>
+	</game>
+	<game>
+		<path>./FBNEO ETC V/ridleofp.zip</path>
+		<name>D 益智游戏 打砖块之谜  毕达哥拉斯</name>
+		<image>./FBNEO ETC V/media/ridleofp/boxFront.jpg</image>
+		<video>./FBNEO ETC V/media/ridleofp/video.mp4</video>
+		<desc>古文明主题的打砖块游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO ETC V/rockn4.zip</path>
+		<name>R rockn4</name>
+		<image>./FBNEO ETC V/media/rockn4/boxFront.jpg</image>
+		<video>./FBNEO ETC V/media/rockn4/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO ETC V/scudhamm.zip</path>
+		<name>C 闯关冒险 出气筒</name>
+		<image>./FBNEO ETC V/media/scudhamm/boxFront.jpg</image>
+		<video>./FBNEO ETC V/media/scudhamm/video.mp4</video>
+		<desc>一款绝对疯狂的剪刀石头布游戏，获胜后将直接攻击对手。</desc>
+	</game>
+	<game>
+		<path>./FBNEO ETC V/volfied.zip</path>
+		<name>S 闯关冒险 射击天蚕变</name>
+		<image>./FBNEO ETC V/media/volfied/boxFront.jpg</image>
+		<video>./FBNEO ETC V/media/volfied/video.mp4</video>
+		<desc>作为 Taito 1981 年经典作品“Qix”（无颜色天蚕变）的升级版，Volfied 采用了与其前身相同的游戏玩法，但同时升级了图像和游戏中的敌人。游戏中的道具非常丰富，甚至包括射击。</desc>
+	</game>
+</gameList>

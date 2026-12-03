@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<gameList>
+	<game>
+		<path>./Golden Axe.chd</path>
+		<name>Golden Axe</name>
+		<lang>en</lang>
+	</game>
+	<game>
+		<path>./拳皇94 REBOUT HACK.chd</path>
+		<name>拳皇94 REBOUT HACK</name>
+		<image>./images/H039/boxFront.png</image>
+		<video>./images/H039/video.mp4</video>
+		<marquee>./images/H039/logo.png</marquee>
+		<rating>0</rating>
+		<releasedate>19700101T080000</releasedate>
+		<playcount>1</playcount>
+		<lastplayed>20261203T150833</lastplayed>
+		<gametime>119</gametime>
+		<lang>en</lang>
+	</game>
+	<game>
+		<path>./拳皇98 UM HACK.chd</path>
+		<name>拳皇98 UM HACK</name>
+		<image>./images/H040/boxFront.png</image>
+		<video>./images/H040/video.mp4</video>
+		<marquee>./images/H040/logo.png</marquee>
+		<rating>0</rating>
+		<releasedate>19700101T080000</releasedate>
+		<playcount>1</playcount>
+		<lastplayed>20261203T150632</lastplayed>
+		<gametime>14</gametime>
+		<lang>en</lang>
+	</game>
+	<game>
+		<path>./忍者神龟 HACK.chd</path>
+		<name>忍者神龟 HACK</name>
+		<image>./images/H019/boxFront.png</image>
+		<video>./images/H019/video.mp4</video>
+		<marquee>./images/H019/logo.png</marquee>
+		<rating>0</rating>
+		<releasedate>19700101T080000</releasedate>
+		<playcount>1</playcount>
+		<lastplayed>20261203T150603</lastplayed>
+		<gametime>127</gametime>
+		<lang>en</lang>
+	</game>
+</gameList>

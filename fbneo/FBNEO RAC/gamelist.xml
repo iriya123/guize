@@ -1,0 +1,402 @@
+<?xml version="1.0"?>
+<gameList>
+	<game>
+		<path>./FBNEO RAC/abcop.zip</path>
+		<name>F 赛车竞速 飞空骑警</name>
+		<image>./FBNEO RAC/media/abcop/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/abcop/video.mp4</video>
+		<desc>世嘉于1990年发售的一款模拟驾驶摩托车的体感游戏，玩家扮演未来警察，驾驶一辆全副武装的浮空摩托车在高速公路上撞击罪犯，并抓捕重罪嫌疑犯。游戏的画面非常精美，采用3D多边形图像处理技术，再加上超强的体感，使游戏体验非常爽快。游戏让人联想起两年前太东发布的传奇街机“追踪 HQ”</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/backfire.zip</path>
+		<name>Y 赛车竞速 越野房车大赛</name>
+		<image>./FBNEO RAC/media/backfire/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/backfire/video.mp4</video>
+		<desc>玩家可以从两名车手中选择一名进行扮演。游戏共有6关。游戏支持双人分屏游玩。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/badlands.zip</path>
+		<name>E 赛车竞速 恶土</name>
+		<image>./FBNEO RAC/media/badlands/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/badlands/video.mp4</video>
+		<desc>1989年庞克风的俯视角赛车游戏。游戏中充斥着碰撞带来的火花。玩家需要在一个固定场景内与竞争对手重复驾驶多圈以完成比赛。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/bigrun.zip</path>
+		<name>Y 赛车竞速 野外大赛车</name>
+		<image>./FBNEO RAC/media/bigrun/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/bigrun/video.mp4</video>
+		<desc>一款赛车游戏，有类似outrun的艺术风格，只不过场景多为野外。赛车在起伏路段会高高跃起。游戏后被移植到SFC上。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/blmbycar.zip</path>
+		<name>B 赛车竞速 布鲁比拉力赛车</name>
+		<image>./FBNEO RAC/media/blmbycar/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/blmbycar/video.mp4</video>
+		<desc>一款2D拉力赛车游戏。游戏以欧洲为主要背景，翻车和飞车是家常便饭。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/cbombers.zip</path>
+		<name>T 赛车竞速 投弹手的进击</name>
+		<image>./FBNEO RAC/media/cbombers/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/cbombers/video.mp4</video>
+		<desc>欢迎来到定制汽车嘉年华！选择您的车辆和具有挑战性的赛道之一。启动您的引擎并准备好启动。小心地雷等障碍物和竞争对手的攻击和。游戏中玩家的车可以撞毁对手并使用类似马里奥赛车那样的道具。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/chasehq.zip</path>
+		<name>Z 闯关冒险 追踪</name>
+		<image>./FBNEO RAC/media/chasehq/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/chasehq/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/cischeat.zip</path>
+		<name>J 赛车竞速 警车热击</name>
+		<image>./FBNEO RAC/media/cischeat/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/cischeat/video.mp4</video>
+		<desc>一款色彩缤纷的赛车游戏，玩家扮演警察的角色，必须驾驶他的警车（从 2 辆中选择；分别擅长速度和弯道，类似四驱兄弟的设定）穿过美国旧金山起伏蜿蜒的街道，以期赢得首届‘全国冠军警车障碍赛’。每个阶段都挤满了竞争对手的警车，以及出租车、电车和消防车等民用交通工具。在这个棘手的驾驶游戏中，玩家还必须通过 90 度转弯的考验。 Cisco Heat共有五关。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/contcirc.zip</path>
+		<name>F F1巡回赛</name>
+		<image>./FBNEO RAC/media/contcirc/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/contcirc/video.mp4</video>
+		<desc>Continental Circus 是太东1987年出品的一款一级方程式赛车游戏，玩家在多个国际大奖赛赛道上比赛，试图在时间耗尽前完成每一圈。该游戏具有进站和动态天气功能；后者以雨的形式出现。如果玩家的汽车被竞争对手的汽车撞到或撞到路边的障碍物，汽车将被损坏并开始冒烟。玩家必须尽早进站维修才能修好汽车，否则火势会蔓延，汽车最终会爆炸。如果玩家的汽车在到达进站前发生第二次碰撞，汽车就会爆炸，在更换汽车出现之前浪费宝贵的时间。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/crshrace.zip</path>
+		<name>C 赛车竞速 冲撞赛车</name>
+		<image>./FBNEO RAC/media/crshrace/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/crshrace/video.mp4</video>
+		<desc>Lethal Crash Race，又名致命冲撞，顾名思义，是一款刺激的赛车游戏。玩家选择八个国际角色之一，然后与其他角色进行一对一的比赛（以及她/他自己的重新着色）。每场比赛都发生在世界各地的不同地点，每个角色都有自己的结局，这使得角色互动与 Sonic Wings 非常相似。Lethal Crash Race 标志着 Ellen 和 Cincia 的首次亮相，他们后来出现在大多数 Sonic Wings 游戏中。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/dirtfoxj.zip</path>
+		<name>Y 赛车竞速 银狐 方程式赛车</name>
+		<image>./FBNEO RAC/media/dirtfoxj/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/dirtfoxj/video.mp4</video>
+		<desc>俯视角的赛车游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/drifto94.zip</path>
+		<name>Y 赛车竞速 越野赛车94</name>
+		<image>./FBNEO RAC/media/drifto94/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/drifto94/video.mp4</video>
+		<desc>俯视角赛车游戏。游戏有着丰富的赛车和赛道。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/driftout.zip</path>
+		<name>Y 赛车竞速 越野赛车</name>
+		<image>./FBNEO RAC/media/driftout/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/driftout/video.mp4</video>
+		<desc>俯视角的赛车游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/enduror.zip</path>
+		<name>S 赛车竞速 世嘉越野机车赛</name>
+		<image>./FBNEO RAC/media/enduror/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/enduror/video.mp4</video>
+		<desc>世嘉于1986年发售的一款体感竞速游戏，玩家扮演摩托车手驾驶摩托车参加越野机车耐力赛。游戏中一路上有很多障碍物阻挡玩家的行程，玩家的机车一碰上这些障碍物便会高高跃起，这时候玩家必须在悬在半空中时作出方向判定，确保安稳着陆。值得一提的是，为了让玩家身临其境地体验到骑越野摩托的感觉，游戏中的障碍物需要玩家在实机上用人力来完成抬起车头飞跃障碍物这个动作，做起来非常吃力，因为在这个过程中玩家需要抬起几百斤重的整个实机！</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/f1en.zip</path>
+		<name>Y 赛车竞速 一级方程式赛车</name>
+		<image>./FBNEO RAC/media/f1en/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/f1en/video.mp4</video>
+		<desc>世嘉1991年的F1作品，有着更低更写实的视角和后视镜的设定。但是赛车以外的元素做的都有些简陋。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/f1gp.zip</path>
+		<name>Y 赛车竞速 一级方程式 GP 大赛1</name>
+		<image>./FBNEO RAC/media/f1gp/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/f1gp/video.mp4</video>
+		<desc>一款俯视角的F1赛车游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/f1gp2.zip</path>
+		<name>Y 赛车竞速 一级方程式 GP 大赛2</name>
+		<image>./FBNEO RAC/media/f1gp2/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/f1gp2/video.mp4</video>
+		<desc>俯视角的 F1 赛车游戏，有氮气加速设计。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/f1gpstar.zip</path>
+		<name>F F1大奖赛之星</name>
+		<image>./FBNEO RAC/media/f1gpstar/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/f1gpstar/video.mp4</video>
+		<desc>依旧是JALECO的F1作品，游戏有换挡功能，操控相当灵敏。本作有三条赛道，而且赛道和赛车上充满了JALECO的元素。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/f1gpstr2.zip</path>
+		<name>F F1大奖赛之星2</name>
+		<image>./FBNEO RAC/media/f1gpstr2/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/f1gpstr2/video.mp4</video>
+		<desc>JALECO 1993年的F1 赛车游戏，游戏色彩比较明亮清新。游戏的玩法和其他赛车游戏差不多，唯一的新意就是蹭了当时流行的赛车大奖赛一波热度。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/f1lap.zip</path>
+		<name>Y 赛车竞速 一级方程式超级争霸战</name>
+		<image>./FBNEO RAC/media/f1lap/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/f1lap/video.mp4</video>
+		<desc>JALECO 1994年推出F1赛车游戏，使用了真实的车队、车辆、车手和赞助商。游戏的画面在当时非常前沿，非常逼真，加上真实的赛车音效，玩起来代入感很强</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/fastlane.zip</path>
+		<name>K 赛车竞速 快车道</name>
+		<image>./FBNEO RAC/media/fastlane/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/fastlane/video.mp4</video>
+		<desc>科乐美1987年出品的迷宫益智游戏。玩家控制车辆。还有另一辆晚一点出发的汽车试图阻止您。玩家必须通过每个关卡需要消除的沙地。游戏有针对另一辆车的道具，包括：JUMP - 允许您跳过另一辆车或跳到它上面。SHOOT - 允许您向另一辆车发射子弹。FLASH - 允许您从任何距离击晕其他车辆等。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/fourtrax.zip</path>
+		<name>Y 赛车竞速 越野沙滩车</name>
+		<image>./FBNEO RAC/media/fourtrax/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/fourtrax/video.mp4</video>
+		<desc>玩家必须控制四辆四轮摩托车之一（玩家 1 为红色，玩家 2 为白色，玩家 3 为黄色，玩家 4 为绿色）——它们正在参加“越野”比赛 。它们都有一个预设完成一整圈赛道的时间量。每成功完成一圈赛道，玩家的时间就会延长。但是，如果其中一名选手无法在时间用完之前成功完成他当前的赛道圈，他或她的比赛将立即结束，比赛将在没有他们的情况下继续进行。玩家必须完成赛道的三到六圈才能获胜（这个数字取决于两台街机机体的设置方式，就像 Namco 自己的 Final Lap）。玩家还将在赛道上遇到四到七辆CPU 控制的车辆，因为数量取决于参加比赛的人数（一名球员七辆，两名球员六辆，三人五辆，四人四辆）。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/groundfx.zip</path>
+		<name>D 赛车竞速 地面效应</name>
+		<image>./FBNEO RAC/media/groundfx/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/groundfx/video.mp4</video>
+		<desc>一款F1赛车游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/gtmr.zip</path>
+		<name>1 1000英里大师赛车1</name>
+		<image>./FBNEO RAC/media/gtmr/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/gtmr/video.mp4</video>
+		<desc>一款可以玩到法拉利、奔驰等车厂经典车型的赛车游戏。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/gtmr2.zip</path>
+		<name>1 1000英里大师赛车2</name>
+		<image>./FBNEO RAC/media/gtmr2/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/gtmr2/video.mp4</video>
+		<desc>有着精美3d建模的赛车游戏。从起跑线到终点线，您有 60 秒的时间。在 60 秒内完成可以让您继续参加下一场比赛。如果您输了，可以使用继续选项。画面快速滚动。您知道转弯即将到来的唯一方法是通过一个闪烁着转弯图片的小指示灯。有锯齿形弯道、发夹弯道和所有其他很酷的转弯，其中大部分您都必须转向才能通过。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/hangon.zip</path>
+		<name>S 赛车竞速 世嘉摩托车大赛</name>
+		<image>./FBNEO RAC/media/hangon/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/hangon/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/hangonjr.zip</path>
+		<name>M 赛车竞速 摩托车大赛精简版</name>
+		<image>./FBNEO RAC/media/hangonjr/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/hangonjr/video.mp4</video>
+		<desc>Hang-On Jr. 是世嘉传奇街机游戏“Hang-On"的精简版，其游戏玩法与“Hang-On”相似，但由于主机硬件性能低下，因此以更原始的图形呈现。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/headonch.zip</path>
+		<name>T 赛车竞速 抬头向前衝</name>
+		<image>./FBNEO RAC/media/headonch/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/headonch/video.mp4</video>
+		<desc>一款迷宫驾驶游戏，1994年推出，厂商不详。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/hotchase.zip</path>
+		<name>G 闯关冒险 公路热击</name>
+		<image>./FBNEO RAC/media/hotchase/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/hotchase/video.mp4</video>
+		<desc>一款动感十足的驾驶游戏，玩家必须驾驶偷来的敌方“超级跑车”——其底盘底部绑有炸弹——并在计时器耗尽和炸弹爆炸前到达该国边境。必须避开敌军、路障、飞机和直升机。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/hotrod.zip</path>
+		<name>J 赛车竞速 极速马力</name>
+		<image>./FBNEO RAC/media/hotrod/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/hotrod/video.mp4</video>
+		<desc>这是款上下卷轴的赛车游戏，最多支持4人竞速。赛道非常狭窄和曲折。每个玩家的赛车都有一个燃料表。玩家需要操纵赛车在道路上拾取燃料。如果半路因为燃料耗尽而抛锚，则玩家将失去本场比赛的参与资格。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/kamenrid.zip</path>
+		<name>J 赛车竞速 假面骑士俱乐部</name>
+		<image>./FBNEO RAC/media/kamenrid/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/kamenrid/video.mp4</video>
+		<desc>特摄剧假面骑士的街机游戏,竞速类游戏,共有十位假面骑士供选择,玩家要在限制时间内跑完赛程。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/lastkm.zip</path>
+		<name>Z 闯关冒险 最后一公里</name>
+		<image>./FBNEO RAC/media/lastkm/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/lastkm/video.mp4</video>
+		<desc>Last KM 由 Zeus Software 开发，并于 1995 年由西班牙街机制造商 Gaelco 发行的自行车游戏。游戏志在模拟自行车赛最后一公里冲刺的激烈场面。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/leds2011.zip</path>
+		<name>D 赛车竞速 道路风暴2011</name>
+		<image>./FBNEO RAC/media/leds2011/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/leds2011/video.mp4</video>
+		<desc>卡普空1988年的赛车游戏，游戏背景设定在2011 年。游戏里说，2011年以最高速度行驶的唯一途径是在高高耸立于地面之上的高架桥上。这些很快就会受到赛车手和赛道疯子的欢迎。游戏中道路是垂直滚动的，有一些适度的急转弯，类似于《间谍猎人》。玩家有一个跳跃装置来进行跳跃，并可以降落在路上的其他疯子身上将其压平。玩家必须在 OutRun 风格的岔路口选择要走的路径。道路上有奖励道具，包括奖励积分、攻车槌，以及血量回复。如果不幸掉出道路，玩家必须使用出现在适当位置的可定向绞盘将汽车放回道路上。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/madgear.zip</path>
+		<name>F 赛车竞速 疯狂机车</name>
+		<image>./FBNEO RAC/media/madgear/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/madgear/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/mofflott.zip</path>
+		<name>S 闯关冒险 赛车迷宫</name>
+		<image>./FBNEO RAC/media/mofflott/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/mofflott/video.mp4</video>
+		<desc>游戏是典型的迷宫冒险游戏——这类游戏的代表作应该是吃豆人。本作有着类似的规则，需要玩家操作小汽车穿越高楼林立的城市收集钥匙。游戏相对复杂，但游戏中的规则都很容易理解。玩家的汽车可以开往任意方向，还可以原地180度掉头。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/neodrift.zip</path>
+		<name>N 赛车竞速 Neo拉力赛车-新的技术</name>
+		<image>./FBNEO RAC/media/neodrift/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/neodrift/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/outrun.zip</path>
+		<name>H 赛车竞速 户外赛车</name>
+		<image>./FBNEO RAC/media/outrun/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/outrun/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/overtop.zip</path>
+		<name>K 闯关冒险 跨越巅峰</name>
+		<image>./FBNEO RAC/media/overtop/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/overtop/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/pdrift.zip</path>
+		<name>D 赛车竞速 动力甩尾</name>
+		<image>./FBNEO RAC/media/pdrift/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/pdrift/video.mp4</video>
+		<desc>世嘉的竞速佳作。游戏不仅与《OutRun》一样采用了用高速2D描绘来模拟3D卷轴效果。并去掉了计时器，改由玩家在比赛中是否获得前三的排名，判断是否进入下一关。如果玩家完成了前五条赛道，将会开启第六条“特别赛道”：玩家可以选择使用《冲破火网》中的F14或者《超级摩托车》中的摩托车进行游戏。每个赛道由五个赛段组成。游戏的轨道有一种“过山车”的感觉，有陡峭的攀登、突然的下降和急转弯。也有可能从轨道的许多较高的凸起部分掉落，导致汽车撞到下面的地面并失去宝贵的时间。在实机上，除了缩放功能外，Power Drift 还具有倾斜轴；当玩家左右转向时，屏幕显示会反映控制器的运动并在其轴上倾斜（以类似于另一款 Sega 游戏“After Burner”的方式）。游戏的难度级别取决于玩家选择比赛的汽车类型。红色汽车（车轮更大）属于“简单”，蓝色汽车为“正常”，橙色汽车为“困难”，灰色汽车为“最难”</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/rachero.zip</path>
+		<name>J 赛车竞速 竞速英雄</name>
+		<image>./FBNEO RAC/media/rachero/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/rachero/video.mp4</video>
+		<desc>世嘉1989年推出的摩托车游戏。玩家需要驾驶摩托车与其他摩托车、汽车、卡车和强制性的紧迫时限赛跑。 Racing Hero 是 世嘉传奇的“Hang-On”系列和他们最著名的赛车游戏“Out Run”的精神继承者。例如，与 Out Run 最大的相似之处是在每个阶段结束时，玩家可以选择他或她希望走的下一个路线。这与“Out Run”令人印象深刻的即时分叉路方法有些不同。在 Racing Hero 中，玩家会看到一个单独的赛段选择屏幕，并显示他们接下来希望对战的国家/地区的国旗。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/radm.zip</path>
+		<name>B 飙风追逐</name>
+		<image>./FBNEO RAC/media/radm/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/radm/video.mp4</video>
+		<desc>Rad Mobile 是世嘉一系列开创性的赛车游戏中的又一款。Rad Mobile 是一场横跨美国的20段比赛；从洛杉矶开始，在纽约结束。在本作中，世嘉再次为该类型引入了新的游戏元素：动态天气效果。世嘉 1989 年的赛车“Turbo Out Run”也包含有限的天气效果，但作为游戏功能，它们远没有那么突出，也没有这里那么令人印象深刻。世嘉吉祥物索尼克也作为车内装饰物出现在游戏中。作为90年代初街机厅大型体感框体名作，游戏实机框体很细腻，雨刮，大灯都有对应按键。次年SEGA又推出简化版续作，去掉了环游美国要素，只保留四个可选场景，另增加了高低手动档位操作。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/radr.zip</path>
+		<name>B 飙风拉力</name>
+		<image>./FBNEO RAC/media/radr/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/radr/video.mp4</video>
+		<desc>飙风拉力Rad Rally 是世嘉名作“Rad Mobile”飙风追逐的简化版续作。游戏提供了 4 种不同的路线可供选择（日落、雨天、夜晚和山地），引入了一个完全可用的后视镜，另增加了高低手动档位操作。本作可以以街机机体头对头的方式双人联机。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/rallybik.zip</path>
+		<name>C 赛车竞速 冲刺野郎</name>
+		<image>./FBNEO RAC/media/rallybik/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/rallybik/video.mp4</video>
+		<desc>Rally Bike - 在日本被称为 Dash Yarou（“Dash Rascal”），是由 Toaplan 开发并由 Taito 发行的 1988 赛车街机游戏。Rally Bike 是一款俯视角摩托车公路赛车游戏，玩家控制摩托车，必须在规定数量的竞争对手之前穿过终点线。燃料是一个主要障碍，因为用完它会导致游戏结束。任何事故都会导致燃油大幅减少，而停下来加油会使竞争对手的摩托车占据优势。竞争对手永远不会耗尽燃料。游戏包括 6 关，每关位于一个美国城市（从旧金山到纽约）。游戏还有 2 个奖励关卡。游戏难度逐渐增加，随着阶段的推进，汽车、卡车、河流和坡道等新障碍会不断出现。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/ridhero.zip</path>
+		<name>F 闯关冒险 风速英雄(NGM-006</name>
+		<image>./FBNEO RAC/media/ridhero/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/ridhero/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/roughrac.zip</path>
+		<name>K 赛车竞速 狂野环绕赛车</name>
+		<image>./FBNEO RAC/media/roughrac/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/roughrac/video.mp4</video>
+		<desc>Rough Racer 是一款世嘉出品的俯视角赛车游戏，适合一到四名玩家。 Rough Racer 的大部分灵感来自 Atari 的“Sprint”系列，尤其是“Championship”和“Super Sprint”。该游戏有十个不同的赛道，每个赛道都有自己的主题。在第一场比赛之后，除了四辆赛车之外，还增加了第五辆“无人机”车辆，其唯一目的是阻碍四名赛车手。无人机与赛车明显不同，可以是从蒸汽压路机到水泥搅拌机的任何车辆。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/sci.zip</path>
+		<name>T 闯关冒险 特别刑事调查组</name>
+		<image>./FBNEO RAC/media/sci/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/sci/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/shangon.zip</path>
+		<name>C 赛车竞速 超级摩托车大赛</name>
+		<image>./FBNEO RAC/media/shangon/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/shangon/video.mp4</video>
+		<desc>Super Hang-On是两年前发布的广受好评的“Hang-On”的续作。与前传一样，玩家控制一辆摩托车，在蜿蜒曲折的公路赛道上比赛，避开竞争对手的骑手，并试图在时限到期前到达结束检查点。对于续集，世嘉引入了丘陵起伏的道路，这些道路在 1986 年的“Out Run”中表现得非常出色。引入“涡轮增压”按钮则进一步增强了游戏玩法。达到摩托车的最高时速 280kph 后，玩家可以按住涡轮增压器并将速度推进到 324kph——这是打破游戏极其紧张的时间限制所必需的。然而，这必须小心使用，因为速度的增加使摩托车更难控制，并且在错误的时间加速总是会与竞争对手或散落在舞台上的路边物体发生正面碰撞。玩家可以选择在四个赛道中的任何一个比赛：非洲、亚洲、美洲和欧洲。非洲是四个中最简单和最短的，随后的每个赛道都变得更加苛刻 - 弯道更紧，竞争对手更具侵略性 - 并且必须通过更多的检查点。例如，非洲仅由六个组成，而最难的欧洲则有十八个。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/slipstrm.zip</path>
+		<name>Q 赛车竞速 气流</name>
+		<image>./FBNEO RAC/media/slipstrm/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/slipstrm/video.mp4</video>
+		<desc>Slipstream 是一款卡普空出品的一级方程式赛车游戏，具有四个不同的赛道；德国、日本、澳大利亚和摩纳哥。玩家可以选择驾驶八辆不同的 F1 赛车中的任何一辆参加比赛，每辆赛车都提供不同级别的操控、加速、速度和抓地力。游戏还提供了三种不同的游戏模式；计时赛（在一个赛道上比赛）、世界锦标赛（在所有四个赛道上比赛）和全程计时赛（也在所有四个赛道上比赛）。每辆车都有一个基本的高档和低档。此外，当玩家在赛道上比赛时，涡轮增压系统会积蓄力量。 涡轮增压偶尔会启动并为玩家的汽车提供临时的速度提升。竞争对手的汽车也能够使用涡轮增压。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/soniccar.zip</path>
+		<name>Y 赛车竞速 音速小子欢乐警车</name>
+		<image>./FBNEO RAC/media/soniccar/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/soniccar/video.mp4</video>
+		<desc>一路向北，您可以通过左右移动来避开汽车。您也可以跳出汽车（之后您会立即返回），但此功能的唯一用途是击败埃格曼。两分钟的故事在行动过程中上演：警官索尼克从车站出来走上街头，似乎是例行巡逻。 （在路上，您遇到红绿灯，必须停下来让 Flicky 和那帮人通过。） 在巡逻期间，您发现 Eggman 医生开着他自己的车将汽车推离街道。追逐开始！旋转几下即可将 Eggman 医生干掉；小心他朝你扔的炸弹。不管你有没有打败他，索尼克最终都会开车到另一个警察局，用日语对你说些什么。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/superchs.zip</path>
+		<name>D 赛车竞速 大追捕 罪恶终结者</name>
+		<image>./FBNEO RAC/media/superchs/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/superchs/video.mp4</video>
+		<desc>游戏的玩法类似super chase HQ。不过这回犯罪分子会更为凶残。游戏有涡轮加速系统。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/suzuk8h2.zip</path>
+		<name>L 赛车竞速 铃鹿8小时 2</name>
+		<image>./FBNEO RAC/media/suzuk8h2/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/suzuk8h2/video.mp4</video>
+		<desc>来自 Namco 的摩托车游戏。这部续作包含了原作的所有精彩内容。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/suzuka8h.zip</path>
+		<name>L 赛车竞速 铃鹿8小时</name>
+		<image>./FBNEO RAC/media/suzuka8h/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/suzuka8h/video.mp4</video>
+		<desc>来自 Namco 的一款出色的摩托车游戏。游戏名称的铃鹿8小时是指一项著名的摩托车耐力赛。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/topspeed.zip</path>
+		<name>Z 闯关冒险 最高时速</name>
+		<image>./FBNEO RAC/media/topspeed/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/topspeed/video.mp4</video>
+		<desc>一款与“Out Run”非常相似的驾驶游戏，除了增加了氮气加速按钮和大相径庭的音乐。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/toutrun.zip</path>
+		<name>H 赛车竞速 环游世界极速版</name>
+		<image>./FBNEO RAC/media/toutrun/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/toutrun/video.mp4</video>
+		<desc>Turbo Out Run 是 1986 年传奇原作out run的第一部街机续集。它没有了其杰出前身的分叉路、可变路线设定，只有固定路线。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/trally.zip</path>
+		<name>J 赛车竞速 极速英豪-拉力赛车(ALM-003</name>
+		<image>./FBNEO RAC/media/trally/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/trally/video.mp4</video>
+		<desc>暂无相关游戏信息！本游戏数据来源于网络，由闲鱼：勿忘心安整理，制作不易，感谢支持！</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/wecleman.zip</path>
+		<name>L 赛车竞速 勒芒24小时</name>
+		<image>./FBNEO RAC/media/wecleman/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/wecleman/video.mp4</video>
+		<desc>来自 Konami 的赛车游戏，基于一年一度的“WEC Le Mans 24”比赛；顾名思义，这是一场持续 24 小时的艰苦比赛。勒芒赛道的宽度从未改变，始终保持 3 车道宽。赛道对走线精度的要求极高，与竞争对手的赛车手或赛道旁众多物体之一的接触会使玩家的车辆失去位置，从而浪费宝贵的时间。</desc>
+	</game>
+	<game>
+		<path>./FBNEO RAC/wrally.zip</path>
+		<name>S 赛车竞速 世界拉力赛1</name>
+		<image>./FBNEO RAC/media/wrally/boxFront.jpg</image>
+		<video>./FBNEO RAC/media/wrally/video.mp4</video>
+		<desc>World Rally 是一款以公路拉力赛为主题的斜45度驾驶游戏，可供 1 人或 2 人交替游玩。控制装置包括安装座上的方向盘、高/低档换档器组件和加速踏板。玩家从 4 场比赛中选择 1 场开始，每场比赛的难度都比前一场逐渐增加。拉力赛由三个赛段组成，提供各种不同的赛道布局和路面。沥青、泥土、夜间驾驶和积雪覆盖的道路需要玩家相应地调整他们的驾驶技术。玩家需要通过发夹曲线、桥梁、水坑和其他障碍物。在 60 秒的时间限制内完成每个赛段，玩家可以免费进入下一赛段。每个赛段结束后，以及所有 12 个赛段完成后，将显示玩家的时间并与其他顶级车手进行比较。</desc>
+	</game>
+</gameList>

@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<gameList>
+	<game>
+		<path>./Valve Corporation.flatpak</path>
+		<name>STEAM</name>
+		<playcount>1</playcount>
+		<lastplayed>20260521T005211</lastplayed>
+		<gametime>37</gametime>
+	</game>
+	<game>
+		<path>./xfangfang and the wiliwili contributors.flatpak</path>
+		<name>哔哩哔哩</name>
+		<playcount>3</playcount>
+		<lastplayed>20260521T033220</lastplayed>
+		<gametime>54</gametime>
+	</game>
+</gameList>

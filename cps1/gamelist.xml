@@ -1,0 +1,918 @@
+<?xml version="1.0"?>
+<gameList>
+	<game id="37357">
+		<path>./3wonders.zip</path>
+		<name>奇迹三世界</name>
+		<desc>《三奇迹》包含三个游戏，玩家可以选择其中一个：1. 《午夜漫游者：寻宝战车》 - 平台游戏，玩家将操控一名名叫Lou的霍比特人及其旅伴Siva，他们需要奔跑、攀爬和射击敌人。2. 《战车：空中冒险》 - 一款射击游戏，包含《午夜漫游者》的角色，但游戏风格类似于《Gradius》系列。3. 《别拉 - 一款与Eggerland系列、Pengo和Capcom自己的益智游戏《海盗船Higemaru》相似的益智游戏。游戏涉及玩家控制名为Don的兔子（玩家1）或名为Pull的松鼠（玩家2），推动方块来压碎怪物。</desc>
+		<image>./images/3wonders-image.png</image>
+		<video>./videos/3wonders-video.mp4</video>
+		<marquee>./images/3wonders-marquee.png</marquee>
+		<thumbnail>./images/3wonders-thumb.png</thumbnail>
+		<boxback>./images/3wonders-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/3wonders-fanart.jpg</fanart>
+		<manual>./manuals/3wonders-manual.pdf</manual>
+		<rating>0.7</rating>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform</genre>
+		<players>1-2</players>
+		<md5>f4c0d6695a15bd3f9012207b4d746830</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T184722" />
+	</game>
+	<game id="37358">
+		<path>./captcomm.zip</path>
+		<name>名将</name>
+		<desc>《名将》设定在2026年犯罪横行的未来，其中一位超级英雄名为“名将队长”，由他三位忠诚的“名将队员”协助，共同抵抗一群拥有超能力的罪犯，保护地球和整个银河系。</desc>
+		<image>./images/captcomm-image.png</image>
+		<video>./videos/captcomm-video.mp4</video>
+		<marquee>./images/captcomm-marquee.png</marquee>
+		<thumbnail>./images/captcomm-thumb.png</thumbnail>
+		<boxback>./images/captcomm-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/captcomm-fanart.jpg</fanart>
+		<manual>./manuals/captcomm-manual.pdf</manual>
+		<rating>0.9</rating>
+		<releasedate>19910928T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-4</players>
+		<md5>acf4f4d68f968352edb6a4f12b343842</md5>
+		<lang>en</lang>
+		<region>wr</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T184739" />
+	</game>
+	<game id="37359">
+		<path>./cawing.zip</path>
+		<name>美国海军</name>
+		<desc>航母航空联队/美国海军是一款水平卷轴射击游戏，支持单人或双人游戏，背景设定在20世纪90年代，这是一个经历了巨大变革的十年，老对手之间的友谊不断增长，世界强国之间出现了前所未有的合作水平。然而，在1997年，中东国家“拉布”使用秘密设计的新武器威胁要破坏这种新的、脆弱的和平。玩家可以选择驾驶三架不同的喷气式战斗机中的任何一架，并必须通过十个充满敌人的阶段。每架战斗机都有一个燃料条，在每个阶段开始时都是满的，但会逐渐减少，每次战斗机受到敌人的伤害时，额外的燃料都会丢失。</desc>
+		<image>./images/cawing-image.png</image>
+		<video>./videos/cawing-video.mp4</video>
+		<marquee>./images/cawing-marquee.png</marquee>
+		<thumbnail>./images/cawing-thumb.png</thumbnail>
+		<boxback>./images/cawing-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/cawing-fanart.jpg</fanart>
+		<manual>./manuals/cawing-manual.pdf</manual>
+		<rating>0.85</rating>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em up / Horizontal</genre>
+		<players>1-2</players>
+		<md5>d77c833d55904f9d540b76360998452b</md5>
+		<lang>en</lang>
+		<region>wr</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T184756" />
+	</game>
+	<game id="40781">
+		<path>./cworld2j.zip</path>
+		<name>卡普空世界2</name>
+		<desc>《Capcom World 2 - Adventure Quiz》是一款日本益智游戏。</desc>
+		<image>./images/cworld2j-image.png</image>
+		<video>./videos/cworld2j-video.mp4</video>
+		<marquee>./images/cworld2j-marquee.png</marquee>
+		<thumbnail>./images/cworld2j-thumb.png</thumbnail>
+		<boxback>./images/cworld2j-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/cworld2j-fanart.jpg</fanart>
+		<manual />
+		<rating>0.5</rating>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Quiz / Japanese</genre>
+		<players>1-2</players>
+		<md5>7a2e9e52e133c7ef2244696030391a71</md5>
+		<lang>jp</lang>
+		<region>jp</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T184808" />
+	</game>
+	<game id="41078">
+		<path>./dynwar.zip</path>
+		<name>吞食天地</name>
+		<desc>这款游戏是一款基于同名日本漫画书的横版过关动作游戏，再现了蜀国与黄巾起义军之间的历史战役。两名玩家可以扮演四名骑着战马的蜀国将军之一，目标是消灭导致汉朝动荡的“黄巾”组织，并最终打败暴君董卓。</desc>
+		<image>./images/dynwar-image.png</image>
+		<video>./videos/dynwar-video.mp4</video>
+		<marquee>./images/dynwar-marquee.png</marquee>
+		<thumbnail>./images/dynwar-thumb.png</thumbnail>
+		<boxback>./images/dynwar-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/dynwar-fanart.jpg</fanart>
+		<manual />
+		<rating>0.8</rating>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-2</players>
+		<md5>b2ee26bbd0919eb5b1c65c5c3c2a6bc6</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T184838" />
+	</game>
+	<game id="37362">
+		<path>./ffight.zip</path>
+		<name>快打旋风</name>
+		<desc>《街头霸王》可以由最多两名玩家同时进行游戏，每个玩家控制一个不同的角色。在游戏开始之前，玩家可以在三个主要角色之间进行选择，分别是盖伊、科迪和哈格，每个角色都有自己的战斗风格和属性。盖伊是最弱的，但攻击速度更快，哈格是最强的，但速度也最慢，而科迪则具有全方位的属性。《街头霸王》由六个阶段或“回合”以及两个奖励回合组成。每个回合发生在地铁城市的各个部分，如贫民窟和地铁，大多数回合都有多个级别。在每个回合结束时，玩家将面对该回合特有的老板角色。</desc>
+		<image>./images/ffight-image.png</image>
+		<video>./videos/ffight-video.mp4</video>
+		<marquee>./images/ffight-marquee.png</marquee>
+		<thumbnail>./images/ffight-thumb.png</thumbnail>
+		<boxback>./images/ffight-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/ffight-fanart.jpg</fanart>
+		<manual />
+		<rating>0.8</rating>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-2</players>
+		<md5>9bb7018ac3cf08fb9147d265f1b93b91</md5>
+		<lang>en</lang>
+		<region>wr</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T184854" />
+	</game>
+	<game id="37363">
+		<path>./forgottn.zip</path>
+		<name>失落的世界</name>
+		<desc>这个星球曾经美丽无比，拥有壮丽的城市和闪耀的乡村。直到外星人攻击！他们用火、炸弹和凝固汽油弹摧毁了这个世界！他们让这个星球变得如此可恶，以至于它成了宇宙中的弃儿——被遗忘的世界。直到你，无名之人出现。你是一个拥有不可思议的力量和能量的超级战士。你把夺回星球作为自己的事业，为它的合法所有者——人类！</desc>
+		<image>./images/forgottn-image.png</image>
+		<video>./videos/forgottn-video.mp4</video>
+		<marquee>./images/forgottn-marquee.png</marquee>
+		<thumbnail>./images/forgottn-thumb.png</thumbnail>
+		<boxback>./images/forgottn-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/forgottn-fanart.jpg</fanart>
+		<manual />
+		<rating>0.65</rating>
+		<releasedate>19880101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em up / Horizontal</genre>
+		<players>1-2</players>
+		<md5>2d7e517d6bb52847b4ab0cf0ffb872bd</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T184909" />
+	</game>
+	<game id="41441">
+		<path>./ghouls.zip</path>
+		<name>大魔界村</name>
+		<desc>《恶魔战士》事件已经过去三年，骑士亚瑟再次面对恶魔世界的恐怖生物。这次，恶魔入侵了王国，当他回来时，发现除了自己之外所有人都死了，他的爱人吉内弗被路西法杀害。亚瑟再次踏上征程，打败恶魔入侵者，拯救吉内弗的灵魂。</desc>
+		<image>./images/ghouls-image.png</image>
+		<video>./videos/ghouls-video.mp4</video>
+		<marquee>./images/ghouls-marquee.png</marquee>
+		<thumbnail>./images/ghouls-thumb.png</thumbnail>
+		<boxback>./images/ghouls-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/ghouls-fanart.jpg</fanart>
+		<manual>./manuals/ghouls-manual.pdf</manual>
+		<rating>0.9</rating>
+		<releasedate>19880101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform / Fighter Scrolling</genre>
+		<players>1-2</players>
+		<md5>502c2873b27c3303e5b131499170a9f1</md5>
+		<lang>en</lang>
+		<region>wr</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T184928" />
+	</game>
+	<game id="42020">
+		<path>./knights.zip</path>
+		<name>圆桌骑士</name>
+		<desc>《圆桌武士》是一款由卡普空公司在1991年发布的街机游戏。这款游戏基于亚瑟王和圆桌骑士的传说，是一款横版动作过关游戏，游戏角色有着类似角色扮演游戏一样的升级系统，随着角色的等级提升，会获得新武器和盔甲，然而玩家无法选择角色的升级方式——角色升级系统是固定的。</desc>
+		<image>./images/knights-image.png</image>
+		<video>./videos/knights-video.mp4</video>
+		<marquee>./images/knights-marquee.png</marquee>
+		<thumbnail>./images/knights-thumb.png</thumbnail>
+		<boxback>./images/knights-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/knights-fanart.jpg</fanart>
+		<manual />
+		<rating>0.75</rating>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-3</players>
+		<md5>b1f5048a73e339d10f989368896d8838</md5>
+		<lang>en</lang>
+		<region>wr</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T184941" />
+	</game>
+	<game id="37366">
+		<path>./kod.zip</path>
+		<name>龙王战士</name>
+		<desc>《龙王》是 Capcom 公司在1991年发行的一款横版卷轴动作游戏。玩家可以从五位角色（精灵、巫师、战士、牧师和矮人）中选择一个，然后穿越被怪物占据的 Malus 王国，打败统治该王国的怪物及其首领——红龙 Gildiss。与 Capcom 的《圆桌骑士》一样，《龙王》也具有角色升级系统，玩家在游戏中不断进步，角色的属性也会随之提升。《龙王》的设定与《龙与地下城》和其他中世纪奇幻世界非常相似，游戏中的怪物也十分熟悉，比如兽人、哥布林、鹰身女妖、飞龙、独眼巨人、牛头人等。该游戏于1994年移植到 Super NES（超级任天堂娱乐系统）平台并发布。游戏的模拟版本作为 Capcom Classics Collection Vol. 2 和 Capcom Classics Collection: Reloaded 的一部分发布。</desc>
+		<image>./images/kod-image.png</image>
+		<video>./videos/kod-video.mp4</video>
+		<marquee>./images/kod-marquee.png</marquee>
+		<thumbnail>./images/kod-thumb.png</thumbnail>
+		<boxback>./images/kod-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/kod-fanart.jpg</fanart>
+		<manual />
+		<rating>0.6</rating>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / 2.5D</genre>
+		<players>1-3</players>
+		<md5>d24ceaa57f8c075351d54845847b0f76</md5>
+		<lang>en</lang>
+		<region>wr</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T184955" />
+	</game>
+	<game id="37367">
+		<path>./mbombrd.zip</path>
+		<name>摔角霸王-最终之战</name>
+		<desc>职业摔跤在20世纪80年代初经历了突然的流行，当时世界上许多职业摔跤组织纷纷成立。这些组织之间存在着激烈的竞争。为了解决这种冲突，8个组织联合起来，由维克多·奥尔特加领导的Capcom职业摔跤协会（CPWA）成立。有一天，奥尔特加突然消失了。他被认为是这项运动的轴心，他的意外消失使CPWA陷入混乱和无序的状态。BPWA，一个黑暗的地下摔跤组织，选择利用这个机会开始行动。以“肌肉轰炸机的战士=命运”为主题，CPWA的首席执行官决定举行一场名为“Crash嘉年华”的世界巡回赛，以决定新的CPWA国王。决定新“肌肉轰炸机大师”的钟声响起。</desc>
+		<image>./images/mbombrd-image.png</image>
+		<video>./videos/mbombrd-video.mp4</video>
+		<marquee>./images/mbombrd-marquee.png</marquee>
+		<thumbnail>./images/mbombrd-thumb.png</thumbnail>
+		<boxback>./images/mbombrd-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart />
+		<manual />
+		<rating>0.8</rating>
+		<releasedate>19930101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Sports / Wrestling</genre>
+		<players>1-4</players>
+		<md5>5178edf7e0e2a7640a5676eaf430a47f</md5>
+		<lang>en</lang>
+		<region>wr</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185006" />
+	</game>
+	<game id="78892">
+		<path>./megaman.zip</path>
+		<name>洛克人大战-力量之战</name>
+		<desc>你是否曾经想象过一个洛克人或洛克人游戏，可以跳过所有的平台元素，只专注于与boss进行斗争？这基本上就是这款游戏的主旨！从洛克人/洛克人、Protoman或Bass中选择，并与系列中的经典boss进行战斗。游戏具有出色的2D图形、坚实的控制和良好的策略使用（因为正确的武器顺序可以让你立即摆脱特定的敌人！）。</desc>
+		<image>./images/megaman-image.png</image>
+		<video>./videos/megaman-video.mp4</video>
+		<marquee>./images/megaman-marquee.png</marquee>
+		<thumbnail>./images/megaman-thumb.png</thumbnail>
+		<boxback>./images/megaman-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/megaman-fanart.jpg</fanart>
+		<manual>./manuals/megaman-manual.pdf</manual>
+		<rating>0.75</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Co-op</genre>
+		<players>1-2</players>
+		<md5>b1c32df8107b0f4b498f01886a03c181</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185027" />
+	</game>
+	<game id="78903">
+		<path>./mercs.zip</path>
+		<name>战场之狼</name>
+		<desc>美国面临严重危机！前总统在促进世界和平的中非之旅中被一群革命分子绑架。控制三位技艺高超的反恐士兵，穿越敌军防线，解救前总统，并在过程中消灭叛军。游戏特点包括：画面和音效出色，武器和车辆丰富，还有巨大的BOSS等待玩家挑战。</desc>
+		<image>./images/mercs-image.png</image>
+		<video>./videos/mercs-video.mp4</video>
+		<marquee>./images/mercs-marquee.png</marquee>
+		<thumbnail>./images/mercs-thumb.png</thumbnail>
+		<boxback>./images/mercs-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/mercs-fanart.jpg</fanart>
+		<manual />
+		<rating>0.9</rating>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shooter / Run and Gun</genre>
+		<players>1-3</players>
+		<md5>6f043aef08be4a4b3aa0815006a8fec8</md5>
+		<lang>en</lang>
+		<region>wr</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185044" />
+	</game>
+	<game id="57920">
+		<path>./msword.zip</path>
+		<name>魔法之剑-英雄幻想</name>
+		<desc>《Magic Sword：英雄幻想》是一款由Capcom在1990年发行的横版奇幻街机游戏。玩家可以使用剑、斧或魔法，并可以解救和招募来自不同角色职业的潜在盟友，每个角色都有自己的特殊能力。三年前，Capcom于1987年发行了类似的《黑虎》。《Magic Sword》设定在一个无名世界，受到黑暗领主Drokmar的威胁，他控制着一颗被称为“黑球”的邪恶水晶，这颗黑球能让他统治世界。为了阻止这一切发生，勇敢的英雄必须爬上Drokmar所在的50层高塔，这座塔被称为龙堡。打败Drokmar后，玩家可以选择两个结局：摧毁黑球或控制它并成为新的黑暗领主。</desc>
+		<image>./images/msword-image.png</image>
+		<video>./videos/msword-video.mp4</video>
+		<marquee>./images/msword-marquee.png</marquee>
+		<thumbnail>./images/msword-thumb.png</thumbnail>
+		<boxback>./images/msword-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/msword-fanart.jpg</fanart>
+		<manual />
+		<rating>0.9</rating>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform / Fighter Scrolling</genre>
+		<players>1-2</players>
+		<md5>68373fe4c25cc024636ade4c6f336848</md5>
+		<lang>en</lang>
+		<region>wr</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185103" />
+	</game>
+	<game id="37371">
+		<path>./mtwins.zip</path>
+		<name>双麒儿</name>
+		<desc>这款游戏描述了一对双胞胎在怪物突然袭击并摧毁一切之后，试图重新夺回他们的土地Alurea的控制权。Alurea的人们已经和平生活了一千年，忘记了如何战斗，然而这片土地上唯一的幸存者，国王的双胞胎儿子们，必须接受挑战，让他们的王国重现昔日的辉煌。这对双胞胎在游戏发生时大约15岁，他们冒险寻找传说中的“龙蓝眼”宝石，据说这种宝石能将一切恢复原状。</desc>
+		<image>./images/mtwins-image.png</image>
+		<video>./videos/mtwins-video.mp4</video>
+		<marquee>./images/mtwins-marquee.png</marquee>
+		<thumbnail>./images/mtwins-thumb.png</thumbnail>
+		<boxback>./images/mtwins-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/mtwins-fanart.jpg</fanart>
+		<manual />
+		<rating>0.8</rating>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform / Fighter Scrolling</genre>
+		<players>1-2</players>
+		<md5>93887866f3747c110572b77eef0a545d</md5>
+		<lang>en</lang>
+		<region>wr</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185117" />
+	</game>
+	<game id="37372">
+		<path>./nemo.zip</path>
+		<name>梦境冒险 / 尼莫</name>
+		<desc>一天晚上，当尼莫睡着的时候，他在梦中被梦境之王的国王来访，国王邀请尼莫来和国王的女儿，公主一起玩。然而，尼莫发现自己找不到公主，所以他和一个奇怪的同伴“Flip”，也出现在梦中，决定探索梦境之地并找到国王。尼莫是一个色彩鲜艳、抽象的平台射击游戏，设置在梦境之地的梦境世界中，这是一个超现实的世界，孩子们的玩具四处乱跑，必须被摧毁。尼莫带着一根能发射魔法爆炸的神奇法杖来摧毁许多敌人，其中一些敌人需要多次攻击。在尼莫穿越七个艰难阶段的过程中，也会定期出现一些增益效果来帮助他。</desc>
+		<image>./images/nemo-image.png</image>
+		<video>./videos/nemo-video.mp4</video>
+		<marquee>./images/nemo-marquee.png</marquee>
+		<thumbnail>./images/nemo-thumb.png</thumbnail>
+		<boxback>./images/nemo-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/nemo-fanart.jpg</fanart>
+		<manual />
+		<rating>0.9</rating>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform / Fighter Scrolling</genre>
+		<players>1-2</players>
+		<md5>65b938822993cf54f0d54a48ffc52d84</md5>
+		<lang>en</lang>
+		<region>wr</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185131" />
+	</game>
+	<game id="37373">
+		<path>./pang3.zip</path>
+		<name>射汽球3</name>
+		<desc>《Pang! 3》是1989年原版游戏的第二部续作，《Pang! 3》保留了前作相同的游戏玩法，但大幅改进了图形，增加了三种难度级别：初级、普通和恐慌。在“普通”和“恐慌”难度级别上，玩家可以选择4个不同的可玩角色，每个角色都有不同的强项和弱点，比如双钩或快速射击。在初级级别上，玩家只能使用墨西哥角色。另一个显著的区别在于游戏背景的使用：与前两款游戏中的世界地标不同，《Pang! 3》以绘画和雕塑的形式呈现古典艺术作品。</desc>
+		<image>./images/pang3-image.png</image>
+		<video>./videos/pang3-video.mp4</video>
+		<marquee>./images/pang3-marquee.png</marquee>
+		<thumbnail>./images/pang3-thumb.png</thumbnail>
+		<boxback>./images/pang3-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart />
+		<manual />
+		<rating>0.85</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Mitchell</developer>
+		<publisher>Capcom</publisher>
+		<genre>Puzzle-Game</genre>
+		<players>1-2</players>
+		<md5>4134e38d04339a10cf1365ccbe1dc0c0</md5>
+		<lang>en</lang>
+		<region>eu</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185145" />
+	</game>
+	<game id="37374">
+		<path>./pnickj.zip</path>
+		<name>魔法宝石方块</name>
+		<desc>Pnickies 是一款类似于 Puyo Puyo 的益智游戏，玩家需要堆叠不同颜色的果冻块，并尽量形成连锁反应。与 Puyo Puyo 的不同之处在于，一旦一定数量的相同颜色的块连接在一起，这些块并不会消失，而是会有与普通块相同颜色的星星块。为了使块消失，玩家必须形成由两个星星块组成的相同颜色的块连接组。一旦添加了第二个星星块，受影响的组就会消失，而位于该组部分顶部的任何块都会掉落。</desc>
+		<image>./images/pnickj-image.png</image>
+		<video>./videos/pnickj-video.mp4</video>
+		<marquee>./images/pnickj-marquee.png</marquee>
+		<thumbnail>./images/pnickj-thumb.png</thumbnail>
+		<boxback>./images/pnickj-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart />
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19940101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Puzzle-Game / Fall</genre>
+		<players>1-2</players>
+		<md5>23ab2032e568017dd8c1e87d53fdacd5</md5>
+		<lang>jp</lang>
+		<region>jp</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185157" />
+	</game>
+	<game id="37375">
+		<path>./punisher.zip</path>
+		<name>惩罚者</name>
+		<desc>一款类似于《双截龙》的 Capcom 街机动作游戏，特色是包含漫威角色“惩罚者”。游戏中还包括一个可玩的角色“尼克·福瑞”。</desc>
+		<image>./images/punisher-image.png</image>
+		<video>./videos/punisher-video.mp4</video>
+		<marquee>./images/punisher-marquee.png</marquee>
+		<thumbnail>./images/punisher-thumb.png</thumbnail>
+		<boxback>./images/punisher-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/punisher-fanart.jpg</fanart>
+		<manual />
+		<rating>0.85</rating>
+		<releasedate>19930101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-2</players>
+		<md5>14836afecd66dec0a3a9a677b6b5322a</md5>
+		<lang>en</lang>
+		<region>wr</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185213" />
+	</game>
+	<game id="42583">
+		<path>./qad.zip</path>
+		<name>龙之问答</name>
+		<desc>游戏玩法类似于棋盘游戏，玩家会得到一个预先确定的骰子投掷结果，让玩家在棋盘上移动最多六个空间；然而，如果玩家可以选择，他可以在道路分叉时选择移动到任意一个空间。当玩家落在某个空间时，会有一系列问题需要回答（随着游戏的进行，需要回答的问题数量会增加），然后回到棋盘上进行下一次骰子投掷。玩家需要在一定时间内回答问题，根据玩家正确回答问题的速度获得不同数量的积分。如果玩家成功回答问题，敌人肖像上方的球体之一将亮起，表示答案正确。如果玩家回答问题错误，他将失去一个生命点。如果玩家失去所有生命点，他必须在规定时间内继续游戏，否则游戏结束。</desc>
+		<image>./images/qad-image.png</image>
+		<video>./videos/qad-video.mp4</video>
+		<marquee>./images/qad-marquee.png</marquee>
+		<thumbnail>./images/qad-thumb.png</thumbnail>
+		<boxback>./images/qad-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart />
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Quiz / English</genre>
+		<players>1-2</players>
+		<md5>bc001f86228956e3d670dadca02dae0b</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185226" />
+	</game>
+	<game id="42982">
+		<path>./sf2.zip</path>
+		<name>街头霸王2-天下斗士 / 8人街霸</name>
+		<desc>准备大乱斗！来自全球的八位史上最狂野的战士蓄势待发。选择你的冠军，鼓起勇气，准备在赤手空拳的混战中与对手一决高下。面对肯和他的毁灭性“龙拳”！看着达尔西姆用他的神秘瑜伽火焰把你烧得热血沸腾！听着你的脊椎在壮汉斩风拳下咔嚓作响！捂住耳朵，看盖尔用音速冲击打破音障！歼灭你的对手，宣称你有权向大师们无情的实力发起挑战！你能挺过来吗？有人能吗？</desc>
+		<image>./images/sf2-image.png</image>
+		<video>./videos/sf2-video.mp4</video>
+		<marquee>./images/sf2-marquee.png</marquee>
+		<thumbnail>./images/sf2-thumb.png</thumbnail>
+		<boxback>./images/sf2-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/sf2-fanart.jpg</fanart>
+		<manual />
+		<rating>0.85</rating>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>fbd8140300131da4a8df4404b1103dae</md5>
+		<lang>en</lang>
+		<region>wr</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185256" />
+	</game>
+	<game id="37378">
+		<path>./sf2hf.zip</path>
+		<name>街头霸王-12人街霸超级战斗</name>
+		<desc>《街头霸王 II：升龙之拳》(Street Fighter II’ Hyper Fighting)（日本版名为《街头霸王 II’ Turbo：升龙之拳 Hyper Fighting》）是《街头霸王 II》系列继《街头霸王 II’：冠军版》之后的第二次升级。它是由美国 Capcom（詹姆斯·戈达德）对原游戏进行的一次简单修改，目的是对抗当时大量非官方改版游戏的涌现，以及将他们最受欢迎的一些改进纳入正式游戏中，包括攻击速度和某些改版中的新按钮。游戏的速度大大增加（因此游戏主机版本上标注了 Turbo）；某些角色也有了新的特殊技能，使得战斗更具策略性。</desc>
+		<image>./images/sf2hf-image.png</image>
+		<video>./videos/sf2hf-video.mp4</video>
+		<marquee>./images/sf2hf-marquee.png</marquee>
+		<thumbnail>./images/sf2hf-thumb.png</thumbnail>
+		<boxback>./images/sf2hf-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/sf2hf-fanart.jpg</fanart>
+		<manual />
+		<rating>0.85</rating>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<md5>ea83af83b0e7cd00536af19d6770c685</md5>
+		<lang>en</lang>
+		<region>wr</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185333" />
+	</game>
+	<game id="64254">
+		<path>./sfzch.zip</path>
+		<name>少年街霸Zero</name>
+		<desc>该游戏引入了几个新功能，扩展了先前在《超级快打旋风II》中引入的超级组合系统，并采用了与《暗黑破坏神》和《X战警：原子之子》相同的卡通风格图形。[2][3]《街头霸王Alpha》的剧情设定在原版《街头霸王》之后，但在《街头霸王II》之前，因此游戏中的角色是已确定角色的年轻版本，以及来自原版《街头霸王》和《终极街头战斗》的角色，还有几个是该系列的新角色。</desc>
+		<image>./images/sfzch-image.png</image>
+		<video>./videos/sfzch-video.mp4</video>
+		<marquee>./images/sfzch-marquee.png</marquee>
+		<thumbnail>./images/sfzch-thumb.png</thumbnail>
+		<boxback>./images/sfzch-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/sfzch-fanart.jpg</fanart>
+		<manual />
+		<rating>0.9</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / 2D</genre>
+		<players>1-2</players>
+		<md5>b25d488ea4bd983d604db97515399b3a</md5>
+		<lang>jp</lang>
+		<region>jp</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185348" />
+	</game>
+	<game id="37379">
+		<path>./slammast.zip</path>
+		<name>摔角霸王</name>
+		<desc>这是一款一对一的格斗游戏，玩家可以从10个不同的摔跤手中选择，并进入赛场，试图击败他们那些体型庞大的对手。每个摔跤手都有一系列的动作，包括他们自己的特殊“超级重摔”。游戏的目标是通过压制或使用投降动作来赢得比赛并保持冠军。</desc>
+		<image>./images/slammast-image.png</image>
+		<video>./videos/slammast-video.mp4</video>
+		<marquee>./images/slammast-marquee.png</marquee>
+		<thumbnail>./images/slammast-thumb.png</thumbnail>
+		<boxback>./images/slammast-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/slammast-fanart.jpg</fanart>
+		<manual />
+		<rating>0.9</rating>
+		<releasedate>19930101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Sports / Wrestling</genre>
+		<players>1-4</players>
+		<md5>38a45fe579fd001d8a9a6a8806033572</md5>
+		<lang>en</lang>
+		<region>wr</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185408" />
+	</game>
+	<game id="37380">
+		<path>./strider.zip</path>
+		<name>出击飞龙</name>
+		<desc>《Strider》是一款多方向卷轴平台动作游戏，玩家需要控制名为“Strider Hiryu”的忍者战士，击败被称为“Grandmaster Meio”的传奇人物。游戏设定在2048年的反乌托邦未来，Meio一直从自己的遥远星系观察地球，并在地球和月球之间建造了一个名为“第三个月亮”的空间站，以统治人类。</desc>
+		<image>./images/strider-image.png</image>
+		<video>./videos/strider-video.mp4</video>
+		<marquee>./images/strider-marquee.png</marquee>
+		<thumbnail>./images/strider-thumb.png</thumbnail>
+		<boxback>./images/strider-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/strider-fanart.jpg</fanart>
+		<manual />
+		<rating>0.85</rating>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform / Fighter Scrolling</genre>
+		<players>1-2</players>
+		<md5>239c4e72571d3b50b77229540ecd4360</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185423" />
+	</game>
+	<game id="43837">
+		<path>./unsquad.zip</path>
+		<name>战区88</name>
+		<desc>《U.N. Squadron / Area 88》是一款水平卷轴射击游戏，基于同名漫画系列。游戏角色来自原漫画，任务是穿过充满敌人的关卡，与恐怖组织“Project 4”作战。</desc>
+		<image>./images/unsquad-image.png</image>
+		<video>./videos/unsquad-video.mp4</video>
+		<marquee>./images/unsquad-marquee.png</marquee>
+		<thumbnail>./images/unsquad-thumb.png</thumbnail>
+		<boxback>./images/unsquad-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/unsquad-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em up / Horizontal</genre>
+		<players>1-2</players>
+		<md5>1e66cadd1d4a6c94ec3195c937f211fe</md5>
+		<lang>en</lang>
+		<region>us</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185441" />
+	</game>
+	<game id="37382">
+		<path>./varth.zip</path>
+		<name>威虎战机</name>
+		<desc>《Varth: 雷霆战机》是一款垂直滚动射击街机游戏，于1992年发布。游戏在首次发布后并没有登陆主机平台，但14年后，Digital Eclipse Software将其移植到了PlayStation 2、PSP和Xbox上，作为《Capcom Classics Collection Vol. 2》的一部分。</desc>
+		<image>./images/varth-image.png</image>
+		<video>./videos/varth-video.mp4</video>
+		<marquee>./images/varth-marquee.png</marquee>
+		<thumbnail>./images/varth-thumb.png</thumbnail>
+		<boxback>./images/varth-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/varth-fanart.jpg</fanart>
+		<manual />
+		<rating>0.7</rating>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em up / Vertical</genre>
+		<players>1-2</players>
+		<md5>3f4e29d35be1d4aad71288539a8f9e79</md5>
+		<lang>en</lang>
+		<region>wr</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185458" />
+	</game>
+	<game id="37383">
+		<path>./willow.zip</path>
+		<name>威洛之旅</name>
+		<desc>《Willow》是一款横向卷轴射击游戏，基于同名电影进行制作。玩家扮演两个角色之一：Willow Ufgood或Madmartigan。英雄的任务是从邪恶的Queen Bavmorda手中拯救婴儿Elora Danan并安全地带回她。如果任务失败，女王会让世界陷入黑暗和混乱。游戏由6个关卡组成，每个关卡代表电影中的一个场景。击败敌人会掉落金币，玩家可以收集金币。此外，每个关卡都散布着锁定的宝箱，玩家可以射击打开宝箱并收集里面的宝藏。金币可用于从附近的商店（屏幕上由一个聪明的老人表示）购买武器和角色能力提升。所有能力提升将伴随玩家直到所有生命耗尽游戏结束。</desc>
+		<image>./images/willow-image.png</image>
+		<video>./videos/willow-video.mp4</video>
+		<marquee>./images/willow-marquee.png</marquee>
+		<thumbnail>./images/willow-thumb.png</thumbnail>
+		<boxback>./images/willow-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/willow-fanart.jpg</fanart>
+		<manual />
+		<rating>0.8</rating>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Lucasfilm Games</publisher>
+		<genre>Platform / Shooter Scrolling</genre>
+		<players>1-2</players>
+		<md5>22847bd8ebaca89a2711f508e6c742b0</md5>
+		<lang>jp</lang>
+		<region>jp</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185519" />
+	</game>
+	<game id="44111">
+		<path>./wof.zip</path>
+		<name>三国志2-赤壁之战 / 吞食天地2-赤壁之战</name>
+		<desc>《命运战士》是一款由卡普空公司制作的横版动作过关游戏，于1992年首次作为投币式街机游戏发布，后来移植到了世嘉土星和索尼PlayStation。这是继《吞食天地》和《三国志》之后，卡普空根据漫画《战国》改编的第三款游戏。</desc>
+		<image>./images/wof-image.png</image>
+		<video>./videos/wof-video.mp4</video>
+		<marquee>./images/wof-marquee.png</marquee>
+		<thumbnail>./images/wof-thumb.png</thumbnail>
+		<boxback>./images/wof-boxback.png</boxback>
+		<mix>false</mix>
+		<fanart>./images/wof-fanart.jpg</fanart>
+		<manual />
+		<rating>0.6</rating>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-3</players>
+		<md5>4c9c9ed8c868b311d9a5092e9ea2bd4a</md5>
+		<lang>en</lang>
+		<region>wr</region>
+		<hidden />
+		<scrap name="ScreenScraper" date="20240220T185536" />
+	</game>
+	<game id="39873">
+		<path>./1941.zip</path>
+		<name>1941-反击战</name>
+		<desc>目标是击落敌机并收集武器升级（POW）。每个关卡只能完成三个圈，如果未使用圈数，将在关卡结束时获得奖励。玩家1使用P-38闪电，玩家2使用蚊子Mk IV。游戏从原始的太平洋阵线转移到了西线。游戏共有6个关卡。这是第一个在继续使用时增加+1得分的射击游戏。[1]</desc>
+		<image>./images/1941-image.png</image>
+		<video>./videos/1941-video.mp4</video>
+		<marquee>./images/1941-marquee.png</marquee>
+		<thumbnail>./images/1941-thumb.png</thumbnail>
+		<fanart>./images/1941-fanart.jpg</fanart>
+		<boxback>./images/1941-boxback.png</boxback>
+		<mix>false</mix>
+		<rating>0.8</rating>
+		<releasedate>19900201T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em up / Vertical</genre>
+		<players>1-2</players>
+		<hidden />
+		<playcount>1</playcount>
+		<lastplayed>20240220T200943</lastplayed>
+		<md5>76b836dcd980712c4e88f0735c44e173</md5>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="ScreenScraper" date="20240220T184706" />
+	</game>
+	<game id="37377">
+		<path>./sf2ce.zip</path>
+		<name>街头霸王-12人街霸</name>
+		<desc>来自世界各地的12位最强壮的战士在街头游荡。选择你的冠军，作为八个原始挑战者之一或四个大师之一步入竞技场！像巴洛克一样击败你的对手，把他们击倒计数。像萨加特一样高耸于你的猎物之上，用你可怕的虎击让他们眼花缭乱。用维加的爪子割伤你的对手，让他们逃跑寻找掩护。或者像他们所有人中最伟大的大师M.比森一样，让你的敌人感到恐惧！</desc>
+		<image>./images/sf2ce-image.png</image>
+		<video>./videos/sf2ce-video.mp4</video>
+		<marquee>./images/sf2ce-marquee.png</marquee>
+		<thumbnail>./images/sf2ce-thumb.png</thumbnail>
+		<fanart>./images/sf2ce-fanart.jpg</fanart>
+		<boxback>./images/sf2ce-boxback.png</boxback>
+		<mix>false</mix>
+		<rating>0.9</rating>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fight / Versus</genre>
+		<players>1-2</players>
+		<hidden />
+		<crc32>EE2B8827</crc32>
+		<md5>856490ea7d462eb3f80352f10a091922</md5>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="ScreenScraper" date="20240220T185315" />
+	</game>
+	<game id="44111">
+		<path>./wofch.zip</path>
+		<name>三国志：火凤凰 改</name>
+		<desc>《三国志》是一款由卡普空公司制作的横版动作游戏，于1992年首次作为投币式街机游戏发布，后来移植到了世嘉土星和索尼PlayStation上。这是卡普空公司根据《战国魔神》改编的第三款游戏，继《三国志》和《皇帝的命运》之后。</desc>
+		<image>./images/wofch-image.png</image>
+		<video>./videos/wofch-video.mp4</video>
+		<marquee>./images/wofch-marquee.png</marquee>
+		<thumbnail>./images/wofch-thumb.png</thumbnail>
+		<fanart>./images/wofch-fanart.jpg</fanart>
+		<boxback>./images/wofch-boxback.png</boxback>
+		<rating>0.6</rating>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-3</players>
+		<playcount />
+		<lastplayed />
+		<md5>ff6d2b28e2391a710613e2a01c4e66d7</md5>
+		<gametime />
+		<lang>jp</lang>
+		<region>jp</region>
+		<cheevosHash>BC6BF315024CF2ED51EA8B57F0E44957</cheevosHash>
+		<scrap name="ScreenScraper" date="20231222T155812" />
+	</game>
+	<game id="44111">
+		<path>./wofj.zip</path>
+		<name>三国志：火凤凰 J</name>
+		<desc>《命运战士》是由卡普空制作的横版过关类游戏，1992年作为街机游戏首次发布，随后被移植到了世嘉土星和索尼PlayStation上。这是卡普空基于《战国传承》漫画的第三款游戏，前两款是《三国志》和《吞食天地》。</desc>
+		<image>./images/wofj-image.png</image>
+		<video>./videos/wofj-video.mp4</video>
+		<marquee>./images/wofj-marquee.png</marquee>
+		<thumbnail>./images/wofj-thumb.png</thumbnail>
+		<fanart>./images/wofj-fanart.jpg</fanart>
+		<boxback>./images/wofj-boxback.png</boxback>
+		<rating>0.6</rating>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-3</players>
+		<playcount />
+		<lastplayed />
+		<md5>995abfca64a51d2f69b5e211536b09df</md5>
+		<gametime />
+		<lang>jp</lang>
+		<region>jp</region>
+		<cheevosHash>38933CA0D30455D8449A817815B5FA6B</cheevosHash>
+		<scrap name="ScreenScraper" date="20231222T155816" />
+	</game>
+	<game id="44111">
+		<path>./wofhfh.zip</path>
+		<name>三国志：火凤凰 H</name>
+		<desc>《三国志》是一款由卡普空公司制作的横版动作游戏，于1992年首次作为投币式街机游戏发布，后来移植到了世嘉土星和索尼PlayStation上。这是卡普空公司根据《战国魔神》改编的第三款游戏，前两款分别是《三国志》和《吞食天地》。</desc>
+		<image>./images/wofhfh-image.png</image>
+		<video>./videos/wofhfh-video.mp4</video>
+		<marquee>./images/wofhfh-marquee.png</marquee>
+		<thumbnail>./images/wofhfh-thumb.png</thumbnail>
+		<fanart>./images/wofhfh-fanart.jpg</fanart>
+		<boxback>./images/wofhfh-boxback.png</boxback>
+		<rating>0.6</rating>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-3</players>
+		<playcount>1</playcount>
+		<lastplayed>20240309T125346</lastplayed>
+		<md5>021063a95f19c280c9fcb77250c927dd</md5>
+		<gametime>13</gametime>
+		<lang>en</lang>
+		<region>us</region>
+		<cheevosHash>DA9B5A9AA8DCF72535BF2392C002D8B6</cheevosHash>
+		<scrap name="ScreenScraper" date="20231222T155814" />
+	</game>
+	<game>
+		<path>./1942.zip</path>
+		<name>1942 (set 1)</name>
+		<playcount>1</playcount>
+		<lastplayed>20240309T145236</lastplayed>
+		<lang>en</lang>
+		<region>us</region>
+	</game>
+	<game>
+		<path>./1943.zip</path>
+		<name>1943 - The Battle of Midway (US)</name>
+		<emulator>libretro</emulator>
+		<core>fbalpha2012</core>
+		<playcount>3</playcount>
+		<lastplayed>20240309T145323</lastplayed>
+		<gametime>13</gametime>
+		<lang>en</lang>
+		<region>us</region>
+	</game>
+	<game id="37360">
+		<path>./dino.zip</path>
+		<name>恐龙快打 / 恐龙新世纪</name>
+		<desc>这个故事基于漫画《Cadillacs and Dinosaurs》，故事发生在一个“海底之城”及其邻近的丛林中。故事从20世纪的500年后开始，一个被称为“黑市商人”的团伙开始猎杀恐龙，以实现他们的未知目的。持续的猎杀使恐龙变得暴力，现在他们开始攻击村庄和人民。为了重新获得秩序，机械师和萨满Jack Tenrec、外交官和职业探险家Hannah Dundee、朋友和工程师Mustapha Cairo以及神秘的Mess O’Bradovich决定组成一个团队，对抗黑市商人的邪恶行为。主角们到达了“海底之城”，他们怀疑整个狩猎网络就在这里运营。</desc>
+		<image>./images/dino-image.png</image>
+		<video>./videos/dino-video.mp4</video>
+		<marquee>./images/dino-marquee.png</marquee>
+		<thumbnail>./images/dino-thumb.png</thumbnail>
+		<fanart>./images/dino-fanart.jpg</fanart>
+		<manual>./manuals/dino-manual.pdf</manual>
+		<boxback>./images/dino-boxback.png</boxback>
+		<mix>false</mix>
+		<rating>0.75</rating>
+		<releasedate>19930101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-3</players>
+		<hidden />
+		<playcount>1</playcount>
+		<lastplayed>20240728T153941</lastplayed>
+		<md5>71eba5fceb64234f0eaf7b71d7560a96</md5>
+		<gametime>10</gametime>
+		<lang>en</lang>
+		<region>wr</region>
+		<scrap name="ScreenScraper" date="20240220T184824" />
+	</game>
+	<game id="44111">
+		<path>./wof3js.zip</path>
+		<name>三国志：火凤凰-三剑圣</name>
+		<desc>三国志是一款由Capcom制作的横版动作游戏，于1992年首次作为投币式街机游戏发布，后来移植到了Sega Saturn和Sony PlayStation上。这是Capcom继《吞食天地》和《三国志》之后，根据《战国传承》漫画改编的第三款游戏。</desc>
+		<image>./images/wof3js-image.png</image>
+		<video>./videos/wof3js-video.mp4</video>
+		<marquee>./images/wof3js-marquee.png</marquee>
+		<thumbnail>./images/wof3js-thumb.png</thumbnail>
+		<fanart>./images/wof3js-fanart.jpg</fanart>
+		<boxback>./images/wof3js-boxback.png</boxback>
+		<rating>0.6</rating>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-3</players>
+		<playcount>1</playcount>
+		<lastplayed>20240728T153721</lastplayed>
+		<md5>19011e60604c29b5662cd627be74ab24</md5>
+		<gametime>15</gametime>
+		<lang>en</lang>
+		<region>us</region>
+		<cheevosHash>7C9B157C4721526D19941B7C00170AA9</cheevosHash>
+		<scrap name="ScreenScraper" date="20231222T155810" />
+	</game>
+	<game id="42606">
+		<path>./qtono2j.zip</path>
+		<name>信长的野望2</name>
+		<desc>Quiz Tonosama no Yabou 2 - Zenkoku-ban 是 Capcom 推出的日本封建时期答题游戏。</desc>
+		<image>./images/qtono2j-image.png</image>
+		<video>./videos/qtono2j-video.mp4</video>
+		<marquee>./images/qtono2j-marquee.png</marquee>
+		<thumbnail>./images/qtono2j-thumb.png</thumbnail>
+		<boxback>./images/qtono2j-boxback.png</boxback>
+		<mix>false</mix>
+		<rating>0.5</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Quiz / Japanese</genre>
+		<players>1-2</players>
+		<hidden></hidden>
+		<playcount>1</playcount>
+		<lastplayed>20240911T164737</lastplayed>
+		<md5>73c816319508af5e04a6c7f92e218fdd</md5>
+		<lang>jp</lang>
+		<region>jp</region>
+		<scrap name="ScreenScraper" date="20240220T185239" />
+	</game>
+</gameList>

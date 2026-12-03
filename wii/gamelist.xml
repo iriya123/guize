@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<gameList>
+	<game>
+		<path>./马里奥赛车Wii 汉化版.wbfs</path>
+		<name>马里奥赛车Wii</name>
+		<desc>《马里奥赛车Wii》是第6款马里奥赛车系列的游戏，并且是第2款可使用WFC来上网玩的马里奥赛车游戏。游戏中的参赛角色和关卡很丰富,尽管这次有一半的赛道来自于老的游戏，但同样也有8条全新的赛道。角色包括小马里奥、小碧奇公主、蘑菇陶德、马里奥、路易、耀西、碧奇公主、瓦里奥、坏路易、大金刚和库巴。每个角色开始都有三辆汽车、三辆摩托车可选。50cc只能选卡丁车、100cc只能选摩托，只有150cc才可以自由选择车种。最初级的蘑菇杯和火力花杯赛都是全新的赛道,后面两个杯赛用的都是以前的赛道，不过经过了任天堂的精选和重制已经焕然一新。</desc>
+		<image>./media/马里奥赛车Wii 汉化版/马里奥赛车Wii 汉化版.png</image>
+		<video>./media/马里奥赛车Wii 汉化版/马里奥赛车Wii 汉化版.mp4</video>
+		<rating>0</rating>
+		<releasedate>19700101T080000</releasedate>
+		<playcount>1</playcount>
+		<lastplayed>20261203T154313</lastplayed>
+		<gametime>74</gametime>
+		<lang>en</lang>
+	</game>
+</gameList>

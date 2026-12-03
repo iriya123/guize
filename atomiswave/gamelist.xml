@@ -1,0 +1,112 @@
+<?xml version="1.0"?>
+<gameList>
+	<game>
+		<path>./samsptk.zip</path>
+		<name>S-侍魂 - 天下一剑客传</name>
+		<image>./images/samsptk.png</image>
+		<video>./images/samsptk.mp4</video>
+		<lang>en</lang>
+	</game>
+	<game>
+		<path>./demofist.zip</path>
+		<name>P-破坏拳</name>
+		<image>./images/demofist.png</image>
+		<video>./images/demofist.mp4</video>
+		<lang>en</lang>
+	</game>
+	<game>
+		<path>./ggisuka.zip</path>
+		<name>Z-罪恶装备 Isuka</name>
+		<image>./images/ggisuka.png</image>
+		<video>./images/ggisuka.mp4</video>
+		<lang>en</lang>
+	</game>
+	<game>
+		<path>./ggx15.zip</path>
+		<name>Z-罪恶装备 X 1.5 版</name>
+		<image>./images/ggx15.png</image>
+		<video>./images/ggx15.mp4</video>
+		<lang>en</lang>
+	</game>
+	<game>
+		<path>./kofxi.zip</path>
+		<name>Q-拳皇 XI</name>
+		<image>./images/kofxi.png</image>
+		<video>./images/kofxi.mp4</video>
+		<lang>en</lang>
+	</game>
+	<game>
+		<path>./ngbc.zip</path>
+		<name>G-NeoGeo 格斗竞技场</name>
+		<image>./images/ngbc.png</image>
+		<video>./images/ngbc.mp4</video>
+		<lang>en</lang>
+	</game>
+	<game>
+		<path>./rumblef2.zip</path>
+		<name>D-斗鱼 2</name>
+		<image>./images/rumblef2.png</image>
+		<video>./images/rumblef2.mp4</video>
+		<lang>en</lang>
+	</game>
+	<game>
+		<path>./mslug6.zip</path>
+		<name>H-合金弹头 6</name>
+		<image>./images/mslug6.png</image>
+		<video>./images/mslug6.mp4</video>
+		<playcount>20</playcount>
+		<lastplayed>20150101T010201</lastplayed>
+		<gametime>6013</gametime>
+		<lang>en</lang>
+	</game>
+	<game>
+		<path>./dolphin.zip</path>
+		<name>L-蓝海豚</name>
+		<image>./images/dolphin.png</image>
+		<video>./images/dolphin.mp4</video>
+		<playcount>2</playcount>
+		<lastplayed>20220117T181503</lastplayed>
+		<gametime>48</gametime>
+		<lang>en</lang>
+	</game>
+	<game>
+		<path>./fotns.zip</path>
+		<name>B-新北斗神拳</name>
+		<image>./images/fotns.png</image>
+		<video>./images/fotns.mp4</video>
+		<playcount>2</playcount>
+		<lastplayed>20220126T204428</lastplayed>
+		<gametime>301</gametime>
+		<lang>en</lang>
+	</game>
+	<game>
+		<path>./rumblef.zip</path>
+		<name>D-斗鱼</name>
+		<image>./images/rumblef.png</image>
+		<video>./images/rumblef.mp4</video>
+		<playcount>2</playcount>
+		<lastplayed>20220129T201841</lastplayed>
+		<gametime>32</gametime>
+		<lang>en</lang>
+	</game>
+	<game>
+		<path>./kov7sprt.zip</path>
+		<name>S-新·三国战纪 - 七星转生</name>
+		<image>./images/kov7sprt.png</image>
+		<video>./images/kov7sprt.mp4</video>
+		<playcount>3</playcount>
+		<lastplayed>20230521T161438</lastplayed>
+		<gametime>410</gametime>
+		<lang>en</lang>
+	</game>
+	<game>
+		<path>./kofnw.zip</path>
+		<name>Q-拳皇 - 新浪</name>
+		<image>./images/kofnw.png</image>
+		<video>./images/kofnw.mp4</video>
+		<playcount>1</playcount>
+		<lastplayed>20261203T155001</lastplayed>
+		<gametime>71</gametime>
+		<lang>en</lang>
+	</game>
+</gameList>
