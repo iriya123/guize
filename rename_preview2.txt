@@ -1142,7 +1142,6 @@ Capcom VS SNK PRO2000 HACK  ->  C Capcom VS SNK PRO2000 HACK | ./PS1 hack/Capcom
 本平台待改名：262
 ======================================================================
 [FDS]
-制作  ->  Z 制作 | (无路径)
 爱战士[AZS]  ->  A 爱战士[AZS] | ./Ai Senshi Nicol (Japan) [b].zip
 不可思议之壁[BKSYZB]  ->  B 不可思议之壁[BKSYZB] | ./Aki to Tsukasa no Fushigi no Kabe (Japan) (Unl).zip
 恶魔城[EMC]  ->  E 恶魔城[EMC] | ./Akumajou Dracula (Japan) (v1.2) [b].zip
@@ -1289,7 +1288,7 @@ FC拼图特别版[FCPT]  ->  F FC拼图特别版[FCPT] | ./Nazoraa Land Zoukan G
 美少女图鉴3代[MSNTJ3]  ->  M 美少女图鉴3代[MSNTJ3] | ./Sailor Fuku Bishoujo Zukan Vol. 3 (Japan) (Unl).zip
 美少女写真馆I：工作室剪辑[MSNXZG]  ->  M 美少女写真馆I：工作室剪辑[MSNXZG] | ./Bishoujo Shashinkan - Studio Cut (Japan) (Unl).zip
 亚迪安之杖[YDAZZ]  ->  Y 亚迪安之杖[YDAZZ] | ./Adian no Tsue (Japan).zip
-本平台待改名：147
+本平台待改名：146
 ======================================================================
 [MEGADRIVE]
 暴力摩托3  ->  B 暴力摩托3 | ./MD/暴力摩托3.zip
@@ -1365,7 +1364,7 @@ VR赛车  ->  V VR赛车 | ./MD/VR赛车.zip
 X战警  ->  X X战警 | ./MD/X战警.zip
 X战警2  ->  X X战警2 | ./MD/X战警2.zip
 ★乌鸦少女艾拉  ->  W ★乌鸦少女艾拉 | ./MD hack/★乌鸦少女艾拉.zip
-63.忍者神龜-史雷德回歸_無限命版  ->  6 63.忍者神龜-史雷德回歸_無限命版 | ./63.忍者神龜-史雷德回歸_無限命版.bin
+63.忍者神龜-史雷德回歸_無限命版  ->  R 63.忍者神龜-史雷德回歸_無限命版 | ./63.忍者神龜-史雷德回歸_無限命版.bin
 ★谢丽尔大冒险  ->  X ★谢丽尔大冒险 | ./MD/★谢丽尔大冒险.zip
 ★连击大师  ->  L ★连击大师 | ./MD/★连击大师.zip
 ★金属爆破2277  ->  J ★金属爆破2277 | ./MD/★金属爆破2277.zip
@@ -1577,6 +1576,6 @@ Old-Towers  ->  O Old-Towers | ./Old-Towers.bin
 超级忍2  ->  C 超级忍2 | ./MD hack(picodrive)/超级忍2.zip
 本平台待改名：283
 ======================================================================
-预计改名：1560
+预计改名：1559
 无法自动识别：0
 本次仅生成预览，没有修改任何游戏文件。
