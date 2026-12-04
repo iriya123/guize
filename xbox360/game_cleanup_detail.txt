@@ -1,0 +1,1235 @@
+[扑克纸牌] Z 早乙女玲子的黑杰克约会[ZYNLZDHJKYH]
+平台目录：/userdata/roms/fds
+文件：Hayama Reiko no Date de Blackjack (Japan) (Unl).zip
+类型：Adult
+说明：这是一款由黑客国际开发的成人扑克游戏，你将扮演一名女孩参与扑克游戏。当你赢得足够多的筹码后，你将与她互动并观看她慢慢脱衣服。
+
+[赛车] 
+平台目录：/userdata/roms/megadrive/MD
+文件：超级摩纳哥GP赛车.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/snes/SFC
+文件：超级马里奥赛车.zip
+类型：
+说明：
+
+[赛车] D 迪迪刚赛车
+平台目录：/userdata/roms/n64
+文件：迪迪刚赛车.n64
+类型：
+说明：《迪迪刚赛车》是一款1997年在N64平台上发售的游戏作品，又名大金刚赛车。这款游戏中，迪迪金刚和他的朋友们在一个小岛上对抗来自星际的猪型妖怪反派猪妖，只有赢得一系列竞速比赛才能将其击败。迪迪刚赛车采用马里奥赛车64的引擎，主角是迪迪大金刚，迪迪刚赛车跟马车比多了水艇和飞机两种关卡，整体难度高了不少。
+
+[赛车] F F1国际赛车大奖赛
+平台目录：/userdata/roms/n64
+文件：F1国际赛车大奖赛.n64
+类型：
+说明：《F1国际赛车大奖赛》是F1赛车游戏中做得超棒的一款游戏，虽然是靠着N64的机能，但是游戏里赛车那飞啸而过的声音，地上壤起的尘土，还有令人激动的解说，作为一个极速爱好者，一般是很少玩F1的，但是这个游戏真是十分专业，所有赛事规则完全照搬现实中的F1，就连维修队的设置都是那样令人兴奋，可以不夸张的说，当你开着赛车玩上那末一圈时，你会感觉这个完全就是在看电视现场直播的F1锦标赛，另外衡量一个赛车游戏最最重要的速度感，刹车系统，画面的真实性，这个游戏都是完全拥有，速度感自不必提，流畅的操作更是难等可贵
+
+[赛车] 
+平台目录：/userdata/roms/fbneo/FBNEO RAC
+文件：f1gpstar.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/fbneo/FBNEO RAC
+文件：f1gpstr2.zip
+类型：
+说明：
+
+[赛车] F F1大赛车
+平台目录：/userdata/roms/pcengine
+文件：F1大赛车.pce
+类型：
+说明：《F1大赛车》F1 Triple Battle是一款PCE赛车游戏，它是基于敞篷一级方程式赛车类的。屏幕水平分割三部分，最多可允许三名玩家同时玩。在单人游戏或两人游戏中时，屏幕顶部显示路线图。该游戏具有单人世界冠军模式，训练测试运行模式和多人对战模式。
+
+[赛车] 
+平台目录：/userdata/roms/fbneo/FBNEO RAC
+文件：contcirc.zip
+类型：
+说明：
+
+[赛车] F F1竞技场92 音速
+平台目录：/userdata/roms/pcengine
+文件：F1竞技场92 音速.pce
+类型：
+说明：《F1竞技场92 音速》是日本游戏制造商NIHON公司制作的一款赛车类游戏。游戏包括有一个职业模式，以及冠军模式，大奖赛和计时模式，都会让玩家乐于忙在其中。
+
+[赛车] 
+平台目录：/userdata/roms/nes/FC
+文件：F1赛车.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/nes/FC
+文件：F1赛车 科乐美版.zip
+类型：
+说明：
+
+[赛车] G GT24 赛车
+平台目录：/userdata/roms/saturn
+文件：GT24 赛车.chd
+类型：
+说明：暂无相关游戏信息！本游戏数据来源于网络，由DeliSoft整理，制作不易，感谢支持！
+
+[赛车] G GT赛车
+平台目录：/userdata/roms/psp
+文件：GT赛车 汉化版.iso
+类型：
+说明：《GT赛车》由SCEJ旗下的著名制作人山内一典领衔研发的一款赛车游戏，游戏收录了超过800辆的赛车，35条赛道，支持4人联机对战，并加入了对应PSP主机的收集和分享等要素，能够以60帧每秒的速度运行。
+
+[赛车] 
+平台目录：/userdata/roms/psx/PS1
+文件：GT赛车2.chd
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/snes/SFC hack
+文件：高智能方程式.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/fbneo/FBNEO RAC
+文件：outrun.zip
+类型：
+说明：
+
+[赛车] H 毁灭磁浮赛车64
+平台目录：/userdata/roms/n64
+文件：毁灭磁浮赛车64.n64
+类型：
+说明：《 毁灭磁浮赛车64》虽然是竞速类游戏，但在游戏中玩家们驾驶的并非现实中的赛车，而是只有在科幻电影中才能见到的磁浮飞行器。游戏紧张刺激，飞行器速度快的让你头晕目眩。游戏中玩家们驾驶的并非现实中的赛车，而是只有在科幻电影中才能见到的磁浮飞行器。该游戏和一些正统的赛车游戏不同，在该游戏里，汽车是有损伤度的，在公路上驟车是很危险的这句话用在这里真是恰到好处。游戏中跟你过头的车有很多，而且他们的驾驶技术好像很差，经常没有规律的出现在你不留意的地方，只要你一个不小心，它就会和你“同归于尽”（真是可怕的车，
+
+[赛车] H 红白机大奖赛2:3D热拉力赛[3DLLS]
+平台目录：/userdata/roms/fds
+文件：Famicom Grand Prix II - 3D Hot Rally (Japan).zip
+类型：Race, Driving
+说明：《红白机大奖赛2》是 Famicom Grand Prix 系列的第二款游戏。与前作不同的是，该游戏使用类似《热血赛车手》和《赛车大亨》的后方视角。游戏提供了三条长跑道，包含多种不同的地形类型，给人一种真正的拉力赛的感觉。每条赛道都有多条到达终点的路线，需要玩家找到最佳路径获胜。游戏提供三款汽车可供选择：速度快的“喀嗒车”、平衡型的“四端卡车”和坚固耐用的“怪物越野车”。为了完成一场比赛，玩家必须在规定的时间内到达每个检查点。如果时间过晚，时间就会从他们的时间账户中扣除。如果时间账户被耗尽，比赛
+
+[赛车] J 极速英豪 拉力赛车
+平台目录：/userdata/roms/neogeocd
+文件：极速英豪 拉力赛车.chd
+类型：
+说明：《极速英豪 拉力赛车》是一款赛车竞速游戏，游戏采用俯视角的方式来展开，游戏的界面与一般的赛车作品并无区别，只不过增加了更多的追踪模式内容，使得该游戏呈现出了更加丰富多彩玩法，玩家在追捕的过程中游戏不仅仅是考验玩家单纯的驾驶技术，还加入许多障碍与意外让玩家可以获得超乎寻常的体验。整个游戏的操作界面围绕着一辆赛车进行，游戏用传统的方向键进行直行和拐弯，越到后面难度越大，不过你的赛车没有风驰电掣般的速度到后面是难过关的。
+
+[赛车] 
+平台目录：/userdata/roms/fbneo/FBNEO RAC
+文件：trally.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/snes/SFC hack
+文件：竞速天龙.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/fbneo/FBNEO RAC
+文件：rachero.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/snes/SFC
+文件：街头赛车.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/megadrive/MD
+文件：街头赛车.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/fbneo/FBNEO RAC
+文件：roughrac.zip
+类型：
+说明：
+
+[赛车] L 拉力赛车
+平台目录：/userdata/roms/neogeo
+文件：trally.zip
+类型：Race, Driving / Race
+说明：Thrash Rally 是一款快节奏的赛车游戏，类似于 Neo Drift Out 和 Overtop，但采用俯瞰视角。你可以参加世界锦标赛或完成一次巴黎达喀尔拉力赛。使用基本控制：加速、刹车和漂移组合，你需要沿着预定的路线前进。在世界锦标赛中，每个地点由多个需要一次性完成的阶段组成。有一个严格的时间限制，完成部分后会获得时间奖励。达喀尔模式是一条不停歇的赛道。锦标赛使用普通汽车，但在达喀尔比赛中，你还可以选择沙滩车、越野自行车或卡车。在比赛过程中会保持全球排名，但排名基于你的时间，而不是在比
+
+[赛车] 
+平台目录：/userdata/roms/snes/SFC
+文件：零式赛车.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/snes/SFC hack
+文件：零式赛车.zip
+类型：
+说明：
+
+[赛车] M 马里奥赛车64
+平台目录：/userdata/roms/n64
+文件：马里奥赛车64.z64
+类型：
+说明：《马里奥赛车64》由情报开发部负责开发，这部作品的设计思想与前作有了明显的差异，为了突出N64主机强大的数据演算能力而刻意强调四分屏对战的乐趣，而过去的竞速要素则退居其次，本作完全取消了过去通过取金币加速的设计。《马里奥赛车64》可选择的角色依然为原先的8人，赛道虽然由前作的24个减为16个，但海滩、冰原、沙漠和都市等各种场地的特征非常鲜明，赛道的设计也更为合理。本作中的陷害道具种类增加了许多，玩家可以同时持有复数种道具，这也使得游戏的战略性和趣味性大幅度增强。《马里奥赛车64》最大的卖点诚如其
+
+[赛车] N Neo 拉力赛车-新的技术
+平台目录：/userdata/roms/neogeo
+文件：neodrift.zip
+类型：Race, Driving / Race
+说明：《Neo Drift Out》是一款拉力赛游戏，包含3辆车（丰田Celica、斯巴鲁Impreza和三菱Lancer）和6种赛道，适用于多种环境。驾驶方式只有漂移，每条赛道必须在规定时间内完成，以进入下一关。
+
+[赛车] 
+平台目录：/userdata/roms/fbneo/FBNEO RAC
+文件：neodrift.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/snes/SFC hack
+文件：全日本GT赛车.zip
+类型：
+说明：
+
+[赛车] S 世嘉拉力锦标赛 加强版
+平台目录：/userdata/roms/saturn
+文件：世嘉拉力锦标赛 加强版.chd
+类型：
+说明：暂无相关游戏信息！本游戏数据来源于网络，由DeliSoft整理，制作不易，感谢支持！
+
+[赛车] 
+平台目录：/userdata/roms/fbneo/FBNEO RAC
+文件：wrally.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/psx/PS1
+文件：山脊赛车4.chd
+类型：
+说明：
+
+[赛车] S 山脊赛车64
+平台目录：/userdata/roms/n64
+文件：山脊赛车64.n64
+类型：
+说明：《山脊赛车64》是NAMCO（南梦宫）著名的赛车游戏系列的N64版本，游戏传承了《山脊》系列的风格与精髓，神乎其技的漂移可以在游戏过程中经常见到。当然，要想击败所有对手成为最后的冠军，就不能只会欣赏别人漂移。熟练掌握这项技术才能将胜利进行到底。游戏一直坚持带给玩家最简单的漂移体验为目标，而它也成功的达成了这一个目的。游戏标题的美女是大名鼎鼎的永濑丽子，作为《山脊赛车》的代言人，她是最受日本青少年喜爱的虚拟女性形象之一。在中国，永濑丽子也拥有大批的铁杆粉丝。虽然过去了那么久，但是永濑丽子的一颦一笑
+
+[赛车] S 赛车手
+平台目录：/userdata/roms/sega32x
+文件：赛车手.zip
+类型：
+说明：赛车手（BC Racers）是由Core Design在1994年为Sega CD开发的赛车游戏，1995年发布在Sega 32X平台，这是《查克·洛克》系列发行的第三款游戏。BC赛车手有四个难度设置：简单，中等，困难和超难。每个设置都有八个不同的赛道，在游戏中总共有32个赛道。还有八个主题场景，从沙漠废墟到活火山和大片丛林。赛道需要四圈才能完成，并具有许多特定于赛道设置的特殊元素。赛车手可以使用物理攻击来伤害其他对手，如果对手受到足够的打击后就会崩溃，从而给玩家额外的积分。
+
+[赛车] 
+平台目录：/userdata/roms/megadrive/MD
+文件：赛车手.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/snes/SFC
+文件：首都高速赛车94.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/snes/SFC
+文件：特技立体赛车.zip
+类型：
+说明：
+
+[赛车] T 特技赛车64
+平台目录：/userdata/roms/n64
+文件：特技赛车64.n64
+类型：
+说明：《特技赛车64》是由Boss Studios开发，Midway在2000年于北美发行的一款N64平台赛车游戏。在未来，汽车安装上了表演空中特技的喷气机，还对汽车进行了未来派发动机和涡轮技术的改装。这些特技，包括翻转，滚转等，使玩家可以在悬浮轨道上的比赛中积累现金奖励。积累的资金用于购买新车以及汽车的升级零件。
+
+[赛车] V VR赛车
+平台目录：/userdata/roms/sega32x
+文件：VR赛车.zip
+类型：
+说明：VR赛车，MD上唯一的特殊芯片游戏，也是3D时代的前奏。街机版的经典程度无需多言，堪称是早期最好的3D游戏。由于MD的硬件机能有限，移植版本实际上是靠卡带中一块由三星电子设计和制造，名为“世嘉VR处理器”的芯片才实现了3D功能。本作在当年给玩家带来了无限的震撼——街机版还是MD版都是如此。
+
+[赛车] 
+平台目录：/userdata/roms/megadrive/MD
+文件：VR赛车.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/megadrive/MD
+文件：微型赛车2.zip
+类型：
+说明：
+
+[赛车] W 未来赛车 F-Zero X
+平台目录：/userdata/roms/n64
+文件：未来赛车 F-Zero X.z64
+类型：
+说明：《未来赛车 F-Zero X》是一款由任天堂情报开发本部开发的未来风格竞速游戏。本作是《F-Zero》系列的第三款作品，也是第二款正统作品，还是该系列首次采用三维计算机图形技术的作品。本作由任天堂于1998年发售在任天堂64平台，在中国大陆，神游科技于2004年发售了本作在神游机上的官方行货版本，并加入了全程中文语音。《F-Zero X 未来赛车》作为系列第一款使用三维计算机图形技术的作品，为玩家带来更强烈的视觉体验。本作需要一段时间熟悉上手，且游戏体验大体上依旧沿袭前作；不过在本作中新加入的“
+
+[赛车] 
+平台目录：/userdata/roms/fbneo/FBNEO RAC
+文件：f1gp.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/fbneo/FBNEO RAC
+文件：f1gp2.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/fbneo/FBNEO RAC
+文件：f1en.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/fbneo/FBNEO RAC
+文件：f1lap.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/snes/SFC
+文件：摇滚赛车.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/snes/SFC hack
+文件：摇滚赛车.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/fbneo/FBNEO RAC
+文件：driftout.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/fbneo/FBNEO RAC
+文件：drifto94.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/nes/FC
+文件：遥控赛车2.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/snes/SFC hack
+文件：野外大赛车.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/fbneo/FBNEO RAC
+文件：bigrun.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/fbneo/FBNEO RAC
+文件：dirtfoxj.zip
+类型：
+说明：
+
+[赛车] 
+平台目录：/userdata/roms/megadrive/MD
+文件：战斗赛车.zip
+类型：
+说明：
+
+[赛车] Z 终级赛车
+平台目录：/userdata/roms/pcengine
+文件：终级赛车.pce
+类型：
+说明：《终级赛车》是一款混合的赛车/角色扮演游戏，该主角追求不辜负他的赛车冠军父亲的声誉。他在地图上旅行，结识了一些小型赛车手，并且必须驾驶他的车来赚钱，他花在升级自己的车上，最终面对了当地的赛车冠军。在击败了各个城市的其他当地赛车冠军之后，主角必须经过迷宫才能找到汽车不同部位的最终升级，然后面对世界赛车冠军。
+
+[飞机射击] 
+平台目录：/userdata/roms/megadrive/MD hack(picodrive)
+文件：暴风战机.zip
+类型：
+说明：
+
+[飞机射击] C 超级太空战斗机1
+平台目录：/userdata/roms/pcenginecd
+文件：超级太空战斗机1.chd
+类型：
+说明：暂无相关游戏信息！本游戏数据来源于网络，由闲鱼;勿忘心安整理，制作不易，感谢支持！
+
+[飞机射击] C 超级太空战斗机2
+平台目录：/userdata/roms/pcenginecd
+文件：超级太空战斗机2.chd
+类型：
+说明：暂无相关游戏信息！本游戏数据来源于网络，由闲鱼;勿忘心安整理，制作不易，感谢支持！
+
+[飞机射击] 
+平台目录：/userdata/roms/snes/SFC hack
+文件：超级异形战机.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/snes/SFC
+文件：超钢战机.zip
+类型：
+说明：
+
+[飞机射击] C 超铁战机
+平台目录：/userdata/roms/neogeo
+文件：ironclad.zip
+类型：Shoot'em up / Horizontal
+说明：《铁甲飞龙》是一款由Saurus公司于1996年开发的横向卷轴射击游戏。该游戏首次以MVS卡带格式在1996年3月的佛罗里达州奥兰多ACME展会上亮相。我在展会上看到了并试玩了这款游戏。因此，我们一直知道至少有一款原型游戏是可以在MVS格式上运行的。尽管这款游戏在NEOGEO CD系统上发行，但从未正式发布在MVS或HOME卡带格式上。《铁甲飞龙》是所有CD-protos中最受欢迎的游戏，因为它吸引了射击游戏迷。这很可能是为什么它偶然地引发了最多的虚假声明，比任何其他原型卡带都要多！13年后，2
+
+[飞机射击] C 超铁战机
+平台目录：/userdata/roms/neogeocd
+文件：超铁战机.chd
+类型：
+说明：《超铁战机》是SAURUS公司开发的一款原本是NEOGEO CD独占的游戏。迷一样的作品，这个作品在玩家群中的知名度不是很高，但是在NEOGEO的收藏界的名声却很大。不仅在于本身游戏的奇特风格，还有那传说中出现过的街机版/MVS卡带版。超铁战机游戏的特点是多关卡分支选择，不同的副武器对应不同的蓄力攻击，每吃够三个P，火力升一级。玩家可以操控多款战机战斗，全新的多支线战斗设定，武器还可以蓄力攻击，非常有趣，还有庞大的地图可以探索。
+
+[飞机射击] 
+平台目录：/userdata/roms/nes/FC
+文件：刀锋战机.zip
+类型：
+说明：
+
+[飞机射击] D 刀锋战机
+平台目录：/userdata/roms/neogeo
+文件：zedblade.zip
+类型：Shoot'em up / Horizontal
+说明：你或者你的朋友必须选择其中一个角色，每个角色控制飞船的速度都不同。然后为你的飞船的前部和后部选择三件武器。在游戏中，你必须前往太阳系中的每个星球，并在接近星球末尾的地方击败各种敌舰和BOSS。你的武器可以在战斗中升级，你还可以收集超能炸弹，如果你想造成最大伤害的话。此外，游戏还包含一个让人回想起20世纪90年代早期“狂欢”音乐的配乐。
+
+[飞机射击] 
+平台目录：/userdata/roms/snes/SFC hack
+文件：大流士战机.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/nes/FC
+文件：帝国战机.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/nes/FC hack
+文件：帝国战机.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/nes/FC hack
+文件：帝国战机汉化版.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/snes/SFC hack
+文件：风云战机.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：acrobatm.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/nes/FC
+文件：飞行勇士.zip
+类型：
+说明：
+
+[飞机射击] G 格雷蒂战机-第二地球
+平台目录：/userdata/roms/mame
+文件：gratia.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY
+文件：gaialast.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/megadrive/MD hack(picodrive)
+文件：盖亚战机.zip
+类型：
+说明：
+
+[飞机射击] H 惑星战机
+平台目录：/userdata/roms/neogeo
+文件：pulstar.zip
+类型：Shoot'em up / Horizontal
+说明：一个外星威胁笼罩在银河系之上，只有你和你的可信赖的星际战斗机才能击败他们。 Pulstar是一个2D的横向卷轴射击游戏，在游戏中，你需要控制你的飞船穿过充满一波又一波的敌人的关卡。你可以通过收集能量提升和充电来升级你的主要武器，而释放充能攻击则会消耗能量提升。此外，你的飞船还配备了一个始终存在的“选项”枪吊舱，它可以围绕你的飞船漂浮，并可以配置成几种不同的配置，以帮助保护飞船或增加其火力。虽然游戏完全采用2D，但它使用了预渲染的3D精灵，并在每个级别之间包括完全动画化的过场动画。另外，游戏还支持
+
+[飞机射击] H 惑星战机
+平台目录：/userdata/roms/neogeocd
+文件：惑星战机.chd
+类型：
+说明：《惑星战机》是1995年AICOM公司出品的空战游戏，又名死亡之星，一款横版射击空战游戏，游戏背景是以一个异形星球为主，对方敌人多数是奇怪的怪物，这一路上的任务坚巨而且复杂。在游戏里你可以用你的战斗机来进行蓄力攻击，通过战斗获得的道具可以永久性得保护你的战斗机。游戏是以横版进行的，还是有一定难度的，里面充满了许许多多的陷阱，快去探索下吧。
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：airass.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/nes/FC
+文件：航空小英雄.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/nes/FC hack
+文件：航空小英雄1.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/nes/FC hack
+文件：航空小英雄2.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/nes/FC
+文件：加纳战机.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/nes/FC hack
+文件：加纳战机.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/nes/FC hack
+文件：加纳战机汉化版.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：arbalest.zip
+类型：
+说明：
+
+[飞机射击] J 机龙战机
+平台目录：/userdata/roms/mame
+文件：skns.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/snes/SFC hack
+文件：究极合体战机.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：wrofaero.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：bgaregga.zip
+类型：
+说明：
+
+[飞机射击] K 空战之路
+平台目录：/userdata/roms/mame
+文件：bgaregga.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：bgareggabl.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：bgareggabla.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：airduel.zip
+类型：
+说明：
+
+[飞机射击] K 空战奇兵
+平台目录：/userdata/roms/pcenginecd
+文件：空战奇兵.chd
+类型：
+说明：暂无相关游戏信息！本游戏数据来源于网络，由闲鱼;勿忘心安整理，制作不易，感谢支持！
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY
+文件：gloc.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY
+文件：megablst.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/megadrive/MD
+文件：骷髅战机.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/megadrive/MD hack(picodrive)
+文件：灵魂战机.zip
+类型：
+说明：
+
+[飞机射击] L 灵魂战机X
+平台目录：/userdata/roms/sega32x
+文件：灵魂战机X.zip
+类型：
+说明：灵魂战机X（Soulstar X）是一个第三人称射击游戏，游戏玩法类似星际火狐。32X版本叫Soulstar X，改善了游戏玩法并增加了新武器，但由于平台在商业上的失败而最终没有发布。 2010年2月20日，在SEGASaturno论坛上泄露了32X版本Soulstar X的早期可玩版本的原型的ROM。该游戏因其在音乐和游戏模式上的技术特色而受到广泛称赞，但游戏本身玩法的重复性略高。玩家的目标是消灭被称为Myrkoids的外星种族，游戏玩法基于三种类型的太空战斗，玩家的战舰“侵略者”可以根据情况
+
+[飞机射击] 
+平台目录：/userdata/roms/megadrive/MD
+文件：灵魂战机X.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/megadrive/MD
+文件：离子战机.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY
+文件：zerowing.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/megadrive/MD hack(picodrive)
+文件：零翼战机.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/megadrive/MD
+文件：零翼战机.zip
+类型：
+说明：
+
+[飞机射击] L 零翼战机
+平台目录：/userdata/roms/pcenginecd
+文件：零翼战机.chd
+类型：
+说明：《零翼战机》是日本游戏制造商TOAPLAN公司制作的一款飞行射击游戏。在游戏中，玩家将扮演一个孤胆英雄，将宇宙从邪恶势力中拯救出来。与其他卷轴射击游戏相似，游戏的目的是击毁出现在萤幕上的所有敌人，同时还要躲开敌人的炮火、避免和敌人撞击或进入萤幕最前方。游戏有关卡头目和最终头目，当遇到它们时，玩家将会停留直至将它们击败。游戏设有八个关卡——Natols，Legrous，Pleades，Aquese，海底隧道，路障区，白龙和Gerbarra——每关需要玩几分钟，而风格和敌人各有不同。
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：dogyuun.zip
+类型：
+说明：
+
+[飞机射击] L 雷射战机
+平台目录：/userdata/roms/mame
+文件：dogyuun.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：raiden.zip
+类型：
+说明：
+
+[飞机射击] L 雷电
+平台目录：/userdata/roms/mame
+文件：raiden.zip
+类型：
+说明：
+
+[飞机射击] L 雷电
+平台目录：/userdata/roms/pcengine
+文件：雷电.pce
+类型：
+说明：《雷电》是一款超有名的射击游戏，是日本Seibu开发在1990年推出的纵向卷轴射击游戏；雷电的游戏系统与当初东亚Plan推出的「究极虎」的系统极为类似，雷电与究极虎都是早期射击游戏导入「炸弹系统」的代表作。
+
+[飞机射击] L 雷电
+平台目录：/userdata/roms/pcenginecd
+文件：雷电.chd
+类型：
+说明：《雷电》是一款超有名的射击游戏，是日本Seibu开发在1990年推出的纵向卷轴射击游戏；雷电的游戏系统与当初东亚Plan推出的「究极虎」的系统极为类似，雷电与究极虎都是早期射击游戏导入「炸弹系统」的代表作。
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：raiden2.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：raidendx.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/psx/PS1 hack
+文件：雷电DX HACK.chd
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/snes/SFC
+文件：雷电传说.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/snes/SFC hack
+文件：雷电传说.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/megadrive/MD
+文件：雷电传说.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/megadrive/MD hack(picodrive)
+文件：雷电战机.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：rdft.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：rdft2.zip
+类型：
+说明：
+
+[飞机射击] L 雷电战机3D
+平台目录：/userdata/roms/n64
+文件：雷电战机3D.n64
+类型：
+说明：《雷电战机3D》游戏秉承“攻击是最好的防御”、“在被击中前就先攻击”的理念，不但要攻击、更要将画面上所有的敌人全部清光才能获得高分，至于哪些敌人会出现在什么地方、要如何把敌人秒杀，都是需要玩家的注意力以及经验了。游戏有十 六大关卡，丰富的敌机队形，四个性格各异的BOSS，给玩家带来足够的挑战和丰富的游戏快感。玩家可以选择三种功能不同的飞机参加战斗 ，体验不同的飞行之梦。
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：rfjet.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/nes/FC
+文件：雷电节奏.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/nes/FC hack
+文件：雷电节奏.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY
+文件：thunderx.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY
+文件：thndrx2.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/psx/PS1 hack
+文件：雷霆战机5 HACK.chd
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/nes/FC hack
+文件：梦幻战机.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：imgfight.zip
+类型：
+说明：
+
+[飞机射击] M 梦幻战机
+平台目录：/userdata/roms/pcengine
+文件：梦幻战机.pce
+类型：
+说明：《梦幻战机》是IREM早期为PCE主机量身打造的一款优秀STG。与同时的同类游戏相比，本作确实有着独特的游戏魅力。特别是对任天堂FC平台造成了强烈的冲击。梦幻战机采用了主流的纵向视点为游戏视点，这让游戏感觉更加接近街机游戏。除去一般必备的武器系统之外，游戏中对于战机自身的四种速度调节是本作的点睛之笔！副枪的加入也让玩家在枪林弹雨之中能够自由穿梭，而灵敏的按键回馈则让玩家的游戏爽快感满点！梦幻战机的游戏难度较高，是STG高手们的必备游戏。如果没有一定的STG基础则很容易就会陷入绝境，喜爱街机风格S
+
+[飞机射击] M 母体战机2000
+平台目录：/userdata/roms/sega32x
+文件：母体战机2000.zip
+类型：
+说明：暂无相关游戏信息！本游戏数据来源于网络，由DeliSoft整理，制作不易，感谢支持！
+
+[飞机射击] 
+平台目录：/userdata/roms/megadrive/MD
+文件：母体战机2000.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/megadrive/MD hack(picodrive)
+文件：鸟人战机.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/megadrive/MD
+文件：鸟人战机.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：omegaf.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：plusalph.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/snes/SFC
+文件：四国战机.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/snes/SFC hack
+文件：四国战机.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：aerofgt.zip
+类型：
+说明：
+
+[飞机射击] S 四国战机
+平台目录：/userdata/roms/mame
+文件：aerofgt.zip
+类型：
+说明：
+
+[飞机射击] S 四国战机 II
+平台目录：/userdata/roms/neogeocd
+文件：四国战机 II.chd
+类型：
+说明：《四国战机 II》是Video System利用NEO.GEO引擎制作的Aero Fighters第二作，该作的游戏画面比前作有很大的提升，屏幕也改成了宽屏的。游戏在前作的基础上又添加了几名新人，而且在选人上也没有国家限制了，1P和2P可以自由选择自己喜欢的战机。火力攻击升到MAX后持续一会就降级的设定依然存在，所以提升火力的“P”就成了关键。该游戏的人设非常成功，无论是忍者、海豚、天才儿童、“一日司令”等都给人留下了非常深刻的印象，游戏的音乐也是非常出色。无论从各方面看都是一款非常优秀的游戏。
+
+[飞机射击] S 四国战机 III
+平台目录：/userdata/roms/neogeocd
+文件：四国战机 III.chd
+类型：
+说明：《四国战机 III》是一款空战街机游戏，该系列的正统译名是“音速之翼”或者“长空斗士”，不过“四国战机”依然是国内玩家所最认可的。四国战机3是系列第三作，与前作一样是使用MVS主板制作，同样是横向宽屏。流畅的手感、靓丽的角色、超炫的画面、劲爆的音乐，都给国内玩家留下了非常深的印象。灵活多变的版面更令玩家们常玩常新，爱不释手。因为游戏中可以选择四个国家的战机，所以被国内玩家昵称为四国战机；游戏移植到家用平台后，更名为Sonic Wings，所以亦有玩家爱称为音速战机。
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY
+文件：sonicwi2.zip
+类型：
+说明：
+
+[飞机射击] S 四国战机2
+平台目录：/userdata/roms/mame
+文件：sonicwi2.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY
+文件：sonicwi3.zip
+类型：
+说明：
+
+[飞机射击] S 四国战机3
+平台目录：/userdata/roms/mame
+文件：sonicwi3.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/megadrive/MD hack(picodrive)
+文件：生化战机.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/snes/SFC hack
+文件：生化金属战机.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/megadrive/MD hack(picodrive)
+文件：神圣战机.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY
+文件：hyprduel.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY
+文件：viewpoin.zip
+类型：
+说明：
+
+[飞机射击] S 视觉战机
+平台目录：/userdata/roms/neogeo
+文件：viewpoin.zip
+类型：Shoot'em up / Diagonal
+说明：《Viewpoint》是一款传统的自上而下的正交视角游戏，类似于《Zaxxon》。PlayStation和Saturn版本采用了3D渲染的纹理贴图，与其他主要采用阴影多边形的版本不同。一名或两名玩家（在热座或合作模式下）控制着一艘装备了激光炮的飞船，该激光炮可以通过按住射击按钮进行充电以获得更强的爆炸力。除了主武器外，还有三种特殊武器可用：一排火焰，以波浪状清除屏幕；类似新星的爆炸；以及一排球形绿色寻的导弹。
+
+[飞机射击] S 视觉战机
+平台目录：/userdata/roms/neogeocd
+文件：视觉战机.chd
+类型：
+说明：《视觉战机》(Viewpoint)是一款街机上的经典射击游戏，游戏以横版45度斜度角为基础，结合空战与陆战的特点而开发的空战射击游戏，从视觉上添加了从来没有的冲激，所以最终命名为视觉战机。
+
+[飞机射击] 
+平台目录：/userdata/roms/snes/SFC
+文件：太空战斗机 力量.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/snes/SFC
+文件：太空战斗机 双子.zip
+类型：
+说明：
+
+[飞机射击] T 太空战斗机 外传
+平台目录：/userdata/roms/mame
+文件：dariusg.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/megadrive/MD
+文件：太空战斗机2.zip
+类型：
+说明：
+
+[飞机射击] T 太空战斗机Plus
+平台目录：/userdata/roms/pcengine
+文件：太空战斗机Plus.pce
+类型：
+说明：《太空战斗机Plus》是一款飞行射击类游戏。初识该系列的游戏是在MAME模拟器上，运行以后着实被那个架势吓了一跳——超高的分辨率，但只是用到了屏幕中间的那一长条。查了资料才知道街机版的Darius的屏幕是正常屏幕宽度的三倍！PCE版本当然把这个有点夸张的屏幕设置给改掉了。造型酷得不得了的BOSS形象（都是一些远古的巨大生物）还是保留了下来。
+
+[飞机射击] 
+平台目录：/userdata/roms/nes/FC
+文件：太阳系战机.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：hamaway.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：vfive.zip
+类型：
+说明：
+
+[飞机射击] W 威虎战机
+平台目录：/userdata/roms/mame
+文件：varth.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：varth.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/megadrive/MD
+文件：旋风战机.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：nebulray.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：misncrft.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY
+文件：rtype.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY
+文件：rtype2.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY
+文件：rtypeleo.zip
+类型：
+说明：
+
+[飞机射击] Y 异形战机
+平台目录：/userdata/roms/pcenginecd
+文件：异形战机.chd
+类型：
+说明：异形战机（R-Type）是一款横版飞行射击游戏，以其高难度著称。玩家可以控制R-9宇宙飞船以击退邪恶的比多帝国。它就被认为是引领潮流的科幻射击游戏，因为它脱离了其他射击游戏的刻板模式。比如第四关的蜘蛛状生物编织网覆盖了屏幕并阻挡了飞行路径，或者其他关复杂的隧道系统，需要通过策略和反应来应对这些关卡。
+
+[飞机射击] 
+平台目录：/userdata/roms/psx/PS1 hack
+文件：异形战机 HACK.chd
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/snes/SFC
+文件：异形战机3.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/snes/SFC hack
+文件：异形战机3.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：tnextspc.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY
+文件：mustang.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/megadrive/MD hack(picodrive)
+文件：野马战机.zip
+类型：
+说明：
+
+[飞机射击] Y 银星战机
+平台目录：/userdata/roms/megacd
+文件：银星战机.chd
+类型：
+说明：《银星战机》(Silpheed)是Game Arts在1993年于SEGA CD上推出的纵向射击游戏名作。Game Arts将多边形放置在预先渲染的全动态视频背景中，营造出十分出色的3D立体视觉效果，令游戏画面具备十足的魄力，显得非常震撼！
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：vimana.zip
+类型：
+说明：
+
+[飞机射击] 
+平台目录：/userdata/roms/fbneo/FBNEO FLY V
+文件：tharrier.zip
+类型：
+说明：
+
+[飞机射击] Z 最终战机
+平台目录：/userdata/roms/pcengine
+文件：最终战机.pce
+类型：
+说明：《最终战机》是一款优秀的滚动射击游戏，于1991年7月5日在日本 PCE上发布，并且是《星际战士》主要系列的第三款游戏。
+
+[飞机射击] 
+平台目录：/userdata/roms/snes/SFC hack
+文件：重装战机.zip
+类型：
+说明：
+
+[飞机射击] 威虎战机
+平台目录：/userdata/roms/cps1
+文件：varth.zip
+类型：Shoot'em up / Vertical
+说明：《Varth: 雷霆战机》是一款垂直滚动射击街机游戏，于1992年发布。游戏在首次发布后并没有登陆主机平台，但14年后，Digital Eclipse Software将其移植到了PlayStation 2、PSP和Xbox上，作为《Capcom Classics Collection Vol. 2》的一部分。
+
+[麻将] 
+平台目录：/userdata/roms/nes/FC
+文件：AV麻将.zip
+类型：
+说明：
+
+[麻将] 
+平台目录：/userdata/roms/snes/SFC hack
+文件：超级麻将大会.zip
+类型：
+说明：
+
+[麻将] 
+平台目录：/userdata/roms/nes/FC
+文件：东家推落麻将.zip
+类型：
+说明：
+
+[麻将] 
+平台目录：/userdata/roms/nes/FC
+文件：家庭麻将2上海之道.zip
+类型：
+说明：
+
+[麻将] M 美少女麻将 偶像雀士3
+平台目录：/userdata/roms/naomi
+文件：suchie3.zip
+类型：
+说明：《美少女麻将 偶像雀士3》是一款休闲益智类游戏软件。基本的游戏系统虽然是麻将，但是十分丰富的动画情节在游戏中也是重量级的要素之一。并且，游戏中还有“代打”设定，不会玩麻将的玩家也可以轻松看到自己喜欢的东西。
+
+[麻将] M 美少女麻将俱乐部[MSNMJJLB]
+平台目录：/userdata/roms/fds
+文件：Bishoujo Mahjong Club (Japan) (Unl).zip
+类型：Adult
+说明：一款成人麻将游戏，有两个可选女孩和“战斗模式”。在奇怪的分数间隔之间，你会看到选定的女孩脱衣服，伴随着一首不必要的漫长音乐和慢慢填满她的喇叭式对话框的文字，然后她会在闪光灯的照耀下出现，身上就会少掉一件衣服。如果你的得分下降，女孩可以赢回衣服。
+
+[麻将] M 麻将中华儿女 (中国版)
+平台目录：/userdata/roms/mame
+文件：mjchuuka.zip
+类型：
+说明：
+
+[麻将] M 麻将之剑 公主探险外传
+平台目录：/userdata/roms/pcenginecd
+文件：麻将之剑 公主探险外传.chd
+类型：
+说明：暂无相关游戏信息！本游戏数据来源于网络，由闲鱼;勿忘心安整理，制作不易，感谢支持！
+
+[麻将] M 麻将咖啡时间
+平台目录：/userdata/roms/mame
+文件：cafetime.zip
+类型：
+说明：
+
+[麻将] M 麻将娱乐: 美少女名人战[MJYL]
+平台目录：/userdata/roms/fds
+文件：Mahjong Goraku - Bishoujo Meijinsen (Japan) (Unl).zip
+类型：Asiatic board game / Mahjong
+说明：在日本麻将游戏中赢得女性玩家的局数，赢得足够多的局数后，游戏会播放女性角色脱衣的剪辑场景。
+
+[麻将] M 麻将悟空[MJWK]
+平台目录：/userdata/roms/fds
+文件：Professional Mahjong Gokuu (Japan).zip
+类型：Asiatic board game / Mahjong
+说明：专业麻将Gokuu是Famicom第三款基于麻将的游戏，麻将是在中国和日本流行的竞技瓷砖游戏。这是一个四人版本的游戏，这通常是游戏在现实生活中的玩法，尽管在这个时代的模拟中并不常见，因为三个人工智能对手需要额外的计算能力。作为一个“专业”的麻将游戏，有机会玩一种模式，玩家可以事先对结果进行赌博。获得或损失的现金数量通常取决于中奖牌的质量，但偶尔玩家也可以在获胜时下注以增加他们的收益（当然，如果其他人赢了手牌，以这种方式赌博的任何钱都会丢失）。
+
+[麻将] 
+平台目录：/userdata/roms/nes/FC
+文件：四川麻将 海滩篇.zip
+类型：
+说明：
+
+[麻将] S 水果麻将1-麻将游戏[SGMJ]
+平台目录：/userdata/roms/fds
+文件：Fruits Mahjong 1 Disk #1 - Dai H Taikai (Japan) (Unl).zip
+类型：Adult / Mahjong
+说明：成人麻将游戏。
+
+[麻将] S 水果麻将2-心跳女孩-1号盘[SGMJ]
+平台目录：/userdata/roms/fds
+文件：Fruits Mahjong 2 Disk #2 - Tokimeki Gals (Japan) (Unl).zip
+类型：Adult / Mahjong
+说明：成人麻将游戏。
+
+[麻将] S 水果麻将2-心跳女孩-2号盘[SGMJ]
+平台目录：/userdata/roms/fds
+文件：Fruits Mahjong 2 Disk #3 - Yonin to Dai H Taikai (Japan) (Unl).zip
+类型：Adult / Mahjong
+说明：成人麻将游戏。
+
+[麻将] S 水果麻将3-四人天使组-1号盘[SGMJ]
+平台目录：/userdata/roms/fds
+文件：Fruits Mahjong 3 Disk #4 - Yonin no Tenshi Tachi (Japan) (Unl).zip
+类型：Adult / Mahjong
+说明：成人麻将游戏。
+
+[麻将] S 水果麻将3-四人天使组-2号盘[SGMJ]
+平台目录：/userdata/roms/fds
+文件：Fruits Mahjong 3 Disk #5 - Tottemo H na Gogo (Japan) (Unl).zip
+类型：Adult / Mahjong
+说明：成人麻将游戏。
+
+[麻将] S 水果麻将4-美少女在线-1号盘[SGMJ]
+平台目录：/userdata/roms/fds
+文件：Fruits Mahjong 4 Disk #6 - Bishoujo Connection (Japan) (Unl).zip
+类型：Adult / Mahjong
+说明：成人麻将游戏。
+
+[麻将] S 水果麻将4-美少女在线-2号盘[SGMJ]
+平台目录：/userdata/roms/fds
+文件：Fruits Mahjong 4 Disk #7 - Daitan H na Hirusagari (Japan) (Unl).zip
+类型：Adult / Mahjong
+说明：成人麻将游戏。
+
+[麻将] X 性感偶像麻将
+平台目录：/userdata/roms/pcenginecd
+文件：性感偶像麻将.chd
+类型：
+说明：暂无相关游戏信息！本游戏数据来源于网络，由闲鱼;勿忘心安整理，制作不易，感谢支持！
