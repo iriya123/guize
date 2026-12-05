@@ -1,0 +1,4185 @@
+[root@BATOCERA ~]# python - <<'PY'
+> import xml.etree.ElementTree as ET
+> from pathlib import Path
+> from collections import defaultdict
+>
+> base = Path("/userdata/roms/nes")
+> xmls = sorted(base.rglob("gamelist.xml"))
+> rom_ext = {".nes", ".zip", ".7z", ".unf", ".unif", ".fds", ".nsf"}
+> media_tags = ("image", "video", "thumbnail", "marquee")
+>
+> listed = defaultdict(list)
+> missing_rom = []
+> missing_media = []
+>
+> for xml in xmls:
+>     root = ET.parse(xml).getroot()
+>
+>     for g in root.findall("game"):
+>         name = (g.findtext("name") or "").strip()
+>         p = (g.findtext("path") or "").strip()
+>
+>         if p:
+>             actual = (base / p).resolve()
+>             listed[str(actual)].append(
+>                 (xml.relative_to(base), name, p)
+>             )
+>             if not actual.is_file():
+>                 missing_rom.append(
+>                     (xml.relative_to(base), name, p)
+>                 )
+>
+>         for tag in media_tags:
+>             mp = (g.findtext(tag) or "").strip()
+>             if not mp:
+>                 continue
+>             actual = (base / mp).resolve()
+>             if not actual.is_file():
+>                 missing_media.append(
+>                     (xml.relative_to(base), name, tag, mp)
+>                 )
+>
+> roms = {
+>     str(f.resolve()) for f in base.rglob("*")
+>     if f.is_file() and f.suffix.lower() in rom_ext
+> }
+> registered = set(listed)
+>
+> print("===== 1. 真正缺失的 ROM =====")
+> for xml, name, p in missing_rom:
+>     print(f"{xml} | {name} | {p}")
+> print("缺失数量：", len(missing_rom))
+>
+> print("\n===== 2. 真正未登记的 ROM =====")
+> unregistered = sorted(roms - registered)
+> for p in unregistered:
+>     print(Path(p).relative_to(base))
+> print("未登记数量：", len(unregistered))
+>
+> print("\n===== 3. 真正缺失的媒体 =====")
+> for xml, name, tag, p in missing_media:
+>     print(f"{xml} | {name} | {tag} | {p}")
+> print("缺失数量：", len(missing_media))
+>
+> print("\n===== 4. 跨 gamelist 重复登记 =====")
+> duplicates = {
+>     p: entries for p, entries in listed.items()
+>     if len(entries) > 1
+> }
+> for p, entries in sorted(duplicates.items()):
+>     print("\nROM：", Path(p).relative_to(base)
+>           if Path(p).is_relative_to(base) else p)
+>     for xml, name, raw in entries:
+>         print(f"  {xml} | {name} | {raw}")
+> print("重复 ROM 数量：", len(duplicates))
+>
+> print("\n===== 检查结束：未修改任何文件 =====")
+> PY
+===== 1. 真正缺失的 ROM =====
+FC/gamelist.xml | 飞行空战 1943 | ./FC/1943.zip
+FC/gamelist.xml | 8只眼 | ./FC/8只眼.zip
+FC/gamelist.xml | 埃及历险记 | ./FC/埃及历险记.zip
+FC/gamelist.xml | 飞行空战 1943 | ./FC hack/1943.zip
+FC/gamelist.xml | 飞行空战 1944 | ./FC hack/1944.zip
+FC/gamelist.xml | 闯关冒险 彩虹岛 | ./FC hack/彩虹岛.zip
+FC hack/gamelist.xml | 飞行空战 1943 | ./FC hack/1943.zip
+FC hack/gamelist.xml | 飞行空战 1944 | ./FC hack/1944.zip
+FC hack/gamelist.xml | 闯关冒险 彩虹岛 | ./FC hack/彩虹岛.zip
+gamelist.xml | 彩虹岛 | ./FC hack/彩虹岛.zip
+缺失数量： 10
+
+===== 2. 真正未登记的 ROM =====
+2048 (tsone).nes
+Blue Shadow.zip
+未登记数量： 2
+
+===== 3. 真正缺失的媒体 =====
+FC/gamelist.xml | 闯关冒险 彩虹岛 | image | ./FC hack/media/彩虹岛/boxFront.jpg
+FC/gamelist.xml | 闯关冒险 彩虹岛 | video | ./FC hack/media/彩虹岛/video.mp4
+FC hack/gamelist.xml | 闯关冒险 彩虹岛 | image | ./FC hack/media/彩虹岛/boxFront.jpg
+FC hack/gamelist.xml | 闯关冒险 彩虹岛 | video | ./FC hack/media/彩虹岛/video.mp4
+gamelist.xml | 彩虹岛 | image | ./FC hack/media/彩虹岛/boxFront.jpg
+gamelist.xml | 彩虹岛 | video | ./FC hack/media/彩虹岛/video.mp4
+缺失数量： 6
+
+===== 4. 跨 gamelist 重复登记 =====
+
+ROM： FC hack/1943.zip
+  FC/gamelist.xml | 飞行空战 1943 | ./FC hack/1943.zip
+  FC hack/gamelist.xml | 飞行空战 1943 | ./FC hack/1943.zip
+
+ROM： FC hack/1943汉化版.zip
+  FC/gamelist.xml | 飞行空战 1943汉化版 | ./FC hack/1943汉化版.zip
+  FC hack/gamelist.xml | 飞行空战 1943汉化版 | ./FC hack/1943汉化版.zip
+  gamelist.xml | 1943汉化版 | ./FC hack/1943汉化版.zip
+
+ROM： FC hack/1944.zip
+  FC/gamelist.xml | 飞行空战 1944 | ./FC hack/1944.zip
+  FC hack/gamelist.xml | 飞行空战 1944 | ./FC hack/1944.zip
+
+ROM： FC hack/1945.zip
+  FC/gamelist.xml | 飞行空战 1 其它类型 1945 | ./FC hack/1945.zip
+  FC hack/gamelist.xml | 飞行空战 1 其它类型 1945 | ./FC hack/1945.zip
+  gamelist.xml | 1 其它类型 1945 | ./FC hack/1945.zip
+
+ROM： FC hack/B计划.zip
+  FC/gamelist.xml | B计划 | ./FC hack/B计划.zip
+  FC hack/gamelist.xml | B计划 | ./FC hack/B计划.zip
+  gamelist.xml | B计划 | ./FC hack/B计划.zip
+
+ROM： FC hack/FC原人.zip
+  FC/gamelist.xml | FC原人 | ./FC hack/FC原人.zip
+  FC hack/gamelist.xml | FC原人 | ./FC hack/FC原人.zip
+  gamelist.xml | FC原人 | ./FC hack/FC原人.zip
+
+ROM： FC hack/JUJU传说.zip
+  FC/gamelist.xml | JUJU传说 | ./FC hack/JUJU传说.zip
+  FC hack/gamelist.xml | JUJU传说 | ./FC hack/JUJU传说.zip
+  gamelist.xml | JUJU传说 | ./FC hack/JUJU传说.zip
+
+ROM： FC hack/MD超级忍2.zip
+  FC/gamelist.xml | MD超级忍2 | ./FC hack/MD超级忍2.zip
+  FC hack/gamelist.xml | MD超级忍2 | ./FC hack/MD超级忍2.zip
+  gamelist.xml | MD超级忍2 | ./FC hack/MD超级忍2.zip
+
+ROM： FC hack/Q版沙罗曼蛇.zip
+  FC/gamelist.xml | Q版沙罗曼蛇 | ./FC hack/Q版沙罗曼蛇.zip
+  FC hack/gamelist.xml | Q版沙罗曼蛇 | ./FC hack/Q版沙罗曼蛇.zip
+  gamelist.xml | Q版沙罗曼蛇 | ./FC hack/Q版沙罗曼蛇.zip
+
+ROM： FC hack/SD英雄总决战.zip
+  FC/gamelist.xml | SD英雄总决战 | ./FC hack/SD英雄总决战.zip
+  FC hack/gamelist.xml | SD英雄总决战 | ./FC hack/SD英雄总决战.zip
+  gamelist.xml | SD英雄总决战 | ./FC hack/SD英雄总决战.zip
+
+ROM： FC hack/七宝奇谋1.zip
+  FC/gamelist.xml | 闯关冒险 七宝奇谋1 | ./FC hack/七宝奇谋1.zip
+  FC hack/gamelist.xml | 闯关冒险 七宝奇谋1 | ./FC hack/七宝奇谋1.zip
+  gamelist.xml | 七宝奇谋1 | ./FC hack/七宝奇谋1.zip
+
+ROM： FC hack/七宝奇谋2.zip
+  FC/gamelist.xml | 闯关冒险 七宝奇谋2 | ./FC hack/七宝奇谋2.zip
+  FC hack/gamelist.xml | 闯关冒险 七宝奇谋2 | ./FC hack/七宝奇谋2.zip
+  gamelist.xml | 七宝奇谋2 | ./FC hack/七宝奇谋2.zip
+
+ROM： FC hack/三只小猪.zip
+  FC/gamelist.xml | 飞行空战 三只小猪 | ./FC hack/三只小猪.zip
+  FC hack/gamelist.xml | 飞行空战 三只小猪 | ./FC hack/三只小猪.zip
+  gamelist.xml | 三只小猪 | ./FC hack/三只小猪.zip
+
+ROM： FC hack/三国志2 霸王的大陆.zip
+  FC/gamelist.xml | 三国志2 霸王的大陆 | ./FC hack/三国志2 霸王的大陆.zip
+  FC hack/gamelist.xml | 三国志2 霸王的大陆 | ./FC hack/三国志2 霸王的大陆.zip
+  gamelist.xml | 三国志2 霸王的大陆 | ./FC hack/三国志2 霸王的大陆.zip
+
+ROM： FC hack/三国志2 霸王的大陆超级版.zip
+  FC/gamelist.xml | 三国志2 霸王的大陆超级版 | ./FC hack/三国志2 霸王的大陆超级版.zip
+  FC hack/gamelist.xml | 三国志2 霸王的大陆超级版 | ./FC hack/三国志2 霸王的大陆超级版.zip
+  gamelist.xml | 三国志2 霸王的大陆超级版 | ./FC hack/三国志2 霸王的大陆超级版.zip
+
+ROM： FC hack/三目童子汉化版1.zip
+  FC/gamelist.xml | 三目童子汉化版1 | ./FC hack/三目童子汉化版1.zip
+  FC hack/gamelist.xml | 三目童子汉化版1 | ./FC hack/三目童子汉化版1.zip
+  gamelist.xml | 三目童子汉化版1 | ./FC hack/三目童子汉化版1.zip
+
+ROM： FC hack/三目童子汉化版2.zip
+  FC/gamelist.xml | 三目童子汉化版2 | ./FC hack/三目童子汉化版2.zip
+  FC hack/gamelist.xml | 三目童子汉化版2 | ./FC hack/三目童子汉化版2.zip
+  gamelist.xml | 三目童子汉化版2 | ./FC hack/三目童子汉化版2.zip
+
+ROM： FC hack/三目童子超级版.zip
+  FC/gamelist.xml | 三目童子超级版 | ./FC hack/三目童子超级版.zip
+  FC hack/gamelist.xml | 三目童子超级版 | ./FC hack/三目童子超级版.zip
+  gamelist.xml | 三目童子超级版 | ./FC hack/三目童子超级版.zip
+
+ROM： FC hack/三目童子速射版.zip
+  FC/gamelist.xml | 三目童子速射版 | ./FC hack/三目童子速射版.zip
+  FC hack/gamelist.xml | 三目童子速射版 | ./FC hack/三目童子速射版.zip
+  gamelist.xml | 三目童子速射版 | ./FC hack/三目童子速射版.zip
+
+ROM： FC hack/上尉密令.zip
+  FC/gamelist.xml | 飞行空战 上尉密令 | ./FC hack/上尉密令.zip
+  FC hack/gamelist.xml | 飞行空战 上尉密令 | ./FC hack/上尉密令.zip
+  gamelist.xml | 上尉密令 | ./FC hack/上尉密令.zip
+
+ROM： FC hack/丛林王子.zip
+  FC/gamelist.xml | 飞行空战 丛林王子 | ./FC hack/丛林王子.zip
+  FC hack/gamelist.xml | 飞行空战 丛林王子 | ./FC hack/丛林王子.zip
+  gamelist.xml | 丛林王子 | ./FC hack/丛林王子.zip
+
+ROM： FC hack/中东战争.zip
+  FC/gamelist.xml | 飞行空战 中东战争 | ./FC hack/中东战争.zip
+  FC hack/gamelist.xml | 飞行空战 中东战争 | ./FC hack/中东战争.zip
+  gamelist.xml | 中东战争 | ./FC hack/中东战争.zip
+
+ROM： FC hack/中东战争汉化版.zip
+  FC/gamelist.xml | 飞行空战 中东战争汉化版 | ./FC hack/中东战争汉化版.zip
+  FC hack/gamelist.xml | 飞行空战 中东战争汉化版 | ./FC hack/中东战争汉化版.zip
+  gamelist.xml | 中东战争汉化版 | ./FC hack/中东战争汉化版.zip
+
+ROM： FC hack/中华大仙.zip
+  FC/gamelist.xml | 飞行空战 中华大仙 | ./FC hack/中华大仙.zip
+  FC hack/gamelist.xml | 飞行空战 中华大仙 | ./FC hack/中华大仙.zip
+  gamelist.xml | 中华大仙 | ./FC hack/中华大仙.zip
+
+ROM： FC hack/中国象棋.zip
+  FC/gamelist.xml | 飞行空战 中国象棋 | ./FC hack/中国象棋.zip
+  FC hack/gamelist.xml | 飞行空战 中国象棋 | ./FC hack/中国象棋.zip
+  gamelist.xml | 中国象棋 | ./FC hack/中国象棋.zip
+
+ROM： FC hack/中国象棋Select切棋子版.zip
+  FC/gamelist.xml | 飞行空战 中国象棋Select切棋子版 | ./FC hack/中国象棋Select切棋子版.zip
+  FC hack/gamelist.xml | 飞行空战 中国象棋Select切棋子版 | ./FC hack/中国象棋Select切棋子版.zip
+  gamelist.xml | 中国象棋Select切棋子版 | ./FC hack/中国象棋Select切棋子版.zip
+
+ROM： FC hack/义龟报恩.zip
+  FC/gamelist.xml | 飞行空战 义龟报恩 | ./FC hack/义龟报恩.zip
+  FC hack/gamelist.xml | 飞行空战 义龟报恩 | ./FC hack/义龟报恩.zip
+  gamelist.xml | 义龟报恩 | ./FC hack/义龟报恩.zip
+
+ROM： FC hack/九人街霸降龙版.zip
+  FC/gamelist.xml | 闯关冒险 九人街霸降龙版 | ./FC hack/九人街霸降龙版.zip
+  FC hack/gamelist.xml | 闯关冒险 九人街霸降龙版 | ./FC hack/九人街霸降龙版.zip
+  gamelist.xml | 九人街霸降龙版 | ./FC hack/九人街霸降龙版.zip
+
+ROM： FC hack/亚当斯一家.zip
+  FC/gamelist.xml | 飞行空战 亚当斯一家 | ./FC hack/亚当斯一家.zip
+  FC hack/gamelist.xml | 飞行空战 亚当斯一家 | ./FC hack/亚当斯一家.zip
+  gamelist.xml | 亚当斯一家 | ./FC hack/亚当斯一家.zip
+
+ROM： FC hack/人间兵器.zip
+  FC/gamelist.xml | 飞行空战 人间兵器 | ./FC hack/人间兵器.zip
+  FC hack/gamelist.xml | 飞行空战 人间兵器 | ./FC hack/人间兵器.zip
+  gamelist.xml | 人间兵器 | ./FC hack/人间兵器.zip
+
+ROM： FC hack/人间兵器汉化版.zip
+  FC/gamelist.xml | 飞行空战 人间兵器汉化版 | ./FC hack/人间兵器汉化版.zip
+  FC hack/gamelist.xml | 飞行空战 人间兵器汉化版 | ./FC hack/人间兵器汉化版.zip
+  gamelist.xml | 人间兵器汉化版 | ./FC hack/人间兵器汉化版.zip
+
+ROM： FC hack/企鹅先生.zip
+  FC/gamelist.xml | 飞行空战 企鹅先生 | ./FC hack/企鹅先生.zip
+  FC hack/gamelist.xml | 飞行空战 企鹅先生 | ./FC hack/企鹅先生.zip
+  gamelist.xml | 企鹅先生 | ./FC hack/企鹅先生.zip
+
+ROM： FC hack/侏罗纪公园.zip
+  FC/gamelist.xml | 飞行空战 侏罗纪公园 | ./FC hack/侏罗纪公园.zip
+  FC hack/gamelist.xml | 飞行空战 侏罗纪公园 | ./FC hack/侏罗纪公园.zip
+  gamelist.xml | 侏罗纪公园 | ./FC hack/侏罗纪公园.zip
+
+ROM： FC hack/假面忍者花丸.zip
+  FC/gamelist.xml | 飞行空战 假面忍者花丸 | ./FC hack/假面忍者花丸.zip
+  FC hack/gamelist.xml | 飞行空战 假面忍者花丸 | ./FC hack/假面忍者花丸.zip
+  gamelist.xml | 假面忍者花丸 | ./FC hack/假面忍者花丸.zip
+
+ROM： FC hack/假面忍者赤影.zip
+  FC/gamelist.xml | 飞行空战 假面忍者赤影 | ./FC hack/假面忍者赤影.zip
+  FC hack/gamelist.xml | 飞行空战 假面忍者赤影 | ./FC hack/假面忍者赤影.zip
+  gamelist.xml | 假面忍者赤影 | ./FC hack/假面忍者赤影.zip
+
+ROM： FC hack/兔宝宝1.zip
+  FC/gamelist.xml | 飞行空战 兔宝宝1 | ./FC hack/兔宝宝1.zip
+  FC hack/gamelist.xml | 飞行空战 兔宝宝1 | ./FC hack/兔宝宝1.zip
+  gamelist.xml | 兔宝宝1 | ./FC hack/兔宝宝1.zip
+
+ROM： FC hack/兔宝宝1汉化版.zip
+  FC/gamelist.xml | 飞行空战 兔宝宝1汉化版 | ./FC hack/兔宝宝1汉化版.zip
+  FC hack/gamelist.xml | 飞行空战 兔宝宝1汉化版 | ./FC hack/兔宝宝1汉化版.zip
+  gamelist.xml | 兔宝宝1汉化版 | ./FC hack/兔宝宝1汉化版.zip
+
+ROM： FC hack/兔宝宝2.zip
+  FC/gamelist.xml | 飞行空战 兔宝宝2 | ./FC hack/兔宝宝2.zip
+  FC hack/gamelist.xml | 飞行空战 兔宝宝2 | ./FC hack/兔宝宝2.zip
+  gamelist.xml | 兔宝宝2 | ./FC hack/兔宝宝2.zip
+
+ROM： FC hack/兔宝宝2汉化版.zip
+  FC/gamelist.xml | 飞行空战 兔宝宝2汉化版 | ./FC hack/兔宝宝2汉化版.zip
+  FC hack/gamelist.xml | 飞行空战 兔宝宝2汉化版 | ./FC hack/兔宝宝2汉化版.zip
+  gamelist.xml | 兔宝宝2汉化版 | ./FC hack/兔宝宝2汉化版.zip
+
+ROM： FC hack/六三四之剑.zip
+  FC/gamelist.xml | 飞行空战 六三四之剑 | ./FC hack/六三四之剑.zip
+  FC hack/gamelist.xml | 飞行空战 六三四之剑 | ./FC hack/六三四之剑.zip
+  gamelist.xml | 六三四之剑 | ./FC hack/六三四之剑.zip
+
+ROM： FC hack/兵蜂1.zip
+  FC/gamelist.xml | 飞行空战 兵蜂1 | ./FC hack/兵蜂1.zip
+  FC hack/gamelist.xml | 飞行空战 兵蜂1 | ./FC hack/兵蜂1.zip
+  gamelist.xml | 兵蜂1 | ./FC hack/兵蜂1.zip
+
+ROM： FC hack/兵蜂2.zip
+  FC/gamelist.xml | 飞行空战 兵蜂2 | ./FC hack/兵蜂2.zip
+  FC hack/gamelist.xml | 飞行空战 兵蜂2 | ./FC hack/兵蜂2.zip
+  gamelist.xml | 兵蜂2 | ./FC hack/兵蜂2.zip
+
+ROM： FC hack/兵蜂3.zip
+  FC/gamelist.xml | 飞行空战 兵蜂3 | ./FC hack/兵蜂3.zip
+  FC hack/gamelist.xml | 飞行空战 兵蜂3 | ./FC hack/兵蜂3.zip
+  gamelist.xml | 兵蜂3 | ./FC hack/兵蜂3.zip
+
+ROM： FC hack/兽王记.zip
+  FC/gamelist.xml | 闯关冒险 S 其它类型 兽王记 | ./FC hack/兽王记.zip
+  FC hack/gamelist.xml | 闯关冒险 S 其它类型 兽王记 | ./FC hack/兽王记.zip
+  gamelist.xml | 兽王记 | ./FC hack/兽王记.zip
+
+ROM： FC hack/冒险岛1无敌版.zip
+  FC/gamelist.xml | 冒险岛1无敌版 | ./FC hack/冒险岛1无敌版.zip
+  FC hack/gamelist.xml | 冒险岛1无敌版 | ./FC hack/冒险岛1无敌版.zip
+  gamelist.xml | 冒险岛1无敌版 | ./FC hack/冒险岛1无敌版.zip
+
+ROM： FC hack/冒险岛1汉化版.zip
+  FC/gamelist.xml | 冒险岛1汉化版 | ./FC hack/冒险岛1汉化版.zip
+  FC hack/gamelist.xml | 冒险岛1汉化版 | ./FC hack/冒险岛1汉化版.zip
+  gamelist.xml | 冒险岛1汉化版 | ./FC hack/冒险岛1汉化版.zip
+
+ROM： FC hack/冒险岛2换龙版.zip
+  FC/gamelist.xml | 冒险岛2换龙版 | ./FC hack/冒险岛2换龙版.zip
+  FC hack/gamelist.xml | 冒险岛2换龙版 | ./FC hack/冒险岛2换龙版.zip
+  gamelist.xml | 冒险岛2换龙版 | ./FC hack/冒险岛2换龙版.zip
+
+ROM： FC hack/冒险岛2无敌版.zip
+  FC/gamelist.xml | 冒险岛2无敌版 | ./FC hack/冒险岛2无敌版.zip
+  FC hack/gamelist.xml | 冒险岛2无敌版 | ./FC hack/冒险岛2无敌版.zip
+  gamelist.xml | 冒险岛2无敌版 | ./FC hack/冒险岛2无敌版.zip
+
+ROM： FC hack/冒险岛2汉化版.zip
+  FC/gamelist.xml | 冒险岛2汉化版 | ./FC hack/冒险岛2汉化版.zip
+  FC hack/gamelist.xml | 冒险岛2汉化版 | ./FC hack/冒险岛2汉化版.zip
+  gamelist.xml | 冒险岛2汉化版 | ./FC hack/冒险岛2汉化版.zip
+
+ROM： FC hack/冒险岛3可视化.zip
+  FC/gamelist.xml | 冒险岛3可视化 | ./FC hack/冒险岛3可视化.zip
+  FC hack/gamelist.xml | 冒险岛3可视化 | ./FC hack/冒险岛3可视化.zip
+  gamelist.xml | 冒险岛3可视化 | ./FC hack/冒险岛3可视化.zip
+
+ROM： FC hack/冒险岛3汉化版.zip
+  FC/gamelist.xml | 冒险岛3汉化版 | ./FC hack/冒险岛3汉化版.zip
+  FC hack/gamelist.xml | 冒险岛3汉化版 | ./FC hack/冒险岛3汉化版.zip
+  gamelist.xml | 冒险岛3汉化版 | ./FC hack/冒险岛3汉化版.zip
+
+ROM： FC hack/冒险岛4可视化.zip
+  FC/gamelist.xml | 冒险岛4可视化 | ./FC hack/冒险岛4可视化.zip
+  FC hack/gamelist.xml | 冒险岛4可视化 | ./FC hack/冒险岛4可视化.zip
+  gamelist.xml | 冒险岛4可视化 | ./FC hack/冒险岛4可视化.zip
+
+ROM： FC hack/冒险岛4汉化版.zip
+  FC/gamelist.xml | 冒险岛4汉化版 | ./FC hack/冒险岛4汉化版.zip
+  FC hack/gamelist.xml | 冒险岛4汉化版 | ./FC hack/冒险岛4汉化版.zip
+  gamelist.xml | 冒险岛4汉化版 | ./FC hack/冒险岛4汉化版.zip
+
+ROM： FC hack/凯蒂猫冒险.zip
+  FC/gamelist.xml | 飞行空战 凯蒂猫冒险 | ./FC hack/凯蒂猫冒险.zip
+  FC hack/gamelist.xml | 飞行空战 凯蒂猫冒险 | ./FC hack/凯蒂猫冒险.zip
+  gamelist.xml | 凯蒂猫冒险 | ./FC hack/凯蒂猫冒险.zip
+
+ROM： FC hack/列车寻宝.zip
+  FC/gamelist.xml | 飞行空战 列车寻宝 | ./FC hack/列车寻宝.zip
+  FC hack/gamelist.xml | 飞行空战 列车寻宝 | ./FC hack/列车寻宝.zip
+  gamelist.xml | 列车寻宝 | ./FC hack/列车寻宝.zip
+
+ROM： FC hack/前线.zip
+  FC/gamelist.xml | 飞行空战 前线 | ./FC hack/前线.zip
+  FC hack/gamelist.xml | 飞行空战 前线 | ./FC hack/前线.zip
+  gamelist.xml | 前线 | ./FC hack/前线.zip
+
+ROM： FC hack/剑王.zip
+  FC/gamelist.xml | 飞行空战 剑王 | ./FC hack/剑王.zip
+  FC hack/gamelist.xml | 飞行空战 剑王 | ./FC hack/剑王.zip
+  gamelist.xml | 剑王 | ./FC hack/剑王.zip
+
+ROM： FC hack/力量小子.zip
+  FC/gamelist.xml | 飞行空战 力量小子 | ./FC hack/力量小子.zip
+  FC hack/gamelist.xml | 飞行空战 力量小子 | ./FC hack/力量小子.zip
+  gamelist.xml | 力量小子 | ./FC hack/力量小子.zip
+
+ROM： FC hack/加其夫天国与地狱.zip
+  FC/gamelist.xml | 飞行空战 加其夫天国与地狱 | ./FC hack/加其夫天国与地狱.zip
+  FC hack/gamelist.xml | 飞行空战 加其夫天国与地狱 | ./FC hack/加其夫天国与地狱.zip
+  gamelist.xml | 加其夫天国与地狱 | ./FC hack/加其夫天国与地狱.zip
+
+ROM： FC hack/加州提子.zip
+  FC/gamelist.xml | 飞行空战 加州提子 | ./FC hack/加州提子.zip
+  FC hack/gamelist.xml | 飞行空战 加州提子 | ./FC hack/加州提子.zip
+  gamelist.xml | 加州提子 | ./FC hack/加州提子.zip
+
+ROM： FC hack/加纳战机.zip
+  FC/gamelist.xml | 加纳战机 | ./FC hack/加纳战机.zip
+  FC hack/gamelist.xml | 加纳战机 | ./FC hack/加纳战机.zip
+  gamelist.xml | 加纳战机 | ./FC hack/加纳战机.zip
+
+ROM： FC hack/加纳战机汉化版.zip
+  FC/gamelist.xml | 加纳战机汉化版 | ./FC hack/加纳战机汉化版.zip
+  FC hack/gamelist.xml | 加纳战机汉化版 | ./FC hack/加纳战机汉化版.zip
+  gamelist.xml | 加纳战机汉化版 | ./FC hack/加纳战机汉化版.zip
+
+ROM： FC hack/勇士们.zip
+  FC/gamelist.xml | 飞行空战 勇士们 | ./FC hack/勇士们.zip
+  FC hack/gamelist.xml | 飞行空战 勇士们 | ./FC hack/勇士们.zip
+  gamelist.xml | 勇士们 | ./FC hack/勇士们.zip
+
+ROM： FC hack/北斗神拳2.zip
+  FC/gamelist.xml | 闯关冒险 北斗神拳2 | ./FC hack/北斗神拳2.zip
+  FC hack/gamelist.xml | 闯关冒险 北斗神拳2 | ./FC hack/北斗神拳2.zip
+  gamelist.xml | 北斗神拳2 | ./FC hack/北斗神拳2.zip
+
+ROM： FC hack/双截龙1.zip
+  FC/gamelist.xml | 双截龙1 | ./FC hack/双截龙1.zip
+  FC hack/gamelist.xml | 双截龙1 | ./FC hack/双截龙1.zip
+  gamelist.xml | 双截龙1 | ./FC hack/双截龙1.zip
+
+ROM： FC hack/双截龙2BOSS版.zip
+  FC/gamelist.xml | 双截龙2BOSS版 | ./FC hack/双截龙2BOSS版.zip
+  FC hack/gamelist.xml | 双截龙2BOSS版 | ./FC hack/双截龙2BOSS版.zip
+  gamelist.xml | 双截龙2BOSS版 | ./FC hack/双截龙2BOSS版.zip
+
+ROM： FC hack/双截龙2可视化.zip
+  FC/gamelist.xml | 双截龙2可视化 | ./FC hack/双截龙2可视化.zip
+  FC hack/gamelist.xml | 双截龙2可视化 | ./FC hack/双截龙2可视化.zip
+  gamelist.xml | 双截龙2可视化 | ./FC hack/双截龙2可视化.zip
+
+ROM： FC hack/双截龙2汉化版.zip
+  FC/gamelist.xml | 双截龙2汉化版 | ./FC hack/双截龙2汉化版.zip
+  FC hack/gamelist.xml | 双截龙2汉化版 | ./FC hack/双截龙2汉化版.zip
+  gamelist.xml | 双截龙2汉化版 | ./FC hack/双截龙2汉化版.zip
+
+ROM： FC hack/双截龙3BOSS版.zip
+  FC/gamelist.xml | 双截龙3BOSS版 | ./FC hack/双截龙3BOSS版.zip
+  FC hack/gamelist.xml | 双截龙3BOSS版 | ./FC hack/双截龙3BOSS版.zip
+  gamelist.xml | 双截龙3BOSS版 | ./FC hack/双截龙3BOSS版.zip
+
+ROM： FC hack/双截龙3刀魂剑魄无限血.zip
+  FC/gamelist.xml | 双截龙3刀魂剑魄无限血 | ./FC hack/双截龙3刀魂剑魄无限血.zip
+  FC hack/gamelist.xml | 双截龙3刀魂剑魄无限血 | ./FC hack/双截龙3刀魂剑魄无限血.zip
+  gamelist.xml | 双截龙3刀魂剑魄无限血 | ./FC hack/双截龙3刀魂剑魄无限血.zip
+
+ROM： FC hack/双截龙3可视化.zip
+  FC/gamelist.xml | 双截龙3可视化 | ./FC hack/双截龙3可视化.zip
+  FC hack/gamelist.xml | 双截龙3可视化 | ./FC hack/双截龙3可视化.zip
+  gamelist.xml | 双截龙3可视化 | ./FC hack/双截龙3可视化.zip
+
+ROM： FC hack/双截龙3汉化版.zip
+  FC/gamelist.xml | 双截龙3汉化版 | ./FC hack/双截龙3汉化版.zip
+  FC hack/gamelist.xml | 双截龙3汉化版 | ./FC hack/双截龙3汉化版.zip
+  gamelist.xml | 双截龙3汉化版 | ./FC hack/双截龙3汉化版.zip
+
+ROM： FC hack/双蛇城.zip
+  FC/gamelist.xml | 飞行空战 双蛇城 | ./FC hack/双蛇城.zip
+  FC hack/gamelist.xml | 飞行空战 双蛇城 | ./FC hack/双蛇城.zip
+  gamelist.xml | 双蛇城 | ./FC hack/双蛇城.zip
+
+ROM： FC hack/双鹰.zip
+  FC/gamelist.xml | 飞行空战 双鹰 | ./FC hack/双鹰.zip
+  FC hack/gamelist.xml | 飞行空战 双鹰 | ./FC hack/双鹰.zip
+  gamelist.xml | 双鹰 | ./FC hack/双鹰.zip
+
+ROM： FC hack/古巴英雄.zip
+  FC/gamelist.xml | 古巴英雄 | ./FC hack/古巴英雄.zip
+  FC hack/gamelist.xml | 古巴英雄 | ./FC hack/古巴英雄.zip
+  gamelist.xml | 古巴英雄 | ./FC hack/古巴英雄.zip
+
+ROM： FC hack/古巴英雄汉化版.zip
+  FC/gamelist.xml | 古巴英雄汉化版 | ./FC hack/古巴英雄汉化版.zip
+  FC hack/gamelist.xml | 古巴英雄汉化版 | ./FC hack/古巴英雄汉化版.zip
+  gamelist.xml | 古巴英雄汉化版 | ./FC hack/古巴英雄汉化版.zip
+
+ROM： FC hack/吃豆人.zip
+  FC/gamelist.xml | 吃豆人 | ./FC hack/吃豆人.zip
+  FC hack/gamelist.xml | 吃豆人 | ./FC hack/吃豆人.zip
+  gamelist.xml | 吃豆人 | ./FC hack/吃豆人.zip
+
+ROM： FC hack/合金装备1.zip
+  FC/gamelist.xml | 闯关冒险 合金装备1 | ./FC hack/合金装备1.zip
+  FC hack/gamelist.xml | 闯关冒险 合金装备1 | ./FC hack/合金装备1.zip
+  gamelist.xml | 合金装备1 | ./FC hack/合金装备1.zip
+
+ROM： FC hack/合金装备2.zip
+  FC/gamelist.xml | 闯关冒险 合金装备2 | ./FC hack/合金装备2.zip
+  FC hack/gamelist.xml | 闯关冒险 合金装备2 | ./FC hack/合金装备2.zip
+  gamelist.xml | 合金装备2 | ./FC hack/合金装备2.zip
+
+ROM： FC hack/合金风暴.zip
+  FC/gamelist.xml | 合金风暴 | ./FC hack/合金风暴.zip
+  FC hack/gamelist.xml | 合金风暴 | ./FC hack/合金风暴.zip
+  gamelist.xml | 合金风暴 | ./FC hack/合金风暴.zip
+
+ROM： FC hack/吉米克.zip
+  FC/gamelist.xml | 飞行空战 吉米克 | ./FC hack/吉米克.zip
+  FC hack/gamelist.xml | 飞行空战 吉米克 | ./FC hack/吉米克.zip
+  gamelist.xml | 吉米克 | ./FC hack/吉米克.zip
+
+ROM： FC hack/哆啦A梦.zip
+  FC/gamelist.xml | 哆啦A梦 | ./FC hack/哆啦A梦.zip
+  FC hack/gamelist.xml | 哆啦A梦 | ./FC hack/哆啦A梦.zip
+  gamelist.xml | 哆啦A梦 | ./FC hack/哆啦A梦.zip
+
+ROM： FC hack/唐老鸭大冒险1.zip
+  FC/gamelist.xml | 唐老鸭大冒险1 | ./FC hack/唐老鸭大冒险1.zip
+  FC hack/gamelist.xml | 唐老鸭大冒险1 | ./FC hack/唐老鸭大冒险1.zip
+  gamelist.xml | 唐老鸭大冒险1 | ./FC hack/唐老鸭大冒险1.zip
+
+ROM： FC hack/唐老鸭大冒险2.zip
+  FC/gamelist.xml | 唐老鸭大冒险2 | ./FC hack/唐老鸭大冒险2.zip
+  FC hack/gamelist.xml | 唐老鸭大冒险2 | ./FC hack/唐老鸭大冒险2.zip
+  gamelist.xml | 唐老鸭大冒险2 | ./FC hack/唐老鸭大冒险2.zip
+
+ROM： FC hack/嘉蒂外传.zip
+  FC/gamelist.xml | 飞行空战 嘉蒂外传 | ./FC hack/嘉蒂外传.zip
+  FC hack/gamelist.xml | 飞行空战 嘉蒂外传 | ./FC hack/嘉蒂外传.zip
+  gamelist.xml | 嘉蒂外传 | ./FC hack/嘉蒂外传.zip
+
+ROM： FC hack/圣斗士星矢-黄金传说完结篇.zip
+  FC/gamelist.xml | 飞行空战 圣斗士星矢-黄金传说完结篇 | ./FC hack/圣斗士星矢-黄金传说完结篇.zip
+  FC hack/gamelist.xml | 飞行空战 圣斗士星矢-黄金传说完结篇 | ./FC hack/圣斗士星矢-黄金传说完结篇.zip
+  gamelist.xml | 圣斗士星矢-黄金传说完结篇 | ./FC hack/圣斗士星矢-黄金传说完结篇.zip
+
+ROM： FC hack/圣铃传说.zip
+  FC/gamelist.xml | 圣铃传说 | ./FC hack/圣铃传说.zip
+  FC hack/gamelist.xml | 圣铃传说 | ./FC hack/圣铃传说.zip
+  gamelist.xml | 圣铃传说 | ./FC hack/圣铃传说.zip
+
+ROM： FC hack/圣魔术师.zip
+  FC/gamelist.xml | 飞行空战 圣魔术师 | ./FC hack/圣魔术师.zip
+  FC hack/gamelist.xml | 飞行空战 圣魔术师 | ./FC hack/圣魔术师.zip
+  gamelist.xml | 圣魔术师 | ./FC hack/圣魔术师.zip
+
+ROM： FC hack/地底探险.zip
+  FC/gamelist.xml | 地底探险 | ./FC hack/地底探险.zip
+  FC hack/gamelist.xml | 地底探险 | ./FC hack/地底探险.zip
+  gamelist.xml | 地底探险 | ./FC hack/地底探险.zip
+
+ROM： FC hack/地狱极乐丸.zip
+  FC/gamelist.xml | 地狱极乐丸 | ./FC hack/地狱极乐丸.zip
+  FC hack/gamelist.xml | 地狱极乐丸 | ./FC hack/地狱极乐丸.zip
+  gamelist.xml | 地狱极乐丸 | ./FC hack/地狱极乐丸.zip
+
+ROM： FC hack/地球超人.zip
+  FC/gamelist.xml | 地球超人 | ./FC hack/地球超人.zip
+  FC hack/gamelist.xml | 地球超人 | ./FC hack/地球超人.zip
+  gamelist.xml | 地球超人 | ./FC hack/地球超人.zip
+
+ROM： FC hack/坦克大战半屏.zip
+  FC/gamelist.xml | 坦克大战半屏 | ./FC hack/坦克大战半屏.zip
+  FC hack/gamelist.xml | 坦克大战半屏 | ./FC hack/坦克大战半屏.zip
+  gamelist.xml | 坦克大战半屏 | ./FC hack/坦克大战半屏.zip
+
+ROM： FC hack/坦克大战可视化.zip
+  FC/gamelist.xml | 坦克大战可视化 | ./FC hack/坦克大战可视化.zip
+  FC hack/gamelist.xml | 坦克大战可视化 | ./FC hack/坦克大战可视化.zip
+  gamelist.xml | 坦克大战可视化 | ./FC hack/坦克大战可视化.zip
+
+ROM： FC hack/塞尔达传说.zip
+  FC/gamelist.xml | 塞尔达传说 | ./FC hack/塞尔达传说.zip
+  FC hack/gamelist.xml | 塞尔达传说 | ./FC hack/塞尔达传说.zip
+  gamelist.xml | 塞尔达传说 | ./FC hack/塞尔达传说.zip
+
+ROM： FC hack/壮志凌云.zip
+  FC/gamelist.xml | 飞行空战 壮志凌云 | ./FC hack/壮志凌云.zip
+  FC hack/gamelist.xml | 飞行空战 壮志凌云 | ./FC hack/壮志凌云.zip
+  gamelist.xml | 壮志凌云 | ./FC hack/壮志凌云.zip
+
+ROM： FC hack/外星战将换人.zip
+  FC/gamelist.xml | 飞行空战 外星战将换人 | ./FC hack/外星战将换人.zip
+  FC hack/gamelist.xml | 飞行空战 外星战将换人 | ./FC hack/外星战将换人.zip
+  gamelist.xml | 外星战将换人 | ./FC hack/外星战将换人.zip
+
+ROM： FC hack/外星战将无敌.zip
+  FC/gamelist.xml | 飞行空战 外星战将无敌 | ./FC hack/外星战将无敌.zip
+  FC hack/gamelist.xml | 飞行空战 外星战将无敌 | ./FC hack/外星战将无敌.zip
+  gamelist.xml | 外星战将无敌 | ./FC hack/外星战将无敌.zip
+
+ROM： FC hack/大力工头阿源君1.zip
+  FC/gamelist.xml | 大力工头阿源君1 | ./FC hack/大力工头阿源君1.zip
+  FC hack/gamelist.xml | 大力工头阿源君1 | ./FC hack/大力工头阿源君1.zip
+  gamelist.xml | 大力工头阿源君1 | ./FC hack/大力工头阿源君1.zip
+
+ROM： FC hack/大力水手.zip
+  FC/gamelist.xml | 大力水手 | ./FC hack/大力水手.zip
+  FC hack/gamelist.xml | 大力水手 | ./FC hack/大力水手.zip
+  gamelist.xml | 大力水手 | ./FC hack/大力水手.zip
+
+ROM： FC hack/大坦克.zip
+  FC/gamelist.xml | 大坦克 | ./FC hack/大坦克.zip
+  FC hack/gamelist.xml | 大坦克 | ./FC hack/大坦克.zip
+  gamelist.xml | 大坦克 | ./FC hack/大坦克.zip
+
+ROM： FC hack/大蜜蜂.zip
+  FC/gamelist.xml | 大蜜蜂 | ./FC hack/大蜜蜂.zip
+  FC hack/gamelist.xml | 大蜜蜂 | ./FC hack/大蜜蜂.zip
+  gamelist.xml | 大蜜蜂 | ./FC hack/大蜜蜂.zip
+
+ROM： FC hack/大蜜蜂无敌汉化版.zip
+  FC/gamelist.xml | 大蜜蜂无敌汉化版 | ./FC hack/大蜜蜂无敌汉化版.zip
+  FC hack/gamelist.xml | 大蜜蜂无敌汉化版 | ./FC hack/大蜜蜂无敌汉化版.zip
+  gamelist.xml | 大蜜蜂无敌汉化版 | ./FC hack/大蜜蜂无敌汉化版.zip
+
+ROM： FC hack/大蜜蜂无限命汉化版.zip
+  FC/gamelist.xml | 大蜜蜂无限命汉化版 | ./FC hack/大蜜蜂无限命汉化版.zip
+  FC hack/gamelist.xml | 大蜜蜂无限命汉化版 | ./FC hack/大蜜蜂无限命汉化版.zip
+  gamelist.xml | 大蜜蜂无限命汉化版 | ./FC hack/大蜜蜂无限命汉化版.zip
+
+ROM： FC hack/大金刚1.zip
+  FC/gamelist.xml | 大金刚1 | ./FC hack/大金刚1.zip
+  FC hack/gamelist.xml | 大金刚1 | ./FC hack/大金刚1.zip
+  gamelist.xml | 大金刚1 | ./FC hack/大金刚1.zip
+
+ROM： FC hack/大金刚1汉化版.zip
+  FC/gamelist.xml | 大金刚1汉化版 | ./FC hack/大金刚1汉化版.zip
+  FC hack/gamelist.xml | 大金刚1汉化版 | ./FC hack/大金刚1汉化版.zip
+  gamelist.xml | 大金刚1汉化版 | ./FC hack/大金刚1汉化版.zip
+
+ROM： FC hack/大金刚2.zip
+  FC/gamelist.xml | 大金刚2 | ./FC hack/大金刚2.zip
+  FC hack/gamelist.xml | 大金刚2 | ./FC hack/大金刚2.zip
+  gamelist.xml | 大金刚2 | ./FC hack/大金刚2.zip
+
+ROM： FC hack/大金刚2汉化版.zip
+  FC/gamelist.xml | 大金刚2汉化版 | ./FC hack/大金刚2汉化版.zip
+  FC hack/gamelist.xml | 大金刚2汉化版 | ./FC hack/大金刚2汉化版.zip
+  gamelist.xml | 大金刚2汉化版 | ./FC hack/大金刚2汉化版.zip
+
+ROM： FC hack/大金刚3.zip
+  FC/gamelist.xml | 大金刚3 | ./FC hack/大金刚3.zip
+  FC hack/gamelist.xml | 大金刚3 | ./FC hack/大金刚3.zip
+  gamelist.xml | 大金刚3 | ./FC hack/大金刚3.zip
+
+ROM： FC hack/大金刚3汉化版.zip
+  FC/gamelist.xml | 大金刚3汉化版 | ./FC hack/大金刚3汉化版.zip
+  FC hack/gamelist.xml | 大金刚3汉化版 | ./FC hack/大金刚3汉化版.zip
+  gamelist.xml | 大金刚3汉化版 | ./FC hack/大金刚3汉化版.zip
+
+ROM： FC hack/天使之翼2汉化版.zip
+  FC/gamelist.xml | 飞行空战 天使之翼2汉化版 | ./FC hack/天使之翼2汉化版.zip
+  FC hack/gamelist.xml | 飞行空战 天使之翼2汉化版 | ./FC hack/天使之翼2汉化版.zip
+  gamelist.xml | 天使之翼2汉化版 | ./FC hack/天使之翼2汉化版.zip
+
+ROM： FC hack/天才小厨师.zip
+  FC/gamelist.xml | 飞行空战 天才小厨师 | ./FC hack/天才小厨师.zip
+  FC hack/gamelist.xml | 飞行空战 天才小厨师 | ./FC hack/天才小厨师.zip
+  gamelist.xml | 天才小厨师 | ./FC hack/天才小厨师.zip
+
+ROM： FC hack/宇宙巡航机1.zip
+  FC/gamelist.xml | 宇宙巡航机1 | ./FC hack/宇宙巡航机1.zip
+  FC hack/gamelist.xml | 宇宙巡航机1 | ./FC hack/宇宙巡航机1.zip
+  gamelist.xml | 宇宙巡航机1 | ./FC hack/宇宙巡航机1.zip
+
+ROM： FC hack/宇宙巡航机2.zip
+  FC/gamelist.xml | 宇宙巡航机2 | ./FC hack/宇宙巡航机2.zip
+  FC hack/gamelist.xml | 宇宙巡航机2 | ./FC hack/宇宙巡航机2.zip
+  gamelist.xml | 宇宙巡航机2 | ./FC hack/宇宙巡航机2.zip
+
+ROM： FC hack/宇宙巡航机2汉化版.zip
+  FC/gamelist.xml | 宇宙巡航机2汉化版 | ./FC hack/宇宙巡航机2汉化版.zip
+  FC hack/gamelist.xml | 宇宙巡航机2汉化版 | ./FC hack/宇宙巡航机2汉化版.zip
+  gamelist.xml | 宇宙巡航机2汉化版 | ./FC hack/宇宙巡航机2汉化版.zip
+
+ROM： FC hack/封神榜.zip
+  FC/gamelist.xml | 封神榜 | ./FC hack/封神榜.zip
+  FC hack/gamelist.xml | 封神榜 | ./FC hack/封神榜.zip
+  gamelist.xml | 封神榜 | ./FC hack/封神榜.zip
+
+ROM： FC hack/小美人鱼.zip
+  FC/gamelist.xml | 飞行空战 小美人鱼 | ./FC hack/小美人鱼.zip
+  FC hack/gamelist.xml | 飞行空战 小美人鱼 | ./FC hack/小美人鱼.zip
+  gamelist.xml | 小美人鱼 | ./FC hack/小美人鱼.zip
+
+ROM： FC hack/小蜜蜂.zip
+  FC/gamelist.xml | 飞行空战 小蜜蜂 | ./FC hack/小蜜蜂.zip
+  FC hack/gamelist.xml | 飞行空战 小蜜蜂 | ./FC hack/小蜜蜂.zip
+  gamelist.xml | 小蜜蜂 | ./FC hack/小蜜蜂.zip
+
+ROM： FC hack/小蜜蜂无限命.zip
+  FC/gamelist.xml | 飞行空战 小蜜蜂无限命 | ./FC hack/小蜜蜂无限命.zip
+  FC hack/gamelist.xml | 飞行空战 小蜜蜂无限命 | ./FC hack/小蜜蜂无限命.zip
+  gamelist.xml | 小蜜蜂无限命 | ./FC hack/小蜜蜂无限命.zip
+
+ROM： FC hack/小魔女皮皮.zip
+  FC/gamelist.xml | 飞行空战 小魔女皮皮 | ./FC hack/小魔女皮皮.zip
+  FC hack/gamelist.xml | 飞行空战 小魔女皮皮 | ./FC hack/小魔女皮皮.zip
+  gamelist.xml | 小魔女皮皮 | ./FC hack/小魔女皮皮.zip
+
+ROM： FC hack/小魔怪2.zip
+  FC/gamelist.xml | 飞行空战 小魔怪2 | ./FC hack/小魔怪2.zip
+  FC hack/gamelist.xml | 飞行空战 小魔怪2 | ./FC hack/小魔怪2.zip
+  gamelist.xml | 小魔怪2 | ./FC hack/小魔怪2.zip
+
+ROM： FC hack/少年印第安纳琼斯.zip
+  FC/gamelist.xml | 飞行空战 少年印第安纳琼斯 | ./FC hack/少年印第安纳琼斯.zip
+  FC hack/gamelist.xml | 飞行空战 少年印第安纳琼斯 | ./FC hack/少年印第安纳琼斯.zip
+  gamelist.xml | 少年印第安纳琼斯 | ./FC hack/少年印第安纳琼斯.zip
+
+ROM： FC hack/工人战记.zip
+  FC/gamelist.xml | 工人战记 | ./FC hack/工人战记.zip
+  FC hack/gamelist.xml | 工人战记 | ./FC hack/工人战记.zip
+  gamelist.xml | 工人战记 | ./FC hack/工人战记.zip
+
+ROM： FC hack/帝国战机.zip
+  FC/gamelist.xml | 帝国战机 | ./FC hack/帝国战机.zip
+  FC hack/gamelist.xml | 帝国战机 | ./FC hack/帝国战机.zip
+  gamelist.xml | 帝国战机 | ./FC hack/帝国战机.zip
+
+ROM： FC hack/帝国战机汉化版.zip
+  FC/gamelist.xml | 帝国战机汉化版 | ./FC hack/帝国战机汉化版.zip
+  FC hack/gamelist.xml | 帝国战机汉化版 | ./FC hack/帝国战机汉化版.zip
+  gamelist.xml | 帝国战机汉化版 | ./FC hack/帝国战机汉化版.zip
+
+ROM： FC hack/平成天才.zip
+  FC/gamelist.xml | 飞行空战 平成天才 | ./FC hack/平成天才.zip
+  FC hack/gamelist.xml | 飞行空战 平成天才 | ./FC hack/平成天才.zip
+  gamelist.xml | 平成天才 | ./FC hack/平成天才.zip
+
+ROM： FC hack/彩虹岛.zip
+  FC/gamelist.xml | 闯关冒险 彩虹岛 | ./FC hack/彩虹岛.zip
+  FC hack/gamelist.xml | 闯关冒险 彩虹岛 | ./FC hack/彩虹岛.zip
+  gamelist.xml | 彩虹岛 | ./FC hack/彩虹岛.zip
+
+ROM： FC hack/影子传说.zip
+  FC/gamelist.xml | 影子传说 | ./FC hack/影子传说.zip
+  FC hack/gamelist.xml | 影子传说 | ./FC hack/影子传说.zip
+  gamelist.xml | 影子传说 | ./FC hack/影子传说.zip
+
+ROM： FC hack/影子传说汉化版.zip
+  FC/gamelist.xml | 影子传说汉化版 | ./FC hack/影子传说汉化版.zip
+  FC hack/gamelist.xml | 影子传说汉化版 | ./FC hack/影子传说汉化版.zip
+  gamelist.xml | 影子传说汉化版 | ./FC hack/影子传说汉化版.zip
+
+ROM： FC hack/影武者.zip
+  FC/gamelist.xml | 飞行空战 影武者 | ./FC hack/影武者.zip
+  FC hack/gamelist.xml | 飞行空战 影武者 | ./FC hack/影武者.zip
+  gamelist.xml | 影武者 | ./FC hack/影武者.zip
+
+ROM： FC hack/忍者刑警.zip
+  FC/gamelist.xml | 飞行空战 忍者刑警 | ./FC hack/忍者刑警.zip
+  FC hack/gamelist.xml | 飞行空战 忍者刑警 | ./FC hack/忍者刑警.zip
+  gamelist.xml | 忍者刑警 | ./FC hack/忍者刑警.zip
+
+ROM： FC hack/忍者猫.zip
+  FC/gamelist.xml | 忍者猫 | ./FC hack/忍者猫.zip
+  FC hack/gamelist.xml | 忍者猫 | ./FC hack/忍者猫.zip
+  gamelist.xml | 忍者猫 | ./FC hack/忍者猫.zip
+
+ROM： FC hack/忍者猫汉化版.zip
+  FC/gamelist.xml | 忍者猫汉化版 | ./FC hack/忍者猫汉化版.zip
+  FC hack/gamelist.xml | 忍者猫汉化版 | ./FC hack/忍者猫汉化版.zip
+  gamelist.xml | 忍者猫汉化版 | ./FC hack/忍者猫汉化版.zip
+
+ROM： FC hack/忍者神龟1.zip
+  FC/gamelist.xml | 忍者神龟1 | ./FC hack/忍者神龟1.zip
+  FC hack/gamelist.xml | 忍者神龟1 | ./FC hack/忍者神龟1.zip
+  gamelist.xml | 忍者神龟1 | ./FC hack/忍者神龟1.zip
+
+ROM： FC hack/忍者神龟1汉化版.zip
+  FC/gamelist.xml | 忍者神龟1汉化版 | ./FC hack/忍者神龟1汉化版.zip
+  FC hack/gamelist.xml | 忍者神龟1汉化版 | ./FC hack/忍者神龟1汉化版.zip
+  gamelist.xml | 忍者神龟1汉化版 | ./FC hack/忍者神龟1汉化版.zip
+
+ROM： FC hack/忍者神龟2.zip
+  FC/gamelist.xml | 忍者神龟2 | ./FC hack/忍者神龟2.zip
+  FC hack/gamelist.xml | 忍者神龟2 | ./FC hack/忍者神龟2.zip
+  gamelist.xml | 忍者神龟2 | ./FC hack/忍者神龟2.zip
+
+ROM： FC hack/忍者神龟2无敌.zip
+  FC/gamelist.xml | 忍者神龟2无敌 | ./FC hack/忍者神龟2无敌.zip
+  FC hack/gamelist.xml | 忍者神龟2无敌 | ./FC hack/忍者神龟2无敌.zip
+  gamelist.xml | 忍者神龟2无敌 | ./FC hack/忍者神龟2无敌.zip
+
+ROM： FC hack/忍者神龟2汉化版.zip
+  FC/gamelist.xml | 忍者神龟2汉化版 | ./FC hack/忍者神龟2汉化版.zip
+  FC hack/gamelist.xml | 忍者神龟2汉化版 | ./FC hack/忍者神龟2汉化版.zip
+  gamelist.xml | 忍者神龟2汉化版 | ./FC hack/忍者神龟2汉化版.zip
+
+ROM： FC hack/忍者神龟3.zip
+  FC/gamelist.xml | 忍者神龟3 | ./FC hack/忍者神龟3.zip
+  FC hack/gamelist.xml | 忍者神龟3 | ./FC hack/忍者神龟3.zip
+  gamelist.xml | 忍者神龟3 | ./FC hack/忍者神龟3.zip
+
+ROM： FC hack/忍者神龟3汉化版.zip
+  FC/gamelist.xml | 忍者神龟3汉化版 | ./FC hack/忍者神龟3汉化版.zip
+  FC hack/gamelist.xml | 忍者神龟3汉化版 | ./FC hack/忍者神龟3汉化版.zip
+  gamelist.xml | 忍者神龟3汉化版 | ./FC hack/忍者神龟3汉化版.zip
+
+ROM： FC hack/忍者神龟格斗可视化.zip
+  FC/gamelist.xml | 忍者神龟格斗可视化 | ./FC hack/忍者神龟格斗可视化.zip
+  FC hack/gamelist.xml | 忍者神龟格斗可视化 | ./FC hack/忍者神龟格斗可视化.zip
+  gamelist.xml | 忍者神龟格斗可视化 | ./FC hack/忍者神龟格斗可视化.zip
+
+ROM： FC hack/忍者神龟格斗汉化版.zip
+  FC/gamelist.xml | 忍者神龟格斗汉化版 | ./FC hack/忍者神龟格斗汉化版.zip
+  FC hack/gamelist.xml | 忍者神龟格斗汉化版 | ./FC hack/忍者神龟格斗汉化版.zip
+  gamelist.xml | 忍者神龟格斗汉化版 | ./FC hack/忍者神龟格斗汉化版.zip
+
+ROM： FC hack/忍者茶茶丸.zip
+  FC/gamelist.xml | 飞行空战 忍者茶茶丸 | ./FC hack/忍者茶茶丸.zip
+  FC hack/gamelist.xml | 飞行空战 忍者茶茶丸 | ./FC hack/忍者茶茶丸.zip
+  gamelist.xml | 忍者茶茶丸 | ./FC hack/忍者茶茶丸.zip
+
+ROM： FC hack/忍者蛙.zip
+  FC/gamelist.xml | 忍者蛙 | ./FC hack/忍者蛙.zip
+  FC hack/gamelist.xml | 忍者蛙 | ./FC hack/忍者蛙.zip
+  gamelist.xml | 忍者蛙 | ./FC hack/忍者蛙.zip
+
+ROM： FC hack/忍者蛙和双截龙.zip
+  FC/gamelist.xml | 忍者蛙和双截龙 | ./FC hack/忍者蛙和双截龙.zip
+  FC hack/gamelist.xml | 忍者蛙和双截龙 | ./FC hack/忍者蛙和双截龙.zip
+  gamelist.xml | 忍者蛙和双截龙 | ./FC hack/忍者蛙和双截龙.zip
+
+ROM： FC hack/忍者龙剑传1可视化.zip
+  FC/gamelist.xml | 忍者龙剑传1可视化 | ./FC hack/忍者龙剑传1可视化.zip
+  FC hack/gamelist.xml | 忍者龙剑传1可视化 | ./FC hack/忍者龙剑传1可视化.zip
+  gamelist.xml | 忍者龙剑传1可视化 | ./FC hack/忍者龙剑传1可视化.zip
+
+ROM： FC hack/忍者龙剑传2可视化.zip
+  FC/gamelist.xml | 忍者龙剑传2可视化 | ./FC hack/忍者龙剑传2可视化.zip
+  FC hack/gamelist.xml | 忍者龙剑传2可视化 | ./FC hack/忍者龙剑传2可视化.zip
+  gamelist.xml | 忍者龙剑传2可视化 | ./FC hack/忍者龙剑传2可视化.zip
+
+ROM： FC hack/忍者龙剑传2汉化版.zip
+  FC/gamelist.xml | 忍者龙剑传2汉化版 | ./FC hack/忍者龙剑传2汉化版.zip
+  FC hack/gamelist.xml | 忍者龙剑传2汉化版 | ./FC hack/忍者龙剑传2汉化版.zip
+  gamelist.xml | 忍者龙剑传2汉化版 | ./FC hack/忍者龙剑传2汉化版.zip
+
+ROM： FC hack/忍者龙剑传3可视化.zip
+  FC/gamelist.xml | 忍者龙剑传3可视化 | ./FC hack/忍者龙剑传3可视化.zip
+  FC hack/gamelist.xml | 忍者龙剑传3可视化 | ./FC hack/忍者龙剑传3可视化.zip
+  gamelist.xml | 忍者龙剑传3可视化 | ./FC hack/忍者龙剑传3可视化.zip
+
+ROM： FC hack/忍者龙剑传3汉化版.zip
+  FC/gamelist.xml | 忍者龙剑传3汉化版 | ./FC hack/忍者龙剑传3汉化版.zip
+  FC hack/gamelist.xml | 忍者龙剑传3汉化版 | ./FC hack/忍者龙剑传3汉化版.zip
+  gamelist.xml | 忍者龙剑传3汉化版 | ./FC hack/忍者龙剑传3汉化版.zip
+
+ROM： FC hack/快打旋风可视化.zip
+  FC/gamelist.xml | 飞行空战 快打旋风可视化 | ./FC hack/快打旋风可视化.zip
+  FC hack/gamelist.xml | 飞行空战 快打旋风可视化 | ./FC hack/快打旋风可视化.zip
+  gamelist.xml | 快打旋风可视化 | ./FC hack/快打旋风可视化.zip
+
+ROM： FC hack/快打旋风汉化版.zip
+  FC/gamelist.xml | 飞行空战 快打旋风汉化版 | ./FC hack/快打旋风汉化版.zip
+  FC hack/gamelist.xml | 飞行空战 快打旋风汉化版 | ./FC hack/快打旋风汉化版.zip
+  gamelist.xml | 快打旋风汉化版 | ./FC hack/快打旋风汉化版.zip
+
+ROM： FC hack/快杰洋枪2.zip
+  FC/gamelist.xml | 飞行空战 快杰洋枪2 | ./FC hack/快杰洋枪2.zip
+  FC hack/gamelist.xml | 飞行空战 快杰洋枪2 | ./FC hack/快杰洋枪2.zip
+  gamelist.xml | 快杰洋枪2 | ./FC hack/快杰洋枪2.zip
+
+ROM： FC hack/快杰洋枪3.zip
+  FC/gamelist.xml | 飞行空战 快杰洋枪3 | ./FC hack/快杰洋枪3.zip
+  FC hack/gamelist.xml | 飞行空战 快杰洋枪3 | ./FC hack/快杰洋枪3.zip
+  gamelist.xml | 快杰洋枪3 | ./FC hack/快杰洋枪3.zip
+
+ROM： FC hack/怒1.zip
+  FC/gamelist.xml | 飞行空战 怒1 | ./FC hack/怒1.zip
+  FC hack/gamelist.xml | 飞行空战 怒1 | ./FC hack/怒1.zip
+  gamelist.xml | 怒1 | ./FC hack/怒1.zip
+
+ROM： FC hack/怒2.zip
+  FC/gamelist.xml | 飞行空战 怒2 | ./FC hack/怒2.zip
+  FC hack/gamelist.xml | 飞行空战 怒2 | ./FC hack/怒2.zip
+  gamelist.xml | 怒2 | ./FC hack/怒2.zip
+
+ROM： FC hack/怒3.zip
+  FC/gamelist.xml | 飞行空战 怒3 | ./FC hack/怒3.zip
+  FC hack/gamelist.xml | 飞行空战 怒3 | ./FC hack/怒3.zip
+  gamelist.xml | 怒3 | ./FC hack/怒3.zip
+
+ROM： FC hack/怪鸭历险记1.zip
+  FC/gamelist.xml | 怪鸭历险记1 | ./FC hack/怪鸭历险记1.zip
+  FC hack/gamelist.xml | 怪鸭历险记1 | ./FC hack/怪鸭历险记1.zip
+  gamelist.xml | 怪鸭历险记1 | ./FC hack/怪鸭历险记1.zip
+
+ROM： FC hack/怪鸭历险记2.zip
+  FC/gamelist.xml | 怪鸭历险记2 | ./FC hack/怪鸭历险记2.zip
+  FC hack/gamelist.xml | 怪鸭历险记2 | ./FC hack/怪鸭历险记2.zip
+  gamelist.xml | 怪鸭历险记2 | ./FC hack/怪鸭历险记2.zip
+
+ROM： FC hack/恐龙战队.zip
+  FC/gamelist.xml | 飞行空战 恐龙战队 | ./FC hack/恐龙战队.zip
+  FC hack/gamelist.xml | 飞行空战 恐龙战队 | ./FC hack/恐龙战队.zip
+  gamelist.xml | 恐龙战队 | ./FC hack/恐龙战队.zip
+
+ROM： FC hack/恶魔城1.zip
+  FC/gamelist.xml | 飞行空战 恶魔城1 | ./FC hack/恶魔城1.zip
+  FC hack/gamelist.xml | 飞行空战 恶魔城1 | ./FC hack/恶魔城1.zip
+  gamelist.xml | 恶魔城1 | ./FC hack/恶魔城1.zip
+
+ROM： FC hack/恶魔城1可视化.zip
+  FC/gamelist.xml | 飞行空战 恶魔城1可视化 | ./FC hack/恶魔城1可视化.zip
+  FC hack/gamelist.xml | 飞行空战 恶魔城1可视化 | ./FC hack/恶魔城1可视化.zip
+  gamelist.xml | 恶魔城1可视化 | ./FC hack/恶魔城1可视化.zip
+
+ROM： FC hack/恶魔城2.zip
+  FC/gamelist.xml | 飞行空战 恶魔城2 | ./FC hack/恶魔城2.zip
+  FC hack/gamelist.xml | 飞行空战 恶魔城2 | ./FC hack/恶魔城2.zip
+  gamelist.xml | 恶魔城2 | ./FC hack/恶魔城2.zip
+
+ROM： FC hack/恶魔城3.zip
+  FC/gamelist.xml | 飞行空战 恶魔城3 | ./FC hack/恶魔城3.zip
+  FC hack/gamelist.xml | 飞行空战 恶魔城3 | ./FC hack/恶魔城3.zip
+  gamelist.xml | 恶魔城3 | ./FC hack/恶魔城3.zip
+
+ROM： FC hack/恶魔城外传 王子传奇.zip
+  FC/gamelist.xml | 飞行空战 恶魔城外传 王子外传 | ./FC hack/恶魔城外传 王子传奇.zip
+  FC hack/gamelist.xml | 飞行空战 恶魔城外传 王子外传 | ./FC hack/恶魔城外传 王子传奇.zip
+  gamelist.xml | 恶魔城外传 王子外传 | ./FC hack/恶魔城外传 王子传奇.zip
+
+ROM： FC hack/惑星戒严令汉化版.zip
+  FC/gamelist.xml | 惑星戒严令汉化版 | ./FC hack/惑星戒严令汉化版.zip
+  FC hack/gamelist.xml | 惑星戒严令汉化版 | ./FC hack/惑星戒严令汉化版.zip
+  gamelist.xml | 惑星戒严令汉化版 | ./FC hack/惑星戒严令汉化版.zip
+
+ROM： FC hack/惩罚者.zip
+  FC/gamelist.xml | 惩罚者 | ./FC hack/惩罚者.zip
+  FC hack/gamelist.xml | 惩罚者 | ./FC hack/惩罚者.zip
+  gamelist.xml | 惩罚者 | ./FC hack/惩罚者.zip
+
+ROM： FC hack/成龙之龙.zip
+  FC/gamelist.xml | 成龙之龙 | ./FC hack/成龙之龙.zip
+  FC hack/gamelist.xml | 成龙之龙 | ./FC hack/成龙之龙.zip
+  gamelist.xml | 成龙之龙 | ./FC hack/成龙之龙.zip
+
+ROM： FC hack/成龙之龙汉化版.zip
+  FC/gamelist.xml | 成龙之龙汉化版 | ./FC hack/成龙之龙汉化版.zip
+  FC hack/gamelist.xml | 成龙之龙汉化版 | ./FC hack/成龙之龙汉化版.zip
+  gamelist.xml | 成龙之龙汉化版 | ./FC hack/成龙之龙汉化版.zip
+
+ROM： FC hack/成龙踢馆1.zip
+  FC/gamelist.xml | 闯关冒险 成龙踢馆1 | ./FC hack/成龙踢馆1.zip
+  FC hack/gamelist.xml | 闯关冒险 成龙踢馆1 | ./FC hack/成龙踢馆1.zip
+  gamelist.xml | 成龙踢馆1 | ./FC hack/成龙踢馆1.zip
+
+ROM： FC hack/成龙踢馆2.zip
+  FC/gamelist.xml | 闯关冒险 成龙踢馆2 | ./FC hack/成龙踢馆2.zip
+  FC hack/gamelist.xml | 闯关冒险 成龙踢馆2 | ./FC hack/成龙踢馆2.zip
+  gamelist.xml | 成龙踢馆2 | ./FC hack/成龙踢馆2.zip
+
+ROM： FC hack/战场之狼.zip
+  FC/gamelist.xml | 飞行空战 战场之狼 | ./FC hack/战场之狼.zip
+  FC hack/gamelist.xml | 飞行空战 战场之狼 | ./FC hack/战场之狼.zip
+  gamelist.xml | 战场之狼 | ./FC hack/战场之狼.zip
+
+ROM： FC hack/战斗原始人.zip
+  FC/gamelist.xml | 飞行空战 战斗原始人 | ./FC hack/战斗原始人.zip
+  FC hack/gamelist.xml | 飞行空战 战斗原始人 | ./FC hack/战斗原始人.zip
+  gamelist.xml | 战斗原始人 | ./FC hack/战斗原始人.zip
+
+ROM： FC hack/战斗坦克.zip
+  FC/gamelist.xml | 飞行空战 战斗坦克 | ./FC hack/战斗坦克.zip
+  FC hack/gamelist.xml | 飞行空战 战斗坦克 | ./FC hack/战斗坦克.zip
+  gamelist.xml | 战斗坦克 | ./FC hack/战斗坦克.zip
+
+ROM： FC hack/打砖块.zip
+  FC/gamelist.xml | 打砖块 | ./FC hack/打砖块.zip
+  FC hack/gamelist.xml | 打砖块 | ./FC hack/打砖块.zip
+  gamelist.xml | 打砖块 | ./FC hack/打砖块.zip
+
+ROM： FC hack/打砖块汉化版.zip
+  FC/gamelist.xml | 打砖块汉化版 | ./FC hack/打砖块汉化版.zip
+  FC hack/gamelist.xml | 打砖块汉化版 | ./FC hack/打砖块汉化版.zip
+  gamelist.xml | 打砖块汉化版 | ./FC hack/打砖块汉化版.zip
+
+ROM： FC hack/打空气.zip
+  FC/gamelist.xml | 飞行空战 打空气 | ./FC hack/打空气.zip
+  FC hack/gamelist.xml | 飞行空战 打空气 | ./FC hack/打空气.zip
+  gamelist.xml | 打空气 | ./FC hack/打空气.zip
+
+ROM： FC hack/拉格朗日点汉化版.zip
+  FC/gamelist.xml | 飞行空战 拉格朗日点汉化版 | ./FC hack/拉格朗日点汉化版.zip
+  FC hack/gamelist.xml | 飞行空战 拉格朗日点汉化版 | ./FC hack/拉格朗日点汉化版.zip
+  gamelist.xml | 拉格朗日点汉化版 | ./FC hack/拉格朗日点汉化版.zip
+
+ROM： FC hack/挑战巨龙.zip
+  FC/gamelist.xml | 飞行空战 挑战巨龙 | ./FC hack/挑战巨龙.zip
+  FC hack/gamelist.xml | 飞行空战 挑战巨龙 | ./FC hack/挑战巨龙.zip
+  gamelist.xml | 挑战巨龙 | ./FC hack/挑战巨龙.zip
+
+ROM： FC hack/摩登原始人1.zip
+  FC/gamelist.xml | 飞行空战 摩登原始人1 | ./FC hack/摩登原始人1.zip
+  FC hack/gamelist.xml | 飞行空战 摩登原始人1 | ./FC hack/摩登原始人1.zip
+  gamelist.xml | 摩登原始人1 | ./FC hack/摩登原始人1.zip
+
+ROM： FC hack/摩登原始人1汉化版.zip
+  FC/gamelist.xml | 飞行空战 摩登原始人1汉化版 | ./FC hack/摩登原始人1汉化版.zip
+  FC hack/gamelist.xml | 飞行空战 摩登原始人1汉化版 | ./FC hack/摩登原始人1汉化版.zip
+  gamelist.xml | 摩登原始人1汉化版 | ./FC hack/摩登原始人1汉化版.zip
+
+ROM： FC hack/摩登原始人2.zip
+  FC/gamelist.xml | 飞行空战 摩登原始人2 | ./FC hack/摩登原始人2.zip
+  FC hack/gamelist.xml | 飞行空战 摩登原始人2 | ./FC hack/摩登原始人2.zip
+  gamelist.xml | 摩登原始人2 | ./FC hack/摩登原始人2.zip
+
+ROM： FC hack/摩登原始人2汉化版.zip
+  FC/gamelist.xml | 飞行空战 摩登原始人2汉化版 | ./FC hack/摩登原始人2汉化版.zip
+  FC hack/gamelist.xml | 飞行空战 摩登原始人2汉化版 | ./FC hack/摩登原始人2汉化版.zip
+  gamelist.xml | 摩登原始人2汉化版 | ./FC hack/摩登原始人2汉化版.zip
+
+ROM： FC hack/摩艾君.zip
+  FC/gamelist.xml | 飞行空战 摩艾君 | ./FC hack/摩艾君.zip
+  FC hack/gamelist.xml | 飞行空战 摩艾君 | ./FC hack/摩艾君.zip
+  gamelist.xml | 摩艾君 | ./FC hack/摩艾君.zip
+
+ROM： FC hack/救火英雄.zip
+  FC/gamelist.xml | 飞行空战 救火英雄 | ./FC hack/救火英雄.zip
+  FC hack/gamelist.xml | 飞行空战 救火英雄 | ./FC hack/救火英雄.zip
+  gamelist.xml | 救火英雄 | ./FC hack/救火英雄.zip
+
+ROM： FC hack/敲冰块.zip
+  FC/gamelist.xml | 闯关冒险 敲冰块 | ./FC hack/敲冰块.zip
+  FC hack/gamelist.xml | 闯关冒险 敲冰块 | ./FC hack/敲冰块.zip
+  gamelist.xml | 敲冰块 | ./FC hack/敲冰块.zip
+
+ROM： FC hack/斗者挽歌.zip
+  FC/gamelist.xml | 斗者挽歌 | ./FC hack/斗者挽歌.zip
+  FC hack/gamelist.xml | 斗者挽歌 | ./FC hack/斗者挽歌.zip
+  gamelist.xml | 斗者挽歌 | ./FC hack/斗者挽歌.zip
+
+ROM： FC hack/斧王.zip
+  FC/gamelist.xml | 斧王 | ./FC hack/斧王.zip
+  FC hack/gamelist.xml | 斧王 | ./FC hack/斧王.zip
+  gamelist.xml | 斧王 | ./FC hack/斧王.zip
+
+ROM： FC hack/斧王汉化版.zip
+  FC/gamelist.xml | 斧王汉化版 | ./FC hack/斧王汉化版.zip
+  FC hack/gamelist.xml | 斧王汉化版 | ./FC hack/斧王汉化版.zip
+  gamelist.xml | 斧王汉化版 | ./FC hack/斧王汉化版.zip
+
+ROM： FC hack/新人类.zip
+  FC/gamelist.xml | 飞行空战 新人类 | ./FC hack/新人类.zip
+  FC hack/gamelist.xml | 飞行空战 新人类 | ./FC hack/新人类.zip
+  gamelist.xml | 新人类 | ./FC hack/新人类.zip
+
+ROM： FC hack/无赖战士.zip
+  FC/gamelist.xml | 飞行空战 无赖战士 | ./FC hack/无赖战士.zip
+  FC hack/gamelist.xml | 飞行空战 无赖战士 | ./FC hack/无赖战士.zip
+  gamelist.xml | 无赖战士 | ./FC hack/无赖战士.zip
+
+ROM： FC hack/星之卡比.zip
+  FC/gamelist.xml | 飞行空战 星之卡比 | ./FC hack/星之卡比.zip
+  FC hack/gamelist.xml | 飞行空战 星之卡比 | ./FC hack/星之卡比.zip
+  gamelist.xml | 星之卡比 | ./FC hack/星之卡比.zip
+
+ROM： FC hack/星际战士.zip
+  FC/gamelist.xml | 飞行空战 星际战士 | ./FC hack/星际战士.zip
+  FC hack/gamelist.xml | 飞行空战 星际战士 | ./FC hack/星际战士.zip
+  gamelist.xml | 星际战士 | ./FC hack/星际战士.zip
+
+ROM： FC hack/星际魂斗罗可视化.zip
+  FC/gamelist.xml | 飞行空战 星际魂斗罗可视化 | ./FC hack/星际魂斗罗可视化.zip
+  FC hack/gamelist.xml | 飞行空战 星际魂斗罗可视化 | ./FC hack/星际魂斗罗可视化.zip
+  gamelist.xml | 星际魂斗罗可视化 | ./FC hack/星际魂斗罗可视化.zip
+
+ROM： FC hack/暴坊天狗.zip
+  FC/gamelist.xml | 闯关冒险 暴坊天狗 | ./FC hack/暴坊天狗.zip
+  FC hack/gamelist.xml | 闯关冒险 暴坊天狗 | ./FC hack/暴坊天狗.zip
+  gamelist.xml | 暴坊天狗 | ./FC hack/暴坊天狗.zip
+
+ROM： FC hack/月风魔传中文.zip
+  FC/gamelist.xml | 月风魔传中文 | ./FC hack/月风魔传中文.zip
+  FC hack/gamelist.xml | 月风魔传中文 | ./FC hack/月风魔传中文.zip
+  gamelist.xml | 月风魔传中文 | ./FC hack/月风魔传中文.zip
+
+ROM： FC hack/月风魔传可视化.zip
+  FC/gamelist.xml | 月风魔传可视化 | ./FC hack/月风魔传可视化.zip
+  FC hack/gamelist.xml | 月风魔传可视化 | ./FC hack/月风魔传可视化.zip
+  gamelist.xml | 月风魔传可视化 | ./FC hack/月风魔传可视化.zip
+
+ROM： FC hack/机器人战争.zip
+  FC/gamelist.xml | 机器人战争 | ./FC hack/机器人战争.zip
+  FC hack/gamelist.xml | 机器人战争 | ./FC hack/机器人战争.zip
+  gamelist.xml | 机器人战争 | ./FC hack/机器人战争.zip
+
+ROM： FC hack/机械战警1.zip
+  FC/gamelist.xml | 机械战警1 | ./FC hack/机械战警1.zip
+  FC hack/gamelist.xml | 机械战警1 | ./FC hack/机械战警1.zip
+  gamelist.xml | 机械战警1 | ./FC hack/机械战警1.zip
+
+ROM： FC hack/机械战警2.zip
+  FC/gamelist.xml | 机械战警2 | ./FC hack/机械战警2.zip
+  FC hack/gamelist.xml | 机械战警2 | ./FC hack/机械战警2.zip
+  gamelist.xml | 机械战警2 | ./FC hack/机械战警2.zip
+
+ROM： FC hack/机械战警3.zip
+  FC/gamelist.xml | 飞行空战 机械战警3 | ./FC hack/机械战警3.zip
+  FC hack/gamelist.xml | 飞行空战 机械战警3 | ./FC hack/机械战警3.zip
+  gamelist.xml | 机械战警3 | ./FC hack/机械战警3.zip
+
+ROM： FC hack/杀戮战场.zip
+  FC/gamelist.xml | 飞行空战 杀戮战场 | ./FC hack/杀戮战场.zip
+  FC hack/gamelist.xml | 飞行空战 杀戮战场 | ./FC hack/杀戮战场.zip
+  gamelist.xml | 杀戮战场 | ./FC hack/杀戮战场.zip
+
+ROM： FC hack/杀虫战记.zip
+  FC/gamelist.xml | 飞行空战 杀虫战记 | ./FC hack/杀虫战记.zip
+  FC hack/gamelist.xml | 飞行空战 杀虫战记 | ./FC hack/杀虫战记.zip
+  gamelist.xml | 杀虫战记 | ./FC hack/杀虫战记.zip
+
+ROM： FC hack/松鼠大战1.zip
+  FC/gamelist.xml | 松鼠大战1 | ./FC hack/松鼠大战1.zip
+  FC hack/gamelist.xml | 松鼠大战1 | ./FC hack/松鼠大战1.zip
+  gamelist.xml | 松鼠大战1 | ./FC hack/松鼠大战1.zip
+
+ROM： FC hack/松鼠大战1改版.zip
+  FC/gamelist.xml | 松鼠大战1改版 | ./FC hack/松鼠大战1改版.zip
+  FC hack/gamelist.xml | 松鼠大战1改版 | ./FC hack/松鼠大战1改版.zip
+  gamelist.xml | 松鼠大战1改版 | ./FC hack/松鼠大战1改版.zip
+
+ROM： FC hack/松鼠大战1汉化版.zip
+  FC/gamelist.xml | 松鼠大战1汉化版 | ./FC hack/松鼠大战1汉化版.zip
+  FC hack/gamelist.xml | 松鼠大战1汉化版 | ./FC hack/松鼠大战1汉化版.zip
+  gamelist.xml | 松鼠大战1汉化版 | ./FC hack/松鼠大战1汉化版.zip
+
+ROM： FC hack/松鼠大战2.zip
+  FC/gamelist.xml | 松鼠大战2 | ./FC hack/松鼠大战2.zip
+  FC hack/gamelist.xml | 松鼠大战2 | ./FC hack/松鼠大战2.zip
+  gamelist.xml | 松鼠大战2 | ./FC hack/松鼠大战2.zip
+
+ROM： FC hack/松鼠大战2汉化版.zip
+  FC/gamelist.xml | 松鼠大战2汉化版 | ./FC hack/松鼠大战2汉化版.zip
+  FC hack/gamelist.xml | 松鼠大战2汉化版 | ./FC hack/松鼠大战2汉化版.zip
+  gamelist.xml | 松鼠大战2汉化版 | ./FC hack/松鼠大战2汉化版.zip
+
+ROM： FC hack/柯纳米世界1.zip
+  FC/gamelist.xml | 飞行空战 柯纳米世界1 | ./FC hack/柯纳米世界1.zip
+  FC hack/gamelist.xml | 飞行空战 柯纳米世界1 | ./FC hack/柯纳米世界1.zip
+  gamelist.xml | 柯纳米世界1 | ./FC hack/柯纳米世界1.zip
+
+ROM： FC hack/柯纳米世界2.zip
+  FC/gamelist.xml | 飞行空战 柯纳米世界2 | ./FC hack/柯纳米世界2.zip
+  FC hack/gamelist.xml | 飞行空战 柯纳米世界2 | ./FC hack/柯纳米世界2.zip
+  gamelist.xml | 柯纳米世界2 | ./FC hack/柯纳米世界2.zip
+
+ROM： FC hack/梦之勇士.zip
+  FC/gamelist.xml | 飞行空战 梦之勇士 | ./FC hack/梦之勇士.zip
+  FC hack/gamelist.xml | 飞行空战 梦之勇士 | ./FC hack/梦之勇士.zip
+  gamelist.xml | 梦之勇士 | ./FC hack/梦之勇士.zip
+
+ROM： FC hack/梦之勇士汉化版.zip
+  FC/gamelist.xml | 飞行空战 梦之勇士汉化版 | ./FC hack/梦之勇士汉化版.zip
+  FC hack/gamelist.xml | 飞行空战 梦之勇士汉化版 | ./FC hack/梦之勇士汉化版.zip
+  gamelist.xml | 梦之勇士汉化版 | ./FC hack/梦之勇士汉化版.zip
+
+ROM： FC hack/梦幻战机.zip
+  FC/gamelist.xml | 梦幻战机 | ./FC hack/梦幻战机.zip
+  FC hack/gamelist.xml | 梦幻战机 | ./FC hack/梦幻战机.zip
+  gamelist.xml | 梦幻战机 | ./FC hack/梦幻战机.zip
+
+ROM： FC hack/欢乐碰碰车.zip
+  FC/gamelist.xml | 欢乐碰碰车 | ./FC hack/欢乐碰碰车.zip
+  FC hack/gamelist.xml | 欢乐碰碰车 | ./FC hack/欢乐碰碰车.zip
+  gamelist.xml | 欢乐碰碰车 | ./FC hack/欢乐碰碰车.zip
+
+ROM： FC hack/气球大战.zip
+  FC/gamelist.xml | 飞行空战 气球大战 | ./FC hack/气球大战.zip
+  FC hack/gamelist.xml | 飞行空战 气球大战 | ./FC hack/气球大战.zip
+  gamelist.xml | 气球大战 | ./FC hack/气球大战.zip
+
+ROM： FC hack/沙罗曼蛇.zip
+  FC/gamelist.xml | 沙罗曼蛇 | ./FC hack/沙罗曼蛇.zip
+  FC hack/gamelist.xml | 沙罗曼蛇 | ./FC hack/沙罗曼蛇.zip
+  gamelist.xml | 沙罗曼蛇 | ./FC hack/沙罗曼蛇.zip
+
+ROM： FC hack/沙罗曼蛇汉化版.zip
+  FC/gamelist.xml | 沙罗曼蛇汉化版 | ./FC hack/沙罗曼蛇汉化版.zip
+  FC hack/gamelist.xml | 沙罗曼蛇汉化版 | ./FC hack/沙罗曼蛇汉化版.zip
+  gamelist.xml | 沙罗曼蛇汉化版 | ./FC hack/沙罗曼蛇汉化版.zip
+
+ROM： FC hack/沼泽怪物.zip
+  FC/gamelist.xml | 飞行空战 沼泽怪物 | ./FC hack/沼泽怪物.zip
+  FC hack/gamelist.xml | 飞行空战 沼泽怪物 | ./FC hack/沼泽怪物.zip
+  gamelist.xml | 沼泽怪物 | ./FC hack/沼泽怪物.zip
+
+ROM： FC hack/泡泡龙1.zip
+  FC/gamelist.xml | 飞行空战 泡泡龙1 | ./FC hack/泡泡龙1.zip
+  FC hack/gamelist.xml | 飞行空战 泡泡龙1 | ./FC hack/泡泡龙1.zip
+  gamelist.xml | 泡泡龙1 | ./FC hack/泡泡龙1.zip
+
+ROM： FC hack/泡泡龙1汉化版.zip
+  FC/gamelist.xml | 飞行空战 泡泡龙1汉化版 | ./FC hack/泡泡龙1汉化版.zip
+  FC hack/gamelist.xml | 飞行空战 泡泡龙1汉化版 | ./FC hack/泡泡龙1汉化版.zip
+  gamelist.xml | 泡泡龙1汉化版 | ./FC hack/泡泡龙1汉化版.zip
+
+ROM： FC hack/泡泡龙2.zip
+  FC/gamelist.xml | 飞行空战 泡泡龙2 | ./FC hack/泡泡龙2.zip
+  FC hack/gamelist.xml | 飞行空战 泡泡龙2 | ./FC hack/泡泡龙2.zip
+  gamelist.xml | 泡泡龙2 | ./FC hack/泡泡龙2.zip
+
+ROM： FC hack/泡泡龙2汉化版.zip
+  FC/gamelist.xml | 飞行空战 泡泡龙2汉化版 | ./FC hack/泡泡龙2汉化版.zip
+  FC hack/gamelist.xml | 飞行空战 泡泡龙2汉化版 | ./FC hack/泡泡龙2汉化版.zip
+  gamelist.xml | 泡泡龙2汉化版 | ./FC hack/泡泡龙2汉化版.zip
+
+ROM： FC hack/洛克人1.zip
+  FC/gamelist.xml | 飞行空战 洛克人1 | ./FC hack/洛克人1.zip
+  FC hack/gamelist.xml | 飞行空战 洛克人1 | ./FC hack/洛克人1.zip
+  gamelist.xml | 洛克人1 | ./FC hack/洛克人1.zip
+
+ROM： FC hack/洛克人2.zip
+  FC/gamelist.xml | 飞行空战 洛克人2 | ./FC hack/洛克人2.zip
+  FC hack/gamelist.xml | 飞行空战 洛克人2 | ./FC hack/洛克人2.zip
+  gamelist.xml | 洛克人2 | ./FC hack/洛克人2.zip
+
+ROM： FC hack/洛克人3.zip
+  FC/gamelist.xml | 飞行空战 洛克人3 | ./FC hack/洛克人3.zip
+  FC hack/gamelist.xml | 飞行空战 洛克人3 | ./FC hack/洛克人3.zip
+  gamelist.xml | 洛克人3 | ./FC hack/洛克人3.zip
+
+ROM： FC hack/洛克人4可视化.zip
+  FC/gamelist.xml | 飞行空战 洛克人4可视化 | ./FC hack/洛克人4可视化.zip
+  FC hack/gamelist.xml | 飞行空战 洛克人4可视化 | ./FC hack/洛克人4可视化.zip
+  gamelist.xml | 洛克人4可视化 | ./FC hack/洛克人4可视化.zip
+
+ROM： FC hack/洛克人5可视化.zip
+  FC/gamelist.xml | 飞行空战 洛克人5可视化 | ./FC hack/洛克人5可视化.zip
+  FC hack/gamelist.xml | 飞行空战 洛克人5可视化 | ./FC hack/洛克人5可视化.zip
+  gamelist.xml | 洛克人5可视化 | ./FC hack/洛克人5可视化.zip
+
+ROM： FC hack/洛克人6可视化.zip
+  FC/gamelist.xml | 飞行空战 洛克人6可视化 | ./FC hack/洛克人6可视化.zip
+  FC hack/gamelist.xml | 飞行空战 洛克人6可视化 | ./FC hack/洛克人6可视化.zip
+  gamelist.xml | 洛克人6可视化 | ./FC hack/洛克人6可视化.zip
+
+ROM： FC hack/淘金者.zip
+  FC/gamelist.xml | 飞行空战 淘金者 | ./FC hack/淘金者.zip
+  FC hack/gamelist.xml | 飞行空战 淘金者 | ./FC hack/淘金者.zip
+  gamelist.xml | 淘金者 | ./FC hack/淘金者.zip
+
+ROM： FC hack/溜溜球大师.zip
+  FC/gamelist.xml | 飞行空战 溜溜球大师 | ./FC hack/溜溜球大师.zip
+  FC hack/gamelist.xml | 飞行空战 溜溜球大师 | ./FC hack/溜溜球大师.zip
+  gamelist.xml | 溜溜球大师 | ./FC hack/溜溜球大师.zip
+
+ROM： FC hack/火之鸟.zip
+  FC/gamelist.xml | 火之鸟 | ./FC hack/火之鸟.zip
+  FC hack/gamelist.xml | 火之鸟 | ./FC hack/火之鸟.zip
+  gamelist.xml | 火之鸟 | ./FC hack/火之鸟.zip
+
+ROM： FC hack/火凤凰.zip
+  FC/gamelist.xml | 火凤凰 | ./FC hack/火凤凰.zip
+  FC hack/gamelist.xml | 火凤凰 | ./FC hack/火凤凰.zip
+  gamelist.xml | 火凤凰 | ./FC hack/火凤凰.zip
+
+ROM： FC hack/火炮.zip
+  FC/gamelist.xml | 火炮 | ./FC hack/火炮.zip
+  FC hack/gamelist.xml | 火炮 | ./FC hack/火炮.zip
+  gamelist.xml | 火炮 | ./FC hack/火炮.zip
+
+ROM： FC hack/火焰纹章1.zip
+  FC/gamelist.xml | 闯关冒险 火焰纹章1 | ./FC hack/火焰纹章1.zip
+  FC hack/gamelist.xml | 闯关冒险 火焰纹章1 | ./FC hack/火焰纹章1.zip
+  gamelist.xml | 火焰纹章1 | ./FC hack/火焰纹章1.zip
+
+ROM： FC hack/火焰纹章外传.zip
+  FC/gamelist.xml | 闯关冒险 火焰纹章外传 | ./FC hack/火焰纹章外传.zip
+  FC hack/gamelist.xml | 闯关冒险 火焰纹章外传 | ./FC hack/火焰纹章外传.zip
+  gamelist.xml | 火焰纹章外传 | ./FC hack/火焰纹章外传.zip
+
+ROM： FC hack/火箭车无敌.zip
+  FC/gamelist.xml | 火箭车无敌 | ./FC hack/火箭车无敌.zip
+  FC hack/gamelist.xml | 火箭车无敌 | ./FC hack/火箭车无敌.zip
+  gamelist.xml | 火箭车无敌 | ./FC hack/火箭车无敌.zip
+
+ROM： FC hack/火箭车暴走卡车.zip
+  FC/gamelist.xml | 火箭车暴走卡车 | ./FC hack/火箭车暴走卡车.zip
+  FC hack/gamelist.xml | 火箭车暴走卡车 | ./FC hack/火箭车暴走卡车.zip
+  gamelist.xml | 火箭车暴走卡车 | ./FC hack/火箭车暴走卡车.zip
+
+ROM： FC hack/火箭车汉化版.zip
+  FC/gamelist.xml | 火箭车汉化版 | ./FC hack/火箭车汉化版.zip
+  FC hack/gamelist.xml | 火箭车汉化版 | ./FC hack/火箭车汉化版.zip
+  gamelist.xml | 火箭车汉化版 | ./FC hack/火箭车汉化版.zip
+
+ROM： FC hack/灵幻道士.zip
+  FC/gamelist.xml | 飞行空战 灵幻道士 | ./FC hack/灵幻道士.zip
+  FC hack/gamelist.xml | 飞行空战 灵幻道士 | ./FC hack/灵幻道士.zip
+  gamelist.xml | 灵幻道士 | ./FC hack/灵幻道士.zip
+
+ROM： FC hack/炸弹之王.zip
+  FC/gamelist.xml | 飞行空战 炸弹之王 | ./FC hack/炸弹之王.zip
+  FC hack/gamelist.xml | 飞行空战 炸弹之王 | ./FC hack/炸弹之王.zip
+  gamelist.xml | 炸弹之王 | ./FC hack/炸弹之王.zip
+
+ROM： FC hack/炸弹人1不死.zip
+  FC/gamelist.xml | 炸弹人1不死 | ./FC hack/炸弹人1不死.zip
+  FC hack/gamelist.xml | 炸弹人1不死 | ./FC hack/炸弹人1不死.zip
+  gamelist.xml | 炸弹人1不死 | ./FC hack/炸弹人1不死.zip
+
+ROM： FC hack/炸弹人1强化1.zip
+  FC/gamelist.xml | 炸弹人1强化1 | ./FC hack/炸弹人1强化1.zip
+  FC hack/gamelist.xml | 炸弹人1强化1 | ./FC hack/炸弹人1强化1.zip
+  gamelist.xml | 炸弹人1强化1 | ./FC hack/炸弹人1强化1.zip
+
+ROM： FC hack/炸弹人1强化2.zip
+  FC/gamelist.xml | 炸弹人1强化2 | ./FC hack/炸弹人1强化2.zip
+  FC hack/gamelist.xml | 炸弹人1强化2 | ./FC hack/炸弹人1强化2.zip
+  gamelist.xml | 炸弹人1强化2 | ./FC hack/炸弹人1强化2.zip
+
+ROM： FC hack/炸弹人1汉化版.zip
+  FC/gamelist.xml | 炸弹人1汉化版 | ./FC hack/炸弹人1汉化版.zip
+  FC hack/gamelist.xml | 炸弹人1汉化版 | ./FC hack/炸弹人1汉化版.zip
+  gamelist.xml | 炸弹人1汉化版 | ./FC hack/炸弹人1汉化版.zip
+
+ROM： FC hack/炸弹人2可视化.zip
+  FC/gamelist.xml | 炸弹人2可视化 | ./FC hack/炸弹人2可视化.zip
+  FC hack/gamelist.xml | 炸弹人2可视化 | ./FC hack/炸弹人2可视化.zip
+  gamelist.xml | 炸弹人2可视化 | ./FC hack/炸弹人2可视化.zip
+
+ROM： FC hack/炸弹人2汉化版.zip
+  FC/gamelist.xml | 炸弹人2汉化版 | ./FC hack/炸弹人2汉化版.zip
+  FC hack/gamelist.xml | 炸弹人2汉化版 | ./FC hack/炸弹人2汉化版.zip
+  gamelist.xml | 炸弹人2汉化版 | ./FC hack/炸弹人2汉化版.zip
+
+ROM： FC hack/烈火92.zip
+  FC/gamelist.xml | 飞行空战 烈火92 | ./FC hack/烈火92.zip
+  FC hack/gamelist.xml | 飞行空战 烈火92 | ./FC hack/烈火92.zip
+  gamelist.xml | 烈火92 | ./FC hack/烈火92.zip
+
+ROM： FC hack/热血曲棍球.zip
+  FC/gamelist.xml | 热血曲棍球 | ./FC hack/热血曲棍球.zip
+  FC hack/gamelist.xml | 热血曲棍球 | ./FC hack/热血曲棍球.zip
+  gamelist.xml | 热血曲棍球 | ./FC hack/热血曲棍球.zip
+
+ROM： FC hack/热血格斗.zip
+  FC/gamelist.xml | 热血格斗 | ./FC hack/热血格斗.zip
+  FC hack/gamelist.xml | 热血格斗 | ./FC hack/热血格斗.zip
+  gamelist.xml | 热血格斗 | ./FC hack/热血格斗.zip
+
+ROM： FC hack/热血物语汉化版.zip
+  FC/gamelist.xml | 热血物语汉化版 | ./FC hack/热血物语汉化版.zip
+  FC hack/gamelist.xml | 热血物语汉化版 | ./FC hack/热血物语汉化版.zip
+  gamelist.xml | 热血物语汉化版 | ./FC hack/热血物语汉化版.zip
+
+ROM： FC hack/热血硬派.zip
+  FC/gamelist.xml | 热血硬派 | ./FC hack/热血硬派.zip
+  FC hack/gamelist.xml | 热血硬派 | ./FC hack/热血硬派.zip
+  gamelist.xml | 热血硬派 | ./FC hack/热血硬派.zip
+
+ROM： FC hack/热血篮球.zip
+  FC/gamelist.xml | 热血篮球 | ./FC hack/热血篮球.zip
+  FC hack/gamelist.xml | 热血篮球 | ./FC hack/热血篮球.zip
+  gamelist.xml | 热血篮球 | ./FC hack/热血篮球.zip
+
+ROM： FC hack/热血足球联盟.zip
+  FC/gamelist.xml | 热血足球联盟 | ./FC hack/热血足球联盟.zip
+  FC hack/gamelist.xml | 热血足球联盟 | ./FC hack/热血足球联盟.zip
+  gamelist.xml | 热血足球联盟 | ./FC hack/热血足球联盟.zip
+
+ROM： FC hack/热血足球联盟汉化版.zip
+  FC/gamelist.xml | 热血足球联盟汉化版 | ./FC hack/热血足球联盟汉化版.zip
+  FC hack/gamelist.xml | 热血足球联盟汉化版 | ./FC hack/热血足球联盟汉化版.zip
+  gamelist.xml | 热血足球联盟汉化版 | ./FC hack/热血足球联盟汉化版.zip
+
+ROM： FC hack/热血进行曲.zip
+  FC/gamelist.xml | 热血进行曲 | ./FC hack/热血进行曲.zip
+  FC hack/gamelist.xml | 热血进行曲 | ./FC hack/热血进行曲.zip
+  gamelist.xml | 热血进行曲 | ./FC hack/热血进行曲.zip
+
+ROM： FC hack/热血高校躲避球.zip
+  FC/gamelist.xml | 热血高校躲避球 | ./FC hack/热血高校躲避球.zip
+  FC hack/gamelist.xml | 热血高校躲避球 | ./FC hack/热血高校躲避球.zip
+  gamelist.xml | 热血高校躲避球 | ./FC hack/热血高校躲避球.zip
+
+ROM： FC hack/特救指令变身.zip
+  FC/gamelist.xml | 飞行空战 特救指令变身 | ./FC hack/特救指令变身.zip
+  FC hack/gamelist.xml | 飞行空战 特救指令变身 | ./FC hack/特救指令变身.zip
+  gamelist.xml | 特救指令变身 | ./FC hack/特救指令变身.zip
+
+ROM： FC hack/特救指令汉化版.zip
+  FC/gamelist.xml | 飞行空战 特救指令汉化版 | ./FC hack/特救指令汉化版.zip
+  FC hack/gamelist.xml | 飞行空战 特救指令汉化版 | ./FC hack/特救指令汉化版.zip
+  gamelist.xml | 特救指令汉化版 | ./FC hack/特救指令汉化版.zip
+
+ROM： FC hack/特救指令美日综合.zip
+  FC/gamelist.xml | 飞行空战 特救指令美日综合 | ./FC hack/特救指令美日综合.zip
+  FC hack/gamelist.xml | 飞行空战 特救指令美日综合 | ./FC hack/特救指令美日综合.zip
+  gamelist.xml | 特救指令美日综合 | ./FC hack/特救指令美日综合.zip
+
+ROM： FC hack/特救指令美版.zip
+  FC/gamelist.xml | 飞行空战 特救指令美版 | ./FC hack/特救指令美版.zip
+  FC hack/gamelist.xml | 飞行空战 特救指令美版 | ./FC hack/特救指令美版.zip
+  gamelist.xml | 特救指令美版 | ./FC hack/特救指令美版.zip
+
+ROM： FC hack/猫和老鼠.zip
+  FC/gamelist.xml | 飞行空战 猫和老鼠 | ./FC hack/猫和老鼠.zip
+  FC hack/gamelist.xml | 飞行空战 猫和老鼠 | ./FC hack/猫和老鼠.zip
+  gamelist.xml | 猫和老鼠 | ./FC hack/猫和老鼠.zip
+
+ROM： FC hack/猫抓老鼠.zip
+  FC/gamelist.xml | 飞行空战 猫抓老鼠 | ./FC hack/猫抓老鼠.zip
+  FC hack/gamelist.xml | 飞行空战 猫抓老鼠 | ./FC hack/猫抓老鼠.zip
+  gamelist.xml | 猫抓老鼠 | ./FC hack/猫抓老鼠.zip
+
+ROM： FC hack/盗帅.zip
+  FC/gamelist.xml | 盗帅 | ./FC hack/盗帅.zip
+  FC hack/gamelist.xml | 盗帅 | ./FC hack/盗帅.zip
+  gamelist.xml | 盗帅 | ./FC hack/盗帅.zip
+
+ROM： FC hack/眼镜蛇特种部队1.zip
+  FC/gamelist.xml | 飞行空战 眼镜蛇特种部队1 | ./FC hack/眼镜蛇特种部队1.zip
+  FC hack/gamelist.xml | 飞行空战 眼镜蛇特种部队1 | ./FC hack/眼镜蛇特种部队1.zip
+  gamelist.xml | 眼镜蛇特种部队1 | ./FC hack/眼镜蛇特种部队1.zip
+
+ROM： FC hack/眼镜蛇特种部队2.zip
+  FC/gamelist.xml | 飞行空战 眼镜蛇特种部队2 | ./FC hack/眼镜蛇特种部队2.zip
+  FC hack/gamelist.xml | 飞行空战 眼镜蛇特种部队2 | ./FC hack/眼镜蛇特种部队2.zip
+  gamelist.xml | 眼镜蛇特种部队2 | ./FC hack/眼镜蛇特种部队2.zip
+
+ROM： FC hack/禁毒卫士.zip
+  FC/gamelist.xml | 飞行空战 禁毒卫士 | ./FC hack/禁毒卫士.zip
+  FC hack/gamelist.xml | 飞行空战 禁毒卫士 | ./FC hack/禁毒卫士.zip
+  gamelist.xml | 禁毒卫士 | ./FC hack/禁毒卫士.zip
+
+ROM： FC hack/究极虎.zip
+  FC/gamelist.xml | 飞行空战 究极虎 | ./FC hack/究极虎.zip
+  FC hack/gamelist.xml | 飞行空战 究极虎 | ./FC hack/究极虎.zip
+  gamelist.xml | 究极虎 | ./FC hack/究极虎.zip
+
+ROM： FC hack/空中魂斗罗可视化.zip
+  FC/gamelist.xml | 飞行空战 空中魂斗罗可视化 | ./FC hack/空中魂斗罗可视化.zip
+  FC hack/gamelist.xml | 飞行空战 空中魂斗罗可视化 | ./FC hack/空中魂斗罗可视化.zip
+  gamelist.xml | 空中魂斗罗可视化 | ./FC hack/空中魂斗罗可视化.zip
+
+ROM： FC hack/空狼.zip
+  FC/gamelist.xml | 飞行空战 空狼 | ./FC hack/空狼.zip
+  FC hack/gamelist.xml | 飞行空战 空狼 | ./FC hack/空狼.zip
+  gamelist.xml | 空狼 | ./FC hack/空狼.zip
+
+ROM： FC hack/突然君.zip
+  FC/gamelist.xml | 飞行空战 突然君 | ./FC hack/突然君.zip
+  FC hack/gamelist.xml | 飞行空战 突然君 | ./FC hack/突然君.zip
+  gamelist.xml | 突然君 | ./FC hack/突然君.zip
+
+ROM： FC hack/第一滴血.zip
+  FC/gamelist.xml | 第一滴血 | ./FC hack/第一滴血.zip
+  FC hack/gamelist.xml | 第一滴血 | ./FC hack/第一滴血.zip
+  gamelist.xml | 第一滴血 | ./FC hack/第一滴血.zip
+
+ROM： FC hack/筋肉人摔角.zip
+  FC/gamelist.xml | 飞行空战 筋肉人摔角 | ./FC hack/筋肉人摔角.zip
+  FC hack/gamelist.xml | 飞行空战 筋肉人摔角 | ./FC hack/筋肉人摔角.zip
+  gamelist.xml | 筋肉人摔角 | ./FC hack/筋肉人摔角.zip
+
+ROM： FC hack/纽约大拳猫.zip
+  FC/gamelist.xml | 飞行空战 纽约大拳猫 | ./FC hack/纽约大拳猫.zip
+  FC hack/gamelist.xml | 飞行空战 纽约大拳猫 | ./FC hack/纽约大拳猫.zip
+  gamelist.xml | 纽约大拳猫 | ./FC hack/纽约大拳猫.zip
+
+ROM： FC hack/终结者2.zip
+  FC/gamelist.xml | 飞行空战 终结者2 | ./FC hack/终结者2.zip
+  FC hack/gamelist.xml | 飞行空战 终结者2 | ./FC hack/终结者2.zip
+  gamelist.xml | 终结者2 | ./FC hack/终结者2.zip
+
+ROM： FC hack/绿色兵团强化.zip
+  FC/gamelist.xml | 绿色兵团强化 | ./FC hack/绿色兵团强化.zip
+  FC hack/gamelist.xml | 绿色兵团强化 | ./FC hack/绿色兵团强化.zip
+  gamelist.xml | 绿色兵团强化 | ./FC hack/绿色兵团强化.zip
+
+ROM： FC hack/绿色兵团改版.zip
+  FC/gamelist.xml | 绿色兵团改版 | ./FC hack/绿色兵团改版.zip
+  FC hack/gamelist.xml | 绿色兵团改版 | ./FC hack/绿色兵团改版.zip
+  gamelist.xml | 绿色兵团改版 | ./FC hack/绿色兵团改版.zip
+
+ROM： FC hack/绿色兵团汉化版.zip
+  FC/gamelist.xml | 绿色兵团汉化版 | ./FC hack/绿色兵团汉化版.zip
+  FC hack/gamelist.xml | 绿色兵团汉化版 | ./FC hack/绿色兵团汉化版.zip
+  gamelist.xml | 绿色兵团汉化版 | ./FC hack/绿色兵团汉化版.zip
+
+ROM： FC hack/绿色兵团金身.zip
+  FC/gamelist.xml | 绿色兵团金身 | ./FC hack/绿色兵团金身.zip
+  FC hack/gamelist.xml | 绿色兵团金身 | ./FC hack/绿色兵团金身.zip
+  gamelist.xml | 绿色兵团金身 | ./FC hack/绿色兵团金身.zip
+
+ROM： FC hack/网球.zip
+  FC/gamelist.xml | 飞行空战 网球 | ./FC hack/网球.zip
+  FC hack/gamelist.xml | 飞行空战 网球 | ./FC hack/网球.zip
+  gamelist.xml | 网球 | ./FC hack/网球.zip
+
+ROM： FC hack/罗宾汉.zip
+  FC/gamelist.xml | 飞行空战 罗宾汉 | ./FC hack/罗宾汉.zip
+  FC hack/gamelist.xml | 飞行空战 罗宾汉 | ./FC hack/罗宾汉.zip
+  gamelist.xml | 罗宾汉 | ./FC hack/罗宾汉.zip
+
+ROM： FC hack/翼人.zip
+  FC/gamelist.xml | 飞行空战 翼人 | ./FC hack/翼人.zip
+  FC hack/gamelist.xml | 飞行空战 翼人 | ./FC hack/翼人.zip
+  gamelist.xml | 翼人 | ./FC hack/翼人.zip
+
+ROM： FC hack/老虎直升机.zip
+  FC/gamelist.xml | 飞行空战 老虎直升机 | ./FC hack/老虎直升机.zip
+  FC hack/gamelist.xml | 飞行空战 老虎直升机 | ./FC hack/老虎直升机.zip
+  gamelist.xml | 老虎直升机 | ./FC hack/老虎直升机.zip
+
+ROM： FC hack/能源战士1.zip
+  FC/gamelist.xml | 飞行空战 能源战士1 | ./FC hack/能源战士1.zip
+  FC hack/gamelist.xml | 飞行空战 能源战士1 | ./FC hack/能源战士1.zip
+  gamelist.xml | 能源战士1 | ./FC hack/能源战士1.zip
+
+ROM： FC hack/能源战士2.zip
+  FC/gamelist.xml | 飞行空战 能源战士2 | ./FC hack/能源战士2.zip
+  FC hack/gamelist.xml | 飞行空战 能源战士2 | ./FC hack/能源战士2.zip
+  gamelist.xml | 能源战士2 | ./FC hack/能源战士2.zip
+
+ROM： FC hack/脱狱1换枪.zip
+  FC/gamelist.xml | 飞行空战 脱狱1换枪 | ./FC hack/脱狱1换枪.zip
+  FC hack/gamelist.xml | 飞行空战 脱狱1换枪 | ./FC hack/脱狱1换枪.zip
+  gamelist.xml | 脱狱1换枪 | ./FC hack/脱狱1换枪.zip
+
+ROM： FC hack/脱狱1无敌.zip
+  FC/gamelist.xml | 飞行空战 脱狱1无敌 | ./FC hack/脱狱1无敌.zip
+  FC hack/gamelist.xml | 飞行空战 脱狱1无敌 | ./FC hack/脱狱1无敌.zip
+  gamelist.xml | 脱狱1无敌 | ./FC hack/脱狱1无敌.zip
+
+ROM： FC hack/脱狱1汉化版.zip
+  FC/gamelist.xml | 飞行空战 脱狱1汉化版 | ./FC hack/脱狱1汉化版.zip
+  FC hack/gamelist.xml | 飞行空战 脱狱1汉化版 | ./FC hack/脱狱1汉化版.zip
+  gamelist.xml | 脱狱1汉化版 | ./FC hack/脱狱1汉化版.zip
+
+ROM： FC hack/脱狱2.zip
+  FC/gamelist.xml | 飞行空战 脱狱2 | ./FC hack/脱狱2.zip
+  FC hack/gamelist.xml | 飞行空战 脱狱2 | ./FC hack/脱狱2.zip
+  gamelist.xml | 脱狱2 | ./FC hack/脱狱2.zip
+
+ROM： FC hack/航空小英雄1.zip
+  FC/gamelist.xml | 航空小英雄1 | ./FC hack/航空小英雄1.zip
+  FC hack/gamelist.xml | 航空小英雄1 | ./FC hack/航空小英雄1.zip
+  gamelist.xml | 航空小英雄1 | ./FC hack/航空小英雄1.zip
+
+ROM： FC hack/航空小英雄2.zip
+  FC/gamelist.xml | 航空小英雄2 | ./FC hack/航空小英雄2.zip
+  FC hack/gamelist.xml | 航空小英雄2 | ./FC hack/航空小英雄2.zip
+  gamelist.xml | 航空小英雄2 | ./FC hack/航空小英雄2.zip
+
+ROM： FC hack/花式撞球无限杆.zip
+  FC/gamelist.xml | 闯关冒险 花式撞球无限杆 | ./FC hack/花式撞球无限杆.zip
+  FC hack/gamelist.xml | 闯关冒险 花式撞球无限杆 | ./FC hack/花式撞球无限杆.zip
+  gamelist.xml | 花式撞球无限杆 | ./FC hack/花式撞球无限杆.zip
+
+ROM： FC hack/花式撞球汉化版.zip
+  FC/gamelist.xml | 闯关冒险 花式撞球汉化版 | ./FC hack/花式撞球汉化版.zip
+  FC hack/gamelist.xml | 闯关冒险 花式撞球汉化版 | ./FC hack/花式撞球汉化版.zip
+  gamelist.xml | 花式撞球汉化版 | ./FC hack/花式撞球汉化版.zip
+
+ROM： FC hack/花式撞球随意摆球.zip
+  FC/gamelist.xml | 闯关冒险 花式撞球随意摆球 | ./FC hack/花式撞球随意摆球.zip
+  FC hack/gamelist.xml | 闯关冒险 花式撞球随意摆球 | ./FC hack/花式撞球随意摆球.zip
+  gamelist.xml | 花式撞球随意摆球 | ./FC hack/花式撞球随意摆球.zip
+
+ROM： FC hack/荆珂新传.zip
+  FC/gamelist.xml | 飞行空战 荆珂新传 | ./FC hack/荆珂新传.zip
+  FC hack/gamelist.xml | 飞行空战 荆珂新传 | ./FC hack/荆珂新传.zip
+  gamelist.xml | 荆珂新传 | ./FC hack/荆珂新传.zip
+
+ROM： FC hack/荒野大镖客无敌.zip
+  FC/gamelist.xml | 飞行空战 荒野大镖客无敌 | ./FC hack/荒野大镖客无敌.zip
+  FC hack/gamelist.xml | 飞行空战 荒野大镖客无敌 | ./FC hack/荒野大镖客无敌.zip
+  gamelist.xml | 荒野大镖客无敌 | ./FC hack/荒野大镖客无敌.zip
+
+ROM： FC hack/荒野大镖客无限弹.zip
+  FC/gamelist.xml | 飞行空战 荒野大镖客无限弹 | ./FC hack/荒野大镖客无限弹.zip
+  FC hack/gamelist.xml | 飞行空战 荒野大镖客无限弹 | ./FC hack/荒野大镖客无限弹.zip
+  gamelist.xml | 荒野大镖客无限弹 | ./FC hack/荒野大镖客无限弹.zip
+
+ROM： FC hack/荒野大镖客汉化版.zip
+  FC/gamelist.xml | 飞行空战 荒野大镖客汉化版 | ./FC hack/荒野大镖客汉化版.zip
+  FC hack/gamelist.xml | 飞行空战 荒野大镖客汉化版 | ./FC hack/荒野大镖客汉化版.zip
+  gamelist.xml | 荒野大镖客汉化版 | ./FC hack/荒野大镖客汉化版.zip
+
+ROM： FC hack/菲力克斯猫.zip
+  FC/gamelist.xml | 菲力克斯猫 | ./FC hack/菲力克斯猫.zip
+  FC hack/gamelist.xml | 菲力克斯猫 | ./FC hack/菲力克斯猫.zip
+  gamelist.xml | 菲力克斯猫 | ./FC hack/菲力克斯猫.zip
+
+ROM： FC hack/蕾拉.zip
+  FC/gamelist.xml | 飞行空战 蕾拉 | ./FC hack/蕾拉.zip
+  FC hack/gamelist.xml | 飞行空战 蕾拉 | ./FC hack/蕾拉.zip
+  gamelist.xml | 蕾拉 | ./FC hack/蕾拉.zip
+
+ROM： FC hack/虎胆妙算.zip
+  FC/gamelist.xml | 虎胆妙算 | ./FC hack/虎胆妙算.zip
+  FC hack/gamelist.xml | 虎胆妙算 | ./FC hack/虎胆妙算.zip
+  gamelist.xml | 虎胆妙算 | ./FC hack/虎胆妙算.zip
+
+ROM： FC hack/蜘蛛侠.zip
+  FC/gamelist.xml | 飞行空战 蜘蛛侠 | ./FC hack/蜘蛛侠.zip
+  FC hack/gamelist.xml | 飞行空战 蜘蛛侠 | ./FC hack/蜘蛛侠.zip
+  gamelist.xml | 蜘蛛侠 | ./FC hack/蜘蛛侠.zip
+
+ROM： FC hack/蝙蝠侠1超级版.zip
+  FC/gamelist.xml | 闯关冒险 蝙蝠侠1超级版 | ./FC hack/蝙蝠侠1超级版.zip
+  FC hack/gamelist.xml | 闯关冒险 蝙蝠侠1超级版 | ./FC hack/蝙蝠侠1超级版.zip
+  gamelist.xml | 蝙蝠侠1超级版 | ./FC hack/蝙蝠侠1超级版.zip
+
+ROM： FC hack/蝙蝠侠2.zip
+  FC/gamelist.xml | 闯关冒险 蝙蝠侠2-小丑回归 | ./FC hack/蝙蝠侠2.zip
+  FC hack/gamelist.xml | 闯关冒险 蝙蝠侠2-小丑回归 | ./FC hack/蝙蝠侠2.zip
+  gamelist.xml | 蝙蝠侠2-小丑回归 | ./FC hack/蝙蝠侠2.zip
+
+ROM： FC hack/蝙蝠侠3.zip
+  FC/gamelist.xml | 闯关冒险 蝙蝠侠3-蝙蝠侠归来 | ./FC hack/蝙蝠侠3.zip
+  FC hack/gamelist.xml | 闯关冒险 蝙蝠侠3-蝙蝠侠归来 | ./FC hack/蝙蝠侠3.zip
+  gamelist.xml | 蝙蝠侠3-蝙蝠侠归来 | ./FC hack/蝙蝠侠3.zip
+
+ROM： FC hack/街头战士2010.zip
+  FC/gamelist.xml | 飞行空战 街头战士2010 | ./FC hack/街头战士2010.zip
+  FC hack/gamelist.xml | 飞行空战 街头战士2010 | ./FC hack/街头战士2010.zip
+  gamelist.xml | 街头战士2010 | ./FC hack/街头战士2010.zip
+
+ROM： FC hack/西游记1.zip
+  FC/gamelist.xml | 西游记1 | ./FC hack/西游记1.zip
+  FC hack/gamelist.xml | 西游记1 | ./FC hack/西游记1.zip
+  gamelist.xml | 西游记1 | ./FC hack/西游记1.zip
+
+ROM： FC hack/西游记1可视化.zip
+  FC/gamelist.xml | 西游记1可视化 | ./FC hack/西游记1可视化.zip
+  FC hack/gamelist.xml | 西游记1可视化 | ./FC hack/西游记1可视化.zip
+  gamelist.xml | 西游记1可视化 | ./FC hack/西游记1可视化.zip
+
+ROM： FC hack/西游记1汉化版.zip
+  FC/gamelist.xml | 西游记1汉化版 | ./FC hack/西游记1汉化版.zip
+  FC hack/gamelist.xml | 西游记1汉化版 | ./FC hack/西游记1汉化版.zip
+  gamelist.xml | 西游记1汉化版 | ./FC hack/西游记1汉化版.zip
+
+ROM： FC hack/西游记2.zip
+  FC/gamelist.xml | 闯关冒险 西游记2 | ./FC hack/西游记2.zip
+  FC hack/gamelist.xml | 闯关冒险 西游记2 | ./FC hack/西游记2.zip
+  gamelist.xml | 西游记2 | ./FC hack/西游记2.zip
+
+ROM： FC hack/西游记2汉化版.zip
+  FC/gamelist.xml | 闯关冒险 西游记2汉化版 | ./FC hack/西游记2汉化版.zip
+  FC hack/gamelist.xml | 闯关冒险 西游记2汉化版 | ./FC hack/西游记2汉化版.zip
+  gamelist.xml | 西游记2汉化版 | ./FC hack/西游记2汉化版.zip
+
+ROM： FC hack/赤影战士可视化.zip
+  FC/gamelist.xml | 赤影战士可视化 | ./FC hack/赤影战士可视化.zip
+  FC hack/gamelist.xml | 赤影战士可视化 | ./FC hack/赤影战士可视化.zip
+  gamelist.xml | 赤影战士可视化 | ./FC hack/赤影战士可视化.zip
+
+ROM： FC hack/赤色要塞EX.zip
+  FC/gamelist.xml | 赤色要塞EX | ./FC hack/赤色要塞EX.zip
+  FC hack/gamelist.xml | 赤色要塞EX | ./FC hack/赤色要塞EX.zip
+  gamelist.xml | 赤色要塞EX | ./FC hack/赤色要塞EX.zip
+
+ROM： FC hack/赤色要塞可视化.zip
+  FC/gamelist.xml | 赤色要塞可视化 | ./FC hack/赤色要塞可视化.zip
+  FC hack/gamelist.xml | 赤色要塞可视化 | ./FC hack/赤色要塞可视化.zip
+  gamelist.xml | 赤色要塞可视化 | ./FC hack/赤色要塞可视化.zip
+
+ROM： FC hack/赤色要塞坦克版.zip
+  FC/gamelist.xml | 赤色要塞坦克版 | ./FC hack/赤色要塞坦克版.zip
+  FC hack/gamelist.xml | 赤色要塞坦克版 | ./FC hack/赤色要塞坦克版.zip
+  gamelist.xml | 赤色要塞坦克版 | ./FC hack/赤色要塞坦克版.zip
+
+ROM： FC hack/赤色要塞士兵.zip
+  FC/gamelist.xml | 赤色要塞士兵 | ./FC hack/赤色要塞士兵.zip
+  FC hack/gamelist.xml | 赤色要塞士兵 | ./FC hack/赤色要塞士兵.zip
+  gamelist.xml | 赤色要塞士兵 | ./FC hack/赤色要塞士兵.zip
+
+ROM： FC hack/赤色要塞汉化版.zip
+  FC/gamelist.xml | 赤色要塞汉化版 | ./FC hack/赤色要塞汉化版.zip
+  FC hack/gamelist.xml | 赤色要塞汉化版 | ./FC hack/赤色要塞汉化版.zip
+  gamelist.xml | 赤色要塞汉化版 | ./FC hack/赤色要塞汉化版.zip
+
+ROM： FC hack/超惑星战记.zip
+  FC/gamelist.xml | 闯关冒险 超惑星战记 | ./FC hack/超惑星战记.zip
+  FC hack/gamelist.xml | 闯关冒险 超惑星战记 | ./FC hack/超惑星战记.zip
+  gamelist.xml | 超惑星战记 | ./FC hack/超惑星战记.zip
+
+ROM： FC hack/超时空要塞.zip
+  FC/gamelist.xml | 闯关冒险 超时空要塞 | ./FC hack/超时空要塞.zip
+  FC hack/gamelist.xml | 闯关冒险 超时空要塞 | ./FC hack/超时空要塞.zip
+  gamelist.xml | 超时空要塞 | ./FC hack/超时空要塞.zip
+
+ROM： FC hack/超狼人战记.zip
+  FC/gamelist.xml | 超狼人战记 | ./FC hack/超狼人战记.zip
+  FC hack/gamelist.xml | 超狼人战记 | ./FC hack/超狼人战记.zip
+  gamelist.xml | 超狼人战记 | ./FC hack/超狼人战记.zip
+
+ROM： FC hack/超级婴儿.zip
+  FC/gamelist.xml | 超级婴儿 | ./FC hack/超级婴儿.zip
+  FC hack/gamelist.xml | 超级婴儿 | ./FC hack/超级婴儿.zip
+  gamelist.xml | 超级婴儿 | ./FC hack/超级婴儿.zip
+
+ROM： FC hack/超级间谍猎人.zip
+  FC/gamelist.xml | 超级间谍猎人 | ./FC hack/超级间谍猎人.zip
+  FC hack/gamelist.xml | 超级间谍猎人 | ./FC hack/超级间谍猎人.zip
+  gamelist.xml | 超级间谍猎人 | ./FC hack/超级间谍猎人.zip
+
+ROM： FC hack/超级阿拉伯人.zip
+  FC/gamelist.xml | 闯关冒险 超级阿拉伯人 | ./FC hack/超级阿拉伯人.zip
+  FC hack/gamelist.xml | 闯关冒险 超级阿拉伯人 | ./FC hack/超级阿拉伯人.zip
+  gamelist.xml | 超级阿拉伯人 | ./FC hack/超级阿拉伯人.zip
+
+ROM： FC hack/超级马里奥1汉化版.zip
+  FC/gamelist.xml | 超级马里奥1汉化版 | ./FC hack/超级马里奥1汉化版.zip
+  FC hack/gamelist.xml | 超级马里奥1汉化版 | ./FC hack/超级马里奥1汉化版.zip
+  gamelist.xml | 超级马里奥1汉化版 | ./FC hack/超级马里奥1汉化版.zip
+
+ROM： FC hack/超级马里奥1超级版.zip
+  FC/gamelist.xml | 超级马里奥1超级版 | ./FC hack/超级马里奥1超级版.zip
+  FC hack/gamelist.xml | 超级马里奥1超级版 | ./FC hack/超级马里奥1超级版.zip
+  gamelist.xml | 超级马里奥1超级版 | ./FC hack/超级马里奥1超级版.zip
+
+ROM： FC hack/超级马里奥1闪光无敌.zip
+  FC/gamelist.xml | 超级马里奥1闪光无敌 | ./FC hack/超级马里奥1闪光无敌.zip
+  FC hack/gamelist.xml | 超级马里奥1闪光无敌 | ./FC hack/超级马里奥1闪光无敌.zip
+  gamelist.xml | 超级马里奥1闪光无敌 | ./FC hack/超级马里奥1闪光无敌.zip
+
+ROM： FC hack/超级马里奥2美版强化1.zip
+  FC/gamelist.xml | 超级马里奥2美版强化1 | ./FC hack/超级马里奥2美版强化1.zip
+  FC hack/gamelist.xml | 超级马里奥2美版强化1 | ./FC hack/超级马里奥2美版强化1.zip
+  gamelist.xml | 超级马里奥2美版强化1 | ./FC hack/超级马里奥2美版强化1.zip
+
+ROM： FC hack/超级马里奥2美版强化2.zip
+  FC/gamelist.xml | 超级马里奥2美版强化2 | ./FC hack/超级马里奥2美版强化2.zip
+  FC hack/gamelist.xml | 超级马里奥2美版强化2 | ./FC hack/超级马里奥2美版强化2.zip
+  gamelist.xml | 超级马里奥2美版强化2 | ./FC hack/超级马里奥2美版强化2.zip
+
+ROM： FC hack/超级马里奥3可视化调宝.zip
+  FC/gamelist.xml | 超级马里奥3可视化调宝 | ./FC hack/超级马里奥3可视化调宝.zip
+  FC hack/gamelist.xml | 超级马里奥3可视化调宝 | ./FC hack/超级马里奥3可视化调宝.zip
+  gamelist.xml | 超级马里奥3可视化调宝 | ./FC hack/超级马里奥3可视化调宝.zip
+
+ROM： FC hack/超级马里奥3换装超级版.zip
+  FC/gamelist.xml | 超级马里奥3换装超级版 | ./FC hack/超级马里奥3换装超级版.zip
+  FC hack/gamelist.xml | 超级马里奥3换装超级版 | ./FC hack/超级马里奥3换装超级版.zip
+  gamelist.xml | 超级马里奥3换装超级版 | ./FC hack/超级马里奥3换装超级版.zip
+
+ROM： FC hack/超级马里奥3汉化版.zip
+  FC/gamelist.xml | 超级马里奥3汉化版 | ./FC hack/超级马里奥3汉化版.zip
+  FC hack/gamelist.xml | 超级马里奥3汉化版 | ./FC hack/超级马里奥3汉化版.zip
+  gamelist.xml | 超级马里奥3汉化版 | ./FC hack/超级马里奥3汉化版.zip
+
+ROM： FC hack/超级马里奥水管工.zip
+  FC/gamelist.xml | 超级马里奥水管工 | ./FC hack/超级马里奥水管工.zip
+  FC hack/gamelist.xml | 超级马里奥水管工 | ./FC hack/超级马里奥水管工.zip
+  gamelist.xml | 超级马里奥水管工 | ./FC hack/超级马里奥水管工.zip
+
+ROM： FC hack/超级马里奥水管工汉化版.zip
+  FC/gamelist.xml | 超级马里奥水管工汉化版 | ./FC hack/超级马里奥水管工汉化版.zip
+  FC hack/gamelist.xml | 超级马里奥水管工汉化版 | ./FC hack/超级马里奥水管工汉化版.zip
+  gamelist.xml | 超级马里奥水管工汉化版 | ./FC hack/超级马里奥水管工汉化版.zip
+
+ROM： FC hack/越野摩托.zip
+  FC/gamelist.xml | 飞行空战 越野摩托 | ./FC hack/越野摩托.zip
+  FC hack/gamelist.xml | 飞行空战 越野摩托 | ./FC hack/越野摩托.zip
+  gamelist.xml | 越野摩托 | ./FC hack/越野摩托.zip
+
+ROM： FC hack/跳跳虫.zip
+  FC/gamelist.xml | 飞行空战 跳跳虫 | ./FC hack/跳跳虫.zip
+  FC hack/gamelist.xml | 飞行空战 跳跳虫 | ./FC hack/跳跳虫.zip
+  gamelist.xml | 跳跳虫 | ./FC hack/跳跳虫.zip
+
+ROM： FC hack/踢王无敌.zip
+  FC/gamelist.xml | 飞行空战 踢王无敌 | ./FC hack/踢王无敌.zip
+  FC hack/gamelist.xml | 飞行空战 踢王无敌 | ./FC hack/踢王无敌.zip
+  gamelist.xml | 踢王无敌 | ./FC hack/踢王无敌.zip
+
+ROM： FC hack/踢王无限.zip
+  FC/gamelist.xml | 飞行空战 踢王无限 | ./FC hack/踢王无限.zip
+  FC hack/gamelist.xml | 飞行空战 踢王无限 | ./FC hack/踢王无限.zip
+  gamelist.xml | 踢王无限 | ./FC hack/踢王无限.zip
+
+ROM： FC hack/转转乐园.zip
+  FC/gamelist.xml | 飞行空战 转转乐园 | ./FC hack/转转乐园.zip
+  FC hack/gamelist.xml | 飞行空战 转转乐园 | ./FC hack/转转乐园.zip
+  gamelist.xml | 转转乐园 | ./FC hack/转转乐园.zip
+
+ROM： FC hack/迷糊蛋.zip
+  FC/gamelist.xml | 飞行空战 迷糊蛋 | ./FC hack/迷糊蛋.zip
+  FC hack/gamelist.xml | 飞行空战 迷糊蛋 | ./FC hack/迷糊蛋.zip
+  gamelist.xml | 迷糊蛋 | ./FC hack/迷糊蛋.zip
+
+ROM： FC hack/追击HQ.zip
+  FC/gamelist.xml | 飞行空战 追击HQ | ./FC hack/追击HQ.zip
+  FC hack/gamelist.xml | 飞行空战 追击HQ | ./FC hack/追击HQ.zip
+  gamelist.xml | 追击HQ | ./FC hack/追击HQ.zip
+
+ROM： FC hack/重装机兵 稀有物品版.zip
+  FC/gamelist.xml | 重装机兵 稀有物品版 | ./FC hack/重装机兵 稀有物品版.zip
+  FC hack/gamelist.xml | 重装机兵 稀有物品版 | ./FC hack/重装机兵 稀有物品版.zip
+  gamelist.xml | 重装机兵 稀有物品版 | ./FC hack/重装机兵 稀有物品版.zip
+
+ROM： FC hack/重装机兵 超级加强版.zip
+  FC/gamelist.xml | 重装机兵 超级加强版 | ./FC hack/重装机兵 超级加强版.zip
+  FC hack/gamelist.xml | 重装机兵 超级加强版 | ./FC hack/重装机兵 超级加强版.zip
+  gamelist.xml | 重装机兵 超级加强版 | ./FC hack/重装机兵 超级加强版.zip
+
+ROM： FC hack/重装机兵superhack.zip
+  FC/gamelist.xml | 重装机兵superhack | ./FC hack/重装机兵superhack.zip
+  FC hack/gamelist.xml | 重装机兵superhack | ./FC hack/重装机兵superhack.zip
+  gamelist.xml | 重装机兵superhack | ./FC hack/重装机兵superhack.zip
+
+ROM： FC hack/野狼特工队.zip
+  FC/gamelist.xml | 飞行空战 野狼特工队 | ./FC hack/野狼特工队.zip
+  FC hack/gamelist.xml | 飞行空战 野狼特工队 | ./FC hack/野狼特工队.zip
+  gamelist.xml | 野狼特工队 | ./FC hack/野狼特工队.zip
+
+ROM： FC hack/金刚2代.zip
+  FC/gamelist.xml | 飞行空战 金刚2代 | ./FC hack/金刚2代.zip
+  FC hack/gamelist.xml | 飞行空战 金刚2代 | ./FC hack/金刚2代.zip
+  gamelist.xml | 金刚2代 | ./FC hack/金刚2代.zip
+
+ROM： FC hack/铁臂阿童木.zip
+  FC/gamelist.xml | 飞行空战 铁臂阿童木 | ./FC hack/铁臂阿童木.zip
+  FC hack/gamelist.xml | 飞行空战 铁臂阿童木 | ./FC hack/铁臂阿童木.zip
+  gamelist.xml | 铁臂阿童木 | ./FC hack/铁臂阿童木.zip
+
+ROM： FC hack/银河号.zip
+  FC/gamelist.xml | 飞行空战 银河号 | ./FC hack/银河号.zip
+  FC hack/gamelist.xml | 飞行空战 银河号 | ./FC hack/银河号.zip
+  gamelist.xml | 银河号 | ./FC hack/银河号.zip
+
+ROM： FC hack/银河武士.zip
+  FC/gamelist.xml | 飞行空战 银河武士 | ./FC hack/银河武士.zip
+  FC hack/gamelist.xml | 飞行空战 银河武士 | ./FC hack/银河武士.zip
+  gamelist.xml | 银河武士 | ./FC hack/银河武士.zip
+
+ROM： FC hack/锡鲁巴船长.zip
+  FC/gamelist.xml | 飞行空战 锡鲁巴船长 | ./FC hack/锡鲁巴船长.zip
+  FC hack/gamelist.xml | 飞行空战 锡鲁巴船长 | ./FC hack/锡鲁巴船长.zip
+  gamelist.xml | 锡鲁巴船长 | ./FC hack/锡鲁巴船长.zip
+
+ROM： FC hack/阿尔戈斯战士.zip
+  FC/gamelist.xml | 飞行空战 阿尔戈斯战士 | ./FC hack/阿尔戈斯战士.zip
+  FC hack/gamelist.xml | 飞行空战 阿尔戈斯战士 | ./FC hack/阿尔戈斯战士.zip
+  gamelist.xml | 阿尔戈斯战士 | ./FC hack/阿尔戈斯战士.zip
+
+ROM： FC hack/阿拉丁.zip
+  FC/gamelist.xml | 阿拉丁 | ./FC hack/阿拉丁.zip
+  FC hack/gamelist.xml | 阿拉丁 | ./FC hack/阿拉丁.zip
+  gamelist.xml | 阿拉丁 | ./FC hack/阿拉丁.zip
+
+ROM： FC hack/阿贝道X.zip
+  FC/gamelist.xml | 飞行空战 阿贝道X | ./FC hack/阿贝道X.zip
+  FC hack/gamelist.xml | 飞行空战 阿贝道X | ./FC hack/阿贝道X.zip
+  gamelist.xml | 阿贝道X | ./FC hack/阿贝道X.zip
+
+ROM： FC hack/雅典娜.zip
+  FC/gamelist.xml | 飞行空战 雅典娜 | ./FC hack/雅典娜.zip
+  FC hack/gamelist.xml | 飞行空战 雅典娜 | ./FC hack/雅典娜.zip
+  gamelist.xml | 雅典娜 | ./FC hack/雅典娜.zip
+
+ROM： FC hack/雪人兄弟可视化.zip
+  FC/gamelist.xml | 飞行空战 雪人兄弟可视化 | ./FC hack/雪人兄弟可视化.zip
+  FC hack/gamelist.xml | 飞行空战 雪人兄弟可视化 | ./FC hack/雪人兄弟可视化.zip
+  gamelist.xml | 雪人兄弟可视化 | ./FC hack/雪人兄弟可视化.zip
+
+ROM： FC hack/雪人兄弟汉化版.zip
+  FC/gamelist.xml | 飞行空战 雪人兄弟汉化版 | ./FC hack/雪人兄弟汉化版.zip
+  FC hack/gamelist.xml | 飞行空战 雪人兄弟汉化版 | ./FC hack/雪人兄弟汉化版.zip
+  gamelist.xml | 雪人兄弟汉化版 | ./FC hack/雪人兄弟汉化版.zip
+
+ROM： FC hack/雷电节奏.zip
+  FC/gamelist.xml | 飞行空战 雷电节奏 | ./FC hack/雷电节奏.zip
+  FC hack/gamelist.xml | 飞行空战 雷电节奏 | ./FC hack/雷电节奏.zip
+  gamelist.xml | 雷电节奏 | ./FC hack/雷电节奏.zip
+
+ROM： FC hack/雷鸟号.zip
+  FC/gamelist.xml | 飞行空战 雷鸟号 | ./FC hack/雷鸟号.zip
+  FC hack/gamelist.xml | 飞行空战 雷鸟号 | ./FC hack/雷鸟号.zip
+  gamelist.xml | 雷鸟号 | ./FC hack/雷鸟号.zip
+
+ROM： FC hack/霹雳神兵.zip
+  FC/gamelist.xml | 飞行空战 霹雳神兵 | ./FC hack/霹雳神兵.zip
+  FC hack/gamelist.xml | 飞行空战 霹雳神兵 | ./FC hack/霹雳神兵.zip
+  gamelist.xml | 霹雳神兵 | ./FC hack/霹雳神兵.zip
+
+ROM： FC hack/霹雳神兵汉化版.zip
+  FC/gamelist.xml | 飞行空战 霹雳神兵汉化版 | ./FC hack/霹雳神兵汉化版.zip
+  FC hack/gamelist.xml | 飞行空战 霹雳神兵汉化版 | ./FC hack/霹雳神兵汉化版.zip
+  gamelist.xml | 霹雳神兵汉化版 | ./FC hack/霹雳神兵汉化版.zip
+
+ROM： FC hack/音乐欣赏50合1.zip
+  FC/gamelist.xml | 飞行空战 音乐欣赏50合1 | ./FC hack/音乐欣赏50合1.zip
+  FC hack/gamelist.xml | 飞行空战 音乐欣赏50合1 | ./FC hack/音乐欣赏50合1.zip
+  gamelist.xml | 音乐欣赏50合1 | ./FC hack/音乐欣赏50合1.zip
+
+ROM： FC hack/顽皮狗.zip
+  FC/gamelist.xml | 飞行空战 顽皮狗 | ./FC hack/顽皮狗.zip
+  FC hack/gamelist.xml | 飞行空战 顽皮狗 | ./FC hack/顽皮狗.zip
+  gamelist.xml | 顽皮狗 | ./FC hack/顽皮狗.zip
+
+ROM： FC hack/香蕉王子大冒险.zip
+  FC/gamelist.xml | 飞行空战 香蕉王子大冒险 | ./FC hack/香蕉王子大冒险.zip
+  FC hack/gamelist.xml | 飞行空战 香蕉王子大冒险 | ./FC hack/香蕉王子大冒险.zip
+  gamelist.xml | 香蕉王子大冒险 | ./FC hack/香蕉王子大冒险.zip
+
+ROM： FC hack/马戏团.zip
+  FC/gamelist.xml | 闯关冒险 马戏团 | ./FC hack/马戏团.zip
+  FC hack/gamelist.xml | 闯关冒险 马戏团 | ./FC hack/马戏团.zip
+  gamelist.xml | 马戏团 | ./FC hack/马戏团.zip
+
+ROM： FC hack/骷髅13第2章-迷宫组曲.zip
+  FC/gamelist.xml | 飞行空战 骷髅13第2章-迷宫组曲 | ./FC hack/骷髅13第2章-迷宫组曲.zip
+  FC hack/gamelist.xml | 飞行空战 骷髅13第2章-迷宫组曲 | ./FC hack/骷髅13第2章-迷宫组曲.zip
+  gamelist.xml | 骷髅13第2章-迷宫组曲 | ./FC hack/骷髅13第2章-迷宫组曲.zip
+
+ROM： FC hack/鬼屋冒险.zip
+  FC/gamelist.xml | 鬼屋冒险 | ./FC hack/鬼屋冒险.zip
+  FC hack/gamelist.xml | 鬼屋冒险 | ./FC hack/鬼屋冒险.zip
+  gamelist.xml | 鬼屋冒险 | ./FC hack/鬼屋冒险.zip
+
+ROM： FC hack/魁!男塾.zip
+  FC/gamelist.xml | 飞行空战 魁!男塾 | ./FC hack/魁!男塾.zip
+  FC hack/gamelist.xml | 飞行空战 魁!男塾 | ./FC hack/魁!男塾.zip
+  gamelist.xml | 魁!男塾 | ./FC hack/魁!男塾.zip
+
+ROM： FC hack/魂斗罗1可视化.zip
+  FC/gamelist.xml | 魂斗罗1可视化 | ./FC hack/魂斗罗1可视化.zip
+  FC hack/gamelist.xml | 魂斗罗1可视化 | ./FC hack/魂斗罗1可视化.zip
+  gamelist.xml | 魂斗罗1可视化 | ./FC hack/魂斗罗1可视化.zip
+
+ROM： FC hack/魂斗罗1红隼的复仇.zip
+  FC/gamelist.xml | 魂斗罗1红隼的复仇 | ./FC hack/魂斗罗1红隼的复仇.zip
+  FC hack/gamelist.xml | 魂斗罗1红隼的复仇 | ./FC hack/魂斗罗1红隼的复仇.zip
+  gamelist.xml | 魂斗罗1红隼的复仇 | ./FC hack/魂斗罗1红隼的复仇.zip
+
+ROM： FC hack/魂斗罗2可视化.zip
+  FC/gamelist.xml | 魂斗罗2可视化 | ./FC hack/魂斗罗2可视化.zip
+  FC hack/gamelist.xml | 魂斗罗2可视化 | ./FC hack/魂斗罗2可视化.zip
+  gamelist.xml | 魂斗罗2可视化 | ./FC hack/魂斗罗2可视化.zip
+
+ROM： FC hack/魂斗罗3力量.zip
+  FC/gamelist.xml | 魂斗罗3力量 | ./FC hack/魂斗罗3力量.zip
+  FC hack/gamelist.xml | 魂斗罗3力量 | ./FC hack/魂斗罗3力量.zip
+  gamelist.xml | 魂斗罗3力量 | ./FC hack/魂斗罗3力量.zip
+
+ROM： FC hack/魂斗罗3力量汉化版.zip
+  FC/gamelist.xml | 魂斗罗3力量汉化版 | ./FC hack/魂斗罗3力量汉化版.zip
+  FC hack/gamelist.xml | 魂斗罗3力量汉化版 | ./FC hack/魂斗罗3力量汉化版.zip
+  gamelist.xml | 魂斗罗3力量汉化版 | ./FC hack/魂斗罗3力量汉化版.zip
+
+ROM： FC hack/魂斗罗7超级战魂.zip
+  FC/gamelist.xml | 魂斗罗7超级战魂 | ./FC hack/魂斗罗7超级战魂.zip
+  FC hack/gamelist.xml | 魂斗罗7超级战魂 | ./FC hack/魂斗罗7超级战魂.zip
+  gamelist.xml | 魂斗罗7超级战魂 | ./FC hack/魂斗罗7超级战魂.zip
+
+ROM： FC hack/魔天童子.zip
+  FC/gamelist.xml | 飞行空战 魔天童子 | ./FC hack/魔天童子.zip
+  FC hack/gamelist.xml | 飞行空战 魔天童子 | ./FC hack/魔天童子.zip
+  gamelist.xml | 魔天童子 | ./FC hack/魔天童子.zip
+
+ROM： FC hack/魔天童子可视化.zip
+  FC/gamelist.xml | 飞行空战 魔天童子可视化 | ./FC hack/魔天童子可视化.zip
+  FC hack/gamelist.xml | 飞行空战 魔天童子可视化 | ./FC hack/魔天童子可视化.zip
+  gamelist.xml | 魔天童子可视化 | ./FC hack/魔天童子可视化.zip
+
+ROM： FC hack/魔天童子超强汉化版.zip
+  FC/gamelist.xml | 飞行空战 魔天童子超强汉化版 | ./FC hack/魔天童子超强汉化版.zip
+  FC hack/gamelist.xml | 飞行空战 魔天童子超强汉化版 | ./FC hack/魔天童子超强汉化版.zip
+  gamelist.xml | 魔天童子超强汉化版 | ./FC hack/魔天童子超强汉化版.zip
+
+ROM： FC hack/魔法总动员.zip
+  FC/gamelist.xml | 飞行空战 魔法总动员 | ./FC hack/魔法总动员.zip
+  FC hack/gamelist.xml | 飞行空战 魔法总动员 | ./FC hack/魔法总动员.zip
+  gamelist.xml | 魔法总动员 | ./FC hack/魔法总动员.zip
+
+ROM： FC hack/魔界村.zip
+  FC/gamelist.xml | 飞行空战 魔界村 | ./FC hack/魔界村.zip
+  FC hack/gamelist.xml | 飞行空战 魔界村 | ./FC hack/魔界村.zip
+  gamelist.xml | 魔界村 | ./FC hack/魔界村.zip
+
+ROM： FC hack/魔神英雄传汉化版.zip
+  FC/gamelist.xml | 飞行空战 魔神英雄传汉化版 | ./FC hack/魔神英雄传汉化版.zip
+  FC hack/gamelist.xml | 飞行空战 魔神英雄传汉化版 | ./FC hack/魔神英雄传汉化版.zip
+  gamelist.xml | 魔神英雄传汉化版 | ./FC hack/魔神英雄传汉化版.zip
+
+ROM： FC hack/魔鬼总动员.zip
+  FC/gamelist.xml | 飞行空战 魔鬼总动员 | ./FC hack/魔鬼总动员.zip
+  FC hack/gamelist.xml | 飞行空战 魔鬼总动员 | ./FC hack/魔鬼总动员.zip
+  gamelist.xml | 魔鬼总动员 | ./FC hack/魔鬼总动员.zip
+
+ROM： FC hack/魔鬼总动员汉化版.zip
+  FC/gamelist.xml | 飞行空战 魔鬼总动员汉化版 | ./FC hack/魔鬼总动员汉化版.zip
+  FC hack/gamelist.xml | 飞行空战 魔鬼总动员汉化版 | ./FC hack/魔鬼总动员汉化版.zip
+  gamelist.xml | 魔鬼总动员汉化版 | ./FC hack/魔鬼总动员汉化版.zip
+
+ROM： FC hack/鲁邦三世.zip
+  FC/gamelist.xml | 飞行空战 鲁邦三世 | ./FC hack/鲁邦三世.zip
+  FC hack/gamelist.xml | 飞行空战 鲁邦三世 | ./FC hack/鲁邦三世.zip
+  gamelist.xml | 鲁邦三世 | ./FC hack/鲁邦三世.zip
+
+ROM： FC hack/鲁邦三世汉化版.zip
+  FC/gamelist.xml | 飞行空战 鲁邦三世汉化版 | ./FC hack/鲁邦三世汉化版.zip
+  FC hack/gamelist.xml | 飞行空战 鲁邦三世汉化版 | ./FC hack/鲁邦三世汉化版.zip
+  gamelist.xml | 鲁邦三世汉化版 | ./FC hack/鲁邦三世汉化版.zip
+
+ROM： FC hack/鳄鱼先生.zip
+  FC/gamelist.xml | 鳄鱼先生 | ./FC hack/鳄鱼先生.zip
+  FC hack/gamelist.xml | 鳄鱼先生 | ./FC hack/鳄鱼先生.zip
+  gamelist.xml | 鳄鱼先生 | ./FC hack/鳄鱼先生.zip
+
+ROM： FC hack/鸟人战队.zip
+  FC/gamelist.xml | 飞行空战 鸟人战队 | ./FC hack/鸟人战队.zip
+  FC hack/gamelist.xml | 飞行空战 鸟人战队 | ./FC hack/鸟人战队.zip
+  gamelist.xml | 鸟人战队 | ./FC hack/鸟人战队.zip
+
+ROM： FC hack/麦当劳世界.zip
+  FC/gamelist.xml | 飞行空战 麦当劳世界 | ./FC hack/麦当劳世界.zip
+  FC hack/gamelist.xml | 飞行空战 麦当劳世界 | ./FC hack/麦当劳世界.zip
+  gamelist.xml | 麦当劳世界 | ./FC hack/麦当劳世界.zip
+
+ROM： FC hack/龙之忍者.zip
+  FC/gamelist.xml | 飞行空战 龙之忍者 | ./FC hack/龙之忍者.zip
+  FC hack/gamelist.xml | 飞行空战 龙之忍者 | ./FC hack/龙之忍者.zip
+  gamelist.xml | 龙之忍者 | ./FC hack/龙之忍者.zip
+
+ROM： FC hack/龙战士.zip
+  FC/gamelist.xml | 飞行空战 龙战士 | ./FC hack/龙战士.zip
+  FC hack/gamelist.xml | 飞行空战 龙战士 | ./FC hack/龙战士.zip
+  gamelist.xml | 龙战士 | ./FC hack/龙战士.zip
+
+ROM： FC hack/龙牙不死.zip
+  FC/gamelist.xml | 飞行空战 龙牙不死 | ./FC hack/龙牙不死.zip
+  FC hack/gamelist.xml | 飞行空战 龙牙不死 | ./FC hack/龙牙不死.zip
+  gamelist.xml | 龙牙不死 | ./FC hack/龙牙不死.zip
+
+ROM： FC hack/龙牙变龙.zip
+  FC/gamelist.xml | 飞行空战 龙牙变龙 | ./FC hack/龙牙变龙.zip
+  FC hack/gamelist.xml | 飞行空战 龙牙变龙 | ./FC hack/龙牙变龙.zip
+  gamelist.xml | 龙牙变龙 | ./FC hack/龙牙变龙.zip
+
+ROM： FC hack/龙珠Z2.zip
+  FC/gamelist.xml | 闯关冒险 龙珠Z2 | ./FC hack/龙珠Z2.zip
+  FC hack/gamelist.xml | 闯关冒险 龙珠Z2 | ./FC hack/龙珠Z2.zip
+  gamelist.xml | 龙珠Z2 | ./FC hack/龙珠Z2.zip
+
+ROM： FC hack/龙珠Z外传.zip
+  FC/gamelist.xml | 闯关冒险 龙珠Z外传 | ./FC hack/龙珠Z外传.zip
+  FC hack/gamelist.xml | 闯关冒险 龙珠Z外传 | ./FC hack/龙珠Z外传.zip
+  gamelist.xml | 龙珠Z外传 | ./FC hack/龙珠Z外传.zip
+
+ROM： FC hack/龙魂.zip
+  FC/gamelist.xml | 飞行空战 龙魂 | ./FC hack/龙魂.zip
+  FC hack/gamelist.xml | 飞行空战 龙魂 | ./FC hack/龙魂.zip
+  gamelist.xml | 龙魂 | ./FC hack/龙魂.zip
+
+ROM： FC/AV麻将.zip
+  FC/gamelist.xml | AV麻将 | ./FC/AV麻将.zip
+  gamelist.xml | AV麻将 | ./FC/AV麻将.zip
+
+ROM： FC/B计划.zip
+  FC/gamelist.xml | B计划 | ./FC/B计划.zip
+  gamelist.xml | B计划 | ./FC/B计划.zip
+
+ROM： FC/F1赛车 科乐美版.zip
+  FC/gamelist.xml | F1赛车 科乐美版 | ./FC/F1赛车 科乐美版.zip
+  gamelist.xml | F1赛车 科乐美版 | ./FC/F1赛车 科乐美版.zip
+
+ROM： FC/F1赛车.zip
+  FC/gamelist.xml | F1赛车 | ./FC/F1赛车.zip
+  gamelist.xml | F1赛车 | ./FC/F1赛车.zip
+
+ROM： FC/FC原人.zip
+  FC/gamelist.xml | FC原人 | ./FC/FC原人.zip
+  gamelist.xml | FC原人 | ./FC/FC原人.zip
+
+ROM： FC/JuJu传说.zip
+  FC/gamelist.xml | JuJu传说 | ./FC/JuJu传说.zip
+  gamelist.xml | JuJu传说 | ./FC/JuJu传说.zip
+
+ROM： FC/Q版沙罗曼蛇.zip
+  FC/gamelist.xml | Q版沙罗曼蛇 | ./FC/Q版沙罗曼蛇.zip
+  gamelist.xml | Q版沙罗曼蛇 | ./FC/Q版沙罗曼蛇.zip
+
+ROM： FC/SD英雄总决战.zip
+  FC/gamelist.xml | SD英雄总决战 | ./FC/SD英雄总决战.zip
+  gamelist.xml | SD英雄总决战 | ./FC/SD英雄总决战.zip
+
+ROM： FC/七宝奇谋1.zip
+  FC/gamelist.xml | 闯关冒险 七宝奇谋1 | ./FC/七宝奇谋1.zip
+  gamelist.xml | 七宝奇谋1 | ./FC/七宝奇谋1.zip
+
+ROM： FC/七宝奇谋2.zip
+  FC/gamelist.xml | 闯关冒险 七宝奇谋2 | ./FC/七宝奇谋2.zip
+  gamelist.xml | 七宝奇谋2 | ./FC/七宝奇谋2.zip
+
+ROM： FC/三只小猪.zip
+  FC/gamelist.xml | 飞行空战 三只小猪 | ./FC/三只小猪.zip
+  gamelist.xml | 三只小猪 | ./FC/三只小猪.zip
+
+ROM： FC/三国志 曹操传.zip
+  FC/gamelist.xml | 三国志 曹操传 | ./FC/三国志 曹操传.zip
+  gamelist.xml | 三国志 曹操传 | ./FC/三国志 曹操传.zip
+
+ROM： FC/三国志1 中原之霸者.zip
+  FC/gamelist.xml | 三国志1 中原之霸者 | ./FC/三国志1 中原之霸者.zip
+  gamelist.xml | 三国志1 中原之霸者 | ./FC/三国志1 中原之霸者.zip
+
+ROM： FC/三国志2 霸王的大陆.zip
+  FC/gamelist.xml | 三国志2 霸王的大陆 | ./FC/三国志2 霸王的大陆.zip
+  gamelist.xml | 三国志2 霸王的大陆 | ./FC/三国志2 霸王的大陆.zip
+
+ROM： FC/三目童子.zip
+  FC/gamelist.xml | 三目童子 | ./FC/三目童子.zip
+  gamelist.xml | 三目童子 | ./FC/三目童子.zip
+
+ROM： FC/上尉密令汉化版.zip
+  FC/gamelist.xml | 飞行空战 上尉密令 | ./FC/上尉密令汉化版.zip
+  gamelist.xml | 上尉密令 | ./FC/上尉密令汉化版.zip
+
+ROM： FC/不动明王传.zip
+  FC/gamelist.xml | 闯关冒险 不动明王传 | ./FC/不动明王传.zip
+  gamelist.xml | 不动明王传 | ./FC/不动明王传.zip
+
+ROM： FC/世界之梦1.zip
+  FC/gamelist.xml | 飞行空战 世界之梦1 | ./FC/世界之梦1.zip
+  gamelist.xml | 世界之梦1 | ./FC/世界之梦1.zip
+
+ROM： FC/世界之梦2.zip
+  FC/gamelist.xml | 飞行空战 世界之梦2 | ./FC/世界之梦2.zip
+  gamelist.xml | 世界之梦2 | ./FC/世界之梦2.zip
+
+ROM： FC/东家推落麻将.zip
+  FC/gamelist.xml | 东家推落麻将 | ./FC/东家推落麻将.zip
+  gamelist.xml | 东家推落麻将 | ./FC/东家推落麻将.zip
+
+ROM： FC/中东战争.zip
+  FC/gamelist.xml | 飞行空战 中东战争 | ./FC/中东战争.zip
+  gamelist.xml | 中东战争 | ./FC/中东战争.zip
+
+ROM： FC/中华大仙.zip
+  FC/gamelist.xml | 飞行空战 中华大仙 | ./FC/中华大仙.zip
+  gamelist.xml | 中华大仙 | ./FC/中华大仙.zip
+
+ROM： FC/中国象棋.zip
+  FC/gamelist.xml | 飞行空战 中国象棋 | ./FC/中国象棋.zip
+  gamelist.xml | 中国象棋 | ./FC/中国象棋.zip
+
+ROM： FC/义龟报恩.zip
+  FC/gamelist.xml | 飞行空战 义龟报恩 | ./FC/义龟报恩.zip
+  gamelist.xml | 义龟报恩 | ./FC/义龟报恩.zip
+
+ROM： FC/乒乓球.zip
+  FC/gamelist.xml | 飞行空战 乒乓球 | ./FC/乒乓球.zip
+  gamelist.xml | 乒乓球 | ./FC/乒乓球.zip
+
+ROM： FC/五子棋.zip
+  FC/gamelist.xml | 飞行空战 五子棋 | ./FC/五子棋.zip
+  gamelist.xml | 五子棋 | ./FC/五子棋.zip
+
+ROM： FC/亚当斯一家-法斯特叔叔的探索.zip
+  FC/gamelist.xml | 飞行空战 亚当斯一家-法斯特叔叔的探索 | ./FC/亚当斯一家-法斯特叔叔的探索.zip
+  gamelist.xml | 亚当斯一家-法斯特叔叔的探索 | ./FC/亚当斯一家-法斯特叔叔的探索.zip
+
+ROM： FC/人间兵器.zip
+  FC/gamelist.xml | 飞行空战 人间兵器 | ./FC/人间兵器.zip
+  gamelist.xml | 人间兵器 | ./FC/人间兵器.zip
+
+ROM： FC/任天堂战争.zip
+  FC/gamelist.xml | 飞行空战 任天堂战争 | ./FC/任天堂战争.zip
+  gamelist.xml | 任天堂战争 | ./FC/任天堂战争.zip
+
+ROM： FC/企鹅先生.zip
+  FC/gamelist.xml | 飞行空战 企鹅先生 | ./FC/企鹅先生.zip
+  gamelist.xml | 企鹅先生 | ./FC/企鹅先生.zip
+
+ROM： FC/伊苏3.zip
+  FC/gamelist.xml | 飞行空战 伊苏3 | ./FC/伊苏3.zip
+  gamelist.xml | 伊苏3 | ./FC/伊苏3.zip
+
+ROM： FC/伐木工之战.zip
+  FC/gamelist.xml | 伐木工之战 | ./FC/伐木工之战.zip
+  gamelist.xml | 伐木工之战 | ./FC/伐木工之战.zip
+
+ROM： FC/侏罗纪公园.zip
+  FC/gamelist.xml | 飞行空战 侏罗纪公园 | ./FC/侏罗纪公园.zip
+  gamelist.xml | 侏罗纪公园 | ./FC/侏罗纪公园.zip
+
+ROM： FC/俄罗斯方块1.zip
+  FC/gamelist.xml | 俄罗斯方块1 | ./FC/俄罗斯方块1.zip
+  gamelist.xml | 俄罗斯方块1 | ./FC/俄罗斯方块1.zip
+
+ROM： FC/俄罗斯方块2.zip
+  FC/gamelist.xml | 俄罗斯方块2 | ./FC/俄罗斯方块2.zip
+  gamelist.xml | 俄罗斯方块2 | ./FC/俄罗斯方块2.zip
+
+ROM： FC/假面忍者花丸.zip
+  FC/gamelist.xml | 飞行空战 假面忍者花丸 | ./FC/假面忍者花丸.zip
+  gamelist.xml | 假面忍者花丸 | ./FC/假面忍者花丸.zip
+
+ROM： FC/假面忍者赤影.zip
+  FC/gamelist.xml | 飞行空战 假面忍者赤影 | ./FC/假面忍者赤影.zip
+  gamelist.xml | 假面忍者赤影 | ./FC/假面忍者赤影.zip
+
+ROM： FC/偶像八犬传.zip
+  FC/gamelist.xml | 飞行空战 偶像八犬传 | ./FC/偶像八犬传.zip
+  gamelist.xml | 偶像八犬传 | ./FC/偶像八犬传.zip
+
+ROM： FC/光之神话.zip
+  FC/gamelist.xml | 光之神话 | ./FC/光之神话.zip
+  gamelist.xml | 光之神话 | ./FC/光之神话.zip
+
+ROM： FC/兔八哥生日快乐.zip
+  FC/gamelist.xml | 飞行空战 兔八哥 生日快乐 | ./FC/兔八哥生日快乐.zip
+  gamelist.xml | 兔八哥 生日快乐 | ./FC/兔八哥生日快乐.zip
+
+ROM： FC/兔八哥疯狂城堡.zip
+  FC/gamelist.xml | 飞行空战 兔八哥 疯狂城堡 | ./FC/兔八哥疯狂城堡.zip
+  gamelist.xml | 兔八哥 疯狂城堡 | ./FC/兔八哥疯狂城堡.zip
+
+ROM： FC/兔宝宝1.zip
+  FC/gamelist.xml | 飞行空战 兔宝宝1 | ./FC/兔宝宝1.zip
+  gamelist.xml | 兔宝宝1 | ./FC/兔宝宝1.zip
+
+ROM： FC/兔宝宝2.zip
+  FC/gamelist.xml | 飞行空战 兔宝宝2 | ./FC/兔宝宝2.zip
+  gamelist.xml | 兔宝宝2 | ./FC/兔宝宝2.zip
+
+ROM： FC/兔宝宝6.zip
+  FC/gamelist.xml | 飞行空战 兔宝宝6 | ./FC/兔宝宝6.zip
+  gamelist.xml | 兔宝宝6 | ./FC/兔宝宝6.zip
+
+ROM： FC/八位版节奏大陆.zip
+  FC/gamelist.xml | 八位版节奏大陆 | ./FC/八位版节奏大陆.zip
+  gamelist.xml | 八位版节奏大陆 | ./FC/八位版节奏大陆.zip
+
+ROM： FC/八位音乐力量最终版.zip
+  FC/gamelist.xml | 八位音乐力量最终版 | ./FC/八位音乐力量最终版.zip
+  gamelist.xml | 八位音乐力量最终版 | ./FC/八位音乐力量最终版.zip
+
+ROM： FC/公路之星1.zip
+  FC/gamelist.xml | 公路之星1 | ./FC/公路之星1.zip
+  gamelist.xml | 公路之星1 | ./FC/公路之星1.zip
+
+ROM： FC/公路之星2.zip
+  FC/gamelist.xml | 公路之星2 | ./FC/公路之星2.zip
+  gamelist.xml | 公路之星2 | ./FC/公路之星2.zip
+
+ROM： FC/兵蜂1.zip
+  FC/gamelist.xml | 飞行空战 兵蜂1 | ./FC/兵蜂1.zip
+  gamelist.xml | 兵蜂1 | ./FC/兵蜂1.zip
+
+ROM： FC/兵蜂2.zip
+  FC/gamelist.xml | 飞行空战 兵蜂2 | ./FC/兵蜂2.zip
+  gamelist.xml | 兵蜂2 | ./FC/兵蜂2.zip
+
+ROM： FC/兵蜂3.zip
+  FC/gamelist.xml | 飞行空战 兵蜂3 | ./FC/兵蜂3.zip
+  gamelist.xml | 兵蜂3 | ./FC/兵蜂3.zip
+
+ROM： FC/内部之光.zip
+  FC/gamelist.xml | 飞行空战 内部之光 | ./FC/内部之光.zip
+  gamelist.xml | 内部之光 | ./FC/内部之光.zip
+
+ROM： FC/冒险家迪兹.zip
+  FC/gamelist.xml | 飞行空战 冒险家迪兹 | ./FC/冒险家迪兹.zip
+  gamelist.xml | 冒险家迪兹 | ./FC/冒险家迪兹.zip
+
+ROM： FC/冒险岛1.zip
+  FC/gamelist.xml | 冒险岛1 | ./FC/冒险岛1.zip
+  gamelist.xml | 冒险岛1 | ./FC/冒险岛1.zip
+
+ROM： FC/冒险岛2.zip
+  FC/gamelist.xml | 冒险岛2 | ./FC/冒险岛2.zip
+  gamelist.xml | 冒险岛2 | ./FC/冒险岛2.zip
+
+ROM： FC/冒险岛3.zip
+  FC/gamelist.xml | 冒险岛3 | ./FC/冒险岛3.zip
+  gamelist.xml | 冒险岛3 | ./FC/冒险岛3.zip
+
+ROM： FC/冒险岛4.zip
+  FC/gamelist.xml | 冒险岛4 | ./FC/冒险岛4.zip
+  gamelist.xml | 冒险岛4 | ./FC/冒险岛4.zip
+
+ROM： FC/农夫忍者.zip
+  FC/gamelist.xml | 飞行空战 农夫忍者 | ./FC/农夫忍者.zip
+  gamelist.xml | 农夫忍者 | ./FC/农夫忍者.zip
+
+ROM： FC/刀锋战机.zip
+  FC/gamelist.xml | 刀锋战机 | ./FC/刀锋战机.zip
+  gamelist.xml | 刀锋战机 | ./FC/刀锋战机.zip
+
+ROM： FC/创世纪4圣者传奇.zip
+  FC/gamelist.xml | 创世纪4圣者传奇 | ./FC/创世纪4圣者传奇.zip
+  gamelist.xml | 创世纪4圣者传奇 | ./FC/创世纪4圣者传奇.zip
+
+ROM： FC/前线.zip
+  FC/gamelist.xml | 飞行空战 前线 | ./FC/前线.zip
+  gamelist.xml | 前线 | ./FC/前线.zip
+
+ROM： FC/剑王.zip
+  FC/gamelist.xml | 飞行空战 剑王 | ./FC/剑王.zip
+  gamelist.xml | 剑王 | ./FC/剑王.zip
+
+ROM： FC/力量小子.zip
+  FC/gamelist.xml | 飞行空战 力量小子 | ./FC/力量小子.zip
+  gamelist.xml | 力量小子 | ./FC/力量小子.zip
+
+ROM： FC/功夫.zip
+  FC/gamelist.xml | 功夫 | ./FC/功夫.zip
+  gamelist.xml | 功夫 | ./FC/功夫.zip
+
+ROM： FC/加其夫天国与地狱.zip
+  FC/gamelist.xml | 飞行空战 加其夫天国与地狱 | ./FC/加其夫天国与地狱.zip
+  gamelist.xml | 加其夫天国与地狱 | ./FC/加其夫天国与地狱.zip
+
+ROM： FC/加纳战机.zip
+  FC/gamelist.xml | 加纳战机 | ./FC/加纳战机.zip
+  gamelist.xml | 加纳战机 | ./FC/加纳战机.zip
+
+ROM： FC/动荡之塔.zip
+  FC/gamelist.xml | 动荡之塔 | ./FC/动荡之塔.zip
+  gamelist.xml | 动荡之塔 | ./FC/动荡之塔.zip
+
+ROM： FC/勇士们.zip
+  FC/gamelist.xml | 飞行空战 勇士们 | ./FC/勇士们.zip
+  gamelist.xml | 勇士们 | ./FC/勇士们.zip
+
+ROM： FC/勇者斗恶龙1.zip
+  FC/gamelist.xml | 勇者斗恶龙1 | ./FC/勇者斗恶龙1.zip
+  gamelist.xml | 勇者斗恶龙1 | ./FC/勇者斗恶龙1.zip
+
+ROM： FC/勇者斗恶龙2.zip
+  FC/gamelist.xml | 勇者斗恶龙2 | ./FC/勇者斗恶龙2.zip
+  gamelist.xml | 勇者斗恶龙2 | ./FC/勇者斗恶龙2.zip
+
+ROM： FC/勇者斗恶龙3.zip
+  FC/gamelist.xml | 勇者斗恶龙3 | ./FC/勇者斗恶龙3.zip
+  gamelist.xml | 勇者斗恶龙3 | ./FC/勇者斗恶龙3.zip
+
+ROM： FC/勇者斗恶龙4.zip
+  FC/gamelist.xml | 勇者斗恶龙4 | ./FC/勇者斗恶龙4.zip
+  gamelist.xml | 勇者斗恶龙4 | ./FC/勇者斗恶龙4.zip
+
+ROM： FC/北野武之挑战书.zip
+  FC/gamelist.xml | 闯关冒险 北野武之挑战书 | ./FC/北野武之挑战书.zip
+  gamelist.xml | 北野武之挑战书 | ./FC/北野武之挑战书.zip
+
+ROM： FC/半熟英雄.zip
+  FC/gamelist.xml | 半熟英雄 | ./FC/半熟英雄.zip
+  gamelist.xml | 半熟英雄 | ./FC/半熟英雄.zip
+
+ROM： FC/南北战争.zip
+  FC/gamelist.xml | 飞行空战 南北战争 | ./FC/南北战争.zip
+  gamelist.xml | 南北战争 | ./FC/南北战争.zip
+
+ROM： FC/南极大冒险.zip
+  FC/gamelist.xml | 闯关冒险 南极大冒险 | ./FC/南极大冒险.zip
+  gamelist.xml | 南极大冒险 | ./FC/南极大冒险.zip
+
+ROM： FC/卡林之剑.zip
+  FC/gamelist.xml | 飞行空战 卡林之剑 | ./FC/卡林之剑.zip
+  gamelist.xml | 卡林之剑 | ./FC/卡林之剑.zip
+
+ROM： FC/卡诺夫.zip
+  FC/gamelist.xml | 飞行空战 卡诺夫 | ./FC/卡诺夫.zip
+  gamelist.xml | 卡诺夫 | ./FC/卡诺夫.zip
+
+ROM： FC/双截龙1.zip
+  FC/gamelist.xml | 双截龙1 | ./FC/双截龙1.zip
+  gamelist.xml | 双截龙1 | ./FC/双截龙1.zip
+
+ROM： FC/双截龙2.zip
+  FC/gamelist.xml | 双截龙2 | ./FC/双截龙2.zip
+  gamelist.xml | 双截龙2 | ./FC/双截龙2.zip
+
+ROM： FC/双截龙3.zip
+  FC/gamelist.xml | 双截龙3 | ./FC/双截龙3.zip
+  gamelist.xml | 双截龙3 | ./FC/双截龙3.zip
+
+ROM： FC/双月传说.zip
+  FC/gamelist.xml | 飞行空战 双月传说 | ./FC/双月传说.zip
+  gamelist.xml | 双月传说 | ./FC/双月传说.zip
+
+ROM： FC/双蛇城.zip
+  FC/gamelist.xml | 飞行空战 双蛇城 | ./FC/双蛇城.zip
+  gamelist.xml | 双蛇城 | ./FC/双蛇城.zip
+
+ROM： FC/反重力战士.zip
+  FC/gamelist.xml | 反重力战士 | ./FC/反重力战士.zip
+  gamelist.xml | 反重力战士 | ./FC/反重力战士.zip
+
+ROM： FC/口袋妖怪 皮卡丘.zip
+  FC/gamelist.xml | 飞行空战 口袋妖怪 皮卡丘 | ./FC/口袋妖怪 皮卡丘.zip
+  gamelist.xml | 口袋妖怪 皮卡丘 | ./FC/口袋妖怪 皮卡丘.zip
+
+ROM： FC/古巴英雄.zip
+  FC/gamelist.xml | 古巴英雄 | ./FC/古巴英雄.zip
+  gamelist.xml | 古巴英雄 | ./FC/古巴英雄.zip
+
+ROM： FC/史克威尔的汤姆历险记.zip
+  FC/gamelist.xml | 飞行空战 史克威尔的汤姆历险记 | ./FC/史克威尔的汤姆历险记.zip
+  gamelist.xml | 史克威尔的汤姆历险记 | ./FC/史克威尔的汤姆历险记.zip
+
+ROM： FC/吃豆小精灵.zip
+  FC/gamelist.xml | 吃豆小精灵 | ./FC/吃豆小精灵.zip
+  gamelist.xml | 吃豆小精灵 | ./FC/吃豆小精灵.zip
+
+ROM： FC/合金装备1.zip
+  FC/gamelist.xml | 闯关冒险 合金装备1 | ./FC/合金装备1.zip
+  gamelist.xml | 合金装备1 | ./FC/合金装备1.zip
+
+ROM： FC/合金装备2.zip
+  FC/gamelist.xml | 闯关冒险 合金装备2 | ./FC/合金装备2.zip
+  gamelist.xml | 合金装备2 | ./FC/合金装备2.zip
+
+ROM： FC/吉姆力量-迷失维度.zip
+  FC/gamelist.xml | 飞行空战 吉姆力量-迷失维度 | ./FC/吉姆力量-迷失维度.zip
+  gamelist.xml | 吉姆力量-迷失维度 | ./FC/吉姆力量-迷失维度.zip
+
+ROM： FC/吉米克.zip
+  FC/gamelist.xml | 飞行空战 吉米克 | ./FC/吉米克.zip
+  gamelist.xml | 吉米克 | ./FC/吉米克.zip
+
+ROM： FC/吞食天地1 三国英杰传.zip
+  FC/gamelist.xml | 吞食天地1 三国英杰传 | ./FC/吞食天地1 三国英杰传.zip
+  gamelist.xml | 吞食天地1 三国英杰传 | ./FC/吞食天地1 三国英杰传.zip
+
+ROM： FC/吞食天地2 曹魏的野望.zip
+  FC/gamelist.xml | 吞食天地2 曹魏的野望 | ./FC/吞食天地2 曹魏的野望.zip
+  gamelist.xml | 吞食天地2 曹魏的野望 | ./FC/吞食天地2 曹魏的野望.zip
+
+ROM： FC/吞食天地2 秋风五丈原.zip
+  FC/gamelist.xml | 吞食天地2 秋风五丈原 | ./FC/吞食天地2 秋风五丈原.zip
+  gamelist.xml | 吞食天地2 秋风五丈原 | ./FC/吞食天地2 秋风五丈原.zip
+
+ROM： FC/吞食天地2 诸葛孔明传.zip
+  FC/gamelist.xml | 吞食天地2 诸葛孔明传 | ./FC/吞食天地2 诸葛孔明传.zip
+  gamelist.xml | 吞食天地2 诸葛孔明传 | ./FC/吞食天地2 诸葛孔明传.zip
+
+ROM： FC/吞食天地2 诸葛孔明传复刻版.zip
+  FC/gamelist.xml | 吞食天地2 诸葛孔明传复刻版 | ./FC/吞食天地2 诸葛孔明传复刻版.zip
+  gamelist.xml | 吞食天地2 诸葛孔明传复刻版 | ./FC/吞食天地2 诸葛孔明传复刻版.zip
+
+ROM： FC/哆啦A梦.zip
+  FC/gamelist.xml | 哆啦A梦 | ./FC/哆啦A梦.zip
+  gamelist.xml | 哆啦A梦 | ./FC/哆啦A梦.zip
+
+ROM： FC/哆啦A梦之时空机器大冒险.zip
+  FC/gamelist.xml | 哆啦A梦之时空机器大冒险 | ./FC/哆啦A梦之时空机器大冒险.zip
+  gamelist.xml | 哆啦A梦之时空机器大冒险 | ./FC/哆啦A梦之时空机器大冒险.zip
+
+ROM： FC/哥斯拉2 怪兽大战.zip
+  FC/gamelist.xml | 哥斯拉2 怪兽大战 | ./FC/哥斯拉2 怪兽大战.zip
+  gamelist.xml | 哥斯拉2 怪兽大战 | ./FC/哥斯拉2 怪兽大战.zip
+
+ROM： FC/唐老鸭大冒险1.zip
+  FC/gamelist.xml | 唐老鸭大冒险1 | ./FC/唐老鸭大冒险1.zip
+  gamelist.xml | 唐老鸭大冒险1 | ./FC/唐老鸭大冒险1.zip
+
+ROM： FC/唐老鸭大冒险2.zip
+  FC/gamelist.xml | 唐老鸭大冒险2 | ./FC/唐老鸭大冒险2.zip
+  gamelist.xml | 唐老鸭大冒险2 | ./FC/唐老鸭大冒险2.zip
+
+ROM： FC/嘉蒂外传.zip
+  FC/gamelist.xml | 飞行空战 嘉蒂外传 | ./FC/嘉蒂外传.zip
+  gamelist.xml | 嘉蒂外传 | ./FC/嘉蒂外传.zip
+
+ROM： FC/四川麻将 海滩篇.zip
+  FC/gamelist.xml | 飞行空战 四川麻将 海滩篇 | ./FC/四川麻将 海滩篇.zip
+  gamelist.xml | 四川麻将 海滩篇 | ./FC/四川麻将 海滩篇.zip
+
+ROM： FC/国王骑士.zip
+  FC/gamelist.xml | 国王骑士 | ./FC/国王骑士.zip
+  gamelist.xml | 国王骑士 | ./FC/国王骑士.zip
+
+ROM： FC/圣剑除魔.zip
+  FC/gamelist.xml | 飞行空战 圣剑除魔 | ./FC/圣剑除魔.zip
+  gamelist.xml | 圣剑除魔 | ./FC/圣剑除魔.zip
+
+ROM： FC/圣斗士星矢 黄金传说.zip
+  FC/gamelist.xml | 飞行空战 圣斗士星矢 黄金传说 | ./FC/圣斗士星矢 黄金传说.zip
+  gamelist.xml | 黄金传说 | ./FC/圣斗士星矢 黄金传说.zip
+
+ROM： FC/圣斗士星矢 黄金传说完结篇.zip
+  FC/gamelist.xml | 飞行空战 圣斗士星矢 黄金传说完结篇 | ./FC/圣斗士星矢 黄金传说完结篇.zip
+  gamelist.xml | 圣斗士星矢 黄金传说完结篇 | ./FC/圣斗士星矢 黄金传说完结篇.zip
+
+ROM： FC/圣铃传说.zip
+  FC/gamelist.xml | 圣铃传说 | ./FC/圣铃传说.zip
+  gamelist.xml | 圣铃传说 | ./FC/圣铃传说.zip
+
+ROM： FC/地底大作战.zip
+  FC/gamelist.xml | 地底大作战 | ./FC/地底大作战.zip
+  gamelist.xml | 地底大作战 | ./FC/地底大作战.zip
+
+ROM： FC/地底探险1.zip
+  FC/gamelist.xml | 地底探险1 | ./FC/地底探险1.zip
+  gamelist.xml | 地底探险1 | ./FC/地底探险1.zip
+
+ROM： FC/地底探险2.zip
+  FC/gamelist.xml | 地底探险2 | ./FC/地底探险2.zip
+  gamelist.xml | 地底探险2 | ./FC/地底探险2.zip
+
+ROM： FC/地狱极乐丸.zip
+  FC/gamelist.xml | 地狱极乐丸 | ./FC/地狱极乐丸.zip
+  gamelist.xml | 地狱极乐丸 | ./FC/地狱极乐丸.zip
+
+ROM： FC/地道战.zip
+  FC/gamelist.xml | 地道战 | ./FC/地道战.zip
+  gamelist.xml | 地道战 | ./FC/地道战.zip
+
+ROM： FC/坦克大战 烟山1990.zip
+  FC/gamelist.xml | 坦克大战 烟山1990 | ./FC/坦克大战 烟山1990.zip
+  gamelist.xml | 坦克大战 烟山1990 | ./FC/坦克大战 烟山1990.zip
+
+ROM： FC/坦克大战.zip
+  FC/gamelist.xml | 坦克大战 | ./FC/坦克大战.zip
+  gamelist.xml | 坦克大战 | ./FC/坦克大战.zip
+
+ROM： FC/塞尔达传说1 幻想大陆海拉尔.zip
+  FC/gamelist.xml | 塞尔达传说1 幻想大陆海拉尔 | ./FC/塞尔达传说1 幻想大陆海拉尔.zip
+  gamelist.xml | 塞尔达传说1 幻想大陆海拉尔 | ./FC/塞尔达传说1 幻想大陆海拉尔.zip
+
+ROM： FC/塞尔达传说2 林克的冒险.zip
+  FC/gamelist.xml | 塞尔达传说2 林克的冒险 | ./FC/塞尔达传说2 林克的冒险.zip
+  gamelist.xml | 塞尔达传说2 林克的冒险 | ./FC/塞尔达传说2 林克的冒险.zip
+
+ROM： FC/塞尔达传说改版.zip
+  FC/gamelist.xml | 塞尔达传说改版 | ./FC/塞尔达传说改版.zip
+  gamelist.xml | 塞尔达传说改版 | ./FC/塞尔达传说改版.zip
+
+ROM： FC/壮志凌云1.zip
+  FC/gamelist.xml | 飞行空战 壮志凌云1 | ./FC/壮志凌云1.zip
+  gamelist.xml | 壮志凌云1 | ./FC/壮志凌云1.zip
+
+ROM： FC/壮志凌云2.zip
+  FC/gamelist.xml | 飞行空战 壮志凌云2 | ./FC/壮志凌云2.zip
+  gamelist.xml | 壮志凌云2 | ./FC/壮志凌云2.zip
+
+ROM： FC/外星战将.zip
+  FC/gamelist.xml | 飞行空战 外星战将 | ./FC/外星战将.zip
+  gamelist.xml | 外星战将 | ./FC/外星战将.zip
+
+ROM： FC/大使馆任务.zip
+  FC/gamelist.xml | 大使馆任务 | ./FC/大使馆任务.zip
+  gamelist.xml | 大使馆任务 | ./FC/大使馆任务.zip
+
+ROM： FC/大力工头1.zip
+  FC/gamelist.xml | 大力工头阿源君1 | ./FC/大力工头1.zip
+  gamelist.xml | 大力工头阿源君1 | ./FC/大力工头1.zip
+
+ROM： FC/大力工头2.zip
+  FC/gamelist.xml | 大力工头阿源君2 | ./FC/大力工头2.zip
+  gamelist.xml | 大力工头阿源君2 | ./FC/大力工头2.zip
+
+ROM： FC/大力水手.zip
+  FC/gamelist.xml | 大力水手 | ./FC/大力水手.zip
+  gamelist.xml | 大力水手 | ./FC/大力水手.zip
+
+ROM： FC/大坦克.zip
+  FC/gamelist.xml | 大坦克 | ./FC/大坦克.zip
+  gamelist.xml | 大坦克 | ./FC/大坦克.zip
+
+ROM： FC/大混战.zip
+  FC/gamelist.xml | 大混战 | ./FC/大混战.zip
+  gamelist.xml | 大混战 | ./FC/大混战.zip
+
+ROM： FC/大盗伍佑卫门1.zip
+  FC/gamelist.xml | 大盗伍佑卫门1 | ./FC/大盗伍佑卫门1.zip
+  gamelist.xml | 大盗伍佑卫门1 | ./FC/大盗伍佑卫门1.zip
+
+ROM： FC/大盗伍佑卫门2.zip
+  FC/gamelist.xml | 大盗伍佑卫门2 | ./FC/大盗伍佑卫门2.zip
+  gamelist.xml | 大盗伍佑卫门2 | ./FC/大盗伍佑卫门2.zip
+
+ROM： FC/大眼蛙冒险1.zip
+  FC/gamelist.xml | 大眼蛙冒险1 | ./FC/大眼蛙冒险1.zip
+  gamelist.xml | 大眼蛙冒险1 | ./FC/大眼蛙冒险1.zip
+
+ROM： FC/大眼蛙冒险2.zip
+  FC/gamelist.xml | 大眼蛙冒险2 | ./FC/大眼蛙冒险2.zip
+  gamelist.xml | 大眼蛙冒险2 | ./FC/大眼蛙冒险2.zip
+
+ROM： FC/大蜜蜂.zip
+  FC/gamelist.xml | 大蜜蜂 | ./FC/大蜜蜂.zip
+  gamelist.xml | 大蜜蜂 | ./FC/大蜜蜂.zip
+
+ROM： FC/大金刚.zip
+  FC/gamelist.xml | 大金刚 | ./FC/大金刚.zip
+  gamelist.xml | 大金刚 | ./FC/大金刚.zip
+
+ROM： FC/天使之翼2.zip
+  FC/gamelist.xml | 飞行空战 天使之翼2 | ./FC/天使之翼2.zip
+  gamelist.xml | 天使之翼2 | ./FC/天使之翼2.zip
+
+ROM： FC/天堂鸟.zip
+  FC/gamelist.xml | 飞行空战 天堂鸟 | ./FC/天堂鸟.zip
+  gamelist.xml | 天堂鸟 | ./FC/天堂鸟.zip
+
+ROM： FC/天才小厨师.zip
+  FC/gamelist.xml | 飞行空战 天才小厨师 | ./FC/天才小厨师.zip
+  gamelist.xml | 天才小厨师 | ./FC/天才小厨师.zip
+
+ROM： FC/天神之剑.zip
+  FC/gamelist.xml | 飞行空战 天神之剑 | ./FC/天神之剑.zip
+  gamelist.xml | 天神之剑 | ./FC/天神之剑.zip
+
+ROM： FC/太东篮球.zip
+  FC/gamelist.xml | 飞行空战 太东篮球 | ./FC/太东篮球.zip
+  gamelist.xml | 太东篮球 | ./FC/太东篮球.zip
+
+ROM： FC/太空忍者.zip
+  FC/gamelist.xml | 飞行空战 太空忍者 | ./FC/太空忍者.zip
+  gamelist.xml | 太空忍者 | ./FC/太空忍者.zip
+
+ROM： FC/太空海鸥.zip
+  FC/gamelist.xml | 飞行空战 太空海鸥 | ./FC/太空海鸥.zip
+  gamelist.xml | 太空海鸥 | ./FC/太空海鸥.zip
+
+ROM： FC/太阳勇者.zip
+  FC/gamelist.xml | 飞行空战 太阳勇者 | ./FC/太阳勇者.zip
+  gamelist.xml | 太阳勇者 | ./FC/太阳勇者.zip
+
+ROM： FC/太阳系战机.zip
+  FC/gamelist.xml | 飞行空战 太阳系战机 | ./FC/太阳系战机.zip
+  gamelist.xml | 太阳系战机 | ./FC/太阳系战机.zip
+
+ROM： FC/奇幻射击.zip
+  FC/gamelist.xml | 飞行空战 奇幻射击 | ./FC/奇幻射击.zip
+  gamelist.xml | 奇幻射击 | ./FC/奇幻射击.zip
+
+ROM： FC/奇才女巫.zip
+  FC/gamelist.xml | 飞行空战 奇才女巫 | ./FC/奇才女巫.zip
+  gamelist.xml | 奇才女巫 | ./FC/奇才女巫.zip
+
+ROM： FC/奖杯.zip
+  FC/gamelist.xml | 飞行空战 奖杯 | ./FC/奖杯.zip
+  gamelist.xml | 奖杯 | ./FC/奖杯.zip
+
+ROM： FC/奥利匹斯之战.zip
+  FC/gamelist.xml | 奥利匹斯之战 | ./FC/奥利匹斯之战.zip
+  gamelist.xml | 奥利匹斯之战 | ./FC/奥利匹斯之战.zip
+
+ROM： FC/奥特曼俱乐部.zip
+  FC/gamelist.xml | 奥特曼俱乐部 | ./FC/奥特曼俱乐部.zip
+  gamelist.xml | 奥特曼俱乐部 | ./FC/奥特曼俱乐部.zip
+
+ROM： FC/奥运会1.zip
+  FC/gamelist.xml | 奥运会1 | ./FC/奥运会1.zip
+  gamelist.xml | 奥运会1 | ./FC/奥运会1.zip
+
+ROM： FC/奥运会2.zip
+  FC/gamelist.xml | 奥运会2 | ./FC/奥运会2.zip
+  gamelist.xml | 奥运会2 | ./FC/奥运会2.zip
+
+ROM： FC/威洛之旅.zip
+  FC/gamelist.xml | 飞行空战 威洛之旅 | ./FC/威洛之旅.zip
+  gamelist.xml | 威洛之旅 | ./FC/威洛之旅.zip
+
+ROM： FC/孤独战士 惑星戒严令.zip
+  FC/gamelist.xml | 孤独战士 惑星戒严令 | ./FC/孤独战士 惑星戒严令.zip
+  gamelist.xml | 孤独战士 惑星戒严令 | ./FC/孤独战士 惑星戒严令.zip
+
+ROM： FC/宇宙巡航机1.zip
+  FC/gamelist.xml | 宇宙巡航机1 | ./FC/宇宙巡航机1.zip
+  gamelist.xml | 宇宙巡航机1 | ./FC/宇宙巡航机1.zip
+
+ROM： FC/宇宙巡航机2.zip
+  FC/gamelist.xml | 宇宙巡航机2 | ./FC/宇宙巡航机2.zip
+  gamelist.xml | 宇宙巡航机2 | ./FC/宇宙巡航机2.zip
+
+ROM： FC/守护骑士亚马逊减肥大作战.zip
+  FC/gamelist.xml | 飞行空战 守护骑士亚马逊 减肥大作战 | ./FC/守护骑士亚马逊减肥大作战.zip
+  gamelist.xml | 守护骑士亚马逊 减肥大作战 | ./FC/守护骑士亚马逊减肥大作战.zip
+
+ROM： FC/宝石方块.zip
+  FC/gamelist.xml | 宝石方块 | ./FC/宝石方块.zip
+  gamelist.xml | 宝石方块 | ./FC/宝石方块.zip
+
+ROM： FC/家庭拳击.zip
+  FC/gamelist.xml | 飞行空战 家庭拳击 | ./FC/家庭拳击.zip
+  gamelist.xml | 家庭拳击 | ./FC/家庭拳击.zip
+
+ROM： FC/家庭赛马.zip
+  FC/gamelist.xml | 飞行空战 家庭赛马 | ./FC/家庭赛马.zip
+  gamelist.xml | 家庭赛马 | ./FC/家庭赛马.zip
+
+ROM： FC/家庭麻将2上海之道.zip
+  FC/gamelist.xml | 飞行空战 家庭麻将2上海之道 | ./FC/家庭麻将2上海之道.zip
+  gamelist.xml | 家庭麻将2上海之道 | ./FC/家庭麻将2上海之道.zip
+
+ROM： FC/密不可分.zip
+  FC/gamelist.xml | 飞行空战 密不可分 | ./FC/密不可分.zip
+  gamelist.xml | 密不可分 | ./FC/密不可分.zip
+
+ROM： FC/寻宝大进击.zip
+  FC/gamelist.xml | 飞行空战 寻宝大进击 | ./FC/寻宝大进击.zip
+  gamelist.xml | 寻宝大进击 | ./FC/寻宝大进击.zip
+
+ROM： FC/封神榜.zip
+  FC/gamelist.xml | 封神榜 | ./FC/封神榜.zip
+  gamelist.xml | 封神榜 | ./FC/封神榜.zip
+
+ROM： FC/射击方块.zip
+  FC/gamelist.xml | 飞行空战 射击方块 | ./FC/射击方块.zip
+  gamelist.xml | 射击方块 | ./FC/射击方块.zip
+
+ROM： FC/小兔大迷路.zip
+  FC/gamelist.xml | 飞行空战 小兔大迷路 | ./FC/小兔大迷路.zip
+  gamelist.xml | 小兔大迷路 | ./FC/小兔大迷路.zip
+
+ROM： FC/小美人鱼.zip
+  FC/gamelist.xml | 飞行空战 小美人鱼 | ./FC/小美人鱼.zip
+  gamelist.xml | 小美人鱼 | ./FC/小美人鱼.zip
+
+ROM： FC/小蜜蜂.zip
+  FC/gamelist.xml | 飞行空战 小蜜蜂 | ./FC/小蜜蜂.zip
+  gamelist.xml | 小蜜蜂 | ./FC/小蜜蜂.zip
+
+ROM： FC/小超人帕门.zip
+  FC/gamelist.xml | 飞行空战 小超人帕门 | ./FC/小超人帕门.zip
+  gamelist.xml | 小超人帕门 | ./FC/小超人帕门.zip
+
+ROM： FC/小超人帕门2.zip
+  FC/gamelist.xml | 飞行空战 小超人帕门2 | ./FC/小超人帕门2.zip
+  gamelist.xml | 小超人帕门2 | ./FC/小超人帕门2.zip
+
+ROM： FC/小鬼Q太郎.zip
+  FC/gamelist.xml | 飞行空战 小鬼Q太郎 | ./FC/小鬼Q太郎.zip
+  gamelist.xml | 小鬼Q太郎 | ./FC/小鬼Q太郎.zip
+
+ROM： FC/小魔怪2新种诞生.zip
+  FC/gamelist.xml | 飞行空战 小魔怪2新种诞生 | ./FC/小魔怪2新种诞生.zip
+  gamelist.xml | 小魔怪2新种诞生 | ./FC/小魔怪2新种诞生.zip
+
+ROM： FC/小魔星达鲁鲁.zip
+  FC/gamelist.xml | 飞行空战 小魔星达鲁鲁 | ./FC/小魔星达鲁鲁.zip
+  gamelist.xml | 小魔星达鲁鲁 | ./FC/小魔星达鲁鲁.zip
+
+ROM： FC/小魔星达鲁鲁2.zip
+  FC/gamelist.xml | 飞行空战 小魔星达鲁鲁2 | ./FC/小魔星达鲁鲁2.zip
+  gamelist.xml | 小魔星达鲁鲁2 | ./FC/小魔星达鲁鲁2.zip
+
+ROM： FC/少年印第安纳琼斯.zip
+  FC/gamelist.xml | 飞行空战 少年印第安纳琼斯 | ./FC/少年印第安纳琼斯.zip
+  gamelist.xml | 少年印第安纳琼斯 | ./FC/少年印第安纳琼斯.zip
+
+ROM： FC/尸体.zip
+  FC/gamelist.xml | 飞行空战 尸体 | ./FC/尸体.zip
+  gamelist.xml | 尸体 | ./FC/尸体.zip
+
+ROM： FC/尼布斯与德布斯.zip
+  FC/gamelist.xml | 飞行空战 尼布斯与德布斯 | ./FC/尼布斯与德布斯.zip
+  gamelist.xml | 尼布斯与德布斯 | ./FC/尼布斯与德布斯.zip
+
+ROM： FC/屠龙剑4.zip
+  FC/gamelist.xml | 飞行空战 屠龙剑4 | ./FC/屠龙剑4.zip
+  gamelist.xml | 屠龙剑4 | ./FC/屠龙剑4.zip
+
+ROM： FC/屠龙战记.zip
+  FC/gamelist.xml | 飞行空战 屠龙战记 | ./FC/屠龙战记.zip
+  gamelist.xml | 屠龙战记 | ./FC/屠龙战记.zip
+
+ROM： FC/屠龙战记2暗之封印.zip
+  FC/gamelist.xml | 飞行空战 屠龙战记2暗之封印 | ./FC/屠龙战记2暗之封印.zip
+  gamelist.xml | 屠龙战记2暗之封印 | ./FC/屠龙战记2暗之封印.zip
+
+ROM： FC/川钓太郎.zip
+  FC/gamelist.xml | 川钓太郎 | ./FC/川钓太郎.zip
+  gamelist.xml | 川钓太郎 | ./FC/川钓太郎.zip
+
+ROM： FC/工人战记1.zip
+  FC/gamelist.xml | 工人战记1 | ./FC/工人战记1.zip
+  gamelist.xml | 工人战记1 | ./FC/工人战记1.zip
+
+ROM： FC/工人战记2.zip
+  FC/gamelist.xml | 工人战记2 | ./FC/工人战记2.zip
+  gamelist.xml | 工人战记2 | ./FC/工人战记2.zip
+
+ROM： FC/巴塞罗那奥运会92.zip
+  FC/gamelist.xml | 巴塞罗那奥运会92 | ./FC/巴塞罗那奥运会92.zip
+  gamelist.xml | 巴塞罗那奥运会92 | ./FC/巴塞罗那奥运会92.zip
+
+ROM： FC/巴斯德夫历险记.zip
+  FC/gamelist.xml | 巴斯德夫历险记 | ./FC/巴斯德夫历险记.zip
+  gamelist.xml | 巴斯德夫历险记 | ./FC/巴斯德夫历险记.zip
+
+ROM： FC/希魔复活.zip
+  FC/gamelist.xml | 希魔复活 | ./FC/希魔复活.zip
+  gamelist.xml | 希魔复活 | ./FC/希魔复活.zip
+
+ROM： FC/帕拉米狄斯方块.zip
+  FC/gamelist.xml | 飞行空战 帕拉米狄斯方块 | ./FC/帕拉米狄斯方块.zip
+  gamelist.xml | 帕拉米狄斯方块 | ./FC/帕拉米狄斯方块.zip
+
+ROM： FC/帝国战机.zip
+  FC/gamelist.xml | 帝国战机 | ./FC/帝国战机.zip
+  gamelist.xml | 帝国战机 | ./FC/帝国战机.zip
+
+ROM： FC/幽灵列车.zip
+  FC/gamelist.xml | 飞行空战 幽灵列车 | ./FC/幽灵列车.zip
+  gamelist.xml | 幽灵列车 | ./FC/幽灵列车.zip
+
+ROM： FC/异域诛魂.zip
+  FC/gamelist.xml | 异域诛魂 | ./FC/异域诛魂.zip
+  gamelist.xml | 异域诛魂 | ./FC/异域诛魂.zip
+
+ROM： FC/异形3.zip
+  FC/gamelist.xml | 飞行空战 异形3 | ./FC/异形3.zip
+  gamelist.xml | 异形3 | ./FC/异形3.zip
+
+ROM： FC/弹珠台.zip
+  FC/gamelist.xml | 弹珠台 | ./FC/弹珠台.zip
+  gamelist.xml | 弹珠台 | ./FC/弹珠台.zip
+
+ROM： FC/彩虹岛.zip
+  FC/gamelist.xml | 闯关冒险 彩虹岛 | ./FC/彩虹岛.zip
+  gamelist.xml | 彩虹岛 | ./FC/彩虹岛.zip
+
+ROM： FC/影子传说.zip
+  FC/gamelist.xml | 影子传说 | ./FC/影子传说.zip
+  gamelist.xml | 影子传说 | ./FC/影子传说.zip
+
+ROM： FC/微型法师.zip
+  FC/gamelist.xml | 飞行空战 微型法师 | ./FC/微型法师.zip
+  gamelist.xml | 微型法师 | ./FC/微型法师.zip
+
+ROM： FC/忍者剑豪传.zip
+  FC/gamelist.xml | 飞行空战 忍者剑豪传 | ./FC/忍者剑豪传.zip
+  gamelist.xml | 忍者剑豪传 | ./FC/忍者剑豪传.zip
+
+ROM： FC/忍者君-阿修罗之章.zip
+  FC/gamelist.xml | 飞行空战 忍者君-阿修罗之章 | ./FC/忍者君-阿修罗之章.zip
+  gamelist.xml | 忍者君-阿修罗之章 | ./FC/忍者君-阿修罗之章.zip
+
+ROM： FC/忍者哈利特.zip
+  FC/gamelist.xml | 飞行空战 忍者哈利特 | ./FC/忍者哈利特.zip
+  gamelist.xml | 忍者哈利特 | ./FC/忍者哈利特.zip
+
+ROM： FC/忍者猫.zip
+  FC/gamelist.xml | 忍者猫 | ./FC/忍者猫.zip
+  gamelist.xml | 忍者猫 | ./FC/忍者猫.zip
+
+ROM： FC/忍者神龟1.zip
+  FC/gamelist.xml | 忍者神龟1 | ./FC/忍者神龟1.zip
+  gamelist.xml | 忍者神龟1 | ./FC/忍者神龟1.zip
+
+ROM： FC/忍者神龟2.zip
+  FC/gamelist.xml | 忍者神龟2 | ./FC/忍者神龟2.zip
+  gamelist.xml | 忍者神龟2 | ./FC/忍者神龟2.zip
+
+ROM： FC/忍者神龟3.zip
+  FC/gamelist.xml | 忍者神龟3 | ./FC/忍者神龟3.zip
+  gamelist.xml | 忍者神龟3 | ./FC/忍者神龟3.zip
+
+ROM： FC/忍者神龟4.zip
+  FC/gamelist.xml | 忍者神龟4 激龟快打 | ./FC/忍者神龟4.zip
+  gamelist.xml | 忍者神龟4 激龟快打 | ./FC/忍者神龟4.zip
+
+ROM： FC/忍者茶茶丸.zip
+  FC/gamelist.xml | 飞行空战 忍者茶茶丸 | ./FC/忍者茶茶丸.zip
+  gamelist.xml | 忍者茶茶丸 | ./FC/忍者茶茶丸.zip
+
+ROM： FC/忍者茶茶丸之银河大作战.zip
+  FC/gamelist.xml | 飞行空战 忍者茶茶丸之银河大作战 | ./FC/忍者茶茶丸之银河大作战.zip
+  gamelist.xml | 忍者茶茶丸之银河大作战 | ./FC/忍者茶茶丸之银河大作战.zip
+
+ROM： FC/忍者茶茶丸击魔传幻之金魔城.zip
+  FC/gamelist.xml | 飞行空战 忍者茶茶丸击魔传幻之金魔城 | ./FC/忍者茶茶丸击魔传幻之金魔城.zip
+  gamelist.xml | 忍者茶茶丸击魔传幻之金魔城 | ./FC/忍者茶茶丸击魔传幻之金魔城.zip
+
+ROM： FC/忍者蛙.zip
+  FC/gamelist.xml | 忍者蛙 | ./FC/忍者蛙.zip
+  gamelist.xml | 忍者蛙 | ./FC/忍者蛙.zip
+
+ROM： FC/忍者蛙和双截龙.zip
+  FC/gamelist.xml | 忍者蛙和双截龙 | ./FC/忍者蛙和双截龙.zip
+  gamelist.xml | 忍者蛙和双截龙 | ./FC/忍者蛙和双截龙.zip
+
+ROM： FC/忍者警察.zip
+  FC/gamelist.xml | 飞行空战 忍者警察 | ./FC/忍者警察.zip
+  gamelist.xml | 忍者警察 | ./FC/忍者警察.zip
+
+ROM： FC/忍者龙剑传1.zip
+  FC/gamelist.xml | 忍者龙剑传1 | ./FC/忍者龙剑传1.zip
+  gamelist.xml | 忍者龙剑传1 | ./FC/忍者龙剑传1.zip
+
+ROM： FC/忍者龙剑传2.zip
+  FC/gamelist.xml | 忍者龙剑传2 | ./FC/忍者龙剑传2.zip
+  gamelist.xml | 忍者龙剑传2 | ./FC/忍者龙剑传2.zip
+
+ROM： FC/忍者龙剑传3.zip
+  FC/gamelist.xml | 忍者龙剑传3 | ./FC/忍者龙剑传3.zip
+  gamelist.xml | 忍者龙剑传3 | ./FC/忍者龙剑传3.zip
+
+ROM： FC/快乐机器人格斗.zip
+  FC/gamelist.xml | 飞行空战 快乐机器人格斗 | ./FC/快乐机器人格斗.zip
+  gamelist.xml | 快乐机器人格斗 | ./FC/快乐机器人格斗.zip
+
+ROM： FC/快打旋风3.zip
+  FC/gamelist.xml | 飞行空战 快打旋风3 | ./FC/快打旋风3.zip
+  gamelist.xml | 快打旋风3 | ./FC/快打旋风3.zip
+
+ROM： FC/快打旋风SD.zip
+  FC/gamelist.xml | 飞行空战 快打旋风SD | ./FC/快打旋风SD.zip
+  gamelist.xml | 快打旋风SD | ./FC/快打旋风SD.zip
+
+ROM： FC/快杰洋枪1.zip
+  FC/gamelist.xml | 飞行空战 快杰洋枪1 | ./FC/快杰洋枪1.zip
+  gamelist.xml | 快杰洋枪1 | ./FC/快杰洋枪1.zip
+
+ROM： FC/快杰洋枪2.zip
+  FC/gamelist.xml | 飞行空战 快杰洋枪2 | ./FC/快杰洋枪2.zip
+  gamelist.xml | 快杰洋枪2 | ./FC/快杰洋枪2.zip
+
+ROM： FC/快杰洋枪3.zip
+  FC/gamelist.xml | 飞行空战 快杰洋枪3 | ./FC/快杰洋枪3.zip
+  gamelist.xml | 快杰洋枪3 | ./FC/快杰洋枪3.zip
+
+ROM： FC/怒1.zip
+  FC/gamelist.xml | 飞行空战 怒1 | ./FC/怒1.zip
+  gamelist.xml | 怒1 | ./FC/怒1.zip
+
+ROM： FC/怒2.zip
+  FC/gamelist.xml | 飞行空战 怒2 | ./FC/怒2.zip
+  gamelist.xml | 怒2 | ./FC/怒2.zip
+
+ROM： FC/怒3.zip
+  FC/gamelist.xml | 飞行空战 怒3 | ./FC/怒3.zip
+  gamelist.xml | 怒3 | ./FC/怒3.zip
+
+ROM： FC/怪物聚会.zip
+  FC/gamelist.xml | 怪物聚会 | ./FC/怪物聚会.zip
+  gamelist.xml | 怪物聚会 | ./FC/怪物聚会.zip
+
+ROM： FC/怪鸭历险记.zip
+  FC/gamelist.xml | 怪鸭历险记 | ./FC/怪鸭历险记.zip
+  gamelist.xml | 怪鸭历险记 | ./FC/怪鸭历险记.zip
+
+ROM： FC/恐龙战队兽连者.zip
+  FC/gamelist.xml | 飞行空战 恐龙战队兽连者 | ./FC/恐龙战队兽连者.zip
+  gamelist.xml | 恐龙战队兽连者 | ./FC/恐龙战队兽连者.zip
+
+ROM： FC/恶魔城1.zip
+  FC/gamelist.xml | 飞行空战 恶魔城1 | ./FC/恶魔城1.zip
+  gamelist.xml | 恶魔城1 | ./FC/恶魔城1.zip
+
+ROM： FC/恶魔城2.zip
+  FC/gamelist.xml | 飞行空战 恶魔城2 | ./FC/恶魔城2.zip
+  gamelist.xml | 恶魔城2 | ./FC/恶魔城2.zip
+
+ROM： FC/恶魔城3.zip
+  FC/gamelist.xml | 飞行空战 恶魔城3 | ./FC/恶魔城3.zip
+  gamelist.xml | 恶魔城3 | ./FC/恶魔城3.zip
+
+ROM： FC/恶魔城外传 王子传奇.zip
+  FC/gamelist.xml | 飞行空战 恶魔城外传 王子外传 | ./FC/恶魔城外传 王子传奇.zip
+  gamelist.xml | 恶魔城外传 王子外传 | ./FC/恶魔城外传 王子传奇.zip
+
+ROM： FC/恶魔招待状.zip
+  FC/gamelist.xml | 恶魔招待状 | ./FC/恶魔招待状.zip
+  gamelist.xml | 恶魔招待状 | ./FC/恶魔招待状.zip
+
+ROM： FC/惩罚者.zip
+  FC/gamelist.xml | 惩罚者 | ./FC/惩罚者.zip
+  gamelist.xml | 惩罚者 | ./FC/惩罚者.zip
+
+ROM： FC/成龙之龙.zip
+  FC/gamelist.xml | 成龙之龙 | ./FC/成龙之龙.zip
+  gamelist.xml | 成龙之龙 | ./FC/成龙之龙.zip
+
+ROM： FC/成龙踢馆1.zip
+  FC/gamelist.xml | 闯关冒险 成龙踢馆1 | ./FC/成龙踢馆1.zip
+  gamelist.xml | 成龙踢馆1 | ./FC/成龙踢馆1.zip
+
+ROM： FC/成龙踢馆2.zip
+  FC/gamelist.xml | 闯关冒险 成龙踢馆2 | ./FC/成龙踢馆2.zip
+  gamelist.xml | 成龙踢馆2 | ./FC/成龙踢馆2.zip
+
+ROM： FC/战地小子1.zip
+  FC/gamelist.xml | 飞行空战 战地小子1 | ./FC/战地小子1.zip
+  gamelist.xml | 战地小子1 | ./FC/战地小子1.zip
+
+ROM： FC/战地小子2.zip
+  FC/gamelist.xml | 飞行空战 战地小子2 | ./FC/战地小子2.zip
+  gamelist.xml | 战地小子2 | ./FC/战地小子2.zip
+
+ROM： FC/战场之狼.zip
+  FC/gamelist.xml | 飞行空战 战场之狼 | ./FC/战场之狼.zip
+  gamelist.xml | 战场之狼 | ./FC/战场之狼.zip
+
+ROM： FC/战斗之星.zip
+  FC/gamelist.xml | 飞行空战 战斗之星 | ./FC/战斗之星.zip
+  gamelist.xml | 战斗之星 | ./FC/战斗之星.zip
+
+ROM： FC/战斗原始人.zip
+  FC/gamelist.xml | 飞行空战 战斗原始人 | ./FC/战斗原始人.zip
+  gamelist.xml | 战斗原始人 | ./FC/战斗原始人.zip
+
+ROM： FC/战斗坦克.zip
+  FC/gamelist.xml | 飞行空战 战斗坦克 | ./FC/战斗坦克.zip
+  gamelist.xml | 战斗坦克 | ./FC/战斗坦克.zip
+
+ROM： FC/所罗门之钥1.zip
+  FC/gamelist.xml | 飞行空战 所罗门之钥1 | ./FC/所罗门之钥1.zip
+  gamelist.xml | 所罗门之钥1 | ./FC/所罗门之钥1.zip
+
+ROM： FC/所罗门之钥2.zip
+  FC/gamelist.xml | 飞行空战 所罗门之钥2 | ./FC/所罗门之钥2.zip
+  gamelist.xml | 所罗门之钥2 | ./FC/所罗门之钥2.zip
+
+ROM： FC/扑扇的小鸟.zip
+  FC/gamelist.xml | 飞行空战 扑扇的小鸟 | ./FC/扑扇的小鸟.zip
+  gamelist.xml | 扑扇的小鸟 | ./FC/扑扇的小鸟.zip
+
+ROM： FC/打砖块.zip
+  FC/gamelist.xml | 打砖块 | ./FC/打砖块.zip
+  gamelist.xml | 打砖块 | ./FC/打砖块.zip
+
+ROM： FC/打空气1.zip
+  FC/gamelist.xml | 打空气1 | ./FC/打空气1.zip
+  gamelist.xml | 打空气1 | ./FC/打空气1.zip
+
+ROM： FC/打空气2.zip
+  FC/gamelist.xml | 打空气2 | ./FC/打空气2.zip
+  gamelist.xml | 打空气2 | ./FC/打空气2.zip
+
+ROM： FC/打鸭子.zip
+  FC/gamelist.xml | 打鸭子 | ./FC/打鸭子.zip
+  gamelist.xml | 打鸭子 | ./FC/打鸭子.zip
+
+ROM： FC/抢险特攻队.zip
+  FC/gamelist.xml | 飞行空战 抢险特攻队 | ./FC/抢险特攻队.zip
+  gamelist.xml | 抢险特攻队 | ./FC/抢险特攻队.zip
+
+ROM： FC/披萨大战.zip
+  FC/gamelist.xml | 飞行空战 披萨大战 | ./FC/披萨大战.zip
+  gamelist.xml | 披萨大战 | ./FC/披萨大战.zip
+
+ROM： FC/拉格朗日点.zip
+  FC/gamelist.xml | 飞行空战 拉格朗日点 | ./FC/拉格朗日点.zip
+  gamelist.xml | 拉格朗日点 | ./FC/拉格朗日点.zip
+
+ROM： FC/拉迪亚战记.zip
+  FC/gamelist.xml | 飞行空战 拉迪亚战记 | ./FC/拉迪亚战记.zip
+  gamelist.xml | 拉迪亚战记 | ./FC/拉迪亚战记.zip
+
+ROM： FC/拳无虚发.zip
+  FC/gamelist.xml | 拳无虚发 | ./FC/拳无虚发.zip
+  gamelist.xml | 拳无虚发 | ./FC/拳无虚发.zip
+
+ROM： FC/排球.zip
+  FC/gamelist.xml | 飞行空战 排球 | ./FC/排球.zip
+  gamelist.xml | 排球 | ./FC/排球.zip
+
+ROM： FC/摩登原始人1.zip
+  FC/gamelist.xml | 飞行空战 摩登原始人1 | ./FC/摩登原始人1.zip
+  gamelist.xml | 摩登原始人1 | ./FC/摩登原始人1.zip
+
+ROM： FC/摩登原始人2.zip
+  FC/gamelist.xml | 飞行空战 摩登原始人2 | ./FC/摩登原始人2.zip
+  gamelist.xml | 摩登原始人2 | ./FC/摩登原始人2.zip
+
+ROM： FC/摩艾君.zip
+  FC/gamelist.xml | 飞行空战 摩艾君 | ./FC/摩艾君.zip
+  gamelist.xml | 摩艾君 | ./FC/摩艾君.zip
+
+ROM： FC/攻击动物学园.zip
+  FC/gamelist.xml | 攻击动物学园 | ./FC/攻击动物学园.zip
+  gamelist.xml | 攻击动物学园 | ./FC/攻击动物学园.zip
+
+ROM： FC/救火英雄.zip
+  FC/gamelist.xml | 飞行空战 救火英雄 | ./FC/救火英雄.zip
+  gamelist.xml | 救火英雄 | ./FC/救火英雄.zip
+
+ROM： FC/敲冰块.zip
+  FC/gamelist.xml | 闯关冒险 敲冰块 | ./FC/敲冰块.zip
+  gamelist.xml | 敲冰块 | ./FC/敲冰块.zip
+
+ROM： FC/斗者挽歌.zip
+  FC/gamelist.xml | 斗者挽歌 | ./FC/斗者挽歌.zip
+  gamelist.xml | 斗者挽歌 | ./FC/斗者挽歌.zip
+
+ROM： FC/斧王.zip
+  FC/gamelist.xml | 斧王 | ./FC/斧王.zip
+  gamelist.xml | 斧王 | ./FC/斧王.zip
+
+ROM： FC/斯坦利-寻找利文斯敦博士.zip
+  FC/gamelist.xml | 飞行空战 斯坦利 寻找利文斯敦博士 | ./FC/斯坦利-寻找利文斯敦博士.zip
+  gamelist.xml | 斯坦利 寻找利文斯敦博士 | ./FC/斯坦利-寻找利文斯敦博士.zip
+
+ROM： FC/新人类.zip
+  FC/gamelist.xml | 飞行空战 新人类 | ./FC/新人类.zip
+  gamelist.xml | 新人类 | ./FC/新人类.zip
+
+ROM： FC/时空地带.zip
+  FC/gamelist.xml | 飞行空战 时空地带 | ./FC/时空地带.zip
+  gamelist.xml | 时空地带 | ./FC/时空地带.zip
+
+ROM： FC/时空小子.zip
+  FC/gamelist.xml | 飞行空战 时空小子 | ./FC/时空小子.zip
+  gamelist.xml | 时空小子 | ./FC/时空小子.zip
+
+ROM： FC/时间旅行者.zip
+  FC/gamelist.xml | 飞行空战 时间旅行者 | ./FC/时间旅行者.zip
+  gamelist.xml | 时间旅行者 | ./FC/时间旅行者.zip
+
+ROM： FC/星之卡比 梦之泉物语.zip
+  FC/gamelist.xml | 星之卡比 梦之泉物语 | ./FC/星之卡比 梦之泉物语.zip
+  gamelist.xml | 星之卡比 梦之泉物语 | ./FC/星之卡比 梦之泉物语.zip
+
+ROM： FC/星际咖啡馆.zip
+  FC/gamelist.xml | 飞行空战 星际咖啡馆 | ./FC/星际咖啡馆.zip
+  gamelist.xml | 星际咖啡馆 | ./FC/星际咖啡馆.zip
+
+ROM： FC/星际魂斗罗.zip
+  FC/gamelist.xml | 飞行空战 星际魂斗罗 | ./FC/星际魂斗罗.zip
+  gamelist.xml | 星际魂斗罗 | ./FC/星际魂斗罗.zip
+
+ROM： FC/暴力溜冰.zip
+  FC/gamelist.xml | 闯关冒险 暴力溜冰 | ./FC/暴力溜冰.zip
+  gamelist.xml | 暴力溜冰 | ./FC/暴力溜冰.zip
+
+ROM： FC/暴坊天狗.zip
+  FC/gamelist.xml | 闯关冒险 暴坊天狗 | ./FC/暴坊天狗.zip
+  gamelist.xml | 暴坊天狗 | ./FC/暴坊天狗.zip
+
+ROM： FC/最终幻想1+2.zip
+  FC/gamelist.xml | 最终幻想1+2 | ./FC/最终幻想1+2.zip
+  gamelist.xml | 最终幻想1+2 | ./FC/最终幻想1+2.zip
+
+ROM： FC/最终幻想3.zip
+  FC/gamelist.xml | 最终幻想3 | ./FC/最终幻想3.zip
+  gamelist.xml | 最终幻想3 | ./FC/最终幻想3.zip
+
+ROM： FC/月光宝石.zip
+  FC/gamelist.xml | 飞行空战 月光宝石 | ./FC/月光宝石.zip
+  gamelist.xml | 月光宝石 | ./FC/月光宝石.zip
+
+ROM： FC/月宫桌球.zip
+  FC/gamelist.xml | 飞行空战 月宫桌球 | ./FC/月宫桌球.zip
+  gamelist.xml | 月宫桌球 | ./FC/月宫桌球.zip
+
+ROM： FC/月风魔传.zip
+  FC/gamelist.xml | 月风魔传 | ./FC/月风魔传.zip
+  gamelist.xml | 月风魔传 | ./FC/月风魔传.zip
+
+ROM： FC/机器子战记.zip
+  FC/gamelist.xml | 机器子战记 | ./FC/机器子战记.zip
+  gamelist.xml | 机器子战记 | ./FC/机器子战记.zip
+
+ROM： FC/机械战警1.zip
+  FC/gamelist.xml | 机械战警1 | ./FC/机械战警1.zip
+  gamelist.xml | 机械战警1 | ./FC/机械战警1.zip
+
+ROM： FC/机械战警2.zip
+  FC/gamelist.xml | 机械战警2 | ./FC/机械战警2.zip
+  gamelist.xml | 机械战警2 | ./FC/机械战警2.zip
+
+ROM： FC/机械战警3.zip
+  FC/gamelist.xml | 飞行空战 机械战警3 | ./FC/机械战警3.zip
+  gamelist.xml | 机械战警3 | ./FC/机械战警3.zip
+
+ROM： FC/机车大赛.zip
+  FC/gamelist.xml | 机车大赛 | ./FC/机车大赛.zip
+  gamelist.xml | 机车大赛 | ./FC/机车大赛.zip
+
+ROM： FC/杀虫战记.zip
+  FC/gamelist.xml | 飞行空战 杀虫战记 | ./FC/杀虫战记.zip
+  gamelist.xml | 杀虫战记 | ./FC/杀虫战记.zip
+
+ROM： FC/杰森一家.zip
+  FC/gamelist.xml | 飞行空战 杰森一家 | ./FC/杰森一家.zip
+  gamelist.xml | 杰森一家 | ./FC/杰森一家.zip
+
+ROM： FC/松鼠大战1.zip
+  FC/gamelist.xml | 松鼠大战1 | ./FC/松鼠大战1.zip
+  gamelist.xml | 松鼠大战1 | ./FC/松鼠大战1.zip
+
+ROM： FC/松鼠大战2.zip
+  FC/gamelist.xml | 松鼠大战2 | ./FC/松鼠大战2.zip
+  gamelist.xml | 松鼠大战2 | ./FC/松鼠大战2.zip
+
+ROM： FC/柯纳米世界1.zip
+  FC/gamelist.xml | 飞行空战 柯纳米世界1 | ./FC/柯纳米世界1.zip
+  gamelist.xml | 柯纳米世界1 | ./FC/柯纳米世界1.zip
+
+ROM： FC/柯纳米世界2.zip
+  FC/gamelist.xml | 飞行空战 柯纳米世界2 | ./FC/柯纳米世界2.zip
+  gamelist.xml | 柯纳米世界2 | ./FC/柯纳米世界2.zip
+
+ROM： FC/梦之企鹅物语.zip
+  FC/gamelist.xml | 飞行空战 梦之企鹅物语 | ./FC/梦之企鹅物语.zip
+  gamelist.xml | 梦之企鹅物语 | ./FC/梦之企鹅物语.zip
+
+ROM： FC/梦之勇士.zip
+  FC/gamelist.xml | 飞行空战 梦之勇士 | ./FC/梦之勇士.zip
+  gamelist.xml | 梦之勇士 | ./FC/梦之勇士.zip
+
+ROM： FC/梦境之王.zip
+  FC/gamelist.xml | 飞行空战 梦境之王 | ./FC/梦境之王.zip
+  gamelist.xml | 梦境之王 | ./FC/梦境之王.zip
+
+ROM： FC/梦工场惊魂.zip
+  FC/gamelist.xml | 飞行空战 梦工场惊魂 | ./FC/梦工场惊魂.zip
+  gamelist.xml | 梦工场惊魂 | ./FC/梦工场惊魂.zip
+
+ROM： FC/死神修道院.zip
+  FC/gamelist.xml | 飞行空战 死神修道院 | ./FC/死神修道院.zip
+  gamelist.xml | 死神修道院 | ./FC/死神修道院.zip
+
+ROM： FC/气球大战.zip
+  FC/gamelist.xml | 飞行空战 气球大战 | ./FC/气球大战.zip
+  gamelist.xml | 气球大战 | ./FC/气球大战.zip
+
+ROM： FC/沙罗曼蛇.zip
+  FC/gamelist.xml | 沙罗曼蛇 | ./FC/沙罗曼蛇.zip
+  gamelist.xml | 沙罗曼蛇 | ./FC/沙罗曼蛇.zip
+
+ROM： FC/沙那多.zip
+  FC/gamelist.xml | 飞行空战 沙那多 | ./FC/沙那多.zip
+  gamelist.xml | 沙那多 | ./FC/沙那多.zip
+
+ROM： FC/泡泡龙1.zip
+  FC/gamelist.xml | 飞行空战 泡泡龙1 | ./FC/泡泡龙1.zip
+  gamelist.xml | 泡泡龙1 | ./FC/泡泡龙1.zip
+
+ROM： FC/泡泡龙2.zip
+  FC/gamelist.xml | 飞行空战 泡泡龙2 | ./FC/泡泡龙2.zip
+  gamelist.xml | 泡泡龙2 | ./FC/泡泡龙2.zip
+
+ROM： FC/泪之仓库番 特别版.zip
+  FC/gamelist.xml | 飞行空战 泪之仓库番 特别版 | ./FC/泪之仓库番 特别版.zip
+  gamelist.xml | 泪之仓库番 特别版 | ./FC/泪之仓库番 特别版.zip
+
+ROM： FC/洛克人1.zip
+  FC/gamelist.xml | 飞行空战 洛克人1 | ./FC/洛克人1.zip
+  gamelist.xml | 洛克人1 | ./FC/洛克人1.zip
+
+ROM： FC/洛克人2.zip
+  FC/gamelist.xml | 飞行空战 洛克人2 | ./FC/洛克人2.zip
+  gamelist.xml | 洛克人2 | ./FC/洛克人2.zip
+
+ROM： FC/洛克人3.zip
+  FC/gamelist.xml | 飞行空战 洛克人3 | ./FC/洛克人3.zip
+  gamelist.xml | 洛克人3 | ./FC/洛克人3.zip
+
+ROM： FC/洛克人4.zip
+  FC/gamelist.xml | 飞行空战 洛克人4 | ./FC/洛克人4.zip
+  gamelist.xml | 洛克人4 | ./FC/洛克人4.zip
+
+ROM： FC/洛克人5.zip
+  FC/gamelist.xml | 飞行空战 洛克人5 | ./FC/洛克人5.zip
+  gamelist.xml | 洛克人5 | ./FC/洛克人5.zip
+
+ROM： FC/洛克人6.zip
+  FC/gamelist.xml | 飞行空战 洛克人6 | ./FC/洛克人6.zip
+  gamelist.xml | 洛克人6 | ./FC/洛克人6.zip
+
+ROM： FC/海底两万里.zip
+  FC/gamelist.xml | 海底两万里 | ./FC/海底两万里.zip
+  gamelist.xml | 海底两万里 | ./FC/海底两万里.zip
+
+ROM： FC/海格力斯的荣光2.zip
+  FC/gamelist.xml | 海格力斯的荣光2 | ./FC/海格力斯的荣光2.zip
+  gamelist.xml | 海格力斯的荣光2 | ./FC/海格力斯的荣光2.zip
+
+ROM： FC/淘金者.zip
+  FC/gamelist.xml | 飞行空战 淘金者 | ./FC/淘金者.zip
+  gamelist.xml | 淘金者 | ./FC/淘金者.zip
+
+ROM： FC/混沌世界.zip
+  FC/gamelist.xml | 混沌世界 | ./FC/混沌世界.zip
+  gamelist.xml | 混沌世界 | ./FC/混沌世界.zip
+
+ROM： FC/游园地.zip
+  FC/gamelist.xml | 飞行空战 游园地 | ./FC/游园地.zip
+  gamelist.xml | 游园地 | ./FC/游园地.zip
+
+ROM： FC/滚球乐园.zip
+  FC/gamelist.xml | 滚球乐园 | ./FC/滚球乐园.zip
+  gamelist.xml | 滚球乐园 | ./FC/滚球乐园.zip
+
+ROM： FC/滚雷行动.zip
+  FC/gamelist.xml | 滚雷行动 | ./FC/滚雷行动.zip
+  gamelist.xml | 滚雷行动 | ./FC/滚雷行动.zip
+
+ROM： FC/潘克.zip
+  FC/gamelist.xml | 飞行空战 潘克 | ./FC/潘克.zip
+  gamelist.xml | 潘克 | ./FC/潘克.zip
+
+ROM： FC/潘泽尔的冒险2.zip
+  FC/gamelist.xml | 飞行空战 潘泽尔的冒险2 | ./FC/潘泽尔的冒险2.zip
+  gamelist.xml | 潘泽尔的冒险2 | ./FC/潘泽尔的冒险2.zip
+
+ROM： FC/激光入侵.zip
+  FC/gamelist.xml | 飞行空战 激光入侵 | ./FC/激光入侵.zip
+  gamelist.xml | 激光入侵 | ./FC/激光入侵.zip
+
+ROM： FC/激斗四驱车.zip
+  FC/gamelist.xml | 飞行空战 激斗四驱车 | ./FC/激斗四驱车.zip
+  gamelist.xml | 激斗四驱车 | ./FC/激斗四驱车.zip
+
+ROM： FC/火之鸟.zip
+  FC/gamelist.xml | 火之鸟 | ./FC/火之鸟.zip
+  gamelist.xml | 火之鸟 | ./FC/火之鸟.zip
+
+ROM： FC/火炮.zip
+  FC/gamelist.xml | 火炮 | ./FC/火炮.zip
+  gamelist.xml | 火炮 | ./FC/火炮.zip
+
+ROM： FC/火焰之纹章 暗黑龙与光之剑.zip
+  FC/gamelist.xml | 闯关冒险 火焰之纹章 暗黑龙与光之剑 | ./FC/火焰之纹章 暗黑龙与光之剑.zip
+  gamelist.xml | 火焰之纹章 暗黑龙与光之剑 | ./FC/火焰之纹章 暗黑龙与光之剑.zip
+
+ROM： FC/火焰之纹章外传.zip
+  FC/gamelist.xml | 闯关冒险 火焰之纹章外传 | ./FC/火焰之纹章外传.zip
+  gamelist.xml | 火焰之纹章外传 | ./FC/火焰之纹章外传.zip
+
+ROM： FC/火箭人.zip
+  FC/gamelist.xml | 火箭人 | ./FC/火箭人.zip
+  gamelist.xml | 火箭人 | ./FC/火箭人.zip
+
+ROM： FC/火箭车.zip
+  FC/gamelist.xml | 火箭车 | ./FC/火箭车.zip
+  gamelist.xml | 火箭车 | ./FC/火箭车.zip
+
+ROM： FC/灵幻道士.zip
+  FC/gamelist.xml | 飞行空战 灵幻道士 | ./FC/灵幻道士.zip
+  gamelist.xml | 灵幻道士 | ./FC/灵幻道士.zip
+
+ROM： FC/炎之斗球儿弹平.zip
+  FC/gamelist.xml | 飞行空战 炎之斗球儿弹平 | ./FC/炎之斗球儿弹平.zip
+  gamelist.xml | 炎之斗球儿弹平 | ./FC/炎之斗球儿弹平.zip
+
+ROM： FC/炎之斗球儿弹平2.zip
+  FC/gamelist.xml | 飞行空战 炎之斗球儿弹平2 | ./FC/炎之斗球儿弹平2.zip
+  gamelist.xml | 炎之斗球儿弹平2 | ./FC/炎之斗球儿弹平2.zip
+
+ROM： FC/炸弹人1.zip
+  FC/gamelist.xml | 炸弹人1 | ./FC/炸弹人1.zip
+  gamelist.xml | 炸弹人1 | ./FC/炸弹人1.zip
+
+ROM： FC/炸弹人2.zip
+  FC/gamelist.xml | 炸弹人2 | ./FC/炸弹人2.zip
+  gamelist.xml | 炸弹人2 | ./FC/炸弹人2.zip
+
+ROM： FC/炸弹人2002.zip
+  FC/gamelist.xml | 炸弹人2002 | ./FC/炸弹人2002.zip
+  gamelist.xml | 炸弹人2002 | ./FC/炸弹人2002.zip
+
+ROM： FC/烈火92.zip
+  FC/gamelist.xml | 飞行空战 烈火92 | ./FC/烈火92.zip
+  gamelist.xml | 烈火92 | ./FC/烈火92.zip
+
+ROM： FC/热带之星1.zip
+  FC/gamelist.xml | 飞行空战 热带之星1 | ./FC/热带之星1.zip
+  gamelist.xml | 热带之星1 | ./FC/热带之星1.zip
+
+ROM： FC/热带之星2.zip
+  FC/gamelist.xml | 飞行空战 热带之星2 | ./FC/热带之星2.zip
+  gamelist.xml | 热带之星2 | ./FC/热带之星2.zip
+
+ROM： FC/热血新记录.zip
+  FC/gamelist.xml | 热血新记录 | ./FC/热血新记录.zip
+  gamelist.xml | 热血新记录 | ./FC/热血新记录.zip
+
+ROM： FC/热血时代剧.zip
+  FC/gamelist.xml | 热血时代剧 | ./FC/热血时代剧.zip
+  gamelist.xml | 热血时代剧 | ./FC/热血时代剧.zip
+
+ROM： FC/热血曲棍球.zip
+  FC/gamelist.xml | 热血曲棍球 | ./FC/热血曲棍球.zip
+  gamelist.xml | 热血曲棍球 | ./FC/热血曲棍球.zip
+
+ROM： FC/热血格斗传说.zip
+  FC/gamelist.xml | 热血格斗传说 | ./FC/热血格斗传说.zip
+  gamelist.xml | 热血格斗传说 | ./FC/热血格斗传说.zip
+
+ROM： FC/热血物语.zip
+  FC/gamelist.xml | 热血物语 | ./FC/热血物语.zip
+  gamelist.xml | 热血物语 | ./FC/热血物语.zip
+
+ROM： FC/热血硬派.zip
+  FC/gamelist.xml | 热血硬派 | ./FC/热血硬派.zip
+  gamelist.xml | 热血硬派 | ./FC/热血硬派.zip
+
+ROM： FC/热血篮球.zip
+  FC/gamelist.xml | 热血篮球 | ./FC/热血篮球.zip
+  gamelist.xml | 热血篮球 | ./FC/热血篮球.zip
+
+ROM： FC/热血足球联盟.zip
+  FC/gamelist.xml | 热血足球联盟 | ./FC/热血足球联盟.zip
+  gamelist.xml | 热血足球联盟 | ./FC/热血足球联盟.zip
+
+ROM： FC/热血进行曲.zip
+  FC/gamelist.xml | 热血进行曲 | ./FC/热血进行曲.zip
+  gamelist.xml | 热血进行曲 | ./FC/热血进行曲.zip
+
+ROM： FC/热血高校躲避球.zip
+  FC/gamelist.xml | 热血高校躲避球 | ./FC/热血高校躲避球.zip
+  gamelist.xml | 热血高校躲避球 | ./FC/热血高校躲避球.zip
+
+ROM： FC/热血高校躲避球部 足球篇.zip
+  FC/gamelist.xml | 热血高校躲避球部 足球篇 | ./FC/热血高校躲避球部 足球篇.zip
+  gamelist.xml | 热血高校躲避球部 足球篇 | ./FC/热血高校躲避球部 足球篇.zip
+
+ROM： FC/爆击战士87.zip
+  FC/gamelist.xml | 闯关冒险 爆击战士87 | ./FC/爆击战士87.zip
+  gamelist.xml | 爆击战士87 | ./FC/爆击战士87.zip
+
+ROM： FC/爱战士尼科鲁.zip
+  FC/gamelist.xml | 爱战士尼科鲁 | ./FC/爱战士尼科鲁.zip
+  gamelist.xml | 爱战士尼科鲁 | ./FC/爱战士尼科鲁.zip
+
+ROM： FC/爱的小屋.zip
+  FC/gamelist.xml | 爱的小屋 | ./FC/爱的小屋.zip
+  gamelist.xml | 爱的小屋 | ./FC/爱的小屋.zip
+
+ROM： FC/特救指令.zip
+  FC/gamelist.xml | 飞行空战 特救指令 | ./FC/特救指令.zip
+  gamelist.xml | 特救指令 | ./FC/特救指令.zip
+
+ROM： FC/猫和老鼠.zip
+  FC/gamelist.xml | 飞行空战 猫和老鼠 | ./FC/猫和老鼠.zip
+  gamelist.xml | 猫和老鼠 | ./FC/猫和老鼠.zip
+
+ROM： FC/猫抓老鼠1.zip
+  FC/gamelist.xml | 飞行空战 猫抓老鼠1 | ./FC/猫抓老鼠1.zip
+  gamelist.xml | 猫抓老鼠1 | ./FC/猫抓老鼠1.zip
+
+ROM： FC/猫抓老鼠2.zip
+  FC/gamelist.xml | 飞行空战 猫抓老鼠2 | ./FC/猫抓老鼠2.zip
+  gamelist.xml | 猫抓老鼠2 | ./FC/猫抓老鼠2.zip
+
+ROM： FC/猫里奥1.zip
+  FC/gamelist.xml | 猫里奥1 | ./FC/猫里奥1.zip
+  gamelist.xml | 猫里奥1 | ./FC/猫里奥1.zip
+
+ROM： FC/猫里奥2.zip
+  FC/gamelist.xml | 猫里奥2 | ./FC/猫里奥2.zip
+  gamelist.xml | 猫里奥2 | ./FC/猫里奥2.zip
+
+ROM： FC/猫里奥3.zip
+  FC/gamelist.xml | 猫里奥3 | ./FC/猫里奥3.zip
+  gamelist.xml | 猫里奥3 | ./FC/猫里奥3.zip
+
+ROM： FC/瓦强世界3.zip
+  FC/gamelist.xml | 飞行空战 瓦强世界3 | ./FC/瓦强世界3.zip
+  gamelist.xml | 瓦强世界3 | ./FC/瓦强世界3.zip
+
+ROM： FC/瓦里奥之森.zip
+  FC/gamelist.xml | 飞行空战 瓦里奥之森 | ./FC/瓦里奥之森.zip
+  gamelist.xml | 瓦里奥之森 | ./FC/瓦里奥之森.zip
+
+ROM： FC/生化战士丹.zip
+  FC/gamelist.xml | 飞行空战 生化战士丹 | ./FC/生化战士丹.zip
+  gamelist.xml | 生化战士丹 | ./FC/生化战士丹.zip
+
+ROM： FC/电击作战.zip
+  FC/gamelist.xml | 电击作战 | ./FC/电击作战.zip
+  gamelist.xml | 电击作战 | ./FC/电击作战.zip
+
+ROM： FC/男孩和他的软泥.zip
+  FC/gamelist.xml | 飞行空战 男孩和他的软泥 | ./FC/男孩和他的软泥.zip
+  gamelist.xml | 男孩和他的软泥 | ./FC/男孩和他的软泥.zip
+
+ROM： FC/疯狂豪宅.zip
+  FC/gamelist.xml | 疯狂豪宅 | ./FC/疯狂豪宅.zip
+  gamelist.xml | 疯狂豪宅 | ./FC/疯狂豪宅.zip
+
+ROM： FC/白烂贱客之逃出商场.zip
+  FC/gamelist.xml | 白烂贱客之逃出商场 | ./FC/白烂贱客之逃出商场.zip
+  gamelist.xml | 白烂贱客之逃出商场 | ./FC/白烂贱客之逃出商场.zip
+
+ROM： FC/真田十勇士.zip
+  FC/gamelist.xml | 飞行空战 真田十勇士 | ./FC/真田十勇士.zip
+  gamelist.xml | 真田十勇士 | ./FC/真田十勇士.zip
+
+ROM： FC/眼镜蛇特种部队1.zip
+  FC/gamelist.xml | 飞行空战 眼镜蛇特种部队1 | ./FC/眼镜蛇特种部队1.zip
+  gamelist.xml | 眼镜蛇特种部队1 | ./FC/眼镜蛇特种部队1.zip
+
+ROM： FC/眼镜蛇特种部队2.zip
+  FC/gamelist.xml | 飞行空战 眼镜蛇特种部队2 | ./FC/眼镜蛇特种部队2.zip
+  gamelist.xml | 眼镜蛇特种部队2 | ./FC/眼镜蛇特种部队2.zip
+
+ROM： FC/碰碰车.zip
+  FC/gamelist.xml | 飞行空战 碰碰车 | ./FC/碰碰车.zip
+  gamelist.xml | 碰碰车 | ./FC/碰碰车.zip
+
+ROM： FC/磁片之城.zip
+  FC/gamelist.xml | 磁片之城 | ./FC/磁片之城.zip
+  gamelist.xml | 磁片之城 | ./FC/磁片之城.zip
+
+ROM： FC/神圣战记.zip
+  FC/gamelist.xml | 飞行空战 神圣战记 | ./FC/神圣战记.zip
+  gamelist.xml | 神圣战记 | ./FC/神圣战记.zip
+
+ROM： FC/神气精灵.zip
+  FC/gamelist.xml | 飞行空战 神气精灵 | ./FC/神气精灵.zip
+  gamelist.xml | 神气精灵 | ./FC/神气精灵.zip
+
+ROM： FC/神秘之结.zip
+  FC/gamelist.xml | 飞行空战 神秘之结 | ./FC/神秘之结.zip
+  gamelist.xml | 神秘之结 | ./FC/神秘之结.zip
+
+ROM： FC/神秘起源.zip
+  FC/gamelist.xml | 飞行空战 神秘起源 | ./FC/神秘起源.zip
+  gamelist.xml | 神秘起源 | ./FC/神秘起源.zip
+
+ROM： FC/究极虎.zip
+  FC/gamelist.xml | 飞行空战 究极虎 | ./FC/究极虎.zip
+  gamelist.xml | 究极虎 | ./FC/究极虎.zip
+
+ROM： FC/空中要塞.zip
+  FC/gamelist.xml | 飞行空战 空中要塞 | ./FC/空中要塞.zip
+  gamelist.xml | 空中要塞 | ./FC/空中要塞.zip
+
+ROM： FC/空中魂斗罗 最终任务.zip
+  FC/gamelist.xml | 飞行空战 空中魂斗罗 最终任务 | ./FC/空中魂斗罗 最终任务.zip
+  gamelist.xml | 空中魂斗罗 最终任务 | ./FC/空中魂斗罗 最终任务.zip
+
+ROM： FC/突然君.zip
+  FC/gamelist.xml | 飞行空战 突然君 | ./FC/突然君.zip
+  gamelist.xml | 突然君 | ./FC/突然君.zip
+
+ROM： FC/笨蛋王子大冒险.zip
+  FC/gamelist.xml | 闯关冒险 笨蛋王子大冒险 | ./FC/笨蛋王子大冒险.zip
+  gamelist.xml | 笨蛋王子大冒险 | ./FC/笨蛋王子大冒险.zip
+
+ROM： FC/第二次超级机器人大战.zip
+  FC/gamelist.xml | 闯关冒险 第二次超级机器人大战 | ./FC/第二次超级机器人大战.zip
+  gamelist.xml | 第二次超级机器人大战 | ./FC/第二次超级机器人大战.zip
+
+ROM： FC/筋肉人摔角.zip
+  FC/gamelist.xml | 飞行空战 筋肉人摔角 | ./FC/筋肉人摔角.zip
+  gamelist.xml | 筋肉人摔角 | ./FC/筋肉人摔角.zip
+
+ROM： FC/米奇3梦幻气球.zip
+  FC/gamelist.xml | 飞行空战 米奇3梦幻气球 | ./FC/米奇3梦幻气球.zip
+  gamelist.xml | 米奇3梦幻气球 | ./FC/米奇3梦幻气球.zip
+
+ROM： FC/米格29战斗机.zip
+  FC/gamelist.xml | 飞行空战 米格29战斗机 | ./FC/米格29战斗机.zip
+  gamelist.xml | 米格29战斗机 | ./FC/米格29战斗机.zip
+
+ROM： FC/米老鼠1代.zip
+  FC/gamelist.xml | 飞行空战 米老鼠1 | ./FC/米老鼠1代.zip
+  gamelist.xml | 米老鼠1 | ./FC/米老鼠1代.zip
+
+ROM： FC/粉碎坦克.zip
+  FC/gamelist.xml | 粉碎坦克 | ./FC/粉碎坦克.zip
+  gamelist.xml | 粉碎坦克 | ./FC/粉碎坦克.zip
+
+ROM： FC/糖果屋.zip
+  FC/gamelist.xml | 飞行空战 糖果屋 | ./FC/糖果屋.zip
+  gamelist.xml | 糖果屋 | ./FC/糖果屋.zip
+
+ROM： FC/红巾特攻队.zip
+  FC/gamelist.xml | 红巾特攻队 | ./FC/红巾特攻队.zip
+  gamelist.xml | 红巾特攻队 | ./FC/红巾特攻队.zip
+
+ROM： FC/红白机Jump1英雄列传.zip
+  FC/gamelist.xml | 红白机Jump1英雄列传 | ./FC/红白机Jump1英雄列传.zip
+  gamelist.xml | 红白机Jump1英雄列传 | ./FC/红白机Jump1英雄列传.zip
+
+ROM： FC/红白机Jump2最强的七人.zip
+  FC/gamelist.xml | 红白机Jump2最强的七人 | ./FC/红白机Jump2最强的七人.zip
+  gamelist.xml | 红白机Jump2最强的七人 | ./FC/红白机Jump2最强的七人.zip
+
+ROM： FC/纽约大拳猫.zip
+  FC/gamelist.xml | 飞行空战 纽约大拳猫 | ./FC/纽约大拳猫.zip
+  gamelist.xml | 纽约大拳猫 | ./FC/纽约大拳猫.zip
+
+ROM： FC/终极特技人.zip
+  FC/gamelist.xml | 飞行空战 终极特技人 | ./FC/终极特技人.zip
+  gamelist.xml | 终极特技人 | ./FC/终极特技人.zip
+
+ROM： FC/终结者2审判日.zip
+  FC/gamelist.xml | 飞行空战 终结者2审判日 | ./FC/终结者2审判日.zip
+  gamelist.xml | 终结者2审判日 | ./FC/终结者2审判日.zip
+
+ROM： FC/绿色兵团.zip
+  FC/gamelist.xml | 绿色兵团 | ./FC/绿色兵团.zip
+  gamelist.xml | 绿色兵团 | ./FC/绿色兵团.zip
+
+ROM： FC/网球.zip
+  FC/gamelist.xml | 飞行空战 网球 | ./FC/网球.zip
+  gamelist.xml | 网球 | ./FC/网球.zip
+
+ROM： FC/罗纽传说.zip
+  FC/gamelist.xml | 飞行空战 罗纽传说 | ./FC/罗纽传说.zip
+  gamelist.xml | 罗纽传说 | ./FC/罗纽传说.zip
+
+ROM： FC/罗罗大冒险1.zip
+  FC/gamelist.xml | 飞行空战 罗罗大冒险1 | ./FC/罗罗大冒险1.zip
+  gamelist.xml | 罗罗大冒险1 | ./FC/罗罗大冒险1.zip
+
+ROM： FC/罗罗大冒险2.zip
+  FC/gamelist.xml | 飞行空战 罗罗大冒险2 | ./FC/罗罗大冒险2.zip
+  gamelist.xml | 罗罗大冒险2 | ./FC/罗罗大冒险2.zip
+
+ROM： FC/罗罗大冒险3.zip
+  FC/gamelist.xml | 飞行空战 罗罗大冒险3 | ./FC/罗罗大冒险3.zip
+  gamelist.xml | 罗罗大冒险3 | ./FC/罗罗大冒险3.zip
+
+ROM： FC/美丽新世界.zip
+  FC/gamelist.xml | 飞行空战 美丽新世界 | ./FC/美丽新世界.zip
+  gamelist.xml | 美丽新世界 | ./FC/美丽新世界.zip
+
+ROM： FC/翼人.zip
+  FC/gamelist.xml | 飞行空战 翼人 | ./FC/翼人.zip
+  gamelist.xml | 翼人 | ./FC/翼人.zip
+
+ROM： FC/耀西的饼干.zip
+  FC/gamelist.xml | 飞行空战 耀西的饼干 | ./FC/耀西的饼干.zip
+  gamelist.xml | 耀西的饼干 | ./FC/耀西的饼干.zip
+
+ROM： FC/职业高尔夫球手 猿.zip
+  FC/gamelist.xml | 飞行空战 职业高尔夫球手 猿 | ./FC/职业高尔夫球手 猿.zip
+  gamelist.xml | 职业高尔夫球手 猿 | ./FC/职业高尔夫球手 猿.zip
+
+ROM： FC/能源战士1.zip
+  FC/gamelist.xml | 飞行空战 能源战士1 | ./FC/能源战士1.zip
+  gamelist.xml | 能源战士1 | ./FC/能源战士1.zip
+
+ROM： FC/能源战士2.zip
+  FC/gamelist.xml | 飞行空战 能源战士2 | ./FC/能源战士2.zip
+  gamelist.xml | 能源战士2 | ./FC/能源战士2.zip
+
+ROM： FC/脱狱1.zip
+  FC/gamelist.xml | 飞行空战 脱狱1 | ./FC/脱狱1.zip
+  gamelist.xml | 脱狱1 | ./FC/脱狱1.zip
+
+ROM： FC/脱狱2.zip
+  FC/gamelist.xml | 飞行空战 脱狱2 | ./FC/脱狱2.zip
+  gamelist.xml | 脱狱2 | ./FC/脱狱2.zip
+
+ROM： FC/腐尸之屋：顽皮的涂鸦.zip
+  FC/gamelist.xml | 腐尸之屋：顽皮的涂鸦 | ./FC/腐尸之屋：顽皮的涂鸦.zip
+  gamelist.xml | 腐尸之屋：顽皮的涂鸦 | ./FC/腐尸之屋：顽皮的涂鸦.zip
+
+ROM： FC/至日-三次元迷宫的狂兽.zip
+  FC/gamelist.xml | 飞行空战 至日-三次元迷宫的狂兽 | ./FC/至日-三次元迷宫的狂兽.zip
+  gamelist.xml | 至日-三次元迷宫的狂兽 | ./FC/至日-三次元迷宫的狂兽.zip
+
+ROM： FC/航空小英雄.zip
+  FC/gamelist.xml | 航空小英雄 | ./FC/航空小英雄.zip
+  gamelist.xml | 航空小英雄 | ./FC/航空小英雄.zip
+
+ROM： FC/花式撞球.zip
+  FC/gamelist.xml | 飞行空战 花式撞球 | ./FC/花式撞球.zip
+  gamelist.xml | 花式撞球 | ./FC/花式撞球.zip
+
+ROM： FC/荆轲新传.zip
+  FC/gamelist.xml | 飞行空战 荆轲新传 | ./FC/荆轲新传.zip
+  gamelist.xml | 荆轲新传 | ./FC/荆轲新传.zip
+
+ROM： FC/荒野大镖客.zip
+  FC/gamelist.xml | 飞行空战 荒野大镖客 | ./FC/荒野大镖客.zip
+  gamelist.xml | 荒野大镖客 | ./FC/荒野大镖客.zip
+
+ROM： FC/菲力克斯猫.zip
+  FC/gamelist.xml | 菲力克斯猫 | ./FC/菲力克斯猫.zip
+  gamelist.xml | 菲力克斯猫 | ./FC/菲力克斯猫.zip
+
+ROM： FC/蓝色计划.zip
+  FC/gamelist.xml | 飞行空战 蓝色计划 | ./FC/蓝色计划.zip
+  gamelist.xml | 蓝色计划 | ./FC/蓝色计划.zip
+
+ROM： FC/虎克船长.zip
+  FC/gamelist.xml | 虎克船长 | ./FC/虎克船长.zip
+  gamelist.xml | 虎克船长 | ./FC/虎克船长.zip
+
+ROM： FC/虎胆妙算汉化版.zip
+  FC/gamelist.xml | 虎胆妙算 | ./FC/虎胆妙算汉化版.zip
+  gamelist.xml | 虎胆妙算 | ./FC/虎胆妙算汉化版.zip
+
+ROM： FC/蝙蝠侠1.zip
+  FC/gamelist.xml | 闯关冒险 蝙蝠侠1 | ./FC/蝙蝠侠1.zip
+  gamelist.xml | 蝙蝠侠1 | ./FC/蝙蝠侠1.zip
+
+ROM： FC/蝙蝠侠2.zip
+  FC/gamelist.xml | 闯关冒险 蝙蝠侠2-小丑回归 | ./FC/蝙蝠侠2.zip
+  gamelist.xml | 蝙蝠侠2-小丑回归 | ./FC/蝙蝠侠2.zip
+
+ROM： FC/蝙蝠侠3.zip
+  FC/gamelist.xml | 闯关冒险 蝙蝠侠3-蝙蝠侠归来 | ./FC/蝙蝠侠3.zip
+  gamelist.xml | 蝙蝠侠3-蝙蝠侠归来 | ./FC/蝙蝠侠3.zip
+
+ROM： FC/街头格斗小子.zip
+  FC/gamelist.xml | 飞行空战 街头格斗小子 | ./FC/街头格斗小子.zip
+  gamelist.xml | 街头格斗小子 | ./FC/街头格斗小子.zip
+
+ROM： FC/街霸 12人街霸.zip
+  FC/gamelist.xml | 闯关冒险 街霸 12人街霸 | ./FC/街霸 12人街霸.zip
+  gamelist.xml | 街霸 12人街霸 | ./FC/街霸 12人街霸.zip
+
+ROM： FC/街霸 16人街霸.zip
+  FC/gamelist.xml | 闯关冒险 街霸 16人街霸 | ./FC/街霸 16人街霸.zip
+  gamelist.xml | 街霸 16人街霸 | ./FC/街霸 16人街霸.zip
+
+ROM： FC/街霸 20人街霸.zip
+  FC/gamelist.xml | 闯关冒险 街霸 20人街霸 | ./FC/街霸 20人街霸.zip
+  gamelist.xml | 街霸 20人街霸 | ./FC/街霸 20人街霸.zip
+
+ROM： FC/街霸 20人街霸CONY.zip
+  FC/gamelist.xml | 闯关冒险 街霸 20人街霸CONY | ./FC/街霸 20人街霸CONY.zip
+  gamelist.xml | 街霸 20人街霸CONY | ./FC/街霸 20人街霸CONY.zip
+
+ROM： FC/街霸 4人街霸.zip
+  FC/gamelist.xml | 闯关冒险 街霸 4人街霸 | ./FC/街霸 4人街霸.zip
+  gamelist.xml | 街霸 4人街霸 | ./FC/街霸 4人街霸.zip
+
+ROM： FC/街霸 56人街霸.zip
+  FC/gamelist.xml | 闯关冒险 街霸 56人街霸 | ./FC/街霸 56人街霸.zip
+  gamelist.xml | 街霸 56人街霸 | ./FC/街霸 56人街霸.zip
+
+ROM： FC/街霸 5人街霸.zip
+  FC/gamelist.xml | 闯关冒险 街霸 5人街霸 | ./FC/街霸 5人街霸.zip
+  gamelist.xml | 街霸 5人街霸 | ./FC/街霸 5人街霸.zip
+
+ROM： FC/街霸 60人街霸.zip
+  FC/gamelist.xml | 闯关冒险 街霸 60人街霸 | ./FC/街霸 60人街霸.zip
+  gamelist.xml | 街霸 60人街霸 | ./FC/街霸 60人街霸.zip
+
+ROM： FC/街霸 8人街霸.zip
+  FC/gamelist.xml | 闯关冒险 街霸 8人街霸 | ./FC/街霸 8人街霸.zip
+  gamelist.xml | 街霸 8人街霸 | ./FC/街霸 8人街霸.zip
+
+ROM： FC/街霸 9人街霸.zip
+  FC/gamelist.xml | 闯关冒险 街霸 9人街霸 | ./FC/街霸 9人街霸.zip
+  gamelist.xml | 街霸 9人街霸 | ./FC/街霸 9人街霸.zip
+
+ROM： FC/街霸 9人街霸汉化版.zip
+  FC/gamelist.xml | 闯关冒险 街霸 9人街霸汉化版 | ./FC/街霸 9人街霸汉化版.zip
+  gamelist.xml | 街霸 9人街霸汉化版 | ./FC/街霸 9人街霸汉化版.zip
+
+ROM： FC/街霸 少年街霸2 97.zip
+  FC/gamelist.xml | 闯关冒险 街霸 少年街霸2 97 | ./FC/街霸 少年街霸2 97.zip
+  gamelist.xml | 街霸 少年街霸2 97 | ./FC/街霸 少年街霸2 97.zip
+
+ROM： FC/街霸 少年街霸2.zip
+  FC/gamelist.xml | 闯关冒险 街霸 少年街霸2 | ./FC/街霸 少年街霸2.zip
+  gamelist.xml | 街霸 少年街霸2 | ./FC/街霸 少年街霸2.zip
+
+ROM： FC/街霸2010.zip
+  FC/gamelist.xml | 飞行空战 街霸 2010 | ./FC/街霸2010.zip
+  gamelist.xml | 街霸 2010 | ./FC/街霸2010.zip
+
+ROM： FC/西游记1.zip
+  FC/gamelist.xml | 西游记1 | ./FC/西游记1.zip
+  gamelist.xml | 西游记1 | ./FC/西游记1.zip
+
+ROM： FC/西游记2.zip
+  FC/gamelist.xml | 闯关冒险 西游记2 | ./FC/西游记2.zip
+  gamelist.xml | 西游记2 | ./FC/西游记2.zip
+
+ROM： FC/西部小子.zip
+  FC/gamelist.xml | 飞行空战 西部小子 | ./FC/西部小子.zip
+  gamelist.xml | 西部小子 | ./FC/西部小子.zip
+
+ROM： FC/解谜大作战.zip
+  FC/gamelist.xml | 飞行空战 解谜大作战 | ./FC/解谜大作战.zip
+  gamelist.xml | 解谜大作战 | ./FC/解谜大作战.zip
+
+ROM： FC/詹姆斯邦德007.zip
+  FC/gamelist.xml | 飞行空战 詹姆斯邦德007 | ./FC/詹姆斯邦德007.zip
+  gamelist.xml | 詹姆斯邦德007 | ./FC/詹姆斯邦德007.zip
+
+ROM： FC/谜之村雨城英译版.zip
+  FC/gamelist.xml | 飞行空战 谜之村雨城英译版 | ./FC/谜之村雨城英译版.zip
+  gamelist.xml | 谜之村雨城英译版 | ./FC/谜之村雨城英译版.zip
+
+ROM： FC/赌神.zip
+  FC/gamelist.xml | 赌神 | ./FC/赌神.zip
+  gamelist.xml | 赌神 | ./FC/赌神.zip
+
+ROM： FC/赤影战士.zip
+  FC/gamelist.xml | 赤影战士 | ./FC/赤影战士.zip
+  gamelist.xml | 赤影战士 | ./FC/赤影战士.zip
+
+ROM： FC/赤色要塞.zip
+  FC/gamelist.xml | 赤色要塞 | ./FC/赤色要塞.zip
+  gamelist.xml | 赤色要塞 | ./FC/赤色要塞.zip
+
+ROM： FC/超惑星战记.zip
+  FC/gamelist.xml | 闯关冒险 超惑星战记 | ./FC/超惑星战记.zip
+  gamelist.xml | 超惑星战记 | ./FC/超惑星战记.zip
+
+ROM： FC/超时空要塞.zip
+  FC/gamelist.xml | 闯关冒险 超时空要塞 | ./FC/超时空要塞.zip
+  gamelist.xml | 超时空要塞 | ./FC/超时空要塞.zip
+
+ROM： FC/超级中国人2.zip
+  FC/gamelist.xml | 闯关冒险 超级中国人2 | ./FC/超级中国人2.zip
+  gamelist.xml | 超级中国人2 | ./FC/超级中国人2.zip
+
+ROM： FC/超级中国人3.zip
+  FC/gamelist.xml | 闯关冒险 超级中国人3 | ./FC/超级中国人3.zip
+  gamelist.xml | 超级中国人3 | ./FC/超级中国人3.zip
+
+ROM： FC/超级宝宝.zip
+  FC/gamelist.xml | 闯关冒险 超级宝宝 | ./FC/超级宝宝.zip
+  gamelist.xml | 超级宝宝 | ./FC/超级宝宝.zip
+
+ROM： FC/超级间谍猎人.zip
+  FC/gamelist.xml | 超级间谍猎人 | ./FC/超级间谍猎人.zip
+  gamelist.xml | 超级间谍猎人 | ./FC/超级间谍猎人.zip
+
+ROM： FC/超级马里奥1.zip
+  FC/gamelist.xml | 超级马里奥1 | ./FC/超级马里奥1.zip
+  gamelist.xml | 超级马里奥1 | ./FC/超级马里奥1.zip
+
+ROM： FC/超级马里奥2 失落的关卡.zip
+  FC/gamelist.xml | 超级马里奥2 失落的关卡 | ./FC/超级马里奥2 失落的关卡.zip
+  gamelist.xml | 超级马里奥2 失落的关卡 | ./FC/超级马里奥2 失落的关卡.zip
+
+ROM： FC/超级马里奥2.zip
+  FC/gamelist.xml | 超级马里奥2 | ./FC/超级马里奥2.zip
+  gamelist.xml | 超级马里奥2 | ./FC/超级马里奥2.zip
+
+ROM： FC/超级马里奥3.zip
+  FC/gamelist.xml | 超级马里奥3 | ./FC/超级马里奥3.zip
+  gamelist.xml | 超级马里奥3 | ./FC/超级马里奥3.zip
+
+ROM： FC/超级马里奥世界.zip
+  FC/gamelist.xml | 超级马里奥世界 | ./FC/超级马里奥世界.zip
+  gamelist.xml | 超级马里奥世界 | ./FC/超级马里奥世界.zip
+
+ROM： FC/超级马里奥医生.zip
+  FC/gamelist.xml | 超级马里奥医生 | ./FC/超级马里奥医生.zip
+  gamelist.xml | 超级马里奥医生 | ./FC/超级马里奥医生.zip
+
+ROM： FC/超级马里奥拆屋工.zip
+  FC/gamelist.xml | 超级马里奥拆屋工 | ./FC/超级马里奥拆屋工.zip
+  gamelist.xml | 超级马里奥拆屋工 | ./FC/超级马里奥拆屋工.zip
+
+ROM： FC/超级马里奥无限-豪华版.zip
+  FC/gamelist.xml | 超级马里奥无限-豪华版 | ./FC/超级马里奥无限-豪华版.zip
+  gamelist.xml | 超级马里奥无限-豪华版 | ./FC/超级马里奥无限-豪华版.zip
+
+ROM： FC/超级马里奥格斗.zip
+  FC/gamelist.xml | 超级马里奥格斗 | ./FC/超级马里奥格斗.zip
+  gamelist.xml | 超级马里奥格斗 | ./FC/超级马里奥格斗.zip
+
+ROM： FC/超级马里奥水管工.zip
+  FC/gamelist.xml | 超级马里奥水管工 | ./FC/超级马里奥水管工.zip
+  gamelist.xml | 超级马里奥水管工 | ./FC/超级马里奥水管工.zip
+
+ROM： FC/超越地平线.zip
+  FC/gamelist.xml | 闯关冒险 超越地平线 | ./FC/超越地平线.zip
+  gamelist.xml | 超越地平线 | ./FC/超越地平线.zip
+
+ROM： FC/越野战车.zip
+  FC/gamelist.xml | 飞行空战 越野战车 | ./FC/越野战车.zip
+  gamelist.xml | 越野战车 | ./FC/越野战车.zip
+
+ROM： FC/越野摩托.zip
+  FC/gamelist.xml | 飞行空战 越野摩托 | ./FC/越野摩托.zip
+  gamelist.xml | 越野摩托 | ./FC/越野摩托.zip
+
+ROM： FC/趣味方块.zip
+  FC/gamelist.xml | 飞行空战 趣味方块 | ./FC/趣味方块.zip
+  gamelist.xml | 趣味方块 | ./FC/趣味方块.zip
+
+ROM： FC/足球.zip
+  FC/gamelist.xml | 飞行空战 足球 | ./FC/足球.zip
+  gamelist.xml | 足球 | ./FC/足球.zip
+
+ROM： FC/跌落地带.zip
+  FC/gamelist.xml | 跌落地带 | ./FC/跌落地带.zip
+  gamelist.xml | 跌落地带 | ./FC/跌落地带.zip
+
+ROM： FC/跳蚤.zip
+  FC/gamelist.xml | 飞行空战 跳蚤 | ./FC/跳蚤.zip
+  gamelist.xml | 跳蚤 | ./FC/跳蚤.zip
+
+ROM： FC/踢王.zip
+  FC/gamelist.xml | 飞行空战 踢王 | ./FC/踢王.zip
+  gamelist.xml | 踢王 | ./FC/踢王.zip
+
+ROM： FC/迷宫寺院.zip
+  FC/gamelist.xml | 飞行空战 迷宫寺院 | ./FC/迷宫寺院.zip
+  gamelist.xml | 迷宫寺院 | ./FC/迷宫寺院.zip
+
+ROM： FC/迷宫岛.zip
+  FC/gamelist.xml | 迷宫岛 | ./FC/迷宫岛.zip
+  gamelist.xml | 迷宫岛 | ./FC/迷宫岛.zip
+
+ROM： FC/迷糊蛋.zip
+  FC/gamelist.xml | 飞行空战 迷糊蛋 | ./FC/迷糊蛋.zip
+  gamelist.xml | 迷糊蛋 | ./FC/迷糊蛋.zip
+
+ROM： FC/追赶跑跳蹦.zip
+  FC/gamelist.xml | 飞行空战 追赶跑跳蹦 | ./FC/追赶跑跳蹦.zip
+  gamelist.xml | 追赶跑跳蹦 | ./FC/追赶跑跳蹦.zip
+
+ROM： FC/遗迹惑星之野望.zip
+  FC/gamelist.xml | 飞行空战 遗迹惑星之野望 | ./FC/遗迹惑星之野望.zip
+  gamelist.xml | 遗迹惑星之野望 | ./FC/遗迹惑星之野望.zip
+
+ROM： FC/遥控赛车2.zip
+  FC/gamelist.xml | 飞行空战 遥控赛车2 | ./FC/遥控赛车2.zip
+  gamelist.xml | 遥控赛车2 | ./FC/遥控赛车2.zip
+
+ROM： FC/重力装甲.zip
+  FC/gamelist.xml | 飞行空战 重力装甲 | ./FC/重力装甲.zip
+  gamelist.xml | 重力装甲 | ./FC/重力装甲.zip
+
+ROM： FC/重装机兵.zip
+  FC/gamelist.xml | 重装机兵 | ./FC/重装机兵.zip
+  gamelist.xml | 重装机兵 | ./FC/重装机兵.zip
+
+ROM： FC/野狼特工队.zip
+  FC/gamelist.xml | 飞行空战 野狼特工队 | ./FC/野狼特工队.zip
+  gamelist.xml | 野狼特工队 | ./FC/野狼特工队.zip
+
+ROM： FC/金属之光.zip
+  FC/gamelist.xml | 飞行空战 金属之光 | ./FC/金属之光.zip
+  gamelist.xml | 金属之光 | ./FC/金属之光.zip
+
+ROM： FC/铁拳对钢拳.zip
+  FC/gamelist.xml | 飞行空战 铁拳对钢拳 | ./FC/铁拳对钢拳.zip
+  gamelist.xml | 铁拳对钢拳 | ./FC/铁拳对钢拳.zip
+
+ROM： FC/铁板阵.zip
+  FC/gamelist.xml | 飞行空战 铁板阵 | ./FC/铁板阵.zip
+  gamelist.xml | 铁板阵 | ./FC/铁板阵.zip
+
+ROM： FC/铁面无私.zip
+  FC/gamelist.xml | 飞行空战 铁面无私 | ./FC/铁面无私.zip
+  gamelist.xml | 铁面无私 | ./FC/铁面无私.zip
+
+ROM： FC/银河号.zip
+  FC/gamelist.xml | 飞行空战 银河号 | ./FC/银河号.zip
+  gamelist.xml | 银河号 | ./FC/银河号.zip
+
+ROM： FC/银河战士.zip
+  FC/gamelist.xml | 飞行空战 银河战士 | ./FC/银河战士.zip
+  gamelist.xml | 银河战士 | ./FC/银河战士.zip
+
+ROM： FC/银河战士之盗贼多恩.zip
+  FC/gamelist.xml | 飞行空战 银河战士之盗贼多恩 | ./FC/银河战士之盗贼多恩.zip
+  gamelist.xml | 银河战士之盗贼多恩 | ./FC/银河战士之盗贼多恩.zip
+
+ROM： FC/银河武士.zip
+  FC/gamelist.xml | 飞行空战 银河武士 | ./FC/银河武士.zip
+  gamelist.xml | 银河武士 | ./FC/银河武士.zip
+
+ROM： FC/银白色沙加.zip
+  FC/gamelist.xml | 飞行空战 银白色沙加 | ./FC/银白色沙加.zip
+  gamelist.xml | 银白色沙加 | ./FC/银白色沙加.zip
+
+ROM： FC/长枪手传奇.zip
+  FC/gamelist.xml | 飞行空战 长枪手传奇 | ./FC/长枪手传奇.zip
+  gamelist.xml | 长枪手传奇 | ./FC/长枪手传奇.zip
+
+ROM： FC/长毛狗3.zip
+  FC/gamelist.xml | 飞行空战 长毛狗3 | ./FC/长毛狗3.zip
+  gamelist.xml | 长毛狗3 | ./FC/长毛狗3.zip
+
+ROM： FC/闪亮亮星星之夜DX.zip
+  FC/gamelist.xml | 飞行空战 闪亮亮星星之夜DX | ./FC/闪亮亮星星之夜DX.zip
+  gamelist.xml | 闪亮亮星星之夜DX | ./FC/闪亮亮星星之夜DX.zip
+
+ROM： FC/阿基拉.zip
+  FC/gamelist.xml | 飞行空战 阿基拉 | ./FC/阿基拉.zip
+  gamelist.xml | 阿基拉 | ./FC/阿基拉.zip
+
+ROM： FC/阿尔戈斯战士.zip
+  FC/gamelist.xml | 飞行空战 阿尔戈斯战士 | ./FC/阿尔戈斯战士.zip
+  gamelist.xml | 阿尔戈斯战士 | ./FC/阿尔戈斯战士.zip
+
+ROM： FC/阿尔瓦的觉醒.zip
+  FC/gamelist.xml | 飞行空战 阿尔瓦的觉醒 | ./FC/阿尔瓦的觉醒.zip
+  gamelist.xml | 阿尔瓦的觉醒 | ./FC/阿尔瓦的觉醒.zip
+
+ROM： FC/阿拉丁.zip
+  FC/gamelist.xml | 阿拉丁 | ./FC/阿拉丁.zip
+  gamelist.xml | 阿拉丁 | ./FC/阿拉丁.zip
+
+ROM： FC/阿贝道X.zip
+  FC/gamelist.xml | 飞行空战 阿贝道X | ./FC/阿贝道X.zip
+  gamelist.xml | 阿贝道X | ./FC/阿贝道X.zip
+
+ROM： FC/雪人兄弟.zip
+  FC/gamelist.xml | 飞行空战 雪人兄弟 | ./FC/雪人兄弟.zip
+  gamelist.xml | 雪人兄弟 | ./FC/雪人兄弟.zip
+
+ROM： FC/雷电节奏.zip
+  FC/gamelist.xml | 飞行空战 雷电节奏 | ./FC/雷电节奏.zip
+  gamelist.xml | 雷电节奏 | ./FC/雷电节奏.zip
+
+ROM： FC/霹雳神兵.zip
+  FC/gamelist.xml | 飞行空战 霹雳神兵 | ./FC/霹雳神兵.zip
+  gamelist.xml | 霹雳神兵 | ./FC/霹雳神兵.zip
+
+ROM： FC/音速小子5代.zip
+  FC/gamelist.xml | 飞行空战 音速小子5代 | ./FC/音速小子5代.zip
+  gamelist.xml | 音速小子5代 | ./FC/音速小子5代.zip
+
+ROM： FC/音速小子5代马里奥版.zip
+  FC/gamelist.xml | 飞行空战 音速小子5代马里奥版 | ./FC/音速小子5代马里奥版.zip
+  gamelist.xml | 音速小子5代马里奥版 | ./FC/音速小子5代马里奥版.zip
+
+ROM： FC/顽皮狗.zip
+  FC/gamelist.xml | 飞行空战 顽皮狗 | ./FC/顽皮狗.zip
+  gamelist.xml | 顽皮狗 | ./FC/顽皮狗.zip
+
+ROM： FC/领土之战.zip
+  FC/gamelist.xml | 飞行空战 领土之战 | ./FC/领土之战.zip
+  gamelist.xml | 领土之战 | ./FC/领土之战.zip
+
+ROM： FC/飞翔鲛.zip
+  FC/gamelist.xml | 飞翔鲛 | ./FC/飞翔鲛.zip
+  gamelist.xml | 飞翔鲛 | ./FC/飞翔鲛.zip
+
+ROM： FC/飞行勇士.zip
+  FC/gamelist.xml | 飞行勇士 | ./FC/飞行勇士.zip
+  gamelist.xml | 飞行勇士 | ./FC/飞行勇士.zip
+
+ROM： FC/香蕉王子大冒险.zip
+  FC/gamelist.xml | 飞行空战 香蕉王子大冒险 | ./FC/香蕉王子大冒险.zip
+  gamelist.xml | 香蕉王子大冒险 | ./FC/香蕉王子大冒险.zip
+
+ROM： FC/马戏团.zip
+  FC/gamelist.xml | 闯关冒险 马戏团 | ./FC/马戏团.zip
+  gamelist.xml | 马戏团 | ./FC/马戏团.zip
+
+ROM： FC/骷髅13.zip
+  FC/gamelist.xml | 飞行空战 骷髅13 | ./FC/骷髅13.zip
+  gamelist.xml | 骷髅13 | ./FC/骷髅13.zip
+
+ROM： FC/骷髅13第二章.zip
+  FC/gamelist.xml | 飞行空战 骷髅13第二章 | ./FC/骷髅13第二章.zip
+  gamelist.xml | 骷髅13第二章 | ./FC/骷髅13第二章.zip
+
+ROM： FC/鬼太郎-妖怪大魔境.zip
+  FC/gamelist.xml | 鬼太郎-妖怪大魔境 | ./FC/鬼太郎-妖怪大魔境.zip
+  gamelist.xml | 鬼太郎-妖怪大魔境 | ./FC/鬼太郎-妖怪大魔境.zip
+
+ROM： FC/魂斗罗1.zip
+  FC/gamelist.xml | 魂斗罗1 | ./FC/魂斗罗1.zip
+  gamelist.xml | 魂斗罗1 | ./FC/魂斗罗1.zip
+
+ROM： FC/魂斗罗2.zip
+  FC/gamelist.xml | 魂斗罗2 | ./FC/魂斗罗2.zip
+  gamelist.xml | 魂斗罗2 | ./FC/魂斗罗2.zip
+
+ROM： FC/魂斗罗3 力量.zip
+  FC/gamelist.xml | 魂斗罗3 力量 | ./FC/魂斗罗3 力量.zip
+  gamelist.xml | 魂斗罗3 力量 | ./FC/魂斗罗3 力量.zip
+
+ROM： FC/魂斗罗7 超级战魂.zip
+  FC/gamelist.xml | 魂斗罗7 超级战魂 | ./FC/魂斗罗7 超级战魂.zip
+  gamelist.xml | 魂斗罗7 超级战魂 | ./FC/魂斗罗7 超级战魂.zip
+
+ROM： FC/魅影智慧.zip
+  FC/gamelist.xml | 飞行空战 魅影智慧 | ./FC/魅影智慧.zip
+  gamelist.xml | 魅影智慧 | ./FC/魅影智慧.zip
+
+ROM： FC/魍魉战记.zip
+  FC/gamelist.xml | 飞行空战 魍魉战记 | ./FC/魍魉战记.zip
+  gamelist.xml | 魍魉战记 | ./FC/魍魉战记.zip
+
+ROM： FC/魔城传说2 大魔司教.zip
+  FC/gamelist.xml | 飞行空战 魔城传说2 大魔司教 | ./FC/魔城传说2 大魔司教.zip
+  gamelist.xml | 魔城传说2 大魔司教 | ./FC/魔城传说2 大魔司教.zip
+
+ROM： FC/魔境铁人.zip
+  FC/gamelist.xml | 飞行空战 魔境铁人 | ./FC/魔境铁人.zip
+  gamelist.xml | 魔境铁人 | ./FC/魔境铁人.zip
+
+ROM： FC/魔天童子.zip
+  FC/gamelist.xml | 飞行空战 魔天童子 | ./FC/魔天童子.zip
+  gamelist.xml | 魔天童子 | ./FC/魔天童子.zip
+
+ROM： FC/魔女小红帽.zip
+  FC/gamelist.xml | 飞行空战 魔女小红帽 | ./FC/魔女小红帽.zip
+  gamelist.xml | 魔女小红帽 | ./FC/魔女小红帽.zip
+
+ROM： FC/魔法世界.zip
+  FC/gamelist.xml | 飞行空战 魔法世界 | ./FC/魔法世界.zip
+  gamelist.xml | 魔法世界 | ./FC/魔法世界.zip
+
+ROM： FC/魔法总动员.zip
+  FC/gamelist.xml | 飞行空战 魔法总动员 | ./FC/魔法总动员.zip
+  gamelist.xml | 魔法总动员 | ./FC/魔法总动员.zip
+
+ROM： FC/魔法王国大冒险.zip
+  FC/gamelist.xml | 飞行空战 魔法王国大冒险 | ./FC/魔法王国大冒险.zip
+  gamelist.xml | 魔法王国大冒险 | ./FC/魔法王国大冒险.zip
+
+ROM： FC/魔烛.zip
+  FC/gamelist.xml | 飞行空战 魔烛 | ./FC/魔烛.zip
+  gamelist.xml | 魔烛 | ./FC/魔烛.zip
+
+ROM： FC/魔界岛.zip
+  FC/gamelist.xml | 飞行空战 魔界岛 | ./FC/魔界岛.zip
+  gamelist.xml | 魔界岛 | ./FC/魔界岛.zip
+
+ROM： FC/魔界村.zip
+  FC/gamelist.xml | 飞行空战 魔界村 | ./FC/魔界村.zip
+  gamelist.xml | 魔界村 | ./FC/魔界村.zip
+
+ROM： FC/魔界村外传2.zip
+  FC/gamelist.xml | 魔界村外传2 | ./FC/魔界村外传2.zip
+  gamelist.xml | 魔界村外传2 | ./FC/魔界村外传2.zip
+
+ROM： FC/魔神英雄传外传.zip
+  FC/gamelist.xml | 飞行空战 魔神英雄传外传 | ./FC/魔神英雄传外传.zip
+  gamelist.xml | 魔神英雄传外传 | ./FC/魔神英雄传外传.zip
+
+ROM： FC/魔道士的阴谋.zip
+  FC/gamelist.xml | 飞行空战 魔道士的阴谋 | ./FC/魔道士的阴谋.zip
+  gamelist.xml | 魔道士的阴谋 | ./FC/魔道士的阴谋.zip
+
+ROM： FC/魔鬼总动员.zip
+  FC/gamelist.xml | 飞行空战 魔鬼总动员 | ./FC/魔鬼总动员.zip
+  gamelist.xml | 魔鬼总动员 | ./FC/魔鬼总动员.zip
+
+ROM： FC/鲁邦三世.zip
+  FC/gamelist.xml | 飞行空战 鲁邦三世 | ./FC/鲁邦三世.zip
+  gamelist.xml | 鲁邦三世 | ./FC/鲁邦三世.zip
+
+ROM： FC/鳄鱼先生.zip
+  FC/gamelist.xml | 鳄鱼先生 | ./FC/鳄鱼先生.zip
+  gamelist.xml | 鳄鱼先生 | ./FC/鳄鱼先生.zip
+
+ROM： FC/鸟人战队.zip
+  FC/gamelist.xml | 飞行空战 鸟人战队 | ./FC/鸟人战队.zip
+  gamelist.xml | 鸟人战队 | ./FC/鸟人战队.zip
+
+ROM： FC/麦当劳世界.zip
+  FC/gamelist.xml | 飞行空战 麦当劳世界 | ./FC/麦当劳世界.zip
+  gamelist.xml | 麦当劳世界 | ./FC/麦当劳世界.zip
+
+ROM： FC/黑白棋.zip
+  FC/gamelist.xml | 黑白棋 | ./FC/黑白棋.zip
+  gamelist.xml | 黑白棋 | ./FC/黑白棋.zip
+
+ROM： FC/龙之忍者.zip
+  FC/gamelist.xml | 飞行空战 龙之忍者 | ./FC/龙之忍者.zip
+  gamelist.xml | 龙之忍者 | ./FC/龙之忍者.zip
+
+ROM： FC/龙战士.zip
+  FC/gamelist.xml | 飞行空战 龙战士 | ./FC/龙战士.zip
+  gamelist.xml | 龙战士 | ./FC/龙战士.zip
+
+ROM： FC/龙牙.zip
+  FC/gamelist.xml | 飞行空战 龙牙 | ./FC/龙牙.zip
+  gamelist.xml | 龙牙 | ./FC/龙牙.zip
+
+ROM： FC/龙珠 神龙之谜.zip
+  FC/gamelist.xml | 闯关冒险 龙珠 神龙之谜 | ./FC/龙珠 神龙之谜.zip
+  gamelist.xml | 龙珠 神龙之谜 | ./FC/龙珠 神龙之谜.zip
+
+ROM： FC/龙珠 超武斗传2.zip
+  FC/gamelist.xml | 闯关冒险 龙珠 超武斗传2 | ./FC/龙珠 超武斗传2.zip
+  gamelist.xml | 龙珠 超武斗传2 | ./FC/龙珠 超武斗传2.zip
+
+ROM： FC/龙珠Z1 赛亚人灭绝计划.zip
+  FC/gamelist.xml | 闯关冒险 龙珠Z1 赛亚人灭绝计划 | ./FC/龙珠Z1 赛亚人灭绝计划.zip
+  gamelist.xml | 龙珠Z1 赛亚人灭绝计划 | ./FC/龙珠Z1 赛亚人灭绝计划.zip
+
+ROM： FC/龙珠Z2 激神弗利萨.zip
+  FC/gamelist.xml | 闯关冒险 龙珠Z2 激神弗利萨 | ./FC/龙珠Z2 激神弗利萨.zip
+  gamelist.xml | 龙珠Z2 激神弗利萨 | ./FC/龙珠Z2 激神弗利萨.zip
+
+ROM： FC/龙珠Z3 烈战人造人间.zip
+  FC/gamelist.xml | 闯关冒险 龙珠Z3 烈战人造人间 | ./FC/龙珠Z3 烈战人造人间.zip
+  gamelist.xml | 龙珠Z3 烈战人造人间 | ./FC/龙珠Z3 烈战人造人间.zip
+
+ROM： FC/龙穴历险记.zip
+  FC/gamelist.xml | 飞行空战 龙穴历险记 | ./FC/龙穴历险记.zip
+  gamelist.xml | 龙穴历险记 | ./FC/龙穴历险记.zip
+
+ROM： FC/龙魂 新的传说.zip
+  FC/gamelist.xml | 飞行空战 龙魂 新的传说 | ./FC/龙魂 新的传说.zip
+  gamelist.xml | 龙魂 新的传说 | ./FC/龙魂 新的传说.zip
+重复 ROM 数量： 922
+
+===== 检查结束：未修改任何文件 =====
+[root@BATOCERA ~]#
