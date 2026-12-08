@@ -55,7 +55,7 @@ for rel in PATHS:
             except zipfile.BadZipFile:
                 pass
         size, crc, sha1, md5 = digest(payload)
-        has_header = len(payload) >= 16 and payload[:4] == b"NES\\x1a"
+        has_header = len(payload) >= 16 and payload[:4] == b"NES\x1a"
         body = payload[16:] if has_header else payload
         bsize, bcrc, bsha1, bmd5 = digest(body)
         note = "" if has_header else "未识别标准16字节iNES头；去头字段按原始内容计算"
