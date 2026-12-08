@@ -703,7 +703,7 @@
 	</game>
 	<game>
 		<path>./FC hack/圣斗士星矢-黄金传说完结篇.zip</path>
-		<name>圣斗士星矢-黄金传说完结篇</name>
+		<name>圣斗士星矢 黄金传说完结篇 双值不减</name>
 		<desc>HP及MP999不减，↑+选择键可浮空</desc>
 		<image>./FC hack/media/圣斗士星矢-黄金传说完结篇/boxFront.jpg</image>
 		<video>./FC hack/media/圣斗士星矢-黄金传说完结篇/video.mp4</video>
@@ -775,7 +775,7 @@
 	</game>
 	<game>
 		<path>./FC hack/壮志凌云.zip</path>
-		<name>壮志凌云</name>
+		<name>壮志凌云 导弹不减</name>
 		<desc>导弹不减，命数自增</desc>
 		<image>./FC hack/media/壮志凌云/boxFront.jpg</image>
 		<video>./FC hack/media/壮志凌云/video.mp4</video>
@@ -791,7 +791,7 @@
 	</game>
 	<game>
 		<path>./FC hack/外星战将无敌.zip</path>
-		<name>外星战将无敌</name>
+		<name>外星战将 无敌无限跳</name>
 		<desc>无敌，无限跳。↓+选择可自杀防止出现bug。</desc>
 		<image>./FC hack/media/外星战将无敌/boxFront.jpg</image>
 		<video>./FC hack/media/外星战将无敌/video.mp4</video>
@@ -1087,7 +1087,7 @@
 	</game>
 	<game>
 		<path>./FC hack/忍者神龟2无敌.zip</path>
-		<name>忍者神龟2无敌</name>
+		<name>忍者神龟2 无敌半屏攻</name>
 		<desc>无敌，半屏攻击</desc>
 		<sortname>00832</sortname>
 		<image>./FC hack/media/忍者神龟2无敌/boxFront.jpg</image>
@@ -1875,7 +1875,7 @@
 	</game>
 	<game>
 		<path>./FC hack/火箭车无敌.zip</path>
-		<name>火箭车无敌</name>
+		<name>火箭车 无敌时间无限</name>
 		<desc>无敌不爆炸，时间无限</desc>
 		<image>./FC hack/media/火箭车无敌/boxFront.jpg</image>
 		<video>./FC hack/media/火箭车无敌/video.mp4</video>
@@ -2334,7 +2334,7 @@
 	</game>
 	<game>
 		<path>./FC hack/荒野大镖客无敌.zip</path>
-		<name>荒野大镖客无敌</name>
+		<name>荒野大镖客 无敌版</name>
 		<desc>无敌</desc>
 		<image>./FC hack/media/荒野大镖客无敌/boxFront.jpg</image>
 		<video>./FC hack/media/荒野大镖客无敌/video.mp4</video>
@@ -2596,7 +2596,7 @@
 	</game>
 	<game>
 		<path>./FC hack/踢王无敌.zip</path>
-		<name>踢王无敌</name>
+		<name>踢王 汉化版 无敌</name>
 		<desc>无敌，不闪光，中文</desc>
 		<image>./FC hack/media/踢王无敌/boxFront.jpg</image>
 		<video>./FC hack/media/踢王无敌/video.mp4</video>
@@ -2604,7 +2604,7 @@
 	</game>
 	<game>
 		<path>./FC hack/踢王无限.zip</path>
-		<name>踢王无限</name>
+		<name>踢王 无限魔法</name>
 		<desc>无限道具魔法</desc>
 		<image>./FC hack/media/踢王无限/boxFront.jpg</image>
 		<video>./FC hack/media/踢王无限/video.mp4</video>
@@ -3030,7 +3030,7 @@
 	</game>
 	<game>
 		<path>./FC hack/龙牙变龙.zip</path>
-		<name>龙牙变龙</name>
+		<name>龙牙变龙 无限变龙</name>
 		<desc>无限变龙，不要吃其他武器就能永久保留变龙的剑。</desc>
 		<image>./FC hack/media/龙牙变龙/boxFront.jpg</image>
 		<video>./FC hack/media/龙牙变龙/video.mp4</video>
@@ -3038,7 +3038,7 @@
 	</game>
 	<game>
 		<path>./FC hack/龙珠Z2.zip</path>
-		<name>龙珠Z2</name>
+		<name>龙珠Z2 攻防最大</name>
 		<desc>卡牌攻防最大，训练随意选牌，牌字通用，布尔玛丹迪无限制，BT不减，移动最大。</desc>
 		<image>./FC hack/media/龙珠Z2/boxFront.jpg</image>
 		<video>./FC hack/media/龙珠Z2/video.mp4</video>
@@ -7463,7 +7463,7 @@
 	</game>
 	<game>
 		<path>./FC hack/脱狱1无敌.zip</path>
-		<name>脱狱1无敌</name>
+		<name>脱狱1 无敌版</name>
 		<desc>无敌</desc>
 		<sortname>00558</sortname>
 		<image>./FC hack/media/脱狱1无敌/boxFront.jpg</image>
