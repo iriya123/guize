@@ -826,7 +826,7 @@
 	<game>
 		<path>./FC hack/大蜜蜂.zip</path>
 		<name>D - 大蜜蜂</name>
-		<desc>《大蜜蜂》（Galaga），得此名是因为机体较“小蜜蜂”大，是日本Namco推出的射击游戏，于1981年9月首度推出街机版。美国的Midway Games亦获Namco授权发布此游戏。游戏为《小蜜蜂》的后续作品，玩家需控制画面下方的太空战机，把上方的外星昆虫射掉，同时亦要闪避敌人攻击，包括炮弹及向下冲来。当画面全部敌人被射掉，玩家方能玩下一关。位于画面上方的绿色昆虫会飞到画面中央，放出吸收光波，把玩家的战机吸走并俘虏，这时玩家需要用新的战机继续游戏。如果把俘虏战机的敌人射死，玩家便可取回失机，并可以两架战机同时游戏。但若不慎击中“俘虏中”的失机，那该架飞机即消失。玩家在游戏开始时会有三架战机，当所有战机被打死时，游戏便会结束。另外，当玩家的分数达30,000、70,000及其后每70,000分便会有额外战机奖赏。</desc>
+		<desc>纵向射击游戏。驾驶战机击落编队出现的外星飞船，躲避敌方攻击；敌机编队会改变队形并发起反击。</desc>
 		<image>./FC hack/media/大蜜蜂/boxFront.jpg</image>
 		<video>./FC hack/media/大蜜蜂/video.mp4</video>
 		<sortname>00175</sortname>
@@ -834,7 +834,7 @@
 	<game>
 		<path>./FC hack/大蜜蜂无敌汉化版.zip</path>
 		<name>D - 大蜜蜂无敌汉化版</name>
-		<desc>无敌</desc>
+		<desc>无敌。</desc>
 		<image>./FC hack/media/大蜜蜂无敌汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/大蜜蜂无敌汉化版/video.mp4</video>
 		<sortname>00176</sortname>
@@ -842,7 +842,7 @@
 	<game>
 		<path>./FC hack/大蜜蜂无限命汉化版.zip</path>
 		<name>D - 大蜜蜂无限命汉化版</name>
-		<desc>不是无敌，但是无限命版，适合反复挑战。</desc>
+		<desc>无限命；本版本并非无敌版，角色仍会受到伤害，但可以反复挑战。</desc>
 		<image>./FC hack/media/大蜜蜂无限命汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/大蜜蜂无限命汉化版/video.mp4</video>
 		<sortname>00177</sortname>
@@ -850,7 +850,7 @@
 	<game>
 		<path>./FC hack/大金刚1.zip</path>
 		<name>D - 大金刚1</name>
-		<desc>无敌</desc>
+		<desc>无敌。</desc>
 		<sortname>00154</sortname>
 		<image>./FC hack/media/大金刚1/boxFront.jpg</image>
 		<video>./FC hack/media/大金刚1/video.mp4</video>
@@ -858,7 +858,7 @@
 	<game>
 		<path>./FC hack/大金刚1汉化版.zip</path>
 		<name>D - 大金刚1汉化版</name>
-		<desc>生命不减、无敌，增加的是透明无敌效果。</desc>
+		<desc>生命不会减少；无敌；受击时会出现透明无敌效果。</desc>
 		<sortname>00158</sortname>
 		<image>./FC hack/media/大金刚1汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/大金刚1汉化版/video.mp4</video>
@@ -866,7 +866,7 @@
 	<game>
 		<path>./FC hack/大金刚2.zip</path>
 		<name>D - 大金刚2</name>
-		<desc>无敌</desc>
+		<desc>无敌。</desc>
 		<sortname>00155</sortname>
 		<image>./FC hack/media/大金刚2/boxFront.jpg</image>
 		<video>./FC hack/media/大金刚2/video.mp4</video>
@@ -874,7 +874,7 @@
 	<game>
 		<path>./FC hack/大金刚2汉化版.zip</path>
 		<name>D - 大金刚2汉化版</name>
-		<desc>生命不减、无敌，增加的是透明无敌效果。</desc>
+		<desc>生命不会减少；无敌；受击时会出现透明无敌效果。</desc>
 		<sortname>00159</sortname>
 		<image>./FC hack/media/大金刚2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/大金刚2汉化版/video.mp4</video>
@@ -882,7 +882,7 @@
 	<game>
 		<path>./FC hack/大金刚3.zip</path>
 		<name>D - 大金刚3</name>
-		<desc>无敌</desc>
+		<desc>无敌。</desc>
 		<sortname>00156</sortname>
 		<image>./FC hack/media/大金刚3/boxFront.jpg</image>
 		<video>./FC hack/media/大金刚3/video.mp4</video>
@@ -890,7 +890,7 @@
 	<game>
 		<path>./FC hack/大金刚3汉化版.zip</path>
 		<name>D - 大金刚3汉化版</name>
-		<desc>无敌、红色子弹，修复红色子弹在第三关之后会消失的Bug。</desc>
+		<desc>无敌；使用红色子弹，并修复红色子弹在第三关之后消失的问题。</desc>
 		<sortname>00160</sortname>
 		<image>./FC hack/media/大金刚3汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/大金刚3汉化版/video.mp4</video>
@@ -898,7 +898,7 @@
 	<game>
 		<path>./FC hack/天使之翼2汉化版.zip</path>
 		<name>T - 天使之翼2汉化版</name>
-		<desc>体力不减、经验共享，修改器已经完美，无需再修改，一人升级全队有效。</desc>
+		<desc>队员体力不会减少；全队共享经验值，一名队员升级后其他队员也能受益。</desc>
 		<image>./FC hack/media/天使之翼2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/天使之翼2汉化版/video.mp4</video>
 		<sortname>00547</sortname>
@@ -906,7 +906,7 @@
 	<game>
 		<path>./FC hack/天才小厨师.zip</path>
 		<name>T - 天才小厨师</name>
-		<desc>《天才小厨师》是Taito于1992年发行的一款动作冒险类游戏，画面艳丽，人设可爱，特别是手感，绝对是在FC平台上属于超一流的作品。腿上的热狗、跳鸡蛋、飞扬的苹果片、饥饿的汉堡包、煎锅炸虾…天啦，到底发生了什么？自从疯狂的厨师Ohdove偷走了Cookie的餐厅 Eated Restaurant以来，奇怪的事情一直在发生！所有食物也都突变了，现在开始袭击Cookie。为了夺回属于自己的餐厅，Cookie必须面对一群栩栩如生的食物敌人，可是他只带上一些简单的厨房工具。游戏难度适中，一共六个关卡。每个关卡过关之后是颇具特色的奖励小游戏，就是玩家使用硬币玩老虎机，每次投入的硬币数量最好不超过5个，获胜的机会就越大。此外，游戏中丰富的道具设置，不得不佩服制作人员的想象力，不失为很好的休闲娱乐之作。</desc>
+		<desc>动作闯关游戏。扮演厨师Cookie，在餐厅和厨房主题关卡中躲避食物怪物，利用手中的厨具和场景机关击败敌人。</desc>
 		<image>./FC hack/media/天才小厨师/boxFront.jpg</image>
 		<video>./FC hack/media/天才小厨师/video.mp4</video>
 		<sortname>00526</sortname>
@@ -914,7 +914,7 @@
 	<game>
 		<path>./FC hack/宇宙巡航机1.zip</path>
 		<name>Y - 宇宙巡航机1</name>
-		<desc>《宇宙巡航机》，是日本KONAMI开发的2D横向卷轴STG（飞行射击类）游戏系列，FC版于1986年4月25日发售。Gradius一词出自拉丁语，本意为剑。最有名的就是古罗马帝国士兵手持的短剑就是Gradius。不过在游戏中Gradius一词并不是玩家驾驶的战机Vic Viper，而是行星的名字。相比之前飞行射击游戏《Gradius》突破点在于不断变化的背景和主题、武器升级系统以及Option（Multiple）的出现地形战术的应用化，许多设计都成为后来同类游戏的参考范本。实际上有许多设计往往之前的游戏已经做到了，但只有《Gradius》将它们吸收并发展到一个新高度。因为这一步进化实在太大，以至于后来再来看这段历史时有人说出了：“仿佛飞行射击游戏突然之间发生变异一般。”这样的话。因为受机能限制，FC版各个关卡都有所缩水，Option也只有2个。但也增加了一些新的要素，特殊得分点，跳关，秘籍等各种要素一应具全，其中著名的Konami秘籍“上上下下左右左右BA（游戏中暂停后输入该秘籍即可满枪，每关只能使用一次）”最早就是在本作登场的。</desc>
+		<desc>横向射击游戏。驾驶战机穿越太空关卡，击落敌人并收集道具强化武器，最终挑战大型首领。</desc>
 		<image>./FC hack/media/宇宙巡航机1/boxFront.jpg</image>
 		<video>./FC hack/media/宇宙巡航机1/video.mp4</video>
 		<sortname>00908</sortname>
@@ -922,7 +922,7 @@
 	<game>
 		<path>./FC hack/宇宙巡航机2.zip</path>
 		<name>Y - 宇宙巡航机2</name>
-		<desc>《宇宙巡航机2》FC版，于1988年12月16日发售，武器升级系统与FC版《沙罗曼蛇》相同（Double和Laser可升至2级），本版在基于街机版的基础上同样有大量原创要素存在，音乐也有大量原创曲出现。大概是因为原创要素过多，FC版没有副标题即“GOFERの野望”，也没有Option Hunter。技术上的进步使得本作终于可以与街机版同样装备4个Option，当激活第5次Option后装备着的4个Option会围绕战机旋转一段时间，之后恢复原来的位置。Tetran旋转的触手也变成了真正的触手而不是之前版本的球体，BOSS体积巨大魄力十足，在现在这些都让人不以为然，但别忘了FC主机的性能！不过真正让人震惊的不是这个而是游戏中竟然有语音存在，装备各种武器时都会有语音发出，甚至连最终BOSS GOFER都有语音，最可怕的是本作音乐部分调用硬件全部是FC内部音源没有搭载扩展音源，（就是多加了64KB内存为高速运动区域做缓冲。）Konami的技术实力真是让人难以置信。另外本版可以用KONAMI经典秘籍调出30命。</desc>
+		<desc>横向射击游戏。驾驶战机穿越不同场景，收集道具升级火力，并击败各关敌人和首领。</desc>
 		<image>./FC hack/media/宇宙巡航机2/boxFront.jpg</image>
 		<video>./FC hack/media/宇宙巡航机2/video.mp4</video>
 		<sortname>00910</sortname>
@@ -930,7 +930,7 @@
 	<game>
 		<path>./FC hack/宇宙巡航机2汉化版.zip</path>
 		<name>Y - 宇宙巡航机2汉化版</name>
-		<desc>无敌、生命不减、能力Max，增加的是透明无敌效果，初始火力Max僚机Max速度Max。</desc>
+		<desc>无敌；生命不会减少；能力提升至最大；初始火力、僚机和速度均为最大值；受击时会出现透明无敌效果。</desc>
 		<image>./FC hack/media/宇宙巡航机2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/宇宙巡航机2汉化版/video.mp4</video>
 		<sortname>00911</sortname>
@@ -938,7 +938,7 @@
 	<game>
 		<path>./FC hack/小美人鱼.zip</path>
 		<name>X - 小美人鱼</name>
-		<desc>《小美人鱼》（The Little Mermaid）是根据同名迪斯尼作品改编的角色扮演闯关游戏。游戏舞台在大海里面。小美人鱼需要一路过关斩将，才能遇到最后的大BOSS海妖，主角是海神的女儿美人鱼，在岩石上面晒太阳的时候看到了艾力克，但是在这个时候海妖对海中的鱼类施展了魔法。需要小美人鱼去解救。玩家可以操纵小美人鱼爱丽儿在水中上下左右自由移动。通过“扫尾”攻击可以将小鱼困在气泡中，长时间没有任何操作时气泡会破掉并让小鱼死亡。拾取气泡后可以抛出气泡来攻击其它敌人。闪光的贝壳可以拾取并用来攻击其它敌人，还可以用来打开宝箱。游戏背景：川顿国王的女儿爱丽儿，受厄休拉的魔法影响，变成人类来到地面。在地面她邂逅了艾里克王子，彼此之间过着幸福美满的生活。有一天，塞巴斯丁，比目鱼和史卡托急急忙忙地跑到爱丽儿身边。他们告诉爱丽儿，厄休拉用魔法操控了鱼类，扬言借此来统治整个海洋。爱丽儿为了让伙伴们脱离魔法的摆布，决定前往厄休拉所在的海底城堡。爱丽儿把自己是人鱼的事情告诉了艾里克王子，并向王子告别，尽管艾里克王子百般劝阻也无济于事，她使用魔法变成人鱼跳进大海，向着厄休拉的海底城堡游去……</desc>
+		<desc>动作冒险游戏。扮演小美人鱼在海底探索，利用泡泡攻击敌人、收集宝物，并击败关卡首领。</desc>
 		<sortname>00596</sortname>
 		<image>./FC hack/media/小美人鱼/boxFront.jpg</image>
 		<video>./FC hack/media/小美人鱼/video.mp4</video>
@@ -946,7 +946,7 @@
 	<game>
 		<path>./FC hack/小蜜蜂.zip</path>
 		<name>X - 小蜜蜂</name>
-		<desc>《小蜜蜂》，英文名为Galaxian，是由日本Namco在1981年发行的经典飞行射击游戏。南梦宫1979年发行了街机版的《小蜜蜂》，FC就是移植的这个版本，玩法和音乐几乎都差不多。不过说实话，FC上面玩似乎更有感觉。要知道，这在八十年代可是游戏厅非常火爆的游戏哦！玩家左右移动，射掉上方的外星昆虫。说到红白机《小蜜蜂》这款游戏，相信大部分玩家都是非常熟悉的。不知道大家以后没有这种感觉：这款游戏即使是在红白机时代，也并不是所有玩家都喜欢的。更多玩家们是玩一会就迫不及待的换游戏了。因为游戏真的太单调了，场景和敌人几乎没有什么变化的，而且没有开场画面，也不知道到底有多少关。因此很多玩家坚持不了多少关。而且这款游戏的难度还不低，在三条命掉完之后就宣布结束了。不过，我们要知道的是，这款游戏诞生的时间是七十年代末—八十年代初。而这种玩法当年是非常流行的。同类游戏最早的就是《宇宙侵略者》，开启了当时的这种全新的玩法。而在这个时段稍微比较火爆的游戏，并不是什么《魂斗罗》《超级玛丽》，而是《贪吃蛇》、《打砖王》、《吃豆人》、《青蛙过河》...这些看上去很无聊的游戏。因此，当年的《小蜜蜂》也是非常火爆的，而且流行了很多年，直到九十年代初期我们才玩到这款游戏。而此时出现的红白机游戏已经非常丰富了，包括八十年代后期的作品。因此我们才会觉得《小蜜蜂》和这些游戏比起来非常无聊。当年在没有游戏卡选择的时候，我们也会安安静静的想将这款游戏打通关，但是最后才发现，游戏似乎是一个无底洞，根本没有关卡限制的。小蜜蜂的音乐和音效，应该是很多玩家非常重要的回忆吧！我们在红白机上面能玩到的似乎就只有两个版本，另一个版本就是1981年代的FC版《大蜜蜂》。《大蜜蜂》的出现，让这款游戏的玩法有了一定的创新。一出场，敌人就会飞出来，而在这期间玩家就可以直接攻击了。这样的话，等它们排好队列已经所剩不多了。游戏的玩法虽然得到了保留，不过主角的飞机和敌兵已经不再是一代的样子了。而这款游戏的精髓在于，可以让小BOSS将我们的飞机吸收了，然后救回来之后就可以合体。第一次玩的小伙伴估计就吃了亏，被吸收之后将所有飞机，包括自己被吸收的飞机都消灭了。这样的话就真的损失了一架飞机了。只要将控制飞机的小BOSS打死，原来被吸收的飞机就会归位。这样的话，两架飞机就可以组合，实现双重射击效果。游戏玩起来也非常轻松了。值得一提的是，玩家在奖命的时候，也是直接奖励两条命哦！</desc>
+		<desc>经典纵向射击游戏。控制飞船左右移动，击落上方不断变换队形的外星敌机，同时躲避敌人的俯冲攻击。</desc>
 		<image>./FC hack/media/小蜜蜂/boxFront.jpg</image>
 		<video>./FC hack/media/小蜜蜂/video.mp4</video>
 		<sortname>00590</sortname>
@@ -954,7 +954,7 @@
 	<game>
 		<path>./FC hack/小蜜蜂无限命.zip</path>
 		<name>X - 小蜜蜂无限命</name>
-		<desc>不是无敌，但是无限命版，适合反复挑战。</desc>
+		<desc>无限命；本版本不是无敌版，角色仍会受到伤害。</desc>
 		<image>./FC hack/media/小蜜蜂无限命/boxFront.jpg</image>
 		<video>./FC hack/media/小蜜蜂无限命/video.mp4</video>
 		<sortname>00591</sortname>
@@ -962,7 +962,7 @@
 	<game>
 		<path>./FC hack/小魔女皮皮.zip</path>
 		<name>X - 小魔女皮皮</name>
-		<desc>受到伤害后无敌</desc>
+		<desc>受到伤害后进入无敌状态。</desc>
 		<image>./FC hack/media/小魔女皮皮/boxFront.jpg</image>
 		<video>./FC hack/media/小魔女皮皮/video.mp4</video>
 		<sortname>00594</sortname>
@@ -970,7 +970,7 @@
 	<game>
 		<path>./FC hack/小魔怪2.zip</path>
 		<name>X - 小魔怪2</name>
-		<desc>HP不减，气球无限</desc>
+		<desc>HP不会减少；气球数量无限。</desc>
 		<image>./FC hack/media/小魔怪2/boxFront.jpg</image>
 		<video>./FC hack/media/小魔怪2/video.mp4</video>
 		<sortname>00592</sortname>
@@ -978,7 +978,7 @@
 	<game>
 		<path>./FC hack/少年印第安纳琼斯.zip</path>
 		<name>S - 少年印第安纳琼斯</name>
-		<desc>《少年印第安纳琼斯历代记》英文名The Young Indiana Jones Chronicles，香港译作《少年夺宝奇兵》是Jaleco开发的一款动作游戏，并于1993年1月在FC上发售，游戏改编自1990年代同名电视剧。FC上有三个印第安纳琼斯的游戏，这是发售时间最晚的一部，游戏品质最高最耐玩。在游戏中，主角讲述自己年轻时候的各种英勇事迹，比如在墨西哥打恶霸救美女，帮博物馆找回宝物，参军帮忙送信，摧毁德军毒气计划等等，玩家会跟着回忆攻略那些相应的游戏关卡。游戏手感很好，简单明快，关卡设计其实也不错，但缺点是玩法不吸引人，主角开过飞机、开过坦克、攀过悬崖、会耍鞭子、会扔手榴弹、能使刀子、擅长扔石头、也会开枪。虽然看起来要素不少，但有点走马观花的感觉，不能让人达到高潮。游戏对操作是有要求的，但并不是很高，相比之下背版反而更重要。这个游戏的敌人是比较厉害的，不同于同时代的很多游戏，敌人不会满屏幕吓跑，而是待在原地狙击你，一旦你接近，就会开枪扔手榴弹，如果敌人和你在同一个平台上，你移动后让他进入屏幕了，他们采取攻击的速度会很快，如果还没心眼地凑过去，那就只能被打了，更别说有几个场景有从天而降的弹头和飞机了。由于敌我都不耐打，所以这是个容错率较低的游戏，这和流畅的手感有点格格不入。玩这个游戏多多少少要背一点版，不然很容易吃亏。游戏整体评价并不高，知名媒体大都认为画面和过场动画值得一提，但配乐和音效很一般，当然也有媒体批评了该游戏的难度偏高。</desc>
+		<desc>动作冒险游戏。扮演少年印第安纳琼斯，在不同场景中跳跃、攀爬并与敌人战斗，寻找线索和道具，完成冒险任务。</desc>
 		<image>./FC hack/media/少年印第安纳琼斯/boxFront.jpg</image>
 		<video>./FC hack/media/少年印第安纳琼斯/video.mp4</video>
 		<sortname>00500</sortname>
@@ -986,7 +986,7 @@
 	<game>
 		<path>./FC hack/工人战记.zip</path>
 		<name>G - 工人战记</name>
-		<desc>《工人战记》又称咚咚，木匠兄弟，和FC初代相比，玩法一致，画面更好。1990年Taito公司在PCE主机上推出的街机移植动作游戏，剧情描述美亚利大陆的公主被一只巨龙抓走了，国王也被变成了一头牛，两个小矮人鲍勃和吉姆，拿着锤子前去救人。本作是类似雪人兄弟的动作游戏，玩家可操纵小矮人用锤子砸晕敌人，然后投掷将其消灭，每10关一个BOSS，一共50关，但如果直接打通关，只能打出救到公主的坏结局，公主会提示国王不见了。其实在第一关最高平台处跳跃反复敲打可捡到一个钥匙进入隐藏门，在里面输入正确的密码，就可以进入隐藏的关卡（编号51——101），最终打败巨龙后，会增加一个BOSS关卡，打赢后可救出国王，达成完美结局。游戏里的道具可以增加玩家的力量，杂兵消灭后掉落的水果可增加分数，但不要吃带斑点的水果，否则会扣力量点。</desc>
+		<desc>动作闯关游戏。操控木匠兄弟使用锤子敲击敌人，再将敌人推开或清除，逐层清理场地并救出公主。</desc>
 		<image>./FC hack/media/工人战记/boxFront.jpg</image>
 		<video>./FC hack/media/工人战记/video.mp4</video>
 		<sortname>00703</sortname>
@@ -994,7 +994,7 @@
 	<game>
 		<path>./FC hack/帝国战机.zip</path>
 		<name>D - 帝国战机</name>
-		<desc>《帝国战机》官方名为“危机军队”或“危机武力”日文名为クライシスフォース 英文名为CRISIS FORCE，是FC游戏历史上STG射击作品的招牌作品，和《沙罗曼蛇》《宇宙巡航机2》《加纳战机》《1943》《究级虎》并称FC射击作品的“六大天王”。游戏诞生于1991年08月27，KONAMI出品，是FC末期的大作之一，游戏的基本操作方式和其他飞机射击游戏相似，有射击和必杀两个按键。</desc>
+		<desc>纵向射击游戏。驾驶战机在空中与敌军交战，收集道具强化武器，并挑战大型敌机和关底首领。</desc>
 		<image>./FC hack/media/帝国战机/boxFront.jpg</image>
 		<video>./FC hack/media/帝国战机/video.mp4</video>
 		<sortname>00151</sortname>
@@ -1002,7 +1002,7 @@
 	<game>
 		<path>./FC hack/帝国战机汉化版.zip</path>
 		<name>D - 帝国战机汉化版</name>
-		<desc>无限炸弹</desc>
+		<desc>无限炸弹。</desc>
 		<image>./FC hack/media/帝国战机汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/帝国战机汉化版/video.mp4</video>
 		<sortname>00152</sortname>
@@ -1010,7 +1010,7 @@
 	<game>
 		<path>./FC hack/平成天才.zip</path>
 		<name>P - 平成天才</name>
-		<desc>选择键切无敌，无限跳。画面有花版，不影响玩。</desc>
+		<desc>按SELECT键切换无敌；无限跳跃。画面存在花屏，但不影响正常游玩。</desc>
 		<image>./FC hack/media/平成天才/boxFront.jpg</image>
 		<video>./FC hack/media/平成天才/video.mp4</video>
 		<sortname>00431</sortname>
@@ -1018,7 +1018,7 @@
 	<game>
 		<path>./FC hack/影子传说.zip</path>
 		<name>Y - 影子传说</name>
-		<desc>《影子传说》（The Legend of Kage）是1985年任天堂出品的一款FC红白机游戏，节奏很快。故事改编自一部快节奏的忍者题材电影，因此整部游戏也极具电影感。故事一开始，公主Kiri就被邪恶忍者绑架，这时，主角影从一片树林后跳了出来，前去营救公主。游戏总共只有两个功能键——一个用来投掷忍者镖，一个是短刀攻击，跳跃则对应的是方向键↑。们的忍者英雄拥有难以置信的跳跃能力，可以轻易飞跃几个屏幕的高度。如果说忍者镖是远距离攻击利器，那么短刀就是近战之王。和《超级忍》类似，除非受到敌人直接攻击，如果只是撞上敌人，并不会丧命。不幸的是，敌人的攻击速度几乎和你一样快，一枚从屏幕外飞来的飞镖就会叫你仆街。如果不小心的话，你会发现自己怎么这么容易就会被击中！如果反应够快，你可以用短刀格挡敌人飞镖。但是在会吐火的僧侣面前，你的任何格挡都是徒劳，他们不仅可以从半个屏幕远的距离发动进攻，而且还很能抗。这是一款塔夫的游戏，因为一切都是在高速率下运行，但如果你足够眼明手快，只要稍加练习，还是很容易生存的。也许这种高速率的游戏节奏一开始很让人头疼，但这也正是本作真正超出其它游戏的精髓所在。游戏共有五关，每关所需的闯关时间也不长，就几分钟而已，不过每一关的战斗风格都很不一样。在第一关，你是从右往左攻，途间优雅地穿越丛林的树梢。第二关则要穿越一座城堡的护城河。再下一关，是一个直达城堡入口的垂直上升关卡。一旦潜入城堡，你还需穿过一些楼梯，才能真正找到公主并敲断她的镣铐，然后你便可以牵着她的小手，翻上城顶逃脱。“救出公主，只是短暂的胜利。因为公主很傻很天真，她很快就会再次被人绑走，这意味着你必须再一次重新开始游戏。除了画面的背景天气有所变化，其它再无任何区别.，游戏没有真正的尽头，会一遍有一遍地循环下去，直到主角的命死光。不过街机版在打通两通后，会有一段短暂的胜利奖励画面。”...在80年代的游戏攻略上曾有这样一段描述。每周目需要救出公主三次，并打败三种不同boss。FC版的移植效果还不错，虽然画面明显有所缩水，但实际的游戏性基本得以完美复制。不过，游戏的速度感还不上街机版，尤其是忍者镖的飞行速度不够快，而且同屏画面下只允许同时出现两枚飞镖。在FC版中，还新增了一种可提升主角力量与速度的补强型道具。这玩意还能帮你抵御一次攻击（当然对会吐火的家伙依然防御不能)。《影子传说》被人诟病的地方很多，流程过短，更适合街机而非家用游戏。不过FC版的品质比其它电脑移植版要强得多。</desc>
+		<desc>横版动作游戏。扮演忍者影，在森林和城堡等场景中跳跃、攀爬并使用手里剑，营救被敌人抓走的公主。</desc>
 		<sortname>00901</sortname>
 		<image>./FC hack/media/影子传说/boxFront.jpg</image>
 		<video>./FC hack/media/影子传说/video.mp4</video>
@@ -1026,7 +1026,7 @@
 	<game>
 		<path>./FC hack/影子传说汉化版.zip</path>
 		<name>Y - 影子传说汉化版</name>
-		<desc>无敌、八方手里剑，黄色忍者服可以抵挡一次必杀攻击，因此等同于无敌效果。</desc>
+		<desc>无敌；可向八个方向投掷手里剑。黄色忍者服能够抵挡一次致命攻击。</desc>
 		<sortname>00902</sortname>
 		<image>./FC hack/media/影子传说汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/影子传说汉化版/video.mp4</video>
@@ -1034,7 +1034,7 @@
 	<game>
 		<path>./FC hack/影武者.zip</path>
 		<name>Y - 影武者</name>
-		<desc>HP不减</desc>
+		<desc>HP不会减少。</desc>
 		<image>./FC hack/media/影武者/boxFront.jpg</image>
 		<video>./FC hack/media/影武者/video.mp4</video>
 		<sortname>00637</sortname>
@@ -1042,7 +1042,7 @@
 	<game>
 		<path>./FC hack/忍者刑警.zip</path>
 		<name>R - 忍者刑警</name>
-		<desc>HP不减</desc>
+		<desc>HP不会减少。</desc>
 		<image>./FC hack/media/忍者刑警/boxFront.jpg</image>
 		<video>./FC hack/media/忍者刑警/video.mp4</video>
 		<sortname>00474</sortname>
@@ -1050,7 +1050,7 @@
 	<game>
 		<path>./FC hack/忍者猫.zip</path>
 		<name>R - 忍者猫</name>
-		<desc>《忍者猫》（Kyatto Ninden Teyandee）又名功夫猫党，是日本在1990年2月1日到1991年2月12日期兼播放的原创电视动画节目，除了动画之外也还发售漫画、游戏、CD等相关作品。本作是由TECMO发行的一款动作类游戏，所有角色形象都非常可爱，而且身怀绝技。故事讲述三位机械猫忍者太郎、十郎、同宝宝，平常以薄饼店员工隐藏身份暗中对抗乌鸦一族侵略的野心。还有另外的四只猫可以在游戏中切换，他们分别能够击碎大石头，飞行，钻探和潜水，帮助主人公完成任务。太郎：故事主角、忍者猫队领袖，白色的机械猫。典型的热血派角色。以两把妖刀为武器，听觉灵敏，能轻易刺探情报。十郎：蓝色机械猫，与太郎情同兄弟，武器是雨伞，深受女性的欢迎。巨大战神猫神金刚的操纵者之一。美香：红色机械猫，忍者猫队女成员，爱好香蕉，主武器是手里剑。发怒时会用双爪抓伤别人。阿明：拥有飞行翅膀的机械猫，可以在空中飞行和滑翔。阿源：带有钻地工具的机械猫，能可以钻地，在土地中前进。吃到忍字，可以提升人物武器，每个人物有三种不同的武器。爱心道具可以恢复人物的生命值。HELP值为人物特殊能力的值，消耗完会慢慢恢复。NINPO为必杀值，可以释放必杀技。每次刷新地图时都可以刷新道具，所以可以来回吃道具。美人鱼BOSS使用红色人物，开场迅速跑到右边台阶，BOSS出现跳起攻击然后使用必杀技即可秒杀。</desc>
+		<desc>动作闯关游戏。操控忍者猫小队成员在关卡中战斗，使用各自的武器和特殊技能击败敌人，推进任务。</desc>
 		<image>./FC hack/media/忍者猫/boxFront.jpg</image>
 		<video>./FC hack/media/忍者猫/video.mp4</video>
 		<sortname>00818</sortname>
@@ -1058,7 +1058,7 @@
 	<game>
 		<path>./FC hack/忍者猫汉化版.zip</path>
 		<name>R - 忍者猫汉化版</name>
-		<desc>无敌、忍术Max、能量不减、援助不减、无限跳，增加的是透明无敌效果，有无法拾取道具和踩不到掉落踏板的Bug。</desc>
+		<desc>无敌；忍术提升至最大；能量和援助次数不会减少；无限跳跃；受击时会出现透明无敌效果。注意：可能无法拾取部分道具，也可能无法踩上掉落平台。</desc>
 		<image>./FC hack/media/忍者猫汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/忍者猫汉化版/video.mp4</video>
 		<sortname>00819</sortname>
@@ -1066,7 +1066,7 @@
 	<game>
 		<path>./FC hack/忍者神龟1.zip</path>
 		<name>忍者神龟1 美版</name>
-		<desc>忍者神龟1是科纳米公司在MD主机发行的动作过关游戏。游戏支持双人合作，难度适中,如果你喜欢FC版的忍者神龟，这款作品也是非常推荐。</desc>
+		<desc>忍者神龟动作游戏。选择神龟角色，在横版关卡中使用武器攻击敌人、躲避陷阱并击败首领。此条目名称标注美版，原说明的平台信息与ROM名称不一致，因此不沿用其平台说法。</desc>
 		<sortname>00821</sortname>
 		<image>./FC hack/media/忍者神龟1/boxFront.jpg</image>
 		<video>./FC hack/media/忍者神龟1/video.mp4</video>
@@ -1074,7 +1074,7 @@
 	<game>
 		<path>./FC hack/忍者神龟1汉化版.zip</path>
 		<name>R - 忍者神龟1汉化版</name>
-		<desc>无敌，道具无限，时间无限。</desc>
+		<desc>无敌；道具数量无限；时间不会减少。</desc>
 		<sortname>00828</sortname>
 		<image>./FC hack/media/忍者神龟1汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/忍者神龟1汉化版/video.mp4</video>
@@ -1082,7 +1082,7 @@
 	<game>
 		<path>./FC hack/忍者神龟2.zip</path>
 		<name>R - 忍者神龟2</name>
-		<desc>忍者神龟2是科纳米公司在MD主机平台发行的格斗游戏，游戏共有八位人物和八个场景可供选择。</desc>
+		<desc>忍者神龟动作游戏。选择不同神龟角色，在关卡中使用各自武器和招式击败敌人，挑战首领并推进故事。原说明的平台信息与ROM目录分类不一致，暂不标注具体移植平台。</desc>
 		<sortname>00823</sortname>
 		<image>./FC hack/media/忍者神龟2/boxFront.jpg</image>
 		<video>./FC hack/media/忍者神龟2/video.mp4</video>
@@ -1090,7 +1090,7 @@
 	<game>
 		<path>./FC hack/忍者神龟2无敌.zip</path>
 		<name>R - 忍者神龟2无敌</name>
-		<desc>无敌，半屏攻击</desc>
+		<desc>无敌；攻击范围扩大，可进行半屏攻击。</desc>
 		<sortname>00832</sortname>
 		<image>./FC hack/media/忍者神龟2无敌/boxFront.jpg</image>
 		<video>./FC hack/media/忍者神龟2无敌/video.mp4</video>
@@ -1098,7 +1098,7 @@
 	<game>
 		<path>./FC hack/忍者神龟2汉化版.zip</path>
 		<name>R - 忍者神龟2汉化版</name>
-		<desc>体力不减、无敌，增加的是透明无敌效果（需要被打一次后生效）。</desc>
+		<desc>体力不会减少；无敌；受击一次后透明无敌效果才会生效。</desc>
 		<sortname>00829</sortname>
 		<image>./FC hack/media/忍者神龟2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/忍者神龟2汉化版/video.mp4</video>
@@ -1106,7 +1106,7 @@
 	<game>
 		<path>./FC hack/忍者神龟3.zip</path>
 		<name>忍者神龟3 1.2汉化版</name>
-		<desc>《忍者神龟3》的画面和音乐极佳，达到了FC极限水平，BOSS数量从前作的9个增至12个，阵容豪华为历代之最，流程也长。从前代的基础上全部角色增加各自的必杀技，并且杀伤力大幅提高。游戏中可利用死角攻击，可以抓住地面或船的边缘来避开攻击，游戏较前作有更高游戏性。这是一款无限欢乐的游戏，音乐轻松，背景鲜活，节奏明快，其乐无穷，特别适合和基友一起双打。游戏充满了各种幽默要素，例如人物停在那里就会转过来眨眼卖萌；掉到洞里也是人先下去，然后龟壳；还有各种大球和铁锤，经常被砸成“二次元”。总的来说3代只是对2代的各种完善，正是这些完善让3代成为了FC《忍者神龟》最有趣的一作。3代发售时，SFC已经登场，FC显露疲态，KONAMI却没有敷衍8位机市场，拿出了一款值得称道的原创续作，给FC末期的玩家留下美好回忆。</desc>
+		<desc>横版动作游戏。操控忍者神龟在城市和其他场景中战斗，使用各自的武器和必杀技击败敌人。游戏包含多个首领，流程较长。</desc>
 		<sortname>00825</sortname>
 		<image>./FC hack/media/忍者神龟3/boxFront.jpg</image>
 		<video>./FC hack/media/忍者神龟3/video.mp4</video>
@@ -1114,7 +1114,7 @@
 	<game>
 		<path>./FC hack/忍者神龟3汉化版.zip</path>
 		<name>R - 忍者神龟3汉化版</name>
-		<desc>体力不减、必杀不减血、无敌，增加的是透明无敌效果（需要被打一次后生效）。</desc>
+		<desc>体力不会减少；使用必杀技不会消耗生命；无敌。受击一次后透明无敌效果才会生效。</desc>
 		<sortname>00830</sortname>
 		<image>./FC hack/media/忍者神龟3汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/忍者神龟3汉化版/video.mp4</video>
@@ -1122,7 +1122,7 @@
 	<game>
 		<path>./FC hack/忍者神龟格斗可视化.zip</path>
 		<name>R - 忍者神龟格斗可视化</name>
-		<desc>可选boss，可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<desc>可选择BOSS角色；可视化作弊菜单可在暂停后按SELECT开启。</desc>
 		<sortname>00827</sortname>
 		<image>./FC hack/media/忍者神龟格斗可视化/boxFront.jpg</image>
 		<video>./FC hack/media/忍者神龟格斗可视化/video.mp4</video>
@@ -1130,7 +1130,7 @@
 	<game>
 		<path>./FC hack/忍者神龟格斗汉化版.zip</path>
 		<name>R - 忍者神龟格斗汉化版</name>
-		<desc>血量不减，时间不减，珠子无限。</desc>
+		<desc>血量不会减少；时间不会减少；珠子数量无限。</desc>
 		<sortname>00826</sortname>
 		<image>./FC hack/media/忍者神龟格斗汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/忍者神龟格斗汉化版/video.mp4</video>
@@ -1139,7 +1139,7 @@
 	<game>
 		<path>./FC hack/忍者茶茶丸.zip</path>
 		<name>R - 忍者茶茶丸</name>
-		<desc>《忍者茶茶丸》是1985年由Jaleco公司推出的一款FC游戏。红衣忍者茶茶丸将一路打败各种敌人，从邪恶的鲶鱼太夫手中救出樱花公主的故事。</desc>
+		<desc>动作闯关游戏。扮演红衣忍者茶茶丸，击败沿途敌人，突破关卡并营救樱花公主。</desc>
 		<image>./FC hack/media/忍者茶茶丸/boxFront.jpg</image>
 		<video>./FC hack/media/忍者茶茶丸/video.mp4</video>
 		<sortname>00467</sortname>
@@ -1147,7 +1147,7 @@
 	<game>
 		<path>./FC hack/忍者蛙.zip</path>
 		<name>R - 忍者蛙</name>
-		<desc>最经典、最难、最有创意的动作游戏了，游戏的故事还是由忍者蛙粉碎黑皇后的阴谋为主线的，最终BOSS还是黑皇后！在关卡的设计上的巧妙，这个游戏真的可以说得上是无以伦比了，当然也难得“变态”，如果没有超人的耐心和技巧，是无法通关的。</desc>
+		<desc>高难度横版动作游戏。操控忍者蛙在各种机关和危险地形中前进，使用拳脚和特殊动作击败敌人，最终阻止黑皇后的阴谋。</desc>
 		<image>./FC hack/media/忍者蛙/boxFront.jpg</image>
 		<video>./FC hack/media/忍者蛙/video.mp4</video>
 		<sortname>00834</sortname>
@@ -1155,7 +1155,7 @@
 	<game>
 		<path>./FC hack/忍者蛙和双截龙.zip</path>
 		<name>R - 忍者蛙和双截龙</name>
-		<desc>游戏主角由忍者蛙和双截龙这两个不同游戏中的主角构成，最终BOSS是忍者蛙的老对头黑皇后! 在难度上这个游戏要比忍者蛙小，但并不意味着游戏的趣味性就比忍者蛙低了。在关卡的设计上，这个游戏也非常出色，每关的BOSS都很有特色，而且BOSS的武功要比忍者蛙中的BOSS的武功要高，尤其表现在最终BOSS黑皇后上;游戏中还有主角控制飞船和黑皇后的飞船在太空中战斗的形式，这在动作游戏上面是很少见的;主角的动作都很有创意，他们的招牌动作都还保留，像忍者蛙的大脚，双截龙的抓头发等招式;如果主角手上有棍子的话，还可以把敌人的小兵当作钉子一样敲入地中，很有意思!</desc>
+		<desc>动作闯关游戏。忍者蛙与双截龙角色联手对抗黑皇后及其手下，穿越机关重重的关卡并挑战各路首领。</desc>
 		<image>./FC hack/media/忍者蛙和双截龙/boxFront.jpg</image>
 		<video>./FC hack/media/忍者蛙和双截龙/video.mp4</video>
 		<sortname>00836</sortname>
@@ -1163,7 +1163,7 @@
 	<game>
 		<path>./FC hack/忍者龙剑传1可视化.zip</path>
 		<name>R - 忍者龙剑传1可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<desc>可视化作弊菜单：暂停后按SELECT开启。</desc>
 		<image>./FC hack/media/忍者龙剑传1可视化/boxFront.jpg</image>
 		<video>./FC hack/media/忍者龙剑传1可视化/video.mp4</video>
 		<sortname>00814</sortname>
@@ -1171,7 +1171,7 @@
 	<game>
 		<path>./FC hack/忍者龙剑传2可视化.zip</path>
 		<name>R - 忍者龙剑传2可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<desc>可视化作弊菜单：暂停后按SELECT开启。</desc>
 		<image>./FC hack/media/忍者龙剑传2可视化/boxFront.jpg</image>
 		<video>./FC hack/media/忍者龙剑传2可视化/video.mp4</video>
 		<sortname>00815</sortname>
@@ -1179,7 +1179,7 @@
 	<game>
 		<path>./FC hack/忍者龙剑传2汉化版.zip</path>
 		<name>R - 忍者龙剑传2汉化版</name>
-		<desc>无敌、生命不减、忍术不减、分身2个，增加的是透明无敌效果。</desc>
+		<desc>无敌；生命不会减少；忍术数量不会减少；初始拥有两个分身；受击时会出现透明无敌效果。</desc>
 		<image>./FC hack/media/忍者龙剑传2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/忍者龙剑传2汉化版/video.mp4</video>
 		<sortname>00812</sortname>
@@ -1187,7 +1187,7 @@
 	<game>
 		<path>./FC hack/忍者龙剑传3可视化.zip</path>
 		<name>R - 忍者龙剑传3可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<desc>可视化作弊菜单：暂停后按SELECT开启。</desc>
 		<image>./FC hack/media/忍者龙剑传3可视化/boxFront.jpg</image>
 		<video>./FC hack/media/忍者龙剑传3可视化/video.mp4</video>
 		<sortname>00816</sortname>
@@ -1195,7 +1195,7 @@
 	<game>
 		<path>./FC hack/忍者龙剑传3汉化版.zip</path>
 		<name>R - 忍者龙剑传3汉化版</name>
-		<desc>无敌、生命不减、忍术不减、初始龙剑，增加的是透明无敌效果。</desc>
+		<desc>无敌；生命不会减少；忍术数量不会减少；初始拥有龙剑；受击时会出现透明无敌效果。</desc>
 		<image>./FC hack/media/忍者龙剑传3汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/忍者龙剑传3汉化版/video.mp4</video>
 		<sortname>00813</sortname>
@@ -1203,7 +1203,7 @@
 	<game>
 		<path>./FC hack/快打旋风可视化.zip</path>
 		<name>K - 快打旋风可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<desc>可视化作弊菜单：暂停后按SELECT开启。</desc>
 		<sortname>00284</sortname>
 		<image>./FC hack/media/快打旋风可视化/boxFront.jpg</image>
 		<video>./FC hack/media/快打旋风可视化/video.mp4</video>
@@ -1211,7 +1211,7 @@
 	<game>
 		<path>./FC hack/快打旋风汉化版.zip</path>
 		<name>K - 快打旋风汉化版</name>
-		<desc>无敌、血槽不减、经验Max，直接修改人物等级对市长无效，无奈只能修改经验自己再升级了。</desc>
+		<desc>无敌；血槽不会减少；经验值提升至最大。注意：直接修改人物等级对市长角色无效，需要通过经验值升级。</desc>
 		<sortname>00283</sortname>
 		<image>./FC hack/media/快打旋风汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/快打旋风汉化版/video.mp4</video>
@@ -1219,7 +1219,7 @@
 	<game>
 		<path>./FC hack/快杰洋枪2.zip</path>
 		<name>K - 快杰洋枪2</name>
-		<desc>《快杰洋枪2》于1991年发售，剧情跟一代差不多，也是救公主（公主名字是Miko），不过洋枪丸造型变得精致了一点，像个矮个儿小猴子，其实长得不一样很正常，因为在一张模糊的官方设定中，GameBoy上的《元祖洋枪丸》、FC上的《快杰洋枪》和《快杰洋枪2》中，三个主角是祖孙关系，也就是说不是主角不是同一个人。游戏中，主角的攻击方式虽然视觉上跟一代比起来有些相似，但武器却换成了棍棒。游戏采用了大地图模式，一共八关，玩家可以有选择地决定自己想要玩的关卡顺序。本作加入了一些隐藏要素，游戏性得到了提升。另外游戏加入了血条概念，洋枪丸一条命有三滴血，起码跟初代相比能多抗一阵子。从二代开始这个系列就没有美版了，也许是初代销量问题所致吧。</desc>
+		<desc>动作闯关游戏。扮演洋枪丸，在关卡中跳跃、攻击敌人并营救公主。利用武器和道具突破障碍，击败关底首领。</desc>
 		<image>./FC hack/media/快杰洋枪2/boxFront.jpg</image>
 		<video>./FC hack/media/快杰洋枪2/video.mp4</video>
 		<sortname>00288</sortname>
