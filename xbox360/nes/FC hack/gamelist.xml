@@ -43,7 +43,7 @@
   </game>
   <game>
     <path>./FC hack/JUJU传说.zip</path>
-    <name>J - JUJU传说</name>
+    <name>J - JUJU传说 无敌跳跃</name>
     <image>./FC hack/media/JUJU传说/boxFront.jpg</image>
     <video>./FC hack/media/JUJU传说/video.mp4</video>
     <desc>无敌，无限跳</desc>
@@ -99,7 +99,7 @@
   </game>
   <game>
     <path>./FC hack/北斗神拳2.zip</path>
-    <name>B - 北斗神拳2</name>
+    <name>B - 北斗神拳2 锁血最强</name>
     <image>./FC hack/media/北斗神拳2/boxFront.jpg</image>
     <video>./FC hack/media/北斗神拳2/video.mp4</video>
     <desc>HP不减，最强状态</desc>
@@ -141,7 +141,7 @@
   </game>
   <game>
     <path>./FC hack/超级阿拉伯人.zip</path>
-    <name>C - 超级阿拉伯人</name>
+    <name>C - 超级阿拉伯人 无敌版</name>
     <image>./FC hack/media/超级阿拉伯人/boxFront.jpg</image>
     <video>./FC hack/media/超级阿拉伯人/video.mp4</video>
     <desc>无敌</desc>
@@ -225,14 +225,14 @@
   </game>
   <game>
     <path>./FC hack/超级婴儿.zip</path>
-    <name>C - 超级婴儿</name>
+    <name>C - 超级婴儿 锁血版</name>
     <image>./FC hack/media/超级婴儿/boxFront.jpg</image>
     <video>./FC hack/media/超级婴儿/video.mp4</video>
     <desc>HP不减</desc>
   </game>
   <game>
     <path>./FC hack/超狼人战记.zip</path>
-    <name>C - 超狼人战记</name>
+    <name>C - 超狼人战记 无敌版</name>
     <image>./FC hack/media/超狼人战记/boxFront.jpg</image>
     <video>./FC hack/media/超狼人战记/video.mp4</video>
     <desc>无敌</desc>
@@ -288,7 +288,7 @@
   </game>
   <game>
     <path>./FC hack/赤色要塞EX.zip</path>
-    <name>C - 赤色要塞EX</name>
+    <name>C - 赤色要塞EX 地图改版</name>
     <image>./FC hack/media/赤色要塞EX/boxFront.jpg</image>
     <video>./FC hack/media/赤色要塞EX/video.mp4</video>
     <desc>关卡改动版，地图改变，增加了难度。</desc>
@@ -316,7 +316,7 @@
   </game>
   <game>
     <path>./FC hack/赤色要塞坦克版.zip</path>
-    <name>C - 赤色要塞坦克版</name>
+    <name>C - 赤色要塞坦克版 无敌全屏攻</name>
     <image>./FC hack/media/赤色要塞坦克版/boxFront.jpg</image>
     <video>./FC hack/media/赤色要塞坦克版/video.mp4</video>
     <desc>坦克无敌，可撞死敌人，全屏攻击，机枪子弹变爆破弹，按开始键可直接过关。</desc>
@@ -337,7 +337,7 @@
   </game>
   <game>
     <path>./FC hack/打空气.zip</path>
-    <name>D - 打空气</name>
+    <name>D - 打空气 全屏攻击</name>
     <image>./FC hack/media/打空气/boxFront.jpg</image>
     <video>./FC hack/media/打空气/video.mp4</video>
     <desc>全屏攻击</desc>
@@ -358,7 +358,7 @@
   </game>
   <game>
     <path>./FC hack/大金刚1.zip</path>
-    <name>D - 大金刚1</name>
+    <name>D - 大金刚1 无敌版</name>
     <image>./FC hack/media/大金刚1/boxFront.jpg</image>
     <video>./FC hack/media/大金刚1/video.mp4</video>
     <desc>无敌</desc>
@@ -372,7 +372,7 @@
   </game>
   <game>
     <path>./FC hack/大金刚2.zip</path>
-    <name>D - 大金刚2</name>
+    <name>D - 大金刚2 无敌版</name>
     <image>./FC hack/media/大金刚2/boxFront.jpg</image>
     <video>./FC hack/media/大金刚2/video.mp4</video>
     <desc>无敌</desc>
@@ -386,7 +386,7 @@
   </game>
   <game>
     <path>./FC hack/大金刚3.zip</path>
-    <name>D - 大金刚3</name>
+    <name>D - 大金刚3 无敌版</name>
     <image>./FC hack/media/大金刚3/boxFront.jpg</image>
     <video>./FC hack/media/大金刚3/video.mp4</video>
     <desc>无敌</desc>
@@ -400,7 +400,7 @@
   </game>
   <game>
     <path>./FC hack/大力工头阿源君1.zip</path>
-    <name>D - 大力工头阿源君1</name>
+    <name>D - 大力工头阿源君1 无限跳跃</name>
     <image>./FC hack/media/大力工头阿源君1/boxFront.jpg</image>
     <video>./FC hack/media/大力工头阿源君1/video.mp4</video>
     <desc>无限跳跃，命数不减，选择键可切换无敌。</desc>
@@ -442,21 +442,21 @@
   </game>
   <game>
     <path>./FC hack/盗帅.zip</path>
-    <name>D - 盗帅</name>
+    <name>D - 盗帅 无敌版</name>
     <image>./FC hack/media/盗帅/boxFront.jpg</image>
     <video>./FC hack/media/盗帅/video.mp4</video>
     <desc>无敌</desc>
   </game>
   <game>
     <path>./FC hack/地底探险.zip</path>
-    <name>D - 地底探险</name>
+    <name>D - 地底探险 不死版</name>
     <image>./FC hack/media/地底探险/boxFront.jpg</image>
     <video>./FC hack/media/地底探险/video.mp4</video>
     <desc>不死，但摔落下去容易造成卡关。</desc>
   </game>
   <game>
     <path>./FC hack/地球超人.zip</path>
-    <name>D - 地球超人</name>
+    <name>D - 地球超人 无敌版</name>
     <image>./FC hack/media/地球超人/boxFront.jpg</image>
     <video>./FC hack/media/地球超人/video.mp4</video>
     <desc>无敌</desc>
@@ -589,42 +589,42 @@
   </game>
   <game>
     <path>./FC hack/怪鸭历险记1.zip</path>
-    <name>G - 怪鸭历险记1</name>
+    <name>G - 怪鸭历险记1 切换无敌</name>
     <image>./FC hack/media/怪鸭历险记1/boxFront.jpg</image>
     <video>./FC hack/media/怪鸭历险记1/video.mp4</video>
     <desc>↑+B切换无敌，无限跳。该游戏不切换至无敌的话，部分元素显示为花版。</desc>
   </game>
   <game>
     <path>./FC hack/怪鸭历险记2.zip</path>
-    <name>G - 怪鸭历险记2</name>
+    <name>G - 怪鸭历险记2 同人改版</name>
     <image>./FC hack/media/怪鸭历险记2/boxFront.jpg</image>
     <video>./FC hack/media/怪鸭历险记2/video.mp4</video>
     <desc>同人hack版，全新的冒险</desc>
   </game>
   <game>
     <path>./FC hack/鬼屋冒险.zip</path>
-    <name>G - 鬼屋冒险</name>
+    <name>G - 鬼屋冒险 无敌版</name>
     <image>./FC hack/media/鬼屋冒险/boxFront.jpg</image>
     <video>./FC hack/media/鬼屋冒险/video.mp4</video>
     <desc>无敌</desc>
   </game>
   <game>
     <path>./FC hack/航空小英雄1.zip</path>
-    <name>H - 航空小英雄1</name>
+    <name>H - 航空小英雄1 红猪锁血</name>
     <image>./FC hack/media/航空小英雄1/boxFront.jpg</image>
     <video>./FC hack/media/航空小英雄1/video.mp4</video>
     <desc>HP不减，这是标题画面主角修改成红猪的版本。</desc>
   </game>
   <game>
     <path>./FC hack/航空小英雄2.zip</path>
-    <name>H - 航空小英雄2</name>
+    <name>H - 航空小英雄2 锁血版</name>
     <image>./FC hack/media/航空小英雄2/boxFront.jpg</image>
     <video>./FC hack/media/航空小英雄2/video.mp4</video>
     <desc>HP不减</desc>
   </game>
   <game>
     <path>./FC hack/合金风暴.zip</path>
-    <name>H - 合金风暴</name>
+    <name>H - 合金风暴 无敌跳跃</name>
     <image>./FC hack/media/合金风暴/boxFront.jpg</image>
     <video>./FC hack/media/合金风暴/video.mp4</video>
     <desc>无敌，无限跳</desc>
@@ -645,7 +645,7 @@
   </game>
   <game>
     <path>./FC hack/虎胆妙算.zip</path>
-    <name>H - 虎胆妙算</name>
+    <name>H - 虎胆妙算 无限弹药</name>
     <image>./FC hack/media/虎胆妙算/boxFront.jpg</image>
     <video>./FC hack/media/虎胆妙算/video.mp4</video>
     <desc>无敌，子弹炸弹无限</desc>
@@ -659,7 +659,7 @@
   </game>
   <game>
     <path>./FC hack/花式撞球随意摆球.zip</path>
-    <name>H - 花式撞球随意摆球</name>
+    <name>H - 花式撞球随意摆球 任意摆球</name>
     <image>./FC hack/media/花式撞球随意摆球/boxFront.jpg</image>
     <video>./FC hack/media/花式撞球随意摆球/video.mp4</video>
     <desc>按住选择键可任意摆球</desc>
@@ -673,7 +673,7 @@
   </game>
   <game>
     <path>./FC hack/欢乐碰碰车.zip</path>
-    <name>H - 欢乐碰碰车</name>
+    <name>H - 欢乐碰碰车 无敌撞车</name>
     <image>./FC hack/media/欢乐碰碰车/boxFront.jpg</image>
     <video>./FC hack/media/欢乐碰碰车/video.mp4</video>
     <desc>无敌，可撞击警车</desc>
@@ -722,7 +722,7 @@
   </game>
   <game>
     <path>./FC hack/魂斗罗3力量.zip</path>
-    <name>H - 魂斗罗3力量</name>
+    <name>H - 魂斗罗3力量 无限命跳</name>
     <image>./FC hack/media/魂斗罗3力量/boxFront.jpg</image>
     <video>./FC hack/media/魂斗罗3力量/video.mp4</video>
     <desc>命数不减，无限跳，大跳，死后枪不掉，无限使用道具</desc>
@@ -736,14 +736,14 @@
   </game>
   <game>
     <path>./FC hack/魂斗罗7超级战魂.zip</path>
-    <name>H - 魂斗罗7超级战魂</name>
+    <name>H - 魂斗罗7超级战魂 无限命</name>
     <image>./FC hack/media/魂斗罗7超级战魂/boxFront.jpg</image>
     <video>./FC hack/media/魂斗罗7超级战魂/video.mp4</video>
     <desc>命数不减</desc>
   </game>
   <game>
     <path>./FC hack/火凤凰.zip</path>
-    <name>H - 火凤凰</name>
+    <name>H - 火凤凰 无敌版</name>
     <image>./FC hack/media/火凤凰/boxFront.jpg</image>
     <video>./FC hack/media/火凤凰/video.mp4</video>
     <desc>无敌</desc>
@@ -806,7 +806,7 @@
   </game>
   <game>
     <path>./FC hack/机器人战争.zip</path>
-    <name>J - 机器人战争</name>
+    <name>J - 机器人战争 无敌版</name>
     <image>./FC hack/media/机器人战争/boxFront.jpg</image>
     <video>./FC hack/media/机器人战争/video.mp4</video>
     <desc>无敌</desc>
@@ -869,7 +869,7 @@
   </game>
   <game>
     <path>./FC hack/加州提子.zip</path>
-    <name>J - 加州提子</name>
+    <name>J - 加州提子 无限跳命</name>
     <image>./FC hack/media/加州提子/boxFront.jpg</image>
     <video>./FC hack/media/加州提子/video.mp4</video>
     <desc>选择键切无敌，可能不成功，需多按几次。无限跳，命数不减。</desc>
@@ -897,7 +897,7 @@
   </game>
   <game>
     <path>./FC hack/街头战士2010.zip</path>
-    <name>J - 街头战士2010</name>
+    <name>J - 街头战士2010 锁血版</name>
     <image>./FC hack/media/街头战士2010/boxFront.jpg</image>
     <video>./FC hack/media/街头战士2010/video.mp4</video>
     <desc>HP不减</desc>
@@ -911,14 +911,14 @@
   </game>
   <game>
     <path>./FC hack/金刚2代.zip</path>
-    <name>J - 金刚2代</name>
+    <name>J - 金刚2代 锁血版</name>
     <image>./FC hack/media/金刚2代/boxFront.jpg</image>
     <video>./FC hack/media/金刚2代/video.mp4</video>
     <desc>HP不减，石头不减</desc>
   </game>
   <game>
     <path>./FC hack/禁毒卫士.zip</path>
-    <name>J - 禁毒卫士</name>
+    <name>J - 禁毒卫士 锁血版</name>
     <image>./FC hack/media/禁毒卫士/boxFront.jpg</image>
     <video>./FC hack/media/禁毒卫士/video.mp4</video>
     <desc>HP不减</desc>
@@ -939,7 +939,7 @@
   </game>
   <game>
     <path>./FC hack/九人街霸降龙版.zip</path>
-    <name>J - 九人街霸降龙版</name>
+    <name>J - 九人街霸降龙版 追踪连招</name>
     <image>./FC hack/media/九人街霸降龙版/boxFront.jpg</image>
     <video>./FC hack/media/九人街霸降龙版/video.mp4</video>
     <desc>按A键可连续出大招，可在屏幕随意移动，出招连续不间断，屈死电脑。波动拳自动追踪对手。</desc>
@@ -953,7 +953,7 @@
   </game>
   <game>
     <path>./FC hack/凯蒂猫冒险.zip</path>
-    <name>K - 凯蒂猫冒险</name>
+    <name>K - 凯蒂猫冒险 无敌跳跃</name>
     <image>./FC hack/media/凯蒂猫冒险/boxFront.jpg</image>
     <video>./FC hack/media/凯蒂猫冒险/video.mp4</video>
     <desc>无敌无限跳</desc>
@@ -974,7 +974,7 @@
   </game>
   <game>
     <path>./FC hack/空狼.zip</path>
-    <name>K - 空狼</name>
+    <name>K - 空狼 无限命非无敌</name>
     <image>./FC hack/media/空狼/boxFront.jpg</image>
     <video>./FC hack/media/空狼/video.mp4</video>
     <desc>命数不减 非无敌</desc>
@@ -1023,7 +1023,7 @@
   </game>
   <game>
     <path>./FC hack/魁!男塾.zip</path>
-    <name>K - 魁!男塾</name>
+    <name>K - 魁!男塾 锁血版</name>
     <image>./FC hack/media/魁!男塾/boxFront.jpg</image>
     <video>./FC hack/media/魁!男塾/video.mp4</video>
     <desc>HP不减</desc>
@@ -1037,7 +1037,7 @@
   </game>
   <game>
     <path>./FC hack/老虎直升机.zip</path>
-    <name>L - 老虎直升机</name>
+    <name>L - 老虎直升机 无敌版</name>
     <image>./FC hack/media/老虎直升机/boxFront.jpg</image>
     <video>./FC hack/media/老虎直升机/video.mp4</video>
     <desc>无敌</desc>
@@ -1051,14 +1051,14 @@
   </game>
   <game>
     <path>./FC hack/雷鸟号.zip</path>
-    <name>L - 雷鸟号</name>
+    <name>L - 雷鸟号 无限命</name>
     <image>./FC hack/media/雷鸟号/boxFront.jpg</image>
     <video>./FC hack/media/雷鸟号/video.mp4</video>
     <desc>命数不减</desc>
   </game>
   <game>
     <path>./FC hack/蕾拉.zip</path>
-    <name>L - 蕾拉</name>
+    <name>L - 蕾拉 无敌版</name>
     <image>./FC hack/media/蕾拉/boxFront.jpg</image>
     <video>./FC hack/media/蕾拉/video.mp4</video>
     <desc>无敌</desc>
@@ -1072,7 +1072,7 @@
   </game>
   <game>
     <path>./FC hack/列车寻宝.zip</path>
-    <name>L - 列车寻宝</name>
+    <name>L - 列车寻宝 初始最强</name>
     <image>./FC hack/media/列车寻宝/boxFront.jpg</image>
     <video>./FC hack/media/列车寻宝/video.mp4</video>
     <desc>无敌，初始最强，命数不减，时间不减。</desc>
@@ -1093,14 +1093,14 @@
   </game>
   <game>
     <path>./FC hack/溜溜球大师.zip</path>
-    <name>L - 溜溜球大师</name>
+    <name>L - 溜溜球大师 无限跳跃</name>
     <image>./FC hack/media/溜溜球大师/boxFront.jpg</image>
     <video>./FC hack/media/溜溜球大师/video.mp4</video>
     <desc>无敌，无限跳</desc>
   </game>
   <game>
     <path>./FC hack/六三四之剑.zip</path>
-    <name>L - 六三四之剑</name>
+    <name>L - 六三四之剑 无限命</name>
     <image>./FC hack/media/六三四之剑/boxFront.jpg</image>
     <video>./FC hack/media/六三四之剑/video.mp4</video>
     <desc>选择键+↑，命数不减，HP不减，最强剑术，跑跳加强</desc>
@@ -1114,7 +1114,7 @@
   </game>
   <game>
     <path>./FC hack/龙牙变龙.zip</path>
-    <name>L - 龙牙变龙</name>
+    <name>L - 龙牙变龙 永久变龙</name>
     <image>./FC hack/media/龙牙变龙/boxFront.jpg</image>
     <video>./FC hack/media/龙牙变龙/video.mp4</video>
     <desc>无限变龙，不要吃其他武器就能永久保留变龙的剑。</desc>
@@ -1142,7 +1142,7 @@
   </game>
   <game>
     <path>./FC hack/龙珠Z2.zip</path>
-    <name>L - 龙珠Z2</name>
+    <name>L - 龙珠Z2 卡牌强化</name>
     <image>./FC hack/media/龙珠Z2/boxFront.jpg</image>
     <video>./FC hack/media/龙珠Z2/video.mp4</video>
     <desc>卡牌攻防最大，训练随意选牌，牌字通用，布尔玛丹迪无限制，BT不减，移动最大。</desc>
@@ -1184,7 +1184,7 @@
   </game>
   <game>
     <path>./FC hack/绿色兵团金身.zip</path>
-    <name>L - 绿色兵团金身</name>
+    <name>L - 绿色兵团金身 无限弹药</name>
     <image>./FC hack/media/绿色兵团金身/boxFront.jpg</image>
     <video>./FC hack/media/绿色兵团金身/video.mp4</video>
     <desc>金身无敌，子弹无限。</desc>
@@ -1198,7 +1198,7 @@
   </game>
   <game>
     <path>./FC hack/罗宾汉.zip</path>
-    <name>L - 罗宾汉</name>
+    <name>L - 罗宾汉 无敌版</name>
     <image>./FC hack/media/罗宾汉/boxFront.jpg</image>
     <video>./FC hack/media/罗宾汉/video.mp4</video>
     <desc>无敌</desc>
@@ -1268,7 +1268,7 @@
   </game>
   <game>
     <path>./FC hack/猫抓老鼠.zip</path>
-    <name>M - 猫抓老鼠</name>
+    <name>M - 猫抓老鼠 无敌无限命</name>
     <image>./FC hack/media/猫抓老鼠/boxFront.jpg</image>
     <video>./FC hack/media/猫抓老鼠/video.mp4</video>
     <desc>无敌，命数不减</desc>
@@ -1296,7 +1296,7 @@
   </game>
   <game>
     <path>./FC hack/冒险岛2换龙版.zip</path>
-    <name>M - 冒险岛2换龙版</name>
+    <name>M - 冒险岛2换龙版 按键换龙</name>
     <image>./FC hack/media/冒险岛2换龙版/boxFront.jpg</image>
     <video>./FC hack/media/冒险岛2换龙版/video.mp4</video>
     <desc>选择键换龙，选择键+↑命数无限，选择键+↓龙不死，选择键+←时间无限。</desc>
@@ -1422,7 +1422,7 @@
   </game>
   <game>
     <path>./FC hack/魔界村.zip</path>
-    <name>M - 魔界村</name>
+    <name>M - 魔界村 无敌回跳</name>
     <image>./FC hack/media/魔界村/boxFront.jpg</image>
     <video>./FC hack/media/魔界村/video.mp4</video>
     <desc>无敌，无限跳，在空中时可往回跳。</desc>
@@ -1548,7 +1548,7 @@
   </game>
   <game>
     <path>./FC hack/平成天才.zip</path>
-    <name>P - 平成天才</name>
+    <name>P - 平成天才 切换无敌</name>
     <image>./FC hack/media/平成天才/boxFront.jpg</image>
     <video>./FC hack/media/平成天才/video.mp4</video>
     <desc>选择键切无敌，无限跳。画面有花版，不影响玩。</desc>
@@ -1807,7 +1807,7 @@
   </game>
   <game>
     <path>./FC hack/忍者刑警.zip</path>
-    <name>R - 忍者刑警</name>
+    <name>R - 忍者刑警 锁血版</name>
     <image>./FC hack/media/忍者刑警/boxFront.jpg</image>
     <video>./FC hack/media/忍者刑警/video.mp4</video>
     <desc>HP不减</desc>
@@ -1877,7 +1877,7 @@
   </game>
   <game>
     <path>./FC hack/杀戮战场.zip</path>
-    <name>S - 杀戮战场</name>
+    <name>S - 杀戮战场 无敌版</name>
     <image>./FC hack/media/杀戮战场/boxFront.jpg</image>
     <video>./FC hack/media/杀戮战场/video.mp4</video>
     <desc>无敌</desc>
@@ -1898,7 +1898,7 @@
   </game>
   <game>
     <path>./FC hack/上尉密令.zip</path>
-    <name>S - 上尉密令</name>
+    <name>S - 上尉密令 锁血版</name>
     <image>./FC hack/media/上尉密令/boxFront.jpg</image>
     <video>./FC hack/media/上尉密令/video.mp4</video>
     <desc>HP不减</desc>
@@ -1912,7 +1912,7 @@
   </game>
   <game>
     <path>./FC hack/圣斗士星矢-黄金传说完结篇.zip</path>
-    <name>S - 圣斗士星矢-黄金传说完结篇</name>
+    <name>S - 圣斗士星矢-黄金传说完结篇 HPMP不减</name>
     <image>./FC hack/media/圣斗士星矢-黄金传说完结篇/boxFront.jpg</image>
     <video>./FC hack/media/圣斗士星矢-黄金传说完结篇/video.mp4</video>
     <desc>HP及MP999不减，↑+选择键可浮空</desc>
@@ -1926,7 +1926,7 @@
   </game>
   <game>
     <path>./FC hack/圣魔术师.zip</path>
-    <name>S - 圣魔术师</name>
+    <name>S - 圣魔术师 三项不减</name>
     <image>./FC hack/media/圣魔术师/boxFront.jpg</image>
     <video>./FC hack/media/圣魔术师/video.mp4</video>
     <desc>HP MP 命数不减</desc>
@@ -2003,14 +2003,14 @@
   </game>
   <game>
     <path>./FC hack/双鹰.zip</path>
-    <name>S - 双鹰</name>
+    <name>S - 双鹰 无敌版</name>
     <image>./FC hack/media/双鹰/boxFront.jpg</image>
     <video>./FC hack/media/双鹰/video.mp4</video>
     <desc>无敌</desc>
   </game>
   <game>
     <path>./FC hack/松鼠大战1.zip</path>
-    <name>S - 松鼠大战1</name>
+    <name>S - 松鼠大战1 锁血版</name>
     <image>./FC hack/media/松鼠大战1/boxFront.jpg</image>
     <video>./FC hack/media/松鼠大战1/video.mp4</video>
     <desc>HP不减</desc>
@@ -2031,7 +2031,7 @@
   </game>
   <game>
     <path>./FC hack/松鼠大战2.zip</path>
-    <name>S - 松鼠大战2</name>
+    <name>S - 松鼠大战2 锁血版</name>
     <image>./FC hack/media/松鼠大战2/boxFront.jpg</image>
     <video>./FC hack/media/松鼠大战2/video.mp4</video>
     <desc>HP不减</desc>
@@ -2101,7 +2101,7 @@
   </game>
   <game>
     <path>./FC hack/特救指令美版.zip</path>
-    <name>T - 特救指令美版</name>
+    <name>T - 特救指令美版 辅助机锁血</name>
     <image>./FC hack/media/特救指令美版/boxFront.jpg</image>
     <video>./FC hack/media/特救指令美版/video.mp4</video>
     <desc>HP不减，辅助机器人HP不减。</desc>
@@ -2143,21 +2143,21 @@
   </game>
   <game>
     <path>./FC hack/挑战巨龙.zip</path>
-    <name>T - 挑战巨龙</name>
+    <name>T - 挑战巨龙 锁血跳命</name>
     <image>./FC hack/media/挑战巨龙/boxFront.jpg</image>
     <video>./FC hack/media/挑战巨龙/video.mp4</video>
     <desc>HP不减，无限跳，命数不减。</desc>
   </game>
   <game>
     <path>./FC hack/跳跳虫.zip</path>
-    <name>T - 跳跳虫</name>
+    <name>T - 跳跳虫 无敌版</name>
     <image>./FC hack/media/跳跳虫/boxFront.jpg</image>
     <video>./FC hack/media/跳跳虫/video.mp4</video>
     <desc>无敌</desc>
   </game>
   <game>
     <path>./FC hack/铁臂阿童木.zip</path>
-    <name>T - 铁臂阿童木</name>
+    <name>T - 铁臂阿童木 锁血版</name>
     <image>./FC hack/media/铁臂阿童木/boxFront.jpg</image>
     <video>./FC hack/media/铁臂阿童木/video.mp4</video>
     <desc>HP不减</desc>
@@ -2255,7 +2255,7 @@
   </game>
   <game>
     <path>./FC hack/无赖战士.zip</path>
-    <name>W - 无赖战士</name>
+    <name>W - 无赖战士 无敌版</name>
     <image>./FC hack/media/无赖战士/boxFront.jpg</image>
     <video>./FC hack/media/无赖战士/video.mp4</video>
     <desc>无敌</desc>
@@ -2297,7 +2297,7 @@
   </game>
   <game>
     <path>./FC hack/锡鲁巴船长.zip</path>
-    <name>X - 锡鲁巴船长</name>
+    <name>X - 锡鲁巴船长 锁血版</name>
     <image>./FC hack/media/锡鲁巴船长/boxFront.jpg</image>
     <video>./FC hack/media/锡鲁巴船长/video.mp4</video>
     <desc>HP不减</desc>
@@ -2332,7 +2332,7 @@
   </game>
   <game>
     <path>./FC hack/小魔怪2.zip</path>
-    <name>X - 小魔怪2</name>
+    <name>X - 小魔怪2 锁血版</name>
     <image>./FC hack/media/小魔怪2/boxFront.jpg</image>
     <video>./FC hack/media/小魔怪2/video.mp4</video>
     <desc>HP不减，气球无限</desc>
@@ -2360,7 +2360,7 @@
   </game>
   <game>
     <path>./FC hack/星际战士.zip</path>
-    <name>X - 星际战士</name>
+    <name>X - 星际战士 无敌版</name>
     <image>./FC hack/media/星际战士/boxFront.jpg</image>
     <video>./FC hack/media/星际战士/video.mp4</video>
     <desc>无敌</desc>
@@ -2388,14 +2388,14 @@
   </game>
   <game>
     <path>./FC hack/雅典娜.zip</path>
-    <name>Y - 雅典娜</name>
+    <name>Y - 雅典娜 锁血跳命</name>
     <image>./FC hack/media/雅典娜/boxFront.jpg</image>
     <video>./FC hack/media/雅典娜/video.mp4</video>
     <desc>HP不减，无限跳，命数不减。</desc>
   </game>
   <game>
     <path>./FC hack/亚当斯一家.zip</path>
-    <name>Y - 亚当斯一家</name>
+    <name>Y - 亚当斯一家 无敌跳命</name>
     <image>./FC hack/media/亚当斯一家/boxFront.jpg</image>
     <video>./FC hack/media/亚当斯一家/video.mp4</video>
     <desc>无敌，自带竹蜻蜓无限跳，命数无限</desc>
@@ -2458,7 +2458,7 @@
   </game>
   <game>
     <path>./FC hack/影武者.zip</path>
-    <name>Y - 影武者</name>
+    <name>Y - 影武者 锁血版</name>
     <image>./FC hack/media/影武者/boxFront.jpg</image>
     <video>./FC hack/media/影武者/video.mp4</video>
     <desc>HP不减</desc>
@@ -2570,7 +2570,7 @@
   </game>
   <game>
     <path>./FC hack/炸弹之王.zip</path>
-    <name>Z - 炸弹之王</name>
+    <name>Z - 炸弹之王 无敌版</name>
     <image>./FC hack/media/炸弹之王/boxFront.jpg</image>
     <video>./FC hack/media/炸弹之王/video.mp4</video>
     <desc>无敌，全道具</desc>
@@ -2598,7 +2598,7 @@
   </game>
   <game>
     <path>./FC hack/沼泽怪物.zip</path>
-    <name>Z - 沼泽怪物</name>
+    <name>Z - 沼泽怪物 无敌版</name>
     <image>./FC hack/media/沼泽怪物/boxFront.jpg</image>
     <video>./FC hack/media/沼泽怪物/video.mp4</video>
     <desc>无敌</desc>
@@ -2668,14 +2668,14 @@
   </game>
   <game>
     <path>./FC hack/重装机兵superhack.zip</path>
-    <name>Z - 重装机兵superhack</name>
+    <name>Z - 重装机兵superhack 地图改版</name>
     <image>./FC hack/media/重装机兵superhack/boxFront.jpg</image>
     <video>./FC hack/media/重装机兵superhack/video.mp4</video>
     <desc>网友改版，地图改动非常大。游戏加入了很多新要素，难度也比较高，值得一玩。</desc>
   </game>
   <game>
     <path>./FC hack/转转乐园.zip</path>
-    <name>Z - 转转乐园</name>
+    <name>Z - 转转乐园 无限命</name>
     <image>./FC hack/media/转转乐园/boxFront.jpg</image>
     <video>./FC hack/media/转转乐园/video.mp4</video>
     <desc>命数无限</desc>
@@ -2731,7 +2731,7 @@
   </game>
   <game>
     <path>./FC hack/骷髅13第2章-迷宫组曲.zip</path>
-    <name>K - 骷髅13第2章-迷宫组曲</name>
+    <name>K - 骷髅13第2章-迷宫组曲 锁血跳跃</name>
     <image>./FC hack/media/骷髅13第2章-迷宫组曲/boxFront.jpg</image>
     <video>./FC hack/media/骷髅13第2章-迷宫组曲/video.mp4</video>
     <desc>按选择键HP不减无限跳</desc>
