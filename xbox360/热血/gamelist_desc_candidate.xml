@@ -1315,7 +1315,7 @@
 	<game>
 		<path>./FC hack/恶魔城外传 王子传奇.zip</path>
 		<name>E - 恶魔城外传 王子外传</name>
-		<desc>Q版动作闯关游戏。扮演小德拉큘拉在关卡中跳跃、攻击敌人并挑战首领；击败首领后可以获得新的能力。</desc>
+		<desc>Q版动作闯关游戏。扮演小德拉库拉在关卡中跳跃、攻击敌人并挑战首领；击败首领后可以获得新的能力。</desc>
 		<image>./FC hack/media/恶魔城外传 王子传奇/boxFront.jpg</image>
 		<video>./FC hack/media/恶魔城外传 王子传奇/video.mp4</video>
 		<sortname>00235</sortname>
@@ -4866,7 +4866,7 @@
 	<game>
 		<path>./FC/恶魔城外传 王子传奇.zip</path>
 		<name>恶魔城外传 王子外传</name>
-		<desc>Q版动作闯关游戏。扮演小德拉큘拉在童话风格的关卡中跳跃、攻击敌人，击败首领后获得新的能力和武器。</desc>
+		<desc>Q版动作闯关游戏。扮演小德拉库拉在童话风格的关卡中跳跃、攻击敌人，击败首领后获得新的能力和武器。</desc>
 		<image>./FC/media/恶魔城外传 王子传奇/boxFront.jpg</image>
 		<video>./FC/media/恶魔城外传 王子传奇/video.mp4</video>
 		<sortname>00234</sortname>
@@ -6253,7 +6253,7 @@
 	<game>
 		<path>./FC/至日-三次元迷宫的狂兽.zip</path>
 		<name>至日-三次元迷宫的狂兽</name>
-		<desc>动作解谜游戏。探索由多个房间组成的3D迷宫，寻找道具、破解机关并击败怪物。开局可输入秘籍获得90条命和补充药水：标题画面按SELECT后，按原说明中的按键序列输入。</desc>
+		<desc>动作解谜游戏。探索由多个房间组成的3D迷宫，寻找道具、破解机关并击败怪物。开局可输入秘籍获得90条命和补充药水：标题画面按SELECT后，依次输入B、SS、BB、SS、BB、SSS、B、S、BBB、SSS、B、S、B、SS、B、SS、BB、S、B、S（B代表B键，S代表SELECT键）。</desc>
 		<image>./FC/media/至日-三次元迷宫的狂兽/boxFront.jpg</image>
 		<video>./FC/media/至日-三次元迷宫的狂兽/video.mp4</video>
 		<sortname>00676</sortname>
