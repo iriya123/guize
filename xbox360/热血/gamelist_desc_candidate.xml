@@ -490,7 +490,7 @@
 	<game>
 		<path>./FC hack/加州提子.zip</path>
 		<name>J - 加州提子</name>
-		<desc>选择键切无敌，可能不成功，需多按几次。无限跳，命数不减。</desc>
+		<desc>按SELECT键切换无敌（可能需要多按几次才生效）；无限跳跃；命数不会减少。</desc>
 		<image>./FC hack/media/加州提子/boxFront.jpg</image>
 		<video>./FC hack/media/加州提子/video.mp4</video>
 		<sortname>00279</sortname>
@@ -498,7 +498,7 @@
 	<game>
 		<path>./FC hack/加纳战机.zip</path>
 		<name>J - 加纳战机</name>
-		<desc>《加纳战机》又名《枪魂》，原名为GUNNAC，日文名ガンナック。无实际意义，这里的加纳不是非洲国家，而是译音。“TOKYO/东京书籍”（NEXSOFT）株事会社出品。此游戏在我国以美版为最常见，日版非常稀有。游戏是在FC平台上推出的，属于STG射击类游戏，1990年10月05日在日本发售，被FAMI通评价为19分。在当时是不可多得的一款FC射击游戏。未来，人类在金龟星系制造了“日之星”，并制造了“月之星”“火之星”“水之星”“金之星”“木之星”“土之星”七个行星。某日受到日之星辐射影响的动物、植物和无生命的物体突然对人类发动了袭击，连军队都无法对付。于是，得知这一情况的银河联邦只好派巫女召唤战斗机“GUNNAC”去打击怪物。游戏和普通STG操作一样，分为射击和必杀两个按键。枪一共有五种，分别为子弹、火球、跟踪弹、火焰、激光五种，还有机翼可以吃，吃完外壳后攻击范围增大。必杀有“呼风唤雨”“全屏拉锯”“导弹乱窜”“火焰车轮”四种(“火焰车轮”被某些玩家认为是最没用的必杀技)，游戏的画面在FC射击游戏是不可逾越的，甚至后来的帝国战机，烈火92等等都不能超越其画面，因为其厂商影响力不大，所以此游戏的影响力没有超过沙罗曼蛇，但是其游戏性是沙罗曼蛇不能比拟的。游戏可以调难度，可以测试音乐，可以选关，可以调飞机速度，这在当时是罕见的。</desc>
+		<desc>纵向射击游戏。驾驶战机在关卡中消灭敌机和地面目标，收集道具强化武器，并挑战各关首领。</desc>
 		<image>./FC hack/media/加纳战机/boxFront.jpg</image>
 		<video>./FC hack/media/加纳战机/video.mp4</video>
 		<sortname>00753</sortname>
@@ -506,7 +506,7 @@
 	<game>
 		<path>./FC hack/加纳战机汉化版.zip</path>
 		<name>J - 加纳战机汉化版</name>
-		<desc>无敌，无限炸弹。</desc>
+		<desc>无敌；炸弹数量无限。</desc>
 		<image>./FC hack/media/加纳战机汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/加纳战机汉化版/video.mp4</video>
 		<sortname>00754</sortname>
@@ -514,7 +514,7 @@
 	<game>
 		<path>./FC hack/勇士们.zip</path>
 		<name>Y - 勇士们</name>
-		<desc>《勇士们》（Cabal）是一款经典的第三人称视角射击游戏，是由Tad Corporation移植自街机平台的同名作品。故事主题是反恐，打败可怕的恐怖主义者共和联盟。游戏里，可以捣毁敌兵、敌机、敌坦克、敌建筑……总之，游戏场景里的事物，玩家可以随意破坏，破坏，再破坏。两个人在实机上配合双打，可以共同享受战场上打阵地战攻坚战的乐趣。游戏画面色彩分明，内容丰富，敌兵扔手雷、轰炸机投弹、直升机扫射……不同种类事物的行动同时进行有条不紊，我方与敌方的各种行动井然有序。游戏中的人物攻击有准星设置，但是由于人物一移动，准星也跟着移动，所以不光要考虑到站位，还要想到攻击位置，游戏中人物的翻滚动作是很关键的，不光可以躲避子弹，而且翻滚时准星是不会随翻滚的位置而左右移动的。游戏战斗激烈，而且场景的几乎所有东西都可破坏，还会有额外的加分道具。游戏最经典的就是人物过关后那个搞笑的庆祝动作了，那快活劲儿好象真比过年还高兴。强烈推荐！</desc>
+		<desc>第三人称射击游戏。控制士兵在战场上移动并向敌人射击，可以破坏敌方士兵、坦克、飞机和建筑。支持双人合作。</desc>
 		<image>./FC hack/media/勇士们/boxFront.jpg</image>
 		<video>./FC hack/media/勇士们/video.mp4</video>
 		<sortname>00634</sortname>
@@ -522,7 +522,7 @@
 	<game>
 		<path>./FC hack/北斗神拳2.zip</path>
 		<name>B - 北斗神拳2</name>
-		<desc>HP不减，最强状态</desc>
+		<desc>HP不会减少；角色初始为最强状态。</desc>
 		<image>./FC hack/media/北斗神拳2/boxFront.jpg</image>
 		<video>./FC hack/media/北斗神拳2/video.mp4</video>
 		<sortname>00031</sortname>
@@ -530,7 +530,7 @@
 	<game>
 		<path>./FC hack/双截龙1.zip</path>
 		<name>S - 双截龙1</name>
-		<desc>《双截龙》是由TECHNOS推出的街机动作游戏，目前已经有4代问世，并成为卷轴式格斗游戏的始祖。由于《双截龙》的团队是李小龙的影迷，所以在设定上可见到李小龙与截拳道的影子。例如两位主角分别叫作“李比利”(Billy Lee)与“李吉米”(Jimmy Lee)，而李小龙英文名为“Bruce Lee”。李比利与李吉米是双胞胎兄弟，经营武术道场，功夫高强，所属流派称为“双截拳”，人称这对双胞胎为“双截龙”。MD版1代是经典街机游戏的MD移植版，完美还原了街机版的感觉，不过比起FC版还是有点差距。动作和招式对比FC版也有所删减，人物移动速度过快，打斗就是比竞走，杂兵聪明，一左一右围住你，主角大部分时间是被两个杂兵左右围殴。所以你就满屏幕乱走，他们两个就跟着你走，场面滑稽，走得快的就能抽出空闲给走得慢的一拳。跳踢很渣，跳起来很容易被殴打，当你跳到空中时杂兵随便给你一拳你就摔下来了。还有主角走路太靠前，推动画面卷轴前进需要主角站在离画面右端很近的位置向前走，在那些有悬崖有阴沟的地方摔死不冤枉。</desc>
+		<desc>横版动作格斗游戏。控制李氏兄弟一路打击街头敌人，使用拳脚、跳跃和特殊招式突破关卡。部分版本支持双人合作。</desc>
 		<image>./FC hack/media/双截龙1/boxFront.jpg</image>
 		<video>./FC hack/media/双截龙1/video.mp4</video>
 		<sortname>00847</sortname>
@@ -538,7 +538,7 @@
 	<game>
 		<path>./FC hack/双截龙2BOSS版.zip</path>
 		<name>S - 双截龙2BOSS版</name>
-		<desc>使用最终boss</desc>
+		<desc>BOSS角色版：可直接使用最终首领角色进行游戏。</desc>
 		<sortname>00850</sortname>
 		<image>./FC hack/media/双截龙2BOSS版/boxFront.jpg</image>
 		<video>./FC hack/media/双截龙2BOSS版/video.mp4</video>
@@ -547,7 +547,7 @@
 	<game>
 		<path>./FC hack/双截龙2可视化.zip</path>
 		<name>S - 双截龙2可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。 暂停后↑+b存档，↓+b读档。</desc>
+		<desc>可视化作弊菜单：暂停后按SELECT开启；暂停时按↑+B存档，按↓+B读档。</desc>
 		<sortname>00855</sortname>
 		<image>./FC hack/media/双截龙2可视化/boxFront.jpg</image>
 		<video>./FC hack/media/双截龙2可视化/video.mp4</video>
@@ -556,7 +556,7 @@
 	<game>
 		<path>./FC hack/双截龙2汉化版.zip</path>
 		<name>S - 双截龙2汉化版</name>
-		<desc>无敌、生命不减，增加的是透明无敌效果，被擒拿抓住后还是会受伤。</desc>
+		<desc>无敌；生命不会减少；受击时会出现透明无敌效果。但被敌人抓住时仍可能受伤。</desc>
 		<image>./FC hack/media/双截龙2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/双截龙2汉化版/video.mp4</video>
 		<sortname>00853</sortname>
@@ -564,7 +564,7 @@
 	<game>
 		<path>./FC hack/双截龙3BOSS版.zip</path>
 		<name>S - 双截龙3BOSS版</name>
-		<desc>↑或↓+开始，可使用boss。</desc>
+		<desc>BOSS角色版：在标题或角色选择阶段按↑或↓+START，可使用BOSS角色。</desc>
 		<sortname>00851</sortname>
 		<image>./FC hack/media/双截龙3BOSS版/boxFront.jpg</image>
 		<video>./FC hack/media/双截龙3BOSS版/video.mp4</video>
@@ -573,7 +573,7 @@
 	<game>
 		<path>./FC hack/双截龙3刀魂剑魄无限血.zip</path>
 		<name>S - 双截龙3刀魂剑魄无限血</name>
-		<desc>一人可以使用双人必杀，武器按方向+攻击后使出。</desc>
+		<desc>修改版：单人也可以使用原本需要双人配合的必杀技；按方向键配合攻击键可使出武器招式。</desc>
 		<image>./FC hack/media/双截龙3刀魂剑魄无限血/boxFront.jpg</image>
 		<video>./FC hack/media/双截龙3刀魂剑魄无限血/video.mp4</video>
 		<sortname>00852</sortname>
@@ -581,7 +581,7 @@
 	<game>
 		<path>./FC hack/双截龙3可视化.zip</path>
 		<name>S - 双截龙3可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<desc>可视化作弊菜单：暂停后按SELECT开启。</desc>
 		<sortname>00856</sortname>
 		<image>./FC hack/media/双截龙3可视化/boxFront.jpg</image>
 		<video>./FC hack/media/双截龙3可视化/video.mp4</video>
@@ -590,7 +590,7 @@
 	<game>
 		<path>./FC hack/双截龙3汉化版.zip</path>
 		<name>S - 双截龙3汉化版</name>
-		<desc>无敌、血槽不减、武器数不减，增加的是透明无敌效果。</desc>
+		<desc>无敌；血槽不会减少；武器数量不会减少；受击时会出现透明无敌效果。</desc>
 		<image>./FC hack/media/双截龙3汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/双截龙3汉化版/video.mp4</video>
 		<sortname>00854</sortname>
@@ -598,7 +598,7 @@
 	<game>
 		<path>./FC hack/双蛇城.zip</path>
 		<name>S - 双蛇城</name>
-		<desc>《双蛇城》是1990年发行于FC平台上一款非常难的游戏。该游戏类似贪吃蛇，玩家通过控制Snake Rattle吃东西增加自身的重量然后“过磅”通关。该游戏难度不小，玩家MoreFlesh以12分18秒的成绩获得世界纪录。</desc>
+		<desc>动作益智游戏。控制两条蛇在关卡中吃东西增加体重，并将体重调整到要求范围后过关。</desc>
 		<image>./FC hack/media/双蛇城/boxFront.jpg</image>
 		<video>./FC hack/media/双蛇城/video.mp4</video>
 		<sortname>00503</sortname>
@@ -606,7 +606,7 @@
 	<game>
 		<path>./FC hack/双鹰.zip</path>
 		<name>S - 双鹰</name>
-		<desc>无敌</desc>
+		<desc>无敌。</desc>
 		<image>./FC hack/media/双鹰/boxFront.jpg</image>
 		<video>./FC hack/media/双鹰/video.mp4</video>
 		<sortname>00510</sortname>
@@ -614,7 +614,7 @@
 	<game>
 		<path>./FC hack/古巴英雄.zip</path>
 		<name>G - 古巴英雄</name>
-		<desc>《古巴英雄》，也叫“革命英雄”，是十分爽快的射击游戏，描写了古巴革命英雄菲德尔·卡斯特罗和切·格瓦拉解放古巴的故事。《古巴战士》回顾了两位南美革命英雄的一路战斗历程，最终推翻宫殿里的傀儡政权，解放了古巴。古巴战士是街机名厂SNK于1987在街机平台上推出的一款纵版清关射击游戏。后在1988年FC上的推出移植版。由于FC的机能原因，FC版在音画表现上逊于街机版，不过ARC版火爆爽快的战斗感觉还是原汁原味的得到了再现。游戏的设定是一击必死，接触敌人和枪弹的后果是一样的，死后武器不继承。枪的优点在于射速快，但威力较小。手雷正好相反，威力大，但射速过慢。因为游戏中杂兵大多数时候是重量不重质的，所以枪用来自卫还是不错的。手雷的主要用途是开路和BOSS战。这个游戏的难点在于场面过于混乱，因此BOSS战反倒很容易，难就难在了杂兵战。因此千万不要恋战，战斗虽然不象魔界村那样无限刷敌，但是战斗中挂掉的概率是相当大的。少开枪甚至不开枪是达成无伤或少伤的关键，另外合理利用枪弹的射程限制也是少死人的关键。</desc>
+		<desc>俯视角射击游戏。控制两名战士深入敌方阵地，使用枪械和手榴弹攻击敌人、摧毁设施，并完成各关任务。支持双人合作。</desc>
 		<image>./FC hack/media/古巴英雄/boxFront.jpg</image>
 		<video>./FC hack/media/古巴英雄/video.mp4</video>
 		<sortname>00692</sortname>
@@ -622,7 +622,7 @@
 	<game>
 		<path>./FC hack/古巴英雄汉化版.zip</path>
 		<name>G - 古巴英雄汉化版</name>
-		<desc>无敌、坦克时间不减，增加的是透明无敌效果，驾驶的坦克也不会自爆。</desc>
+		<desc>无敌；坦克计时不会减少；驾驶的坦克不会自爆；受击时会出现透明无敌效果。</desc>
 		<image>./FC hack/media/古巴英雄汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/古巴英雄汉化版/video.mp4</video>
 		<sortname>00693</sortname>
@@ -630,7 +630,7 @@
 	<game>
 		<path>./FC hack/吃豆人.zip</path>
 		<name>C - 吃豆人</name>
-		<desc>《吃豆人》是1980年代最受欢迎和最具影响力的游戏之一，本作是其ngpc的版本。游戏的背景是回廊似的迷宫画面，四个颜色分别为红、黄、蓝、绿的幽灵在迷宫中穿梭，似乎在寻找一个半开半合的黄色圆圈符号。当记者按动键盘上的方位键时，发现该黄色圆圈符号可以行走，并且可以吞吃迷宫路径上的小黄豆，但遇到幽灵时就要被吃掉。</desc>
+		<desc>迷宫吃豆游戏。控制角色在迷宫中吃掉所有豆子，同时躲避追来的幽灵；吃到特殊道具后可以反击幽灵。</desc>
 		<image>./FC hack/media/吃豆人/boxFront.jpg</image>
 		<video>./FC hack/media/吃豆人/video.mp4</video>
 		<sortname>00025</sortname>
@@ -638,7 +638,7 @@
 	<game>
 		<path>./FC hack/合金装备1.zip</path>
 		<name>合金装备1 修改版</name>
-		<desc>【修改说明】基础作弊版，具体改动未说明（可能是无敌或无限命）。</desc>
+		<desc>基础修改版；原始说明没有列明具体修改内容，因此不将其描述为无敌版或无限命版。</desc>
 		<sortname>00061</sortname>
 		<image>./FC hack/media/合金装备1/boxFront.jpg</image>
 		<video>./FC hack/media/合金装备1/video.mp4</video>
@@ -650,7 +650,7 @@
 	<game>
 		<path>./FC hack/合金装备2.zip</path>
 		<name>H - 合金装备2</name>
-		<desc>《合金装备2》，又名燃烧战车2，1990年在北美和欧洲的NES平台发售，被做成NES版Metal Gear的结局。在原来俯视视角基础上增加了横向卷轴场景。和前代的NES版一样，这个作品与小岛秀夫并无关系，而角色和情节在以后的系列游戏中也没有作出解释。一般认为此作不是正统的官方游戏。玩家在这款游戏中不仅需要解救人质，还需要摧毁敌人的秘密武器，游戏还是有难度的。燃烧战车2其实是科乐美在FC上的试水作，这个就是把合金装备的设定搬到了FC上，不过这个版本显然在制作过程中有一些问题，比如游戏的难度设定比较大，很多门需要门卡来开，但是玩家只能一张一张的去试而没有提示等。</desc>
+		<desc>俯视角动作射击游戏。控制士兵潜入敌方基地，避开巡逻和警报，寻找装备、解救人质并摧毁目标。部分关卡采用横向卷轴场景。</desc>
 		<image>./FC hack/media/合金装备2/boxFront.jpg</image>
 		<video>./FC hack/media/合金装备2/video.mp4</video>
 		<sortname>00063</sortname>
@@ -658,7 +658,7 @@
 	<game>
 		<path>./FC hack/合金风暴.zip</path>
 		<name>H - 合金风暴</name>
-		<desc>无敌，无限跳</desc>
+		<desc>无敌；无限跳跃。</desc>
 		<image>./FC hack/media/合金风暴/boxFront.jpg</image>
 		<video>./FC hack/media/合金风暴/video.mp4</video>
 		<sortname>00736</sortname>
@@ -666,7 +666,7 @@
 	<game>
 		<path>./FC hack/吉米克.zip</path>
 		<name>J - 吉米克</name>
-		<desc>《吉米克》由Sunsoft于1992年制作发行的一款的动作游戏，在日美知名度都不低，但在国内可能因为特殊芯片的关系，没能为多数人所知。游戏中，主角的形象有点像卡比和泡泡龙的结合，主要攻击方式是蓄力后爆出一个星星攻击，这个星星碰到地板或墙壁后会反弹，当然主角也可以跳到星星上或是被星星载着走，不过操作起来比较难。游戏中也可以得到特殊的道具，按下切换，按上加B使用，可以打出特殊攻击，但是这类道具非常少。游戏的关卡设计比较有突然性，突然窜出来的冷箭不少，难度不低，不背版是过不去的，有些地方对操作的要求也比较高。游戏内容说的是生日 那天父母送给小女孩一个可爱的玩偶,但夜里小女孩被她的其他玩具抓走了~可爱的玩偶踏上了就救他小主人的漫漫长路~ SUNSOFT的游戏向来就是以难度BT闻名的~ 本游戏当然也不列外,初次玩的人一定会被游戏可爱米人的假象所迷惑,觉得和星之卡比跟洛克人的风格十分相似。这个游戏由于搭载了特殊的声音芯片，画面和音乐方面的确很优秀,可以说超过了FC机能的极限，但恶劣的操作感十分折磨人，推荐BT达人一定要试试这款游戏！</desc>
+		<desc>动作平台游戏。控制主角跳跃闯关，并发射可蓄力的星星攻击敌人；星星碰到地面或墙壁后会反弹，也可以借助星星移动。</desc>
 		<image>./FC hack/media/吉米克/boxFront.jpg</image>
 		<video>./FC hack/media/吉米克/video.mp4</video>
 		<sortname>00258</sortname>
@@ -674,7 +674,7 @@
 	<game>
 		<path>./FC hack/哆啦A梦.zip</path>
 		<name>D - 哆啦A梦</name>
-		<desc>《哆啦A梦》是HUDSON于1986年制作发行的一款ARPG游戏，根据同名漫画作品改编。FC平台上的正统《机器猫》游戏只有两作，作品名字是一样的，所以被分为HUDSON版和VICTOR版。HUDSON版制作成卡带相对比较容易，普及率也远高于VICTOR，所以在玩家的心目中更加经典一些。不过凡是HUDSON的游戏，其难度大都是差点令玩家放弃的程度，这令本作的人气骤降。其实大家都把它当成普通的动作射击类游戏去玩了，如果有好好探索，收集道具的话，并没有那么难。本作的剧情是借鉴了《宇宙开拓史》、《魔界大冒险》、《宇宙大魔境》、《海底魔岩层》等几个大长篇故事的内容。主角操纵哆啦A梦把各章被困的同伴一一救出，不过每章的宝物略有不同，玩法也有很大差异。游戏秘籍篇：续关，当小叮当被打倒后，立刻同时按START键和方向键（任何一个），就能在原地再次开始继续游戏，而无须从头开始，但分数会清零；选关，标题画面时按住1P的A、B，再按SELECT一次，开始后则进入第二章。同样的操作若按SELECT两次则进入第三关；无敌粉红猪，在第一章冒险时，有一种秘密宝物，就是无敌粉红猪，取得后能够在一定时间内无敌，取得的方法是按照一定顺序消灭敌人，即帽怪→帽怪→蛞蝓→海马→飞碟→帽怪；嘶哑声灭敌，在第二章冒险时，可以用麦克风的声音来消灭敌人，方法是先救出技安，让他和小叮当一块作战，然后对着手柄的麦克风处用沙哑的声音大叫三秒种，接着你会发现敌人都被消灭了（现在带麦克风的手柄貌似不好找，这条秘籍也无法验证）；召唤铜锣烧，在第二章冒险时，隐藏着一种秘密宝物～铜锣烧，使它出现的方法是连续消灭四个章鱼（过程中不可以打其他敌人）就可以，铜锣烧会自动飞过来给你吃；隐藏房间，在第三章冒险时，打败敌人会掉金块，如果收集16个以上的金块可进入隐藏房间，里面有大量铜锣烧（不补血）和大量的骷髅，吃满20个铜锣烧才能逃出来。</desc>
+		<desc>动作冒险游戏。扮演哆啦A梦，在不同场景中探索、收集道具并击败敌人，逐步完成冒险任务。</desc>
 		<image>./FC hack/media/哆啦A梦/boxFront.jpg</image>
 		<video>./FC hack/media/哆啦A梦/video.mp4</video>
 		<sortname>00170</sortname>
@@ -682,7 +682,7 @@
 	<game>
 		<path>./FC hack/唐老鸭大冒险1.zip</path>
 		<name>T - 唐老鸭大冒险1</name>
-		<desc>《唐老鸭大冒险1》是一款同capcom制作发行的动作过关类ＦＣ游戏，游戏中世界上最富有、最矮胖的鸭子要在世界各地寻找失去的财宝！对于玩家来说，这不仅仅是过关游戏。要爬葡萄藤，要搜寻地雷，要征服鬼屋……Scrooge叔叔先抢走了些珠宝，然后派出最诡异，最棘手，最蜘蛛般的敌人阻挡唐老鸭的探险旅行，游戏共有五个充满动作的迷宫，其中包括密室和棘手的陷阱！玩家可以乘坐运输工具，直升机和不明飞行物一边追赶Scrooge叔叔一边环游世界吧！这款游戏被不少人看作是CAPCOM最好的迪斯尼IP改编游戏，也是FC上为数不多的带有探索要素的平台动作游戏之一。游戏中主角唐老鸭的攻击方式主要是利用跳起竖拐杖的的方式来踩敌人，这把弹簧拐杖可以让角色弹跳得很高，可以用来越过各种平台，这是游戏的主要玩法。游戏中玩家可以得到很多金钱，不过并不能用来购物，其实金钱只是分数罢了。游戏具有少量探索要素，有岔路，同一场景有时也可以反复通过来寻找前进路线。</desc>
+		<desc>动作冒险游戏。扮演史高治叔叔前往不同地区寻找宝藏，使用拐杖跳跃、攻击敌人并探索隐藏通道。游戏包含多个主题关卡和机关。</desc>
 		<image>./FC hack/media/唐老鸭大冒险1/boxFront.jpg</image>
 		<video>./FC hack/media/唐老鸭大冒险1/video.mp4</video>
 		<sortname>00882</sortname>
@@ -690,7 +690,7 @@
 	<game>
 		<path>./FC hack/唐老鸭大冒险2.zip</path>
 		<name>T - 唐老鸭大冒险2</name>
-		<desc>《唐老鸭大冒险2》获得了迪士尼的官方授权，由卡普空制作和发行，任天堂提供技术支持，游戏于1993年4月23日发售。和前作《唐老鸭大冒险》一样，这款作品改编自迪士尼的经典动画《唐老鸭俱乐部（DuckTales）》。在游戏中，玩家可以自由选择关卡进行挑战，这款游戏里面有很多隐藏的物品和关卡，很多地方都需要玩家自己去动脑筋去探索，很多爱好者都为唐老鸭大冒险2花尽了心思，该游戏成为了一代人童年中的美好回忆。游戏中，麦克达德失落宝藏地图上的碎片散落在全球各地，史克鲁奇必须赶在贪婪的Flintheart Glomgold之前找到它们。这将是一场比赛的终点，因为他们俩都在努力寻找宝藏，并成为世界上最富有的鸭子！玩家将与Scrooge和他的侄子一起探索埃及的古老金字塔，并与百慕大三角的斜背海盗作战。帮助他们搜索古老的苏格兰城堡的闹鬼大厅，并缩放尼亚加拉大瀑布的水高，援助史克鲁奇（Acro Scrooge）寻找Mu岛的秘密，您将获得最终线索来解开McDuck失落宝藏的隐藏地点！</desc>
+		<desc>动作冒险游戏。扮演史高治叔叔前往世界各地寻找宝藏地图碎片，探索关卡、击败敌人并发现隐藏道路和物品。可以自由选择部分关卡顺序。</desc>
 		<image>./FC hack/media/唐老鸭大冒险2/boxFront.jpg</image>
 		<video>./FC hack/media/唐老鸭大冒险2/video.mp4</video>
 		<sortname>00884</sortname>
@@ -698,7 +698,7 @@
 	<game>
 		<path>./FC hack/嘉蒂外传.zip</path>
 		<name>J - 嘉蒂外传</name>
-		<desc>《嘉蒂外传》是一款经典的FC游戏。它是Irem公司1988年FC射击大作。游戏形式集ACT、RPG、AVG、STG元素为一身。操作感简明优秀，音乐悦耳动听，游戏分为迷宫12个地区。10个解迷要素和21关飞行关。有12种附加武器。游戏难度偏高。但很耐玩。很久以前，在一个遥远的星系，一个外星人种族向地球发射了一个很大的星体——Naju，上面载满了各种各样希奇古怪的生命。在前往地球的遥远的旅途中，这些生命快速繁衍，数目成倍地增长，而且也变得越来越邪恶，整个Naju星球都布满着这些邪恶的生命。然而，在这个复杂星球的内部，却是一个自我毁灭系统。一旦触发，这个自我毁灭系统的威力足以让这个星球在到达地球之前化为灰烬。现在你的任务就潜入Naju的最深处，触发这个系统并毁灭这个来自外星的邪恶星体。你现在就是地球的守护者，而你的事迹也将成为守护者的传说。游戏秘籍：音乐测试，按住A+B键后，再按复位键（软件重置）即可进入音乐测试界面（←→选择曲子、↓试听、↑静音）；飞行模式密码，美版进入PASSWORD项后输入“TGL”， 日版进入PASSWORD项后输入“えいえるじぃ”；超级密码，がぎよぺ ごろじぽ ずえんほ ただみよ でふんほ ぴろくぐ もぞどぢ ろみつよ；故障关，进入PASSWORD项后输入全是“こ”就可以了；一次拿走商店里三个物品，按住START键（拿的全程按住不放），按SELECT键二次，就可以拿了（这个秘籍只对英文版有效）。</desc>
+		<desc>动作与射击结合的冒险游戏。玩家在迷宫区域探索、解谜并寻找装备，也会进入飞行射击关卡迎战敌人。游戏包含多个区域和多种附加武器。</desc>
 		<image>./FC hack/media/嘉蒂外传/boxFront.jpg</image>
 		<video>./FC hack/media/嘉蒂外传/video.mp4</video>
 		<sortname>00246</sortname>
@@ -706,7 +706,7 @@
 	<game>
 		<path>./FC hack/圣斗士星矢-黄金传说完结篇.zip</path>
 		<name>S - 圣斗士星矢-黄金传说完结篇</name>
-		<desc>HP及MP999不减，↑+选择键可浮空</desc>
+		<desc>HP和MP固定为999；按↑+SELECT可让角色浮空。</desc>
 		<image>./FC hack/media/圣斗士星矢-黄金传说完结篇/boxFront.jpg</image>
 		<video>./FC hack/media/圣斗士星矢-黄金传说完结篇/video.mp4</video>
 		<sortname>00480</sortname>
@@ -714,7 +714,7 @@
 	<game>
 		<path>./FC hack/圣铃传说.zip</path>
 		<name>S - 圣铃传说</name>
-		<desc>《圣铃传说》是TAITO在FC晚期推出的正统动作游戏，有着相当高的素质，堪称是FC晚期的同类代表作。游戏中玩家可以使用4名主角，分别是人类少年、飞龙、石像人和老鼠，他们各自有着不同的特长：人类少年的能力平均，飞龙可以飞行，石像人速度缓慢但耐力强，老鼠动作灵活而且可以爬墙。玩家需要先分别使用他们通过各自的版面到国王那里聚齐，然后才会开始真正的合力冒险。游戏讲述的是某天魔王从封印中复活，世界将面临被魔王征服的危机，国王派出军队讨伐未果，唯有召集异能之士来帮忙对抗魔王。游戏秘籍：第3关的隐藏关（坐大螃蟹），打第3关的水BOSS的时候，往下跳即可进入隐藏关，简易难度或普通难度均可；第7关之后的条件关（冰冻城堡），第7关（绿骷髅BOSS之后那一关），如果通关时男孩的身上有血瓶，就能多打一关冰冻城堡，通关后会接第8关。关卡密码：01开始，4WHB，1SEK，?2KC，7XGN；01开始（简易难度4倍血，普通难度2倍血，有血瓶），YUK1，H1R0，40N7，K7W6；02开始，AK5O，HH1A，BN&amp;S，KK7B；03b开始（隐藏关第2小关），KO0H，TRY5，NS6K，ZW4&amp;；04开始，ZGOM，SONN，5JSQ，XSRR；06开始，VKRA，XJPP，1NWB，3MTT；07开始，LFB5，SAMM，PHC&amp;，XBQQ；07a开始（条件关），QJ2Y，C0FI，VM84，D6HL；08开始，MIST，4WDH，QLXZ，?2FK；09开始，BITP，ERIF，CLZT，GWLH；10开始，G0W4，B3WH，J62?，C92K；11开始，CLUX，ELIF，DP03，GPLH；11BOSS，YUK0，2KAS，40N6，8NBX；12开始，5555，GN0L，&amp;&amp;&amp;&amp;，JR6P；13开始，没有，AK1T，没有，BN7Z；14开始，没有，UTT0，没有，0ZZ6；14BOSS，没有，KUMA，没有，N0QB；15开始，没有，43JR，没有，?9MW。</desc>
+		<desc>动作冒险游戏。玩家需要分别操控人类少年、飞龙、石像人和老鼠，通过各自擅长的关卡，之后再合作展开冒险。四名角色拥有不同的移动和战斗能力。</desc>
 		<image>./FC hack/media/圣铃传说/boxFront.jpg</image>
 		<video>./FC hack/media/圣铃传说/video.mp4</video>
 		<sortname>00858</sortname>
@@ -722,7 +722,7 @@
 	<game>
 		<path>./FC hack/圣魔术师.zip</path>
 		<name>S - 圣魔术师</name>
-		<desc>HP MP 命数不减</desc>
+		<desc>HP、MP和命数均不会减少。</desc>
 		<image>./FC hack/media/圣魔术师/boxFront.jpg</image>
 		<video>./FC hack/media/圣魔术师/video.mp4</video>
 		<sortname>00496</sortname>
@@ -730,7 +730,7 @@
 	<game>
 		<path>./FC hack/地底探险.zip</path>
 		<name>D - 地底探险</name>
-		<desc>不死，但摔落下去容易造成卡关。</desc>
+		<desc>不死；但从高处跌落时可能造成卡关。</desc>
 		<image>./FC hack/media/地底探险/boxFront.jpg</image>
 		<video>./FC hack/media/地底探险/video.mp4</video>
 		<sortname>00144</sortname>
@@ -738,7 +738,7 @@
 	<game>
 		<path>./FC hack/地狱极乐丸.zip</path>
 		<name>D - 地狱极乐丸</name>
-		<desc>《地狱极乐丸》由HAL于1990年制作发行的动作过关游戏，讲述一位红头发少年来拯救地球的故事。游戏中，主角利用一头红发攻击敌兵的方式当时非常引人注目，吊在横梁上跳跃前进的操作感也相当顺畅，是当时流行的动作游戏之一。环境—地球，时间：2056—未来，持续暴走的病毒入侵了保护整个星球的防御计算机，此时有一位孤独的志愿者挺身而出独自面对病毒～这个勇敢的战士的身体结构由尚未经过测试的图像传输系统进行了转换，接着他变成原始数据并传输到计算机电路中，变成一个不可思议的英雄～量子级别的战斗机器！6个富具挑战性的关卡，无与伦比的操控体验，以及令人惊讶的武器库，这些让本作成为一款很不错的游戏。</desc>
+		<desc>横版动作闯关游戏。控制红发少年使用头发攻击敌人，也可以抓住横梁摆荡和跳跃前进，逐步深入关卡并击败敌人。</desc>
 		<image>./FC hack/media/地狱极乐丸/boxFront.jpg</image>
 		<video>./FC hack/media/地狱极乐丸/video.mp4</video>
 		<sortname>00186</sortname>
@@ -746,7 +746,7 @@
 	<game>
 		<path>./FC hack/地球超人.zip</path>
 		<name>D - 地球超人</name>
-		<desc>无敌</desc>
+		<desc>无敌。</desc>
 		<image>./FC hack/media/地球超人/boxFront.jpg</image>
 		<video>./FC hack/media/地球超人/video.mp4</video>
 		<sortname>00178</sortname>
@@ -756,12 +756,12 @@
 		<name>T - 坦克大战 四人版</name>
 		<image>./FC hack/media/坦克大战可视化/boxFront.jpg</image>
 		<video>./FC hack/media/坦克大战可视化/video.mp4</video>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<desc>四人版坦克大战；可视化作弊菜单可在暂停后按SELECT开启。</desc>
 	</game>
 	<game>
 		<path>./FC hack/坦克大战可视化.zip</path>
 		<name>T - 坦克大战可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<desc>可视化作弊菜单：暂停后按SELECT开启。</desc>
 		<sortname>00879</sortname>
 		<image>./FC hack/media/坦克大战可视化/boxFront.jpg</image>
 		<video>./FC hack/media/坦克大战可视化/video.mp4</video>
@@ -770,7 +770,7 @@
 	<game>
 		<path>./FC hack/塞尔达传说.zip</path>
 		<name>S - 塞尔达传说</name>
-		<desc>中文，HP不减，碰到敌人后武器等级不减。</desc>
+		<desc>中文版；HP不会减少；碰到敌人后武器等级不会下降。</desc>
 		<image>./FC hack/media/塞尔达传说/boxFront.jpg</image>
 		<video>./FC hack/media/塞尔达传说/video.mp4</video>
 		<sortname>00837</sortname>
@@ -778,7 +778,7 @@
 	<game>
 		<path>./FC hack/壮志凌云.zip</path>
 		<name>Z - 壮志凌云</name>
-		<desc>导弹不减，命数自增</desc>
+		<desc>导弹数量不会减少；命数会自动增加。</desc>
 		<image>./FC hack/media/壮志凌云/boxFront.jpg</image>
 		<video>./FC hack/media/壮志凌云/video.mp4</video>
 		<sortname>00682</sortname>
@@ -786,7 +786,7 @@
 	<game>
 		<path>./FC hack/外星战将换人.zip</path>
 		<name>W - 外星战将换人</name>
-		<desc>选择键换人</desc>
+		<desc>按SELECT键可切换角色。</desc>
 		<image>./FC hack/media/外星战将换人/boxFront.jpg</image>
 		<video>./FC hack/media/外星战将换人/video.mp4</video>
 		<sortname>00574</sortname>
@@ -794,7 +794,7 @@
 	<game>
 		<path>./FC hack/外星战将无敌.zip</path>
 		<name>W - 外星战将无敌</name>
-		<desc>无敌，无限跳。↓+选择可自杀防止出现bug。</desc>
+		<desc>无敌；无限跳跃。若出现异常，可按↓+SELECT主动结束当前角色。</desc>
 		<image>./FC hack/media/外星战将无敌/boxFront.jpg</image>
 		<video>./FC hack/media/外星战将无敌/video.mp4</video>
 		<sortname>00575</sortname>
@@ -802,7 +802,7 @@
 	<game>
 		<path>./FC hack/大力工头阿源君1.zip</path>
 		<name>D - 大力工头阿源君1</name>
-		<desc>无限跳跃，命数不减，选择键可切换无敌。</desc>
+		<desc>无限跳跃；命数不会减少；按SELECT键可切换无敌状态。</desc>
 		<image>./FC hack/media/大力工头阿源君1/boxFront.jpg</image>
 		<video>./FC hack/media/大力工头阿源君1/video.mp4</video>
 		<sortname>00167</sortname>
@@ -810,7 +810,7 @@
 	<game>
 		<path>./FC hack/大力水手.zip</path>
 		<name>D - 大力水手</name>
-		<desc>《大力水手》是1983年FC发售时的三款首发游戏之一，另外两作则是《大金刚》和《大金刚2》。这三款游戏互相之间有着非常微妙的关系，且都出自宫本茂之手。按照宫本茂最初的设想，《大金刚》原本应该使用的是《大力水手》里的角色。《大力水手》的系列动画从1959年开始在日本电视台中播放，正好赶上50后宫本茂的童年。游戏快做好了，版权那边却出了问题，始终谈不下来。本来就是拿旧基板翻新的骗钱作品，自然是等不及版权谈妥。宫本茂不得不把做好的角色全部换掉，连菠菜也变成了锤子，这才有了任天堂的大明星——马里奥和大金刚。谈都谈下来了，总不能让同事的工作和版权费打水漂吧。在《大金刚》上市的次年，任天堂开始制作真正的《大力水手》。如果仔细比较《大金刚》和《大力水手》，就会发现初代马力欧和波派的形象是非常相似的，尤其是跑步时的动作。而马力欧的女友宝琳则几乎是奥利弗的翻版。只有布鲁托因为游戏玩法的关系，和大金刚没有太大相似之处。《大力水手》长度很短，一共只有三关，打完就是循环播放，难度上升。本作是个非典型的平台游戏，主角除了上楼梯以外无法跳跃。玩家只要捡齐奥利弗乱扔的东西就能过关。虽然只有三关，但《大力水手》的内容还算丰富，带有典型的任天堂风格。游戏故事讲述，水手波比的女友奥利弗不是今天被坏人抓去，就是明天在什么地方闯一个小祸，菠菜是大力水手波比的恩物，每到紧急关头，只要有罐头菠菜在手，就能给他无穷力量，解决一切难题。那个总是叨着麦秸烟斗的主角就是大力水手。大力水手只要吞下几罐菠菜，肌肉立即隆起，个子也迅速长高，那些老是想期负他的坏蛋就会对他怕得要死！正义总是在大力水手这边。</desc>
+		<desc>动作游戏。扮演大力水手在关卡中收集爱心等物品，躲避敌人并营救奥莉薇。根据收集进度完成每关目标。</desc>
 		<sortname>00173</sortname>
 		<image>./FC hack/media/大力水手/boxFront.jpg</image>
 		<video>./FC hack/media/大力水手/video.mp4</video>
@@ -818,7 +818,7 @@
 	<game>
 		<path>./FC hack/大坦克.zip</path>
 		<name>D - 大坦克</name>
-		<desc>《大坦克》，原名《铁胆坦克》,英译IRON TANK，国内一般叫大坦克/超级大坦克，是由SNK公司于1988年7月29日发行的一款闯关类游戏，游戏主角是美国的M4谢尔曼坦克，游戏背景是1944年6月5日，美军正在准备对诺曼底海岸的最后进攻，任务：建立滩头，突破前线，渗透并摧毁敌方总部。为了率先进行入侵，他们从命令单位88（一个称为“铁蛇”的秘密单位）中选择了保罗。保罗是一位经验丰富的退伍军人，接受过特种部队的培训，被称为“铁人”。但是，要想成功完成任务，保罗将需要驾驶美军最强大的战斗力量～坦克！</desc>
+		<desc>坦克动作射击游戏。驾驶坦克深入敌方阵地，摧毁敌军设施并营救战俘。可以离开坦克步行作战、寻找补给和强化装备。</desc>
 		<image>./FC hack/media/大坦克/boxFront.jpg</image>
 		<video>./FC hack/media/大坦克/video.mp4</video>
 		<sortname>00183</sortname>
