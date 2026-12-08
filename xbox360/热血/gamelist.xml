@@ -10,8 +10,8 @@
 	</game>
 	<game>
 		<path>./FC hack/1943汉化版.zip</path>
-		<name>1943 汉化版 无敌燃油不减</name>
-		<desc>无敌、燃油不减、分配点数9，飞机升级时的分配点每次都是9点。</desc>
+		<name>1943 汉化版 燃油不减无敌版</name>
+		<desc>修改说明（未实测）：燃油不减、无敌。无敌、燃油不减、分配点数9，飞机升级时的分配点每次都是9点。</desc>
 		<image>./FC hack/media/1943汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/1943汉化版/video.mp4</video>
 		<sortname>00236</sortname>
@@ -44,8 +44,8 @@
 	</game>
 	<game>
 		<path>./FC hack/JUJU传说.zip</path>
-		<name>JUJU传说 无敌无限跳</name>
-		<desc>无敌，无限跳</desc>
+		<name>JUJU传说 无限跳无敌版</name>
+		<desc>修改说明（未实测）：无限跳、无敌。无敌，无限跳</desc>
 		<image>./FC hack/media/JUJU传说/boxFront.jpg</image>
 		<video>./FC hack/media/JUJU传说/video.mp4</video>
 		<sortname>00750</sortname>
@@ -122,8 +122,8 @@
 	</game>
 	<game>
 		<path>./FC hack/三目童子汉化版1.zip</path>
-		<name>三目童子1 汉化版 全武器无敌</name>
-		<desc>无敌、初始全武器、死亡后武器不掉落。PS：普通模式下悬崖营救的天人鸟使用后需要再次购买。</desc>
+		<name>三目童子1 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌、初始全武器、死亡后武器不掉落。PS：普通模式下悬崖营救的天人鸟使用后需要再次购买。</desc>
 		<sortname>00864</sortname>
 		<image>./FC hack/media/三目童子汉化版1/boxFront.jpg</image>
 		<video>./FC hack/media/三目童子汉化版1/video.mp4</video>
@@ -131,7 +131,7 @@
 	</game>
 	<game>
 		<path>./FC hack/三目童子汉化版2.zip</path>
-		<name>三目童子2 汉化版 无敌版</name>
+		<name>三目童子2 汉化版</name>
 		<desc>1、开始画面处按1P的A+B键开启选关模式；2、开始画面处按1P的SELECT键进入调试模式；3、按START进入游戏瞬间，随意按住或连续按任意键就可以加钱；4、初始直接拥有所有道具，摔死后需要重新购买道具。5、无限命；6、使箭瞬发。7、无敌；注：如果先用SELECT键进入调试模式再退出后，请使用左右方向键选难度再按START键进入游戏！避免进错游戏难度模式。</desc>
 		<sortname>00865</sortname>
 		<image>./FC hack/media/三目童子汉化版2/boxFront.jpg</image>
@@ -140,8 +140,8 @@
 	</game>
 	<game>
 		<path>./FC hack/三目童子超级版.zip</path>
-		<name>三目童子超级版 无敌无限跳</name>
-		<desc>HP不减，无限跳，拥有全部装备，选择键切换全屏攻击。</desc>
+		<name>三目童子超级版 锁血无限跳版</name>
+		<desc>修改说明（未实测）：锁血、无限跳。HP不减，无限跳，拥有全部装备，选择键切换全屏攻击。</desc>
 		<sortname>00863</sortname>
 		<image>./FC hack/media/三目童子超级版/boxFront.jpg</image>
 		<video>./FC hack/media/三目童子超级版/video.mp4</video>
@@ -158,8 +158,8 @@
 	</game>
 	<game>
 		<path>./FC hack/上尉密令.zip</path>
-		<name>上尉密令 无敌版</name>
-		<desc>HP不减</desc>
+		<name>上尉密令 锁血版</name>
+		<desc>修改说明（未实测）：锁血。HP不减</desc>
 		<image>./FC hack/media/上尉密令/boxFront.jpg</image>
 		<video>./FC hack/media/上尉密令/video.mp4</video>
 		<sortname>00509</sortname>
@@ -182,8 +182,8 @@
 	</game>
 	<game>
 		<path>./FC hack/中东战争汉化版.zip</path>
-		<name>中东战争 汉化版 无敌火力Max</name>
-		<desc>无敌、火力Max，增加的是透明无敌效果。</desc>
+		<name>中东战争 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌、火力Max，增加的是透明无敌效果。</desc>
 		<image>./FC hack/media/中东战争汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/中东战争汉化版/video.mp4</video>
 		<sortname>00658</sortname>
@@ -230,8 +230,8 @@
 	</game>
 	<game>
 		<path>./FC hack/亚当斯一家.zip</path>
-		<name>亚当斯一家 无敌无限跳</name>
-		<desc>无敌，自带竹蜻蜓无限跳，命数无限</desc>
+		<name>亚当斯一家 无敌无限跳命版</name>
+		<desc>修改说明（未实测）：无限跳、无敌。无敌，自带竹蜻蜓无限跳，命数无限</desc>
 		<image>./FC hack/media/亚当斯一家/boxFront.jpg</image>
 		<video>./FC hack/media/亚当斯一家/video.mp4</video>
 		<sortname>00608</sortname>
@@ -246,8 +246,8 @@
 	</game>
 	<game>
 		<path>./FC hack/人间兵器汉化版.zip</path>
-		<name>人间兵器汉化版 HP不减</name>
-		<desc>体力不减、子弹不减，此游戏没有无敌设定，因此体力不减等同于无敌，被枪打中也不会死。</desc>
+		<name>人间兵器 汉化弹药无限无敌版</name>
+		<desc>修改说明（未实测）：弹药无限、无敌。体力不减、子弹不减，此游戏没有无敌设定，因此体力不减等同于无敌，被枪打中也不会死。</desc>
 		<image>./FC hack/media/人间兵器汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/人间兵器汉化版/video.mp4</video>
 		<sortname>00464</sortname>
@@ -294,8 +294,8 @@
 	</game>
 	<game>
 		<path>./FC hack/兔宝宝1汉化版.zip</path>
-		<name>兔宝宝1汉化版 无敌版</name>
-		<desc>无敌、POW不减，增加的是透明无敌效果，游戏结局有轻微花屏抖动Bug。</desc>
+		<name>兔宝宝1 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌、POW不减，增加的是透明无敌效果，游戏结局有轻微花屏抖动Bug。</desc>
 		<sortname>00520</sortname>
 		<image>./FC hack/media/兔宝宝1汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/兔宝宝1汉化版/video.mp4</video>
@@ -310,16 +310,16 @@
 	</game>
 	<game>
 		<path>./FC hack/兔宝宝2汉化版.zip</path>
-		<name>兔宝宝2 汉化版 无敌时间不减</name>
-		<desc>血槽不减、时间不减、碰碰车Pow不减，无敌状态下城堡关卡有进不了门的Bug，因此放弃。</desc>
+		<name>兔宝宝2 汉化锁血版</name>
+		<desc>修改说明（未实测）：锁血。血槽不减、时间不减、碰碰车Pow不减，无敌状态下城堡关卡有进不了门的Bug，因此放弃。</desc>
 		<image>./FC hack/media/兔宝宝2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/兔宝宝2汉化版/video.mp4</video>
 		<sortname>00521</sortname>
 	</game>
 	<game>
 		<path>./FC hack/六三四之剑.zip</path>
-		<name>六三四之剑 无敌最强剑术</name>
-		<desc>选择键+↑，命数不减，HP不减，最强剑术，跑跳加强</desc>
+		<name>六三四之剑 无限命 锁血无限命版</name>
+		<desc>修改说明（未实测）：锁血、无限命。选择键+↑，命数不减，HP不减，最强剑术，跑跳加强</desc>
 		<image>./FC hack/media/六三四之剑/boxFront.jpg</image>
 		<video>./FC hack/media/六三四之剑/video.mp4</video>
 		<sortname>00347</sortname>
@@ -358,8 +358,8 @@
 	</game>
 	<game>
 		<path>./FC hack/冒险岛1无敌版.zip</path>
-		<name>冒险岛1 无敌时间不减</name>
-		<desc>无敌，时间不减</desc>
+		<name>冒险岛1 无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌，时间不减</desc>
 		<image>./FC hack/media/冒险岛1无敌版/boxFront.jpg</image>
 		<video>./FC hack/media/冒险岛1无敌版/video.mp4</video>
 		<sortname>00784</sortname>
@@ -367,8 +367,8 @@
 	</game>
 	<game>
 		<path>./FC hack/冒险岛1汉化版.zip</path>
-		<name>冒险岛1 汉化版 无敌无限跳</name>
-		<desc>无敌、生命不减、时间不减、火力Max、无限跳、滑板无效。此版有两处Bug：1、要跳跃触碰仙子蛋，不然人物模型会消失，2、Boos战时触碰Boos身体会卡关。</desc>
+		<name>冒险岛1 汉化锁血无限命版</name>
+		<desc>修改说明（未实测）：锁血、无限命。无敌、生命不减、时间不减、火力Max、无限跳、滑板无效。此版有两处Bug：1、要跳跃触碰仙子蛋，不然人物模型会消失，2、Boos战时触碰Boos身体会卡关。</desc>
 		<sortname>00777</sortname>
 		<image>./FC hack/media/冒险岛1汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/冒险岛1汉化版/video.mp4</video>
@@ -376,24 +376,24 @@
 	</game>
 	<game>
 		<path>./FC hack/冒险岛2换龙版.zip</path>
-		<name>冒险岛2换龙版</name>
-		<desc>选择键换龙，选择键+↑命数无限，选择键+↓龙不死，选择键+←时间无限。</desc>
+		<name>冒险岛2换龙版 按键换龙 无敌版</name>
+		<desc>修改说明（未实测）：无敌。选择键换龙，选择键+↑命数无限，选择键+↓龙不死，选择键+←时间无限。</desc>
 		<image>./FC hack/media/冒险岛2换龙版/boxFront.jpg</image>
 		<video>./FC hack/media/冒险岛2换龙版/video.mp4</video>
 		<sortname>00781</sortname>
 	</game>
 	<game>
 		<path>./FC hack/冒险岛2无敌版.zip</path>
-		<name>冒险岛2 无敌全屏攻击</name>
-		<desc>无敌，全屏攻击，无限跳。</desc>
+		<name>冒险岛2 无限跳全屏攻版</name>
+		<desc>修改说明（未实测）：无限跳、全屏攻。无敌，全屏攻击，无限跳。</desc>
 		<image>./FC hack/media/冒险岛2无敌版/boxFront.jpg</image>
 		<video>./FC hack/media/冒险岛2无敌版/video.mp4</video>
 		<sortname>00785</sortname>
 	</game>
 	<game>
 		<path>./FC hack/冒险岛2汉化版.zip</path>
-		<name>冒险岛2 汉化版 无敌时间不减</name>
-		<desc>无敌、时间不减，此版时间不减不影响过关结算。</desc>
+		<name>冒险岛2 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌、时间不减，此版时间不减不影响过关结算。</desc>
 		<sortname>00778</sortname>
 		<image>./FC hack/media/冒险岛2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/冒险岛2汉化版/video.mp4</video>
@@ -401,8 +401,8 @@
 	</game>
 	<game>
 		<path>./FC hack/冒险岛3可视化.zip</path>
-		<name>冒险岛3可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<name>冒险岛3 可视化版</name>
+		<desc>修改说明（未实测）：可视化。可视化可在暂停后按选择键，开启作弊选项。</desc>
 		<sortname>00782</sortname>
 		<image>./FC hack/media/冒险岛3可视化/boxFront.jpg</image>
 		<video>./FC hack/media/冒险岛3可视化/video.mp4</video>
@@ -413,16 +413,16 @@
 	</game>
 	<game>
 		<path>./FC hack/冒险岛3汉化版.zip</path>
-		<name>冒险岛3 汉化版 可切无敌</name>
-		<desc>无敌、时间不减、按Start关闭无敌（只限本关卡有效），Boos战时触碰Boos身体无敌会无效，最终Boos打败后跳入飞碟前，必须关闭无敌，不然会卡结局。</desc>
+		<name>冒险岛3 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌、时间不减、按Start关闭无敌（只限本关卡有效），Boos战时触碰Boos身体无敌会无效，最终Boos打败后跳入飞碟前，必须关闭无敌，不然会卡结局。</desc>
 		<sortname>00779</sortname>
 		<image>./FC hack/media/冒险岛3汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/冒险岛3汉化版/video.mp4</video>
 	</game>
 	<game>
 		<path>./FC hack/冒险岛4可视化.zip</path>
-		<name>冒险岛4可视化</name>
-		<desc>该游戏可视化和其它游戏不一样，需要先按选择键，再按开始键，开启作弊选项。</desc>
+		<name>冒险岛4 可视化版</name>
+		<desc>修改说明（未实测）：可视化。该游戏可视化和其它游戏不一样，需要先按选择键，再按开始键，开启作弊选项。</desc>
 		<sortname>00783</sortname>
 		<image>./FC hack/media/冒险岛4可视化/boxFront.jpg</image>
 		<video>./FC hack/media/冒险岛4可视化/video.mp4</video>
@@ -430,8 +430,8 @@
 	</game>
 	<game>
 		<path>./FC hack/冒险岛4汉化版.zip</path>
-		<name>冒险岛4汉化版 无敌版</name>
-		<desc>无敌、水果数7，水果数7个可以在玩小游戏时占尽优势，吃了五角星会有透明后变不回实体的Bug。</desc>
+		<name>冒险岛4 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌、水果数7，水果数7个可以在玩小游戏时占尽优势，吃了五角星会有透明后变不回实体的Bug。</desc>
 		<sortname>00780</sortname>
 		<image>./FC hack/media/冒险岛4汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/冒险岛4汉化版/video.mp4</video>
@@ -439,16 +439,16 @@
 	</game>
 	<game>
 		<path>./FC hack/凯蒂猫冒险.zip</path>
-		<name>凯蒂猫冒险 无敌无限跳</name>
-		<desc>无敌无限跳</desc>
+		<name>凯蒂猫冒险 无限跳无敌版</name>
+		<desc>修改说明（未实测）：无限跳、无敌。无敌无限跳</desc>
 		<image>./FC hack/media/凯蒂猫冒险/boxFront.jpg</image>
 		<video>./FC hack/media/凯蒂猫冒险/video.mp4</video>
 		<sortname>00280</sortname>
 	</game>
 	<game>
 		<path>./FC hack/列车寻宝.zip</path>
-		<name>列车寻宝 无敌最强状态</name>
-		<desc>无敌，初始最强，命数不减，时间不减。</desc>
+		<name>列车寻宝 初始最强 无限命无敌版</name>
+		<desc>修改说明（未实测）：无限命、无敌。无敌，初始最强，命数不减，时间不减。</desc>
 		<image>./FC hack/media/列车寻宝/boxFront.jpg</image>
 		<video>./FC hack/media/列车寻宝/video.mp4</video>
 		<sortname>00312</sortname>
@@ -487,8 +487,8 @@
 	</game>
 	<game>
 		<path>./FC hack/加州提子.zip</path>
-		<name>加州提子 可切无敌无限跳</name>
-		<desc>选择键切无敌，可能不成功，需多按几次。无限跳，命数不减。</desc>
+		<name>加州提子 无限跳命 无限命无限跳版</name>
+		<desc>修改说明（未实测）：无限命、无限跳。选择键切无敌，可能不成功，需多按几次。无限跳，命数不减。</desc>
 		<image>./FC hack/media/加州提子/boxFront.jpg</image>
 		<video>./FC hack/media/加州提子/video.mp4</video>
 		<sortname>00279</sortname>
@@ -503,8 +503,8 @@
 	</game>
 	<game>
 		<path>./FC hack/加纳战机汉化版.zip</path>
-		<name>加纳战机汉化版 无限炸弹</name>
-		<desc>无敌，无限炸弹。</desc>
+		<name>加纳战机 汉化炸弹无限无敌版</name>
+		<desc>修改说明（未实测）：炸弹无限、无敌。无敌，无限炸弹。</desc>
 		<image>./FC hack/media/加纳战机汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/加纳战机汉化版/video.mp4</video>
 		<sortname>00754</sortname>
@@ -519,8 +519,8 @@
 	</game>
 	<game>
 		<path>./FC hack/北斗神拳2.zip</path>
-		<name>北斗神拳2 无敌最强状态</name>
-		<desc>HP不减，最强状态</desc>
+		<name>北斗神拳2 锁血版</name>
+		<desc>修改说明（未实测）：锁血。HP不减，最强状态</desc>
 		<image>./FC hack/media/北斗神拳2/boxFront.jpg</image>
 		<video>./FC hack/media/北斗神拳2/video.mp4</video>
 		<sortname>00031</sortname>
@@ -544,8 +544,8 @@
 	</game>
 	<game>
 		<path>./FC hack/双截龙2可视化.zip</path>
-		<name>双截龙2可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。 暂停后↑+b存档，↓+b读档。</desc>
+		<name>双截龙2 可视化版</name>
+		<desc>修改说明（未实测）：可视化。可视化可在暂停后按选择键，开启作弊选项。 暂停后↑+b存档，↓+b读档。</desc>
 		<sortname>00855</sortname>
 		<image>./FC hack/media/双截龙2可视化/boxFront.jpg</image>
 		<video>./FC hack/media/双截龙2可视化/video.mp4</video>
@@ -553,8 +553,8 @@
 	</game>
 	<game>
 		<path>./FC hack/双截龙2汉化版.zip</path>
-		<name>双截龙2 汉化版 无敌生命不减</name>
-		<desc>无敌、生命不减，增加的是透明无敌效果，被擒拿抓住后还是会受伤。</desc>
+		<name>双截龙2 汉化锁血无限命版</name>
+		<desc>修改说明（未实测）：锁血、无限命。无敌、生命不减，增加的是透明无敌效果，被擒拿抓住后还是会受伤。</desc>
 		<image>./FC hack/media/双截龙2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/双截龙2汉化版/video.mp4</video>
 		<sortname>00853</sortname>
@@ -578,8 +578,8 @@
 	</game>
 	<game>
 		<path>./FC hack/双截龙3可视化.zip</path>
-		<name>双截龙3可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<name>双截龙3 可视化版</name>
+		<desc>修改说明（未实测）：可视化。可视化可在暂停后按选择键，开启作弊选项。</desc>
 		<sortname>00856</sortname>
 		<image>./FC hack/media/双截龙3可视化/boxFront.jpg</image>
 		<video>./FC hack/media/双截龙3可视化/video.mp4</video>
@@ -587,8 +587,8 @@
 	</game>
 	<game>
 		<path>./FC hack/双截龙3汉化版.zip</path>
-		<name>双截龙3 汉化版 无敌武器不减</name>
-		<desc>无敌、血槽不减、武器数不减，增加的是透明无敌效果。</desc>
+		<name>双截龙3 汉化锁血版</name>
+		<desc>修改说明（未实测）：锁血。无敌、血槽不减、武器数不减，增加的是透明无敌效果。</desc>
 		<image>./FC hack/media/双截龙3汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/双截龙3汉化版/video.mp4</video>
 		<sortname>00854</sortname>
@@ -604,7 +604,7 @@
 	<game>
 		<path>./FC hack/双鹰.zip</path>
 		<name>双鹰 无敌版</name>
-		<desc>无敌</desc>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<image>./FC hack/media/双鹰/boxFront.jpg</image>
 		<video>./FC hack/media/双鹰/video.mp4</video>
 		<sortname>00510</sortname>
@@ -619,8 +619,8 @@
 	</game>
 	<game>
 		<path>./FC hack/古巴英雄汉化版.zip</path>
-		<name>古巴英雄 汉化版 无敌坦克不爆</name>
-		<desc>无敌、坦克时间不减，增加的是透明无敌效果，驾驶的坦克也不会自爆。</desc>
+		<name>古巴英雄 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌、坦克时间不减，增加的是透明无敌效果，驾驶的坦克也不会自爆。</desc>
 		<image>./FC hack/media/古巴英雄汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/古巴英雄汉化版/video.mp4</video>
 		<sortname>00693</sortname>
@@ -655,8 +655,8 @@
 	</game>
 	<game>
 		<path>./FC hack/合金风暴.zip</path>
-		<name>合金风暴 无敌无限跳</name>
-		<desc>无敌，无限跳</desc>
+		<name>合金风暴 无限跳无敌版</name>
+		<desc>修改说明（未实测）：无限跳、无敌。无敌，无限跳</desc>
 		<image>./FC hack/media/合金风暴/boxFront.jpg</image>
 		<video>./FC hack/media/合金风暴/video.mp4</video>
 		<sortname>00736</sortname>
@@ -719,16 +719,16 @@
 	</game>
 	<game>
 		<path>./FC hack/圣魔术师.zip</path>
-		<name>圣魔术师 无限命</name>
-		<desc>HP MP 命数不减</desc>
+		<name>圣魔术师 三项不减 无限命版</name>
+		<desc>修改说明（未实测）：无限命。HP MP 命数不减</desc>
 		<image>./FC hack/media/圣魔术师/boxFront.jpg</image>
 		<video>./FC hack/media/圣魔术师/video.mp4</video>
 		<sortname>00496</sortname>
 	</game>
 	<game>
 		<path>./FC hack/地底探险.zip</path>
-		<name>地底探险</name>
-		<desc>不死，但摔落下去容易造成卡关。</desc>
+		<name>地底探险 无敌版</name>
+		<desc>修改说明（未实测）：无敌。不死，但摔落下去容易造成卡关。</desc>
 		<image>./FC hack/media/地底探险/boxFront.jpg</image>
 		<video>./FC hack/media/地底探险/video.mp4</video>
 		<sortname>00144</sortname>
@@ -744,22 +744,22 @@
 	<game>
 		<path>./FC hack/地球超人.zip</path>
 		<name>地球超人 无敌版</name>
-		<desc>无敌</desc>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<image>./FC hack/media/地球超人/boxFront.jpg</image>
 		<video>./FC hack/media/地球超人/video.mp4</video>
 		<sortname>00178</sortname>
 	</game>
 	<game>
 		<path>./FC hack/坦克大战 四人版.nes</path>
-		<name>坦克大战 四人可视化版</name>
+		<name>坦克大战 四人版 可视化版</name>
 		<image>./FC hack/media/坦克大战可视化/boxFront.jpg</image>
 		<video>./FC hack/media/坦克大战可视化/video.mp4</video>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<desc>修改说明（未实测）：可视化。可视化可在暂停后按选择键，开启作弊选项。</desc>
 	</game>
 	<game>
 		<path>./FC hack/坦克大战可视化.zip</path>
-		<name>坦克大战可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<name>坦克大战 可视化版</name>
+		<desc>修改说明（未实测）：可视化。可视化可在暂停后按选择键，开启作弊选项。</desc>
 		<sortname>00879</sortname>
 		<image>./FC hack/media/坦克大战可视化/boxFront.jpg</image>
 		<video>./FC hack/media/坦克大战可视化/video.mp4</video>
@@ -767,8 +767,8 @@
 	</game>
 	<game>
 		<path>./FC hack/塞尔达传说.zip</path>
-		<name>塞尔达传说 汉化版 HP不减</name>
-		<desc>中文，HP不减，碰到敌人后武器等级不减。</desc>
+		<name>塞尔达传说 锁血版</name>
+		<desc>修改说明（未实测）：锁血。中文，HP不减，碰到敌人后武器等级不减。</desc>
 		<image>./FC hack/media/塞尔达传说/boxFront.jpg</image>
 		<video>./FC hack/media/塞尔达传说/video.mp4</video>
 		<sortname>00837</sortname>
@@ -791,16 +791,16 @@
 	</game>
 	<game>
 		<path>./FC hack/外星战将无敌.zip</path>
-		<name>外星战将 无敌无限跳</name>
-		<desc>无敌，无限跳。↓+选择可自杀防止出现bug。</desc>
+		<name>外星战将 无限跳无敌版</name>
+		<desc>修改说明（未实测）：无限跳、无敌。无敌，无限跳。↓+选择可自杀防止出现bug。</desc>
 		<image>./FC hack/media/外星战将无敌/boxFront.jpg</image>
 		<video>./FC hack/media/外星战将无敌/video.mp4</video>
 		<sortname>00575</sortname>
 	</game>
 	<game>
 		<path>./FC hack/大力工头阿源君1.zip</path>
-		<name>大力工头阿源君1 无限跳</name>
-		<desc>无限跳跃，命数不减，选择键可切换无敌。</desc>
+		<name>大力工头阿源君1 无限命无限跳版</name>
+		<desc>修改说明（未实测）：无限命、无限跳。无限跳跃，命数不减，选择键可切换无敌。</desc>
 		<image>./FC hack/media/大力工头阿源君1/boxFront.jpg</image>
 		<video>./FC hack/media/大力工头阿源君1/video.mp4</video>
 		<sortname>00167</sortname>
@@ -831,8 +831,8 @@
 	</game>
 	<game>
 		<path>./FC hack/大蜜蜂无敌汉化版.zip</path>
-		<name>大蜜蜂 汉化版 无敌</name>
-		<desc>无敌</desc>
+		<name>大蜜蜂 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<image>./FC hack/media/大蜜蜂无敌汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/大蜜蜂无敌汉化版/video.mp4</video>
 		<sortname>00176</sortname>
@@ -848,15 +848,15 @@
 	<game>
 		<path>./FC hack/大金刚1.zip</path>
 		<name>大金刚1 无敌版</name>
-		<desc>无敌</desc>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<sortname>00154</sortname>
 		<image>./FC hack/media/大金刚1/boxFront.jpg</image>
 		<video>./FC hack/media/大金刚1/video.mp4</video>
 	</game>
 	<game>
 		<path>./FC hack/大金刚1汉化版.zip</path>
-		<name>大金刚1 汉化版 无敌版</name>
-		<desc>生命不减、无敌，增加的是透明无敌效果。</desc>
+		<name>大金刚1 汉化锁血无限命版</name>
+		<desc>修改说明（未实测）：锁血、无限命。生命不减、无敌，增加的是透明无敌效果。</desc>
 		<sortname>00158</sortname>
 		<image>./FC hack/media/大金刚1汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/大金刚1汉化版/video.mp4</video>
@@ -864,15 +864,15 @@
 	<game>
 		<path>./FC hack/大金刚2.zip</path>
 		<name>大金刚2 无敌版</name>
-		<desc>无敌</desc>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<sortname>00155</sortname>
 		<image>./FC hack/media/大金刚2/boxFront.jpg</image>
 		<video>./FC hack/media/大金刚2/video.mp4</video>
 	</game>
 	<game>
 		<path>./FC hack/大金刚2汉化版.zip</path>
-		<name>大金刚2 汉化版 无敌版</name>
-		<desc>生命不减、无敌，增加的是透明无敌效果。</desc>
+		<name>大金刚2 汉化锁血无限命版</name>
+		<desc>修改说明（未实测）：锁血、无限命。生命不减、无敌，增加的是透明无敌效果。</desc>
 		<sortname>00159</sortname>
 		<image>./FC hack/media/大金刚2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/大金刚2汉化版/video.mp4</video>
@@ -880,22 +880,22 @@
 	<game>
 		<path>./FC hack/大金刚3.zip</path>
 		<name>大金刚3 无敌版</name>
-		<desc>无敌</desc>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<sortname>00156</sortname>
 		<image>./FC hack/media/大金刚3/boxFront.jpg</image>
 		<video>./FC hack/media/大金刚3/video.mp4</video>
 	</game>
 	<game>
 		<path>./FC hack/大金刚3汉化版.zip</path>
-		<name>大金刚3汉化版 无敌版</name>
-		<desc>无敌、红色子弹，修复红色子弹在第三关之后会消失的Bug。</desc>
+		<name>大金刚3 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌、红色子弹，修复红色子弹在第三关之后会消失的Bug。</desc>
 		<sortname>00160</sortname>
 		<image>./FC hack/media/大金刚3汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/大金刚3汉化版/video.mp4</video>
 	</game>
 	<game>
 		<path>./FC hack/天使之翼2汉化版.zip</path>
-		<name>天使之翼2汉化版 体力不减</name>
+		<name>天使之翼2 汉化版</name>
 		<desc>体力不减、经验共享，修改器已经完美，无需再修改，一人升级全队有效。</desc>
 		<image>./FC hack/media/天使之翼2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/天使之翼2汉化版/video.mp4</video>
@@ -927,8 +927,8 @@
 	</game>
 	<game>
 		<path>./FC hack/宇宙巡航机2汉化版.zip</path>
-		<name>宇宙巡航机2 汉化版 无敌火力全满</name>
-		<desc>无敌、生命不减、能力Max，增加的是透明无敌效果，初始火力Max僚机Max速度Max。</desc>
+		<name>宇宙巡航机2 汉化锁血无限命版</name>
+		<desc>修改说明（未实测）：锁血、无限命。无敌、生命不减、能力Max，增加的是透明无敌效果，初始火力Max僚机Max速度Max。</desc>
 		<image>./FC hack/media/宇宙巡航机2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/宇宙巡航机2汉化版/video.mp4</video>
 		<sortname>00911</sortname>
@@ -959,16 +959,16 @@
 	</game>
 	<game>
 		<path>./FC hack/小魔女皮皮.zip</path>
-		<name>小魔女皮皮 受伤无敌</name>
-		<desc>受到伤害后无敌</desc>
+		<name>小魔女皮皮 无敌版</name>
+		<desc>修改说明（未实测）：无敌。受到伤害后无敌</desc>
 		<image>./FC hack/media/小魔女皮皮/boxFront.jpg</image>
 		<video>./FC hack/media/小魔女皮皮/video.mp4</video>
 		<sortname>00594</sortname>
 	</game>
 	<game>
 		<path>./FC hack/小魔怪2.zip</path>
-		<name>小魔怪2 HP不减</name>
-		<desc>HP不减，气球无限</desc>
+		<name>小魔怪2 锁血版</name>
+		<desc>修改说明（未实测）：锁血。HP不减，气球无限</desc>
 		<image>./FC hack/media/小魔怪2/boxFront.jpg</image>
 		<video>./FC hack/media/小魔怪2/video.mp4</video>
 		<sortname>00592</sortname>
@@ -999,16 +999,16 @@
 	</game>
 	<game>
 		<path>./FC hack/帝国战机汉化版.zip</path>
-		<name>帝国战机汉化版 无限炸弹</name>
-		<desc>无限炸弹</desc>
+		<name>帝国战机 汉化炸弹无限版</name>
+		<desc>修改说明（未实测）：炸弹无限。无限炸弹</desc>
 		<image>./FC hack/media/帝国战机汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/帝国战机汉化版/video.mp4</video>
 		<sortname>00152</sortname>
 	</game>
 	<game>
 		<path>./FC hack/平成天才.zip</path>
-		<name>平成天才 可切无敌无限跳</name>
-		<desc>选择键切无敌，无限跳。画面有花版，不影响玩。</desc>
+		<name>平成天才 无限跳无敌版</name>
+		<desc>修改说明（未实测）：无限跳、无敌。选择键切无敌，无限跳。画面有花版，不影响玩。</desc>
 		<image>./FC hack/media/平成天才/boxFront.jpg</image>
 		<video>./FC hack/media/平成天才/video.mp4</video>
 		<sortname>00431</sortname>
@@ -1023,24 +1023,24 @@
 	</game>
 	<game>
 		<path>./FC hack/影子传说汉化版.zip</path>
-		<name>影子传说汉化版 无敌版</name>
-		<desc>无敌、八方手里剑，黄色忍者服可以抵挡一次必杀攻击，因此等同于无敌效果。</desc>
+		<name>影子传说 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌、八方手里剑，黄色忍者服可以抵挡一次必杀攻击，因此等同于无敌效果。</desc>
 		<sortname>00902</sortname>
 		<image>./FC hack/media/影子传说汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/影子传说汉化版/video.mp4</video>
 	</game>
 	<game>
 		<path>./FC hack/影武者.zip</path>
-		<name>影武者 HP不减</name>
-		<desc>HP不减</desc>
+		<name>影武者 锁血版</name>
+		<desc>修改说明（未实测）：锁血。HP不减</desc>
 		<image>./FC hack/media/影武者/boxFront.jpg</image>
 		<video>./FC hack/media/影武者/video.mp4</video>
 		<sortname>00637</sortname>
 	</game>
 	<game>
 		<path>./FC hack/忍者刑警.zip</path>
-		<name>忍者刑警 HP不减</name>
-		<desc>HP不减</desc>
+		<name>忍者刑警 锁血版</name>
+		<desc>修改说明（未实测）：锁血。HP不减</desc>
 		<image>./FC hack/media/忍者刑警/boxFront.jpg</image>
 		<video>./FC hack/media/忍者刑警/video.mp4</video>
 		<sortname>00474</sortname>
@@ -1071,8 +1071,8 @@
 	</game>
 	<game>
 		<path>./FC hack/忍者神龟1汉化版.zip</path>
-		<name>忍者神龟1汉化版 无敌版</name>
-		<desc>无敌，道具无限，时间无限。</desc>
+		<name>忍者神龟1 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌，道具无限，时间无限。</desc>
 		<sortname>00828</sortname>
 		<image>./FC hack/media/忍者神龟1汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/忍者神龟1汉化版/video.mp4</video>
@@ -1087,16 +1087,16 @@
 	</game>
 	<game>
 		<path>./FC hack/忍者神龟2无敌.zip</path>
-		<name>忍者神龟2 无敌半屏攻</name>
-		<desc>无敌，半屏攻击</desc>
+		<name>忍者神龟2 无敌半屏攻版</name>
+		<desc>修改说明（未实测）：无敌。无敌，半屏攻击</desc>
 		<sortname>00832</sortname>
 		<image>./FC hack/media/忍者神龟2无敌/boxFront.jpg</image>
 		<video>./FC hack/media/忍者神龟2无敌/video.mp4</video>
 	</game>
 	<game>
 		<path>./FC hack/忍者神龟2汉化版.zip</path>
-		<name>忍者神龟2汉化版 无敌版</name>
-		<desc>体力不减、无敌，增加的是透明无敌效果（需要被打一次后生效）。</desc>
+		<name>忍者神龟2 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。体力不减、无敌，增加的是透明无敌效果（需要被打一次后生效）。</desc>
 		<sortname>00829</sortname>
 		<image>./FC hack/media/忍者神龟2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/忍者神龟2汉化版/video.mp4</video>
@@ -1111,23 +1111,23 @@
 	</game>
 	<game>
 		<path>./FC hack/忍者神龟3汉化版.zip</path>
-		<name>忍者神龟3汉化版 无敌版</name>
-		<desc>体力不减、必杀不减血、无敌，增加的是透明无敌效果（需要被打一次后生效）。</desc>
+		<name>忍者神龟3 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。体力不减、必杀不减血、无敌，增加的是透明无敌效果（需要被打一次后生效）。</desc>
 		<sortname>00830</sortname>
 		<image>./FC hack/media/忍者神龟3汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/忍者神龟3汉化版/video.mp4</video>
 	</game>
 	<game>
 		<path>./FC hack/忍者神龟格斗可视化.zip</path>
-		<name>忍者神龟格斗可视化</name>
-		<desc>可选boss，可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<name>忍者神龟格斗 可视化版</name>
+		<desc>修改说明（未实测）：可视化。可选boss，可视化可在暂停后按选择键，开启作弊选项。</desc>
 		<sortname>00827</sortname>
 		<image>./FC hack/media/忍者神龟格斗可视化/boxFront.jpg</image>
 		<video>./FC hack/media/忍者神龟格斗可视化/video.mp4</video>
 	</game>
 	<game>
 		<path>./FC hack/忍者神龟格斗汉化版.zip</path>
-		<name>忍者神龟格斗汉化版 血量不减</name>
+		<name>忍者神龟格斗 汉化版</name>
 		<desc>血量不减，时间不减，珠子无限。</desc>
 		<sortname>00826</sortname>
 		<image>./FC hack/media/忍者神龟格斗汉化版/boxFront.jpg</image>
@@ -1160,56 +1160,56 @@
 	</game>
 	<game>
 		<path>./FC hack/忍者龙剑传1可视化.zip</path>
-		<name>忍者龙剑传1可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<name>忍者龙剑传1 可视化版</name>
+		<desc>修改说明（未实测）：可视化。可视化可在暂停后按选择键，开启作弊选项。</desc>
 		<image>./FC hack/media/忍者龙剑传1可视化/boxFront.jpg</image>
 		<video>./FC hack/media/忍者龙剑传1可视化/video.mp4</video>
 		<sortname>00814</sortname>
 	</game>
 	<game>
 		<path>./FC hack/忍者龙剑传2可视化.zip</path>
-		<name>忍者龙剑传2可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<name>忍者龙剑传2 可视化版</name>
+		<desc>修改说明（未实测）：可视化。可视化可在暂停后按选择键，开启作弊选项。</desc>
 		<image>./FC hack/media/忍者龙剑传2可视化/boxFront.jpg</image>
 		<video>./FC hack/media/忍者龙剑传2可视化/video.mp4</video>
 		<sortname>00815</sortname>
 	</game>
 	<game>
 		<path>./FC hack/忍者龙剑传2汉化版.zip</path>
-		<name>忍者龙剑传2 汉化版 无敌忍术不减</name>
-		<desc>无敌、生命不减、忍术不减、分身2个，增加的是透明无敌效果。</desc>
+		<name>忍者龙剑传2 汉化锁血无限命版</name>
+		<desc>修改说明（未实测）：锁血、无限命。无敌、生命不减、忍术不减、分身2个，增加的是透明无敌效果。</desc>
 		<image>./FC hack/media/忍者龙剑传2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/忍者龙剑传2汉化版/video.mp4</video>
 		<sortname>00812</sortname>
 	</game>
 	<game>
 		<path>./FC hack/忍者龙剑传3可视化.zip</path>
-		<name>忍者龙剑传3可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<name>忍者龙剑传3 可视化版</name>
+		<desc>修改说明（未实测）：可视化。可视化可在暂停后按选择键，开启作弊选项。</desc>
 		<image>./FC hack/media/忍者龙剑传3可视化/boxFront.jpg</image>
 		<video>./FC hack/media/忍者龙剑传3可视化/video.mp4</video>
 		<sortname>00816</sortname>
 	</game>
 	<game>
 		<path>./FC hack/忍者龙剑传3汉化版.zip</path>
-		<name>忍者龙剑传3 汉化版 无敌忍术不减</name>
-		<desc>无敌、生命不减、忍术不减、初始龙剑，增加的是透明无敌效果。</desc>
+		<name>忍者龙剑传3 汉化锁血无限命版</name>
+		<desc>修改说明（未实测）：锁血、无限命。无敌、生命不减、忍术不减、初始龙剑，增加的是透明无敌效果。</desc>
 		<image>./FC hack/media/忍者龙剑传3汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/忍者龙剑传3汉化版/video.mp4</video>
 		<sortname>00813</sortname>
 	</game>
 	<game>
 		<path>./FC hack/快打旋风可视化.zip</path>
-		<name>快打旋风可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<name>快打旋风 可视化版</name>
+		<desc>修改说明（未实测）：可视化。可视化可在暂停后按选择键，开启作弊选项。</desc>
 		<sortname>00284</sortname>
 		<image>./FC hack/media/快打旋风可视化/boxFront.jpg</image>
 		<video>./FC hack/media/快打旋风可视化/video.mp4</video>
 	</game>
 	<game>
 		<path>./FC hack/快打旋风汉化版.zip</path>
-		<name>快打旋风 汉化版 无敌经验Max</name>
-		<desc>无敌、血槽不减、经验Max，直接修改人物等级对市长无效，无奈只能修改经验自己再升级了。</desc>
+		<name>快打旋风 汉化锁血版</name>
+		<desc>修改说明（未实测）：锁血。无敌、血槽不减、经验Max，直接修改人物等级对市长无效，无奈只能修改经验自己再升级了。</desc>
 		<sortname>00283</sortname>
 		<image>./FC hack/media/快打旋风汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/快打旋风汉化版/video.mp4</video>
@@ -1256,8 +1256,8 @@
 	</game>
 	<game>
 		<path>./FC hack/怪鸭历险记1.zip</path>
-		<name>怪鸭历险记1 可切无敌无限跳</name>
-		<desc>↑+B切换无敌，无限跳。该游戏不切换至无敌的话，部分元素显示为花版。</desc>
+		<name>怪鸭历险记1 无限跳无敌版</name>
+		<desc>修改说明（未实测）：无限跳、无敌。↑+B切换无敌，无限跳。该游戏不切换至无敌的话，部分元素显示为花版。</desc>
 		<image>./FC hack/media/怪鸭历险记1/boxFront.jpg</image>
 		<video>./FC hack/media/怪鸭历险记1/video.mp4</video>
 		<sortname>00709</sortname>
@@ -1288,8 +1288,8 @@
 	</game>
 	<game>
 		<path>./FC hack/恶魔城1可视化.zip</path>
-		<name>恶魔城1可视化</name>
-		<desc>可选难度。按select武器任选，另外可开启和关闭无敌。</desc>
+		<name>恶魔城1 无敌版</name>
+		<desc>修改说明（未实测）：无敌。可选难度。按select武器任选，另外可开启和关闭无敌。</desc>
 		<image>./FC hack/media/恶魔城1可视化/boxFront.jpg</image>
 		<video>./FC hack/media/恶魔城1可视化/video.mp4</video>
 		<sortname>00233</sortname>
@@ -1320,8 +1320,8 @@
 	</game>
 	<game>
 		<path>./FC hack/惑星戒严令汉化版.zip</path>
-		<name>惑星戒严令汉化版 无敌版</name>
-		<desc>人物无敌，无限命和雷。</desc>
+		<name>惑星戒严令 汉化无限命无敌版</name>
+		<desc>修改说明（未实测）：无限命、无敌。人物无敌，无限命和雷。</desc>
 		<image>./FC hack/media/惑星戒严令汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/惑星戒严令汉化版/video.mp4</video>
 		<sortname>00746</sortname>
@@ -1403,23 +1403,23 @@
 	</game>
 	<game>
 		<path>./FC hack/打砖块汉化版.zip</path>
-		<name>打砖块汉化版 球拍强化</name>
-		<desc>生命不减、球拍强化（3个效果），加长球拍、发射子弹、降低球速，磁力效果影响打击节奏，锁定球速则会卡第3关，因此都放弃。</desc>
+		<name>打砖块 汉化锁血无限命版</name>
+		<desc>修改说明（未实测）：锁血、无限命。生命不减、球拍强化（3个效果），加长球拍、发射子弹、降低球速，磁力效果影响打击节奏，锁定球速则会卡第3关，因此都放弃。</desc>
 		<image>./FC hack/media/打砖块汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/打砖块汉化版/video.mp4</video>
 		<sortname>00192</sortname>
 	</game>
 	<game>
 		<path>./FC hack/打空气.zip</path>
-		<name>打空气 全屏攻击</name>
-		<desc>全屏攻击</desc>
+		<name>打空气 全屏攻版</name>
+		<desc>修改说明（未实测）：全屏攻。全屏攻击</desc>
 		<image>./FC hack/media/打空气/boxFront.jpg</image>
 		<video>./FC hack/media/打空气/video.mp4</video>
 		<sortname>00226</sortname>
 	</game>
 	<game>
 		<path>./FC hack/拉格朗日点汉化版.zip</path>
-		<name>拉格朗日点汉化版 快速升级</name>
+		<name>拉格朗日点 汉化版</name>
 		<desc>快速升级</desc>
 		<image>./FC hack/media/拉格朗日点汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/拉格朗日点汉化版/video.mp4</video>
@@ -1451,8 +1451,8 @@
 	</game>
 	<game>
 		<path>./FC hack/摩登原始人2汉化版.zip</path>
-		<name>摩登原始人2汉化版 无敌版</name>
-		<desc>无敌，无限命。</desc>
+		<name>摩登原始人2 汉化无限命无敌版</name>
+		<desc>修改说明（未实测）：无限命、无敌。无敌，无限命。</desc>
 		<image>./FC hack/media/摩登原始人2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/摩登原始人2汉化版/video.mp4</video>
 		<sortname>00370</sortname>
@@ -1499,8 +1499,8 @@
 	</game>
 	<game>
 		<path>./FC hack/斧王汉化版.zip</path>
-		<name>斧王汉化版 无敌版</name>
-		<desc>无敌</desc>
+		<name>斧王 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<sortname>00211</sortname>
 		<image>./FC hack/media/斧王汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/斧王汉化版/video.mp4</video>
@@ -1516,15 +1516,15 @@
 	<game>
 		<path>./FC hack/无赖战士.zip</path>
 		<name>无赖战士 无敌版</name>
-		<desc>无敌</desc>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<image>./FC hack/media/无赖战士/boxFront.jpg</image>
 		<video>./FC hack/media/无赖战士/video.mp4</video>
 		<sortname>00566</sortname>
 	</game>
 	<game>
 		<path>./FC hack/星之卡比.zip</path>
-		<name>星之卡比 受伤无敌</name>
-		<desc>受到伤害后无敌</desc>
+		<name>星之卡比 无敌版</name>
+		<desc>修改说明（未实测）：无敌。受到伤害后无敌</desc>
 		<image>./FC hack/media/星之卡比/boxFront.jpg</image>
 		<video>./FC hack/media/星之卡比/video.mp4</video>
 		<sortname>00605</sortname>
@@ -1532,15 +1532,15 @@
 	<game>
 		<path>./FC hack/星际战士.zip</path>
 		<name>星际战士 无敌版</name>
-		<desc>无敌</desc>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<image>./FC hack/media/星际战士/boxFront.jpg</image>
 		<video>./FC hack/media/星际战士/video.mp4</video>
 		<sortname>00587</sortname>
 	</game>
 	<game>
 		<path>./FC hack/星际魂斗罗可视化.zip</path>
-		<name>星际魂斗罗可视化</name>
-		<desc>本游戏是先按选择键，再按开始键开启可视化作弊选项。</desc>
+		<name>星际魂斗罗 可视化版</name>
+		<desc>修改说明（未实测）：可视化。本游戏是先按选择键，再按开始键开启可视化作弊选项。</desc>
 		<image>./FC hack/media/星际魂斗罗可视化/boxFront.jpg</image>
 		<video>./FC hack/media/星际魂斗罗可视化/video.mp4</video>
 		<sortname>00583</sortname>
@@ -1555,16 +1555,16 @@
 	</game>
 	<game>
 		<path>./FC hack/月风魔传中文.zip</path>
-		<name>月风魔传 汉化版 无敌版</name>
-		<desc>无敌，无数命，无限能量，浮空连环跳，一击必杀。</desc>
+		<name>月风魔传中文 无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌，无数命，无限能量，浮空连环跳，一击必杀。</desc>
 		<image>./FC hack/media/月风魔传中文/boxFront.jpg</image>
 		<video>./FC hack/media/月风魔传中文/video.mp4</video>
 		<sortname>00898</sortname>
 	</game>
 	<game>
 		<path>./FC hack/月风魔传可视化.zip</path>
-		<name>月风魔传可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<name>月风魔传 可视化版</name>
+		<desc>修改说明（未实测）：可视化。可视化可在暂停后按选择键，开启作弊选项。</desc>
 		<image>./FC hack/media/月风魔传可视化/boxFront.jpg</image>
 		<video>./FC hack/media/月风魔传可视化/video.mp4</video>
 		<sortname>00897</sortname>
@@ -1572,7 +1572,7 @@
 	<game>
 		<path>./FC hack/机器人战争.zip</path>
 		<name>机器人战争 无敌版</name>
-		<desc>无敌</desc>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<image>./FC hack/media/机器人战争/boxFront.jpg</image>
 		<video>./FC hack/media/机器人战争/video.mp4</video>
 		<sortname>00755</sortname>
@@ -1604,7 +1604,7 @@
 	<game>
 		<path>./FC hack/杀戮战场.zip</path>
 		<name>杀戮战场 无敌版</name>
-		<desc>无敌</desc>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<image>./FC hack/media/杀戮战场/boxFront.jpg</image>
 		<video>./FC hack/media/杀戮战场/video.mp4</video>
 		<sortname>00494</sortname>
@@ -1619,40 +1619,40 @@
 	</game>
 	<game>
 		<path>./FC hack/松鼠大战1.zip</path>
-		<name>松鼠大战1 HP不减</name>
-		<desc>HP不减</desc>
+		<name>松鼠大战1 锁血版</name>
+		<desc>修改说明（未实测）：锁血。HP不减</desc>
 		<image>./FC hack/media/松鼠大战1/boxFront.jpg</image>
 		<video>./FC hack/media/松鼠大战1/video.mp4</video>
 		<sortname>00868</sortname>
 	</game>
 	<game>
 		<path>./FC hack/松鼠大战1改版.zip</path>
-		<name>松鼠大战1改版</name>
-		<desc>2018年的hack，为地图重制版</desc>
+		<name>松鼠大战1 地图改版</name>
+		<desc>修改说明（未实测）：地图改版。2018年的hack，为地图重制版</desc>
 		<image>./FC hack/media/松鼠大战1改版/boxFront.jpg</image>
 		<video>./FC hack/media/松鼠大战1改版/video.mp4</video>
 		<sortname>00871</sortname>
 	</game>
 	<game>
 		<path>./FC hack/松鼠大战1汉化版.zip</path>
-		<name>松鼠大战1汉化版 无敌版</name>
-		<desc>无敌</desc>
+		<name>松鼠大战1 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<image>./FC hack/media/松鼠大战1汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/松鼠大战1汉化版/video.mp4</video>
 		<sortname>00872</sortname>
 	</game>
 	<game>
 		<path>./FC hack/松鼠大战2.zip</path>
-		<name>松鼠大战2 HP不减</name>
-		<desc>HP不减</desc>
+		<name>松鼠大战2 锁血版</name>
+		<desc>修改说明（未实测）：锁血。HP不减</desc>
 		<image>./FC hack/media/松鼠大战2/boxFront.jpg</image>
 		<video>./FC hack/media/松鼠大战2/video.mp4</video>
 		<sortname>00870</sortname>
 	</game>
 	<game>
 		<path>./FC hack/松鼠大战2汉化版.zip</path>
-		<name>松鼠大战2汉化版 HP不减</name>
-		<desc>HP不减</desc>
+		<name>松鼠大战2 汉化锁血版</name>
+		<desc>修改说明（未实测）：锁血。HP不减</desc>
 		<image>./FC hack/media/松鼠大战2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/松鼠大战2汉化版/video.mp4</video>
 		<sortname>00873</sortname>
@@ -1683,8 +1683,8 @@
 	</game>
 	<game>
 		<path>./FC hack/梦之勇士汉化版.zip</path>
-		<name>梦之勇士 汉化版 无敌钥匙不减</name>
-		<desc>无敌、血槽不减、钥匙不减、蜜蜂体力不减，修正无敌时爬墙人物模型会花屏Bug。</desc>
+		<name>梦之勇士 汉化锁血版</name>
+		<desc>修改说明（未实测）：锁血。无敌、血槽不减、钥匙不减、蜜蜂体力不减，修正无敌时爬墙人物模型会花屏Bug。</desc>
 		<image>./FC hack/media/梦之勇士汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/梦之勇士汉化版/video.mp4</video>
 		<sortname>00410</sortname>
@@ -1699,8 +1699,8 @@
 	</game>
 	<game>
 		<path>./FC hack/欢乐碰碰车.zip</path>
-		<name>欢乐碰碰车 无敌版</name>
-		<desc>无敌，可撞击警车</desc>
+		<name>欢乐碰碰车 无敌撞车版</name>
+		<desc>修改说明（未实测）：无敌。无敌，可撞击警车</desc>
 		<image>./FC hack/media/欢乐碰碰车/boxFront.jpg</image>
 		<video>./FC hack/media/欢乐碰碰车/video.mp4</video>
 		<sortname>00743</sortname>
@@ -1723,8 +1723,8 @@
 	</game>
 	<game>
 		<path>./FC hack/沙罗曼蛇汉化版.zip</path>
-		<name>沙罗曼蛇 汉化版 无敌火力全满</name>
-		<desc>无敌、能力Max，增加的是透明无敌效果，初始火力Max速度Max僚机Max。</desc>
+		<name>沙罗曼蛇 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌、能力Max，增加的是透明无敌效果，初始火力Max速度Max僚机Max。</desc>
 		<image>./FC hack/media/沙罗曼蛇汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/沙罗曼蛇汉化版/video.mp4</video>
 		<sortname>00861</sortname>
@@ -1732,7 +1732,7 @@
 	<game>
 		<path>./FC hack/沼泽怪物.zip</path>
 		<name>沼泽怪物 无敌版</name>
-		<desc>无敌</desc>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<image>./FC hack/media/沼泽怪物/boxFront.jpg</image>
 		<video>./FC hack/media/沼泽怪物/video.mp4</video>
 		<sortname>00679</sortname>
@@ -1747,8 +1747,8 @@
 	</game>
 	<game>
 		<path>./FC hack/泡泡龙1汉化版.zip</path>
-		<name>泡泡龙1 汉化版 无敌闪电泡泡</name>
-		<desc>无敌、生命不减、火力Max，无限跳、按Select闪电泡泡，增加的是透明无敌效果，第99关有个水晶，吃后有隐藏门，可以进入隐藏关卡。</desc>
+		<name>泡泡龙1 汉化锁血无限命版</name>
+		<desc>修改说明（未实测）：锁血、无限命。无敌、生命不减、火力Max，无限跳、按Select闪电泡泡，增加的是透明无敌效果，第99关有个水晶，吃后有隐藏门，可以进入隐藏关卡。</desc>
 		<image>./FC hack/media/泡泡龙1汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/泡泡龙1汉化版/video.mp4</video>
 		<sortname>00442</sortname>
@@ -1763,8 +1763,8 @@
 	</game>
 	<game>
 		<path>./FC hack/泡泡龙2汉化版.zip</path>
-		<name>泡泡龙2汉化版 无敌版</name>
-		<desc>无敌、心不减、特殊泡泡（五角星），特别注意第45关、66关的直升机必须先打掉，不然小怪死光后直升机就会出现卡屏幕外的BUG。</desc>
+		<name>泡泡龙2 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌、心不减、特殊泡泡（五角星），特别注意第45关、66关的直升机必须先打掉，不然小怪死光后直升机就会出现卡屏幕外的BUG。</desc>
 		<image>./FC hack/media/泡泡龙2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/泡泡龙2汉化版/video.mp4</video>
 		<sortname>00443</sortname>
@@ -1795,24 +1795,24 @@
 	</game>
 	<game>
 		<path>./FC hack/洛克人4可视化.zip</path>
-		<name>洛克人4可视化</name>
-		<desc>按选择键，开启作弊选项。</desc>
+		<name>洛克人4 调宝版</name>
+		<desc>修改说明（未实测）：调宝。按选择键，开启作弊选项。</desc>
 		<image>./FC hack/media/洛克人4可视化/boxFront.jpg</image>
 		<video>./FC hack/media/洛克人4可视化/video.mp4</video>
 		<sortname>00334</sortname>
 	</game>
 	<game>
 		<path>./FC hack/洛克人5可视化.zip</path>
-		<name>洛克人5可视化</name>
-		<desc>按选择键，开启作弊选项。</desc>
+		<name>洛克人5 调宝版</name>
+		<desc>修改说明（未实测）：调宝。按选择键，开启作弊选项。</desc>
 		<image>./FC hack/media/洛克人5可视化/boxFront.jpg</image>
 		<video>./FC hack/media/洛克人5可视化/video.mp4</video>
 		<sortname>00335</sortname>
 	</game>
 	<game>
 		<path>./FC hack/洛克人6可视化.zip</path>
-		<name>洛克人6可视化</name>
-		<desc>按选择键，开启作弊选项。</desc>
+		<name>洛克人6 调宝版</name>
+		<desc>修改说明（未实测）：调宝。按选择键，开启作弊选项。</desc>
 		<image>./FC hack/media/洛克人6可视化/boxFront.jpg</image>
 		<video>./FC hack/media/洛克人6可视化/video.mp4</video>
 		<sortname>00336</sortname>
@@ -1827,8 +1827,8 @@
 	</game>
 	<game>
 		<path>./FC hack/溜溜球大师.zip</path>
-		<name>溜溜球大师 无敌无限跳</name>
-		<desc>无敌，无限跳</desc>
+		<name>溜溜球大师 无限跳无敌版</name>
+		<desc>修改说明（未实测）：无限跳、无敌。无敌，无限跳</desc>
 		<image>./FC hack/media/溜溜球大师/boxFront.jpg</image>
 		<video>./FC hack/media/溜溜球大师/video.mp4</video>
 		<sortname>00341</sortname>
@@ -1844,7 +1844,7 @@
 	<game>
 		<path>./FC hack/火凤凰.zip</path>
 		<name>火凤凰 无敌版</name>
-		<desc>无敌</desc>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<image>./FC hack/media/火凤凰/boxFront.jpg</image>
 		<video>./FC hack/media/火凤凰/video.mp4</video>
 		<sortname>00730</sortname>
@@ -1875,8 +1875,8 @@
 	</game>
 	<game>
 		<path>./FC hack/火箭车无敌.zip</path>
-		<name>火箭车 无敌时间无限</name>
-		<desc>无敌不爆炸，时间无限</desc>
+		<name>火箭车 无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌不爆炸，时间无限</desc>
 		<image>./FC hack/media/火箭车无敌/boxFront.jpg</image>
 		<video>./FC hack/media/火箭车无敌/video.mp4</video>
 		<sortname>00735</sortname>
@@ -1891,8 +1891,8 @@
 	</game>
 	<game>
 		<path>./FC hack/火箭车汉化版.zip</path>
-		<name>火箭车汉化版 燃料不减</name>
-		<desc>无敌、燃料不减、车身切换（按Select键），增加的是燃料不减，不影响过关结算。</desc>
+		<name>火箭车 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌、燃料不减、车身切换（按Select键），增加的是燃料不减，不影响过关结算。</desc>
 		<image>./FC hack/media/火箭车汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/火箭车汉化版/video.mp4</video>
 		<sortname>00734</sortname>
@@ -1908,7 +1908,7 @@
 	<game>
 		<path>./FC hack/炸弹之王.zip</path>
 		<name>炸弹之王 无敌版</name>
-		<desc>无敌，全道具</desc>
+		<desc>修改说明（未实测）：无敌。无敌，全道具</desc>
 		<image>./FC hack/media/炸弹之王/boxFront.jpg</image>
 		<video>./FC hack/media/炸弹之王/video.mp4</video>
 		<sortname>00654</sortname>
@@ -1923,40 +1923,40 @@
 	</game>
 	<game>
 		<path>./FC hack/炸弹人1强化1.zip</path>
-		<name>炸弹人1强化1 全屏攻击</name>
-		<desc>选择键变最强状态，全屏攻击，但会死。</desc>
+		<name>炸弹人1强化1 全屏攻版</name>
+		<desc>修改说明（未实测）：全屏攻。选择键变最强状态，全屏攻击，但会死。</desc>
 		<image>./FC hack/media/炸弹人1强化1/boxFront.jpg</image>
 		<video>./FC hack/media/炸弹人1强化1/video.mp4</video>
 		<sortname>00919</sortname>
 	</game>
 	<game>
 		<path>./FC hack/炸弹人1强化2.zip</path>
-		<name>炸弹人1强化2 可切无敌</name>
-		<desc>火力最强，AB开启无敌，炸不死自己，但碰到敌人会死，选择键开启全屏攻击。</desc>
+		<name>炸弹人1强化2 全屏攻无敌版</name>
+		<desc>修改说明（未实测）：全屏攻、无敌。火力最强，AB开启无敌，炸不死自己，但碰到敌人会死，选择键开启全屏攻击。</desc>
 		<image>./FC hack/media/炸弹人1强化2/boxFront.jpg</image>
 		<video>./FC hack/media/炸弹人1强化2/video.mp4</video>
 		<sortname>00920</sortname>
 	</game>
 	<game>
 		<path>./FC hack/炸弹人1汉化版.zip</path>
-		<name>炸弹人1 汉化版 无敌穿墙</name>
-		<desc>无敌、能力Max、透视墙壁，初始火力Max炸弹数Max速度Max，可以遥控炸弹、穿墙、穿炸弹。</desc>
+		<name>炸弹人1 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌、能力Max、透视墙壁，初始火力Max炸弹数Max速度Max，可以遥控炸弹、穿墙、穿炸弹。</desc>
 		<image>./FC hack/media/炸弹人1汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/炸弹人1汉化版/video.mp4</video>
 		<sortname>00916</sortname>
 	</game>
 	<game>
 		<path>./FC hack/炸弹人2可视化.zip</path>
-		<name>炸弹人2可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<name>炸弹人2 可视化版</name>
+		<desc>修改说明（未实测）：可视化。可视化可在暂停后按选择键，开启作弊选项。</desc>
 		<image>./FC hack/media/炸弹人2可视化/boxFront.jpg</image>
 		<video>./FC hack/media/炸弹人2可视化/video.mp4</video>
 		<sortname>00918</sortname>
 	</game>
 	<game>
 		<path>./FC hack/炸弹人2汉化版.zip</path>
-		<name>炸弹人2 汉化版 无敌炸弹全满</name>
-		<desc>无敌、威力5、炸弹数8，初始就炸弹火力Max和炸弹数Max。</desc>
+		<name>炸弹人2 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌、威力5、炸弹数8，初始就炸弹火力Max和炸弹数Max。</desc>
 		<image>./FC hack/media/炸弹人2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/炸弹人2汉化版/video.mp4</video>
 		<sortname>00917</sortname>
@@ -2017,7 +2017,7 @@
 	</game>
 	<game>
 		<path>./FC hack/热血足球联盟汉化版.zip</path>
-		<name>热血足球联盟汉化版</name>
+		<name>热血足球联盟 汉化版</name>
 		<desc>修改队员体力提升、射门提升、防御提升、必杀替换。修改队员分别是，9号国夫、8号赖常、7号海月、2号崛端4号宇贺神、1号元永。</desc>
 		<sortname>00808</sortname>
 		<image>./FC hack/media/热血足球联盟汉化版/boxFront.jpg</image>
@@ -2035,16 +2035,16 @@
 	</game>
 	<game>
 		<path>./FC hack/特救指令变身.zip</path>
-		<name>特救指令变身 变身无敌</name>
-		<desc>直接变身无敌版</desc>
+		<name>特救指令变身 无敌版</name>
+		<desc>修改说明（未实测）：无敌。直接变身无敌版</desc>
 		<image>./FC hack/media/特救指令变身/boxFront.jpg</image>
 		<video>./FC hack/media/特救指令变身/video.mp4</video>
 		<sortname>00532</sortname>
 	</game>
 	<game>
 		<path>./FC hack/特救指令汉化版.zip</path>
-		<name>特救指令 汉化版 无敌变身时间不减</name>
-		<desc>无敌、血槽不减、变身时间不减，无敌效果包括机仔助手不会损坏，收集两次相同的助手可超强变身。</desc>
+		<name>特救指令 汉化锁血版</name>
+		<desc>修改说明（未实测）：锁血。无敌、血槽不减、变身时间不减，无敌效果包括机仔助手不会损坏，收集两次相同的助手可超强变身。</desc>
 		<image>./FC hack/media/特救指令汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/特救指令汉化版/video.mp4</video>
 		<sortname>00533</sortname>
@@ -2059,8 +2059,8 @@
 	</game>
 	<game>
 		<path>./FC hack/特救指令美版.zip</path>
-		<name>特救指令美版 HP不减</name>
-		<desc>HP不减，辅助机器人HP不减。</desc>
+		<name>特救指令 辅助机锁血 美版锁血版</name>
+		<desc>修改说明（未实测）：锁血。HP不减，辅助机器人HP不减。</desc>
 		<image>./FC hack/media/特救指令美版/boxFront.jpg</image>
 		<video>./FC hack/media/特救指令美版/video.mp4</video>
 		<sortname>00534</sortname>
@@ -2075,8 +2075,8 @@
 	</game>
 	<game>
 		<path>./FC hack/猫抓老鼠.zip</path>
-		<name>猫抓老鼠 无限命</name>
-		<desc>无敌，命数不减</desc>
+		<name>猫抓老鼠 无敌无限命版</name>
+		<desc>修改说明（未实测）：无限命、无敌。无敌，命数不减</desc>
 		<sortname>00406</sortname>
 		<image>./FC hack/media/猫抓老鼠/boxFront.jpg</image>
 		<video>./FC hack/media/猫抓老鼠/video.mp4</video>
@@ -2084,7 +2084,7 @@
 	<game>
 		<path>./FC hack/盗帅.zip</path>
 		<name>盗帅 无敌版</name>
-		<desc>无敌</desc>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<image>./FC hack/media/盗帅/boxFront.jpg</image>
 		<video>./FC hack/media/盗帅/video.mp4</video>
 		<sortname>00179</sortname>
@@ -2107,8 +2107,8 @@
 	</game>
 	<game>
 		<path>./FC hack/禁毒卫士.zip</path>
-		<name>禁毒卫士 HP不减</name>
-		<desc>HP不减</desc>
+		<name>禁毒卫士 锁血版</name>
+		<desc>修改说明（未实测）：锁血。HP不减</desc>
 		<image>./FC hack/media/禁毒卫士/boxFront.jpg</image>
 		<video>./FC hack/media/禁毒卫士/video.mp4</video>
 		<sortname>00247</sortname>
@@ -2123,16 +2123,16 @@
 	</game>
 	<game>
 		<path>./FC hack/空中魂斗罗可视化.zip</path>
-		<name>空中魂斗罗可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<name>空中魂斗罗 可视化版</name>
+		<desc>修改说明（未实测）：可视化。可视化可在暂停后按选择键，开启作弊选项。</desc>
 		<sortname>00305</sortname>
 		<image>./FC hack/media/空中魂斗罗可视化/boxFront.jpg</image>
 		<video>./FC hack/media/空中魂斗罗可视化/video.mp4</video>
 	</game>
 	<game>
 		<path>./FC hack/空狼.zip</path>
-		<name>空狼 无限命</name>
-		<desc>命数不减 非无敌</desc>
+		<name>空狼 无限命版</name>
+		<desc>修改说明（未实测）：无限命（非无敌）。命数不减 非无敌</desc>
 		<image>./FC hack/media/空狼/boxFront.jpg</image>
 		<video>./FC hack/media/空狼/video.mp4</video>
 		<sortname>00292</sortname>
@@ -2147,8 +2147,8 @@
 	</game>
 	<game>
 		<path>./FC hack/第一滴血.zip</path>
-		<name>第一滴血 受伤无敌</name>
-		<desc>开场后需要和所有人对话才能正式游戏，包括门内的npc。受伤后变成无敌，子弹不是无限的。</desc>
+		<name>第一滴血 无敌版</name>
+		<desc>修改说明（未实测）：无敌。开场后需要和所有人对话才能正式游戏，包括门内的npc。受伤后变成无敌，子弹不是无限的。</desc>
 		<image>./FC hack/media/第一滴血/boxFront.jpg</image>
 		<video>./FC hack/media/第一滴血/video.mp4</video>
 		<sortname>00184</sortname>
@@ -2181,8 +2181,8 @@
 	</game>
 	<game>
 		<path>./FC hack/绿色兵团强化.zip</path>
-		<name>绿色兵团强化 无限子弹</name>
-		<desc>AB键换武器，子弹无限，选择键全屏攻击</desc>
+		<name>绿色兵团强化 全屏攻版</name>
+		<desc>修改说明（未实测）：全屏攻。AB键换武器，子弹无限，选择键全屏攻击</desc>
 		<sortname>00765</sortname>
 		<image>./FC hack/media/绿色兵团强化/boxFront.jpg</image>
 		<video>./FC hack/media/绿色兵团强化/video.mp4</video>
@@ -2197,7 +2197,7 @@
 	</game>
 	<game>
 		<path>./FC hack/绿色兵团汉化版.zip</path>
-		<name>绿色兵团汉化版 无限金身</name>
+		<name>绿色兵团 汉化版</name>
 		<desc>无限金身，子弹无限。</desc>
 		<sortname>00763</sortname>
 		<image>./FC hack/media/绿色兵团汉化版/boxFront.jpg</image>
@@ -2205,8 +2205,8 @@
 	</game>
 	<game>
 		<path>./FC hack/绿色兵团金身.zip</path>
-		<name>绿色兵团金身 金身无敌</name>
-		<desc>金身无敌，子弹无限。</desc>
+		<name>绿色兵团金身 无限弹药 无敌版</name>
+		<desc>修改说明（未实测）：无敌。金身无敌，子弹无限。</desc>
 		<sortname>00764</sortname>
 		<image>./FC hack/media/绿色兵团金身/boxFront.jpg</image>
 		<video>./FC hack/media/绿色兵团金身/video.mp4</video>
@@ -2223,7 +2223,7 @@
 	<game>
 		<path>./FC hack/罗宾汉.zip</path>
 		<name>罗宾汉 无敌版</name>
-		<desc>无敌</desc>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<image>./FC hack/media/罗宾汉/boxFront.jpg</image>
 		<video>./FC hack/media/罗宾汉/video.mp4</video>
 		<sortname>00308</sortname>
@@ -2239,7 +2239,7 @@
 	<game>
 		<path>./FC hack/老虎直升机.zip</path>
 		<name>老虎直升机 无敌版</name>
-		<desc>无敌</desc>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<image>./FC hack/media/老虎直升机/boxFront.jpg</image>
 		<video>./FC hack/media/老虎直升机/video.mp4</video>
 		<sortname>00324</sortname>
@@ -2270,8 +2270,8 @@
 	</game>
 	<game>
 		<path>./FC hack/脱狱1汉化版.zip</path>
-		<name>脱狱1汉化版 血槽不减</name>
-		<desc>血槽不减、全装备、匕首不减，初始拥有铁拳套和防弹衣，匕首不减造成状态栏有偶尔跳动的Bug。</desc>
+		<name>脱狱1 汉化锁血版</name>
+		<desc>修改说明（未实测）：锁血。血槽不减、全装备、匕首不减，初始拥有铁拳套和防弹衣，匕首不减造成状态栏有偶尔跳动的Bug。</desc>
 		<image>./FC hack/media/脱狱1汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/脱狱1汉化版/video.mp4</video>
 		<sortname>00556</sortname>
@@ -2286,16 +2286,16 @@
 	</game>
 	<game>
 		<path>./FC hack/航空小英雄1.zip</path>
-		<name>航空小英雄1 HP不减</name>
-		<desc>HP不减，这是标题画面主角修改成红猪的版本。</desc>
+		<name>航空小英雄1 红猪锁血 锁血版</name>
+		<desc>修改说明（未实测）：锁血。HP不减，这是标题画面主角修改成红猪的版本。</desc>
 		<image>./FC hack/media/航空小英雄1/boxFront.jpg</image>
 		<video>./FC hack/media/航空小英雄1/video.mp4</video>
 		<sortname>00740</sortname>
 	</game>
 	<game>
 		<path>./FC hack/航空小英雄2.zip</path>
-		<name>航空小英雄2 HP不减</name>
-		<desc>HP不减</desc>
+		<name>航空小英雄2 锁血版</name>
+		<desc>修改说明（未实测）：锁血。HP不减</desc>
 		<image>./FC hack/media/航空小英雄2/boxFront.jpg</image>
 		<video>./FC hack/media/航空小英雄2/video.mp4</video>
 		<sortname>00741</sortname>
@@ -2310,7 +2310,7 @@
 	</game>
 	<game>
 		<path>./FC hack/花式撞球汉化版.zip</path>
-		<name>花式撞球汉化版 无限杆</name>
+		<name>花式撞球 汉化版</name>
 		<desc>无限杆</desc>
 		<sortname>00064</sortname>
 		<image>./FC hack/media/花式撞球汉化版/boxFront.jpg</image>
@@ -2335,23 +2335,23 @@
 	<game>
 		<path>./FC hack/荒野大镖客无敌.zip</path>
 		<name>荒野大镖客 无敌版</name>
-		<desc>无敌</desc>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<image>./FC hack/media/荒野大镖客无敌/boxFront.jpg</image>
 		<video>./FC hack/media/荒野大镖客无敌/video.mp4</video>
 		<sortname>00240</sortname>
 	</game>
 	<game>
 		<path>./FC hack/荒野大镖客无限弹.zip</path>
-		<name>荒野大镖客无限弹</name>
-		<desc>初始就可以按选择键使用每种枪的无限子弹，但不无敌</desc>
+		<name>荒野大镖客无限弹 无敌版</name>
+		<desc>修改说明（未实测）：无敌。初始就可以按选择键使用每种枪的无限子弹，但不无敌</desc>
 		<image>./FC hack/media/荒野大镖客无限弹/boxFront.jpg</image>
 		<video>./FC hack/media/荒野大镖客无限弹/video.mp4</video>
 		<sortname>00241</sortname>
 	</game>
 	<game>
 		<path>./FC hack/荒野大镖客汉化版.zip</path>
-		<name>荒野大镖客汉化版 无敌版</name>
-		<desc>无敌、能力Max、全武器，增加的是闪烁无敌效果。</desc>
+		<name>荒野大镖客 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌、能力Max、全武器，增加的是闪烁无敌效果。</desc>
 		<sortname>00239</sortname>
 		<image>./FC hack/media/荒野大镖客汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/荒野大镖客汉化版/video.mp4</video>
@@ -2367,15 +2367,15 @@
 	<game>
 		<path>./FC hack/蕾拉.zip</path>
 		<name>蕾拉 无敌版</name>
-		<desc>无敌</desc>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<image>./FC hack/media/蕾拉/boxFront.jpg</image>
 		<video>./FC hack/media/蕾拉/video.mp4</video>
 		<sortname>00337</sortname>
 	</game>
 	<game>
 		<path>./FC hack/虎胆妙算.zip</path>
-		<name>虎胆妙算 无敌无限弹药</name>
-		<desc>无敌，子弹炸弹无限</desc>
+		<name>虎胆妙算 无限弹药 无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌，子弹炸弹无限</desc>
 		<image>./FC hack/media/虎胆妙算/boxFront.jpg</image>
 		<video>./FC hack/media/虎胆妙算/video.mp4</video>
 		<sortname>00728</sortname>
@@ -2390,8 +2390,8 @@
 	</game>
 	<game>
 		<path>./FC hack/蝙蝠侠1超级版.zip</path>
-		<name>蝙蝠侠1 超级无敌无限跳</name>
-		<desc>无敌，无限跳，子弹不减，全屏攻击，超强攻击力。</desc>
+		<name>蝙蝠侠1超级版 无限跳全屏攻版</name>
+		<desc>修改说明（未实测）：无限跳、全屏攻。无敌，无限跳，子弹不减，全屏攻击，超强攻击力。</desc>
 		<sortname>00038</sortname>
 		<image>./FC hack/media/蝙蝠侠1超级版/boxFront.jpg</image>
 		<video>./FC hack/media/蝙蝠侠1超级版/video.mp4</video>
@@ -2406,8 +2406,8 @@
 	</game>
 	<game>
 		<path>./FC hack/街头战士2010.zip</path>
-		<name>街头战士2010 HP不减</name>
-		<desc>HP不减</desc>
+		<name>街头战士2010 锁血版</name>
+		<desc>修改说明（未实测）：锁血。HP不减</desc>
 		<image>./FC hack/media/街头战士2010/boxFront.jpg</image>
 		<video>./FC hack/media/街头战士2010/video.mp4</video>
 		<sortname>00274</sortname>
@@ -2422,8 +2422,8 @@
 	</game>
 	<game>
 		<path>./FC hack/西游记1可视化.zip</path>
-		<name>西游记1可视化</name>
-		<desc>选择键+A进入可视化作弊菜单</desc>
+		<name>西游记1 可视化版</name>
+		<desc>修改说明（未实测）：可视化。选择键+A进入可视化作弊菜单</desc>
 		<image>./FC hack/media/西游记1可视化/boxFront.jpg</image>
 		<video>./FC hack/media/西游记1可视化/video.mp4</video>
 		<sortname>00894</sortname>
@@ -2446,32 +2446,32 @@
 	</game>
 	<game>
 		<path>./FC hack/西游记2汉化版.zip</path>
-		<name>西游记2 汉化版 无敌全道具</name>
-		<desc>无敌、血槽不减、全道具，全武器效果有卡关Bug，因此需要慢慢收集。</desc>
+		<name>西游记2 汉化锁血版</name>
+		<desc>修改说明（未实测）：锁血。无敌、血槽不减、全道具，全武器效果有卡关Bug，因此需要慢慢收集。</desc>
 		<image>./FC hack/media/西游记2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/西游记2汉化版/video.mp4</video>
 		<sortname>00103</sortname>
 	</game>
 	<game>
 		<path>./FC hack/赤影战士可视化.zip</path>
-		<name>赤影战士可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<name>赤影战士 可视化版</name>
+		<desc>修改说明（未实测）：可视化。可视化可在暂停后按选择键，开启作弊选项。</desc>
 		<sortname>00140</sortname>
 		<image>./FC hack/media/赤影战士可视化/boxFront.jpg</image>
 		<video>./FC hack/media/赤影战士可视化/video.mp4</video>
 	</game>
 	<game>
 		<path>./FC hack/赤色要塞EX.zip</path>
-		<name>赤色要塞EX</name>
-		<desc>关卡改动版，地图改变，增加了难度。</desc>
+		<name>赤色要塞EX 地图改版</name>
+		<desc>修改说明（未实测）：地图改版。关卡改动版，地图改变，增加了难度。</desc>
 		<sortname>00133</sortname>
 		<image>./FC hack/media/赤色要塞EX/boxFront.jpg</image>
 		<video>./FC hack/media/赤色要塞EX/video.mp4</video>
 	</game>
 	<game>
 		<path>./FC hack/赤色要塞坦克版.zip</path>
-		<name>赤色要塞坦克版 坦克无敌</name>
-		<desc>坦克无敌，可撞死敌人，全屏攻击，机枪子弹变爆破弹，按开始键可直接过关。</desc>
+		<name>赤色要塞坦克版 全屏攻无敌版</name>
+		<desc>修改说明（未实测）：全屏攻、无敌。坦克无敌，可撞死敌人，全屏攻击，机枪子弹变爆破弹，按开始键可直接过关。</desc>
 		<image>./FC hack/media/赤色要塞坦克版/boxFront.jpg</image>
 		<video>./FC hack/media/赤色要塞坦克版/video.mp4</video>
 		<sortname>00138</sortname>
@@ -2503,15 +2503,15 @@
 	<game>
 		<path>./FC hack/超狼人战记.zip</path>
 		<name>超狼人战记 无敌版</name>
-		<desc>无敌</desc>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<image>./FC hack/media/超狼人战记/boxFront.jpg</image>
 		<video>./FC hack/media/超狼人战记/video.mp4</video>
 		<sortname>00127</sortname>
 	</game>
 	<game>
 		<path>./FC hack/超级婴儿.zip</path>
-		<name>超级婴儿 HP不减</name>
-		<desc>HP不减</desc>
+		<name>超级婴儿 锁血版</name>
+		<desc>修改说明（未实测）：锁血。HP不减</desc>
 		<image>./FC hack/media/超级婴儿/boxFront.jpg</image>
 		<video>./FC hack/media/超级婴儿/video.mp4</video>
 		<sortname>00126</sortname>
@@ -2527,14 +2527,14 @@
 	<game>
 		<path>./FC hack/超级阿拉伯人.zip</path>
 		<name>超级阿拉伯人 无敌版</name>
-		<desc>无敌</desc>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<image>./FC hack/media/超级阿拉伯人/boxFront.jpg</image>
 		<video>./FC hack/media/超级阿拉伯人/video.mp4</video>
 		<sortname>00048</sortname>
 	</game>
 	<game>
 		<path>./FC hack/超级马里奥1汉化版.zip</path>
-		<name>超级马里奥1 汉化版 状态锁定</name>
+		<name>超级马里奥1 汉化版</name>
 		<desc>【修改说明】人物状态锁定（例如永久火力状态或无敌）。</desc>
 		<sortname>00112</sortname>
 		<image>./FC hack/media/超级马里奥1汉化版/boxFront.jpg</image>
@@ -2545,8 +2545,8 @@
 	</game>
 	<game>
 		<path>./FC hack/超级马里奥1超级版.zip</path>
-		<name>超级马里奥1超级版 无限跳</name>
-		<desc>10命，火力花全屏攻击，无限跳</desc>
+		<name>超级马里奥1超级版 无限跳全屏攻版</name>
+		<desc>修改说明（未实测）：无限跳、全屏攻。10命，火力花全屏攻击，无限跳</desc>
 		<sortname>00109</sortname>
 		<image>./FC hack/media/超级马里奥1超级版/boxFront.jpg</image>
 		<video>./FC hack/media/超级马里奥1超级版/video.mp4</video>
@@ -2556,16 +2556,16 @@
 	</game>
 	<game>
 		<path>./FC hack/超级马里奥3换装超级版.zip</path>
-		<name>超级马里奥3换装超级版 无限跳</name>
-		<desc>30命，无限道具，按选择键换装，火球和锤子全屏攻击，无限跳</desc>
+		<name>超级马里奥3换装超级版 无限跳全屏攻版</name>
+		<desc>修改说明（未实测）：无限跳、全屏攻。30命，无限道具，按选择键换装，火球和锤子全屏攻击，无限跳</desc>
 		<sortname>00114</sortname>
 		<image>./FC hack/media/超级马里奥3换装超级版/boxFront.jpg</image>
 		<video>./FC hack/media/超级马里奥3换装超级版/video.mp4</video>
 	</game>
 	<game>
 		<path>./FC hack/超级马里奥3汉化版.zip</path>
-		<name>超级马里奥3汉化版</name>
-		<desc>调宝物、状态锁定、飞行能量不减（需要有尾巴，起飞一次），按B键后再按Select键可调宝物，遇敌后状态不变，但也有拾取道具无效的Bug。</desc>
+		<name>超级马里奥3 汉化调宝版</name>
+		<desc>修改说明（未实测）：调宝。调宝物、状态锁定、飞行能量不减（需要有尾巴，起飞一次），按B键后再按Select键可调宝物，遇敌后状态不变，但也有拾取道具无效的Bug。</desc>
 		<sortname>00113</sortname>
 		<image>./FC hack/media/超级马里奥3汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/超级马里奥3汉化版/video.mp4</video>
@@ -2589,15 +2589,15 @@
 	<game>
 		<path>./FC hack/跳跳虫.zip</path>
 		<name>跳跳虫 无敌版</name>
-		<desc>无敌</desc>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<image>./FC hack/media/跳跳虫/boxFront.jpg</image>
 		<video>./FC hack/media/跳跳虫/video.mp4</video>
 		<sortname>00548</sortname>
 	</game>
 	<game>
 		<path>./FC hack/踢王无敌.zip</path>
-		<name>踢王 汉化版 无敌</name>
-		<desc>无敌，不闪光，中文</desc>
+		<name>踢王 无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌，不闪光，中文</desc>
 		<image>./FC hack/media/踢王无敌/boxFront.jpg</image>
 		<video>./FC hack/media/踢王无敌/video.mp4</video>
 		<sortname>00551</sortname>
@@ -2668,16 +2668,16 @@
 	</game>
 	<game>
 		<path>./FC hack/金刚2代.zip</path>
-		<name>金刚2代 HP不减</name>
-		<desc>HP不减，石头不减</desc>
+		<name>金刚2代 锁血版</name>
+		<desc>修改说明（未实测）：锁血。HP不减，石头不减</desc>
 		<image>./FC hack/media/金刚2代/boxFront.jpg</image>
 		<video>./FC hack/media/金刚2代/video.mp4</video>
 		<sortname>00248</sortname>
 	</game>
 	<game>
 		<path>./FC hack/铁臂阿童木.zip</path>
-		<name>铁臂阿童木 HP不减</name>
-		<desc>HP不减</desc>
+		<name>铁臂阿童木 锁血版</name>
+		<desc>修改说明（未实测）：锁血。HP不减</desc>
 		<image>./FC hack/media/铁臂阿童木/boxFront.jpg</image>
 		<video>./FC hack/media/铁臂阿童木/video.mp4</video>
 		<sortname>00514</sortname>
@@ -2700,8 +2700,8 @@
 	</game>
 	<game>
 		<path>./FC hack/锡鲁巴船长.zip</path>
-		<name>锡鲁巴船长 HP不减</name>
-		<desc>HP不减</desc>
+		<name>锡鲁巴船长 锁血版</name>
+		<desc>修改说明（未实测）：锁血。HP不减</desc>
 		<image>./FC hack/media/锡鲁巴船长/boxFront.jpg</image>
 		<video>./FC hack/media/锡鲁巴船长/video.mp4</video>
 		<sortname>00588</sortname>
@@ -2736,16 +2736,16 @@
 	</game>
 	<game>
 		<path>./FC hack/雅典娜.zip</path>
-		<name>雅典娜 无限命</name>
-		<desc>HP不减，无限跳，命数不减。</desc>
+		<name>雅典娜 锁血跳命 锁血无限命版</name>
+		<desc>修改说明（未实测）：锁血、无限命。HP不减，无限跳，命数不减。</desc>
 		<image>./FC hack/media/雅典娜/boxFront.jpg</image>
 		<video>./FC hack/media/雅典娜/video.mp4</video>
 		<sortname>00607</sortname>
 	</game>
 	<game>
 		<path>./FC hack/雪人兄弟可视化.zip</path>
-		<name>雪人兄弟可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<name>雪人兄弟 可视化版</name>
+		<desc>修改说明（未实测）：可视化。可视化可在暂停后按选择键，开启作弊选项。</desc>
 		<sortname>00603</sortname>
 		<image>./FC hack/media/雪人兄弟可视化/boxFront.jpg</image>
 		<video>./FC hack/media/雪人兄弟可视化/video.mp4</video>
@@ -2761,8 +2761,8 @@
 	</game>
 	<game>
 		<path>./FC hack/雷鸟号.zip</path>
-		<name>雷鸟号 无限命</name>
-		<desc>命数不减</desc>
+		<name>雷鸟号 无限命 无限命版</name>
+		<desc>修改说明（未实测）：无限命。命数不减</desc>
 		<image>./FC hack/media/雷鸟号/boxFront.jpg</image>
 		<video>./FC hack/media/雷鸟号/video.mp4</video>
 		<sortname>00345</sortname>
@@ -2777,8 +2777,8 @@
 	</game>
 	<game>
 		<path>./FC hack/霹雳神兵汉化版.zip</path>
-		<name>霹雳神兵汉化版 无限武器</name>
-		<desc>钥匙无限，武器、炸弹无限，超级武器获得后无限使用，无敌。</desc>
+		<name>霹雳神兵 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。钥匙无限，武器、炸弹无限，超级武器获得后无限使用，无敌。</desc>
 		<image>./FC hack/media/霹雳神兵汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/霹雳神兵汉化版/video.mp4</video>
 		<sortname>00436</sortname>
@@ -2820,8 +2820,8 @@
 	</game>
 	<game>
 		<path>./FC hack/骷髅13第2章-迷宫组曲.zip</path>
-		<name>骷髅13第2章-迷宫组曲 无限跳</name>
-		<desc>按选择键HP不减无限跳</desc>
+		<name>骷髅13第2章-迷宫组曲 锁血跳跃 锁血无限跳版</name>
+		<desc>修改说明（未实测）：锁血、无限跳。按选择键HP不减无限跳</desc>
 		<image>./FC hack/media/骷髅13第2章-迷宫组曲/boxFront.jpg</image>
 		<video>./FC hack/media/骷髅13第2章-迷宫组曲/video.mp4</video>
 		<sortname>00294</sortname>
@@ -2829,23 +2829,23 @@
 	<game>
 		<path>./FC hack/鬼屋冒险.zip</path>
 		<name>鬼屋冒险 无敌版</name>
-		<desc>无敌</desc>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<image>./FC hack/media/鬼屋冒险/boxFront.jpg</image>
 		<video>./FC hack/media/鬼屋冒险/video.mp4</video>
 		<sortname>00707</sortname>
 	</game>
 	<game>
 		<path>./FC hack/魁!男塾.zip</path>
-		<name>魁!男塾 HP不减</name>
-		<desc>HP不减</desc>
+		<name>魁!男塾 锁血版</name>
+		<desc>修改说明（未实测）：锁血。HP不减</desc>
 		<image>./FC hack/media/魁!男塾/boxFront.jpg</image>
 		<video>./FC hack/media/魁!男塾/video.mp4</video>
 		<sortname>00304</sortname>
 	</game>
 	<game>
 		<path>./FC hack/魂斗罗1可视化.zip</path>
-		<name>魂斗罗1可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<name>魂斗罗1 可视化版</name>
+		<desc>修改说明（未实测）：可视化。可视化可在暂停后按选择键，开启作弊选项。</desc>
 		<sortname>00721</sortname>
 		<image>./FC hack/media/魂斗罗1可视化/boxFront.jpg</image>
 		<video>./FC hack/media/魂斗罗1可视化/video.mp4</video>
@@ -2864,8 +2864,8 @@
 	</game>
 	<game>
 		<path>./FC hack/魂斗罗2可视化.zip</path>
-		<name>魂斗罗2可视化</name>
-		<desc>开头可选关，可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<name>魂斗罗2 可视化版</name>
+		<desc>修改说明（未实测）：可视化。开头可选关，可视化可在暂停后按选择键，开启作弊选项。</desc>
 		<sortname>00722</sortname>
 		<image>./FC hack/media/魂斗罗2可视化/boxFront.jpg</image>
 		<video>./FC hack/media/魂斗罗2可视化/video.mp4</video>
@@ -2876,8 +2876,8 @@
 	</game>
 	<game>
 		<path>./FC hack/魂斗罗3力量.zip</path>
-		<name>魂斗罗3力量 无限命</name>
-		<desc>命数不减，无限跳，大跳，死后枪不掉，无限使用道具</desc>
+		<name>魂斗罗3力量 无限命跳 无限命无限跳版</name>
+		<desc>修改说明（未实测）：无限命、无限跳。命数不减，无限跳，大跳，死后枪不掉，无限使用道具</desc>
 		<sortname>00723</sortname>
 		<image>./FC hack/media/魂斗罗3力量/boxFront.jpg</image>
 		<video>./FC hack/media/魂斗罗3力量/video.mp4</video>
@@ -2885,8 +2885,8 @@
 	</game>
 	<game>
 		<path>./FC hack/魂斗罗3力量汉化版.zip</path>
-		<name>魂斗罗3力量 汉化版 无敌火力全满</name>
-		<desc>无敌、生命不减、初始角色火力Max、死亡后武器不掉落，本想修改全员火力Max，无奈技术有限，超频会导致第三关卡关，关闭或更换超频模式即可。</desc>
+		<name>魂斗罗3力量 汉化锁血无限命版</name>
+		<desc>修改说明（未实测）：锁血、无限命。无敌、生命不减、初始角色火力Max、死亡后武器不掉落，本想修改全员火力Max，无奈技术有限，超频会导致第三关卡关，关闭或更换超频模式即可。</desc>
 		<sortname>00725</sortname>
 		<image>./FC hack/media/魂斗罗3力量汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/魂斗罗3力量汉化版/video.mp4</video>
@@ -2894,8 +2894,8 @@
 	</game>
 	<game>
 		<path>./FC hack/魂斗罗7超级战魂.zip</path>
-		<name>魂斗罗7超级战魂 无限命</name>
-		<desc>命数不减</desc>
+		<name>魂斗罗7超级战魂 无限命 无限命版</name>
+		<desc>修改说明（未实测）：无限命。命数不减</desc>
 		<image>./FC hack/media/魂斗罗7超级战魂/boxFront.jpg</image>
 		<video>./FC hack/media/魂斗罗7超级战魂/video.mp4</video>
 		<sortname>00718</sortname>
@@ -2918,7 +2918,7 @@
 	</game>
 	<game>
 		<path>./FC hack/魔天童子超强汉化版.zip</path>
-		<name>魔天童子超强汉化版 可切无敌</name>
+		<name>魔天童子超强 汉化版</name>
 		<desc>在游戏中，按下SELECT键，进入无敌状态，再次按下 SELECT 键则解除无敌状态（解除无敌状态时，身体会闪烁一下）。在无敌状态下拥有以下能力：1、主角无敌，免疫任何伤害。掉落坑内不死亡，游戏依然正常，但也无法继续游戏，此时再次按下SELECT 键解除无敌状态，则主角正常死亡并重新开始游戏。2、普通攻击附带双重剑气，伤害提升。解除无敌状态后，效果有使用次数限制，次数用完后剑气消失。3、拥有全道具。PS:道具虽然不显示出来，但是仍然可以通过按“下 + A键”来选择使用，使用过后道具图标可显示，由于【犬笛】是辅助道具，无法通过选择使用，所以不显示，但效果依然存在。道具在切换场景后，会全部显示。4、锁定金钱数最大。解除无敌状态后，金钱正常计数。如果在商店内，一次性购买到 6 个道具，则铃风会感动得萌萌哒，变成你的小迷妹；而如果一次性购买 8 个道具以上，铃风则想以身相许(笑) 5、主角生命提升最大值，并且回复全部体力。解除无敌状态后，可以正常受到伤害。6、神犬回复全部体力，并且体力不减。解除无敌状态后，可以正常受到伤害。7、拥有超高的跳跃能力，几乎可以跳到屏幕上面板边。解除无敌状态后，效果维持一段时间后自行消失。道具【月之御镜】的全屏伤害提升最大，实现全屏秒杀。解除无敌状态后，有使用次数限制，无敌状态下无使用次数限制。秒杀效果说明：第一关BOSS使用镜子后，需要补 1 刀才能灭掉；第三关和第四关使用有BUG，使用了BOSS会无敌；除此之外所有怪物包括BOSS均可以被秒杀。由于此道具在正常流程中是要到第二关才能获得，若是在第一关就使用则部分怪物颜色会发生改变，但不影响游戏进行。9、可以通过按“上 + SELECT”组合键来切换发射的火焰珠的种类，使用此功能则默认会使用强化后的火焰珠，按一次组合键切换下一个类型的强化型火焰珠。10、重置金钱数量为0。在非无敌状态下，按“下 + SELECT ”组合键，可以重置目前所持金钱数量为0。(状态栏虽然金额没有变化，但实际已经被重置，切换场景或再拾取金钱，就能正常显示了。此功能主要用来调戏商店的铃风妹子，如果进入商店时，连续三次购买超过所持有金额的道具，则铃风会发飙撵人出店。【其他说明】开启无敌状态时，最好是在人物不闪烁状态下开启，如果主角在受到伤害被弹开或是受伤隐身状态下开启，则主角会保持此时的动作姿势进入无敌状态无法动弹，只需要解除无敌后受伤害可恢复正常。</desc>
 		<image>./FC hack/media/魔天童子超强汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/魔天童子超强汉化版/video.mp4</video>
@@ -2934,15 +2934,15 @@
 	</game>
 	<game>
 		<path>./FC hack/魔界村.zip</path>
-		<name>魔界村 美版</name>
-		<desc>《魔界村》FC版。当前ROM指纹对应标准美国版，不是已确认的无敌版或无限跳版本。</desc>
+		<name>魔界村 无敌回跳版</name>
+		<desc>修改说明（未实测）：无限跳、无敌。《魔界村》FC版。当前ROM指纹对应标准美国版，不是已确认的无敌版或无限跳版本。</desc>
 		<image>./FC hack/media/魔界村/boxFront.jpg</image>
 		<video>./FC hack/media/魔界村/video.mp4</video>
 		<sortname>00386</sortname>
 	</game>
 	<game>
 		<path>./FC hack/魔神英雄传汉化版.zip</path>
-		<name>魔神英雄传汉化版 快速升级</name>
+		<name>魔神英雄传 汉化版</name>
 		<desc>一战快速升级，金钱最大。</desc>
 		<image>./FC hack/media/魔神英雄传汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/魔神英雄传汉化版/video.mp4</video>
@@ -2958,8 +2958,8 @@
 	</game>
 	<game>
 		<path>./FC hack/魔鬼总动员汉化版.zip</path>
-		<name>魔鬼总动员汉化版 无敌版</name>
-		<desc>无敌</desc>
+		<name>魔鬼总动员 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<image>./FC hack/media/魔鬼总动员汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/魔鬼总动员汉化版/video.mp4</video>
 		<sortname>00380</sortname>
@@ -2974,8 +2974,8 @@
 	</game>
 	<game>
 		<path>./FC hack/鲁邦三世汉化版.zip</path>
-		<name>鲁邦三世汉化版 无敌版</name>
-		<desc>无敌</desc>
+		<name>鲁邦三世 汉化无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<image>./FC hack/media/鲁邦三世汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/鲁邦三世汉化版/video.mp4</video>
 		<sortname>00311</sortname>
@@ -3022,8 +3022,8 @@
 	</game>
 	<game>
 		<path>./FC hack/龙牙不死.zip</path>
-		<name>龙牙不死 无敌摔不死</name>
-		<desc>无敌，摔不死</desc>
+		<name>龙牙不死 无敌版</name>
+		<desc>修改说明（未实测）：无敌。无敌，摔不死</desc>
 		<image>./FC hack/media/龙牙不死/boxFront.jpg</image>
 		<video>./FC hack/media/龙牙不死/video.mp4</video>
 		<sortname>00352</sortname>
@@ -7454,8 +7454,8 @@
 	</game>
 	<game>
 		<path>./FC hack/挑战巨龙.zip</path>
-		<name>挑战巨龙 无敌无限跳</name>
-		<desc>HP不减，无限跳，命数不减。</desc>
+		<name>挑战巨龙 锁血跳命 锁血无限命版</name>
+		<desc>修改说明（未实测）：锁血、无限命。HP不减，无限跳，命数不减。</desc>
 		<sortname>00562</sortname>
 		<image>./FC hack/media/挑战巨龙/boxFront.jpg</image>
 		<video>./FC hack/media/挑战巨龙/video.mp4</video>
@@ -7464,7 +7464,7 @@
 	<game>
 		<path>./FC hack/脱狱1无敌.zip</path>
 		<name>脱狱1 无敌版</name>
-		<desc>无敌</desc>
+		<desc>修改说明（未实测）：无敌。无敌</desc>
 		<sortname>00558</sortname>
 		<image>./FC hack/media/脱狱1无敌/boxFront.jpg</image>
 		<video>./FC hack/media/脱狱1无敌/video.mp4</video>
@@ -7472,8 +7472,8 @@
 	</game>
 	<game>
 		<path>./FC hack/超级马里奥2美版强化1.zip</path>
-		<name>超级马里奥2美版强化1 HP不减</name>
-		<desc>HP不减，所有人可无限浮空</desc>
+		<name>超级马里奥2强化1 美版锁血无限跳版</name>
+		<desc>修改说明（未实测）：锁血、无限跳。HP不减，所有人可无限浮空</desc>
 		<sortname>00116</sortname>
 		<image>./FC hack/media/超级马里奥2美版强化1/boxFront.jpg</image>
 		<video>./FC hack/media/超级马里奥2美版强化1/video.mp4</video>
@@ -7481,8 +7481,8 @@
 	</game>
 	<game>
 		<path>./FC hack/超级马里奥2美版强化2.zip</path>
-		<name>超级马里奥2美版强化2 无限跳</name>
-		<desc>所有人可无限跳，全屏攻击，选择键换人。</desc>
+		<name>超级马里奥2强化2 美版无限跳全屏攻版</name>
+		<desc>修改说明（未实测）：无限跳、全屏攻。所有人可无限跳，全屏攻击，选择键换人。</desc>
 		<sortname>00117</sortname>
 		<image>./FC hack/media/超级马里奥2美版强化2/boxFront.jpg</image>
 		<video>./FC hack/media/超级马里奥2美版强化2/video.mp4</video>
@@ -7490,8 +7490,8 @@
 	</game>
 	<game>
 		<path>./FC hack/超级马里奥3可视化调宝.zip</path>
-		<name>超级马里奥3可视化调宝</name>
-		<desc>可视化版本，还可以在地图上按键B键，然后再按选择键可以调宝</desc>
+		<name>超级马里奥3 可视化版</name>
+		<desc>修改说明（未实测）：可视化。可视化版本，还可以在地图上按键B键，然后再按选择键可以调宝</desc>
 		<sortname>00115</sortname>
 		<image>./FC hack/media/超级马里奥3可视化调宝/boxFront.jpg</image>
 		<video>./FC hack/media/超级马里奥3可视化调宝/video.mp4</video>
@@ -7509,8 +7509,8 @@
 	</game>
 	<game>
 		<path>./FC hack/赤色要塞可视化.zip</path>
-		<name>赤色要塞可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<name>赤色要塞 可视化版</name>
+		<desc>修改说明（未实测）：可视化。可视化可在暂停后按选择键，开启作弊选项。</desc>
 		<sortname>00136</sortname>
 		<image>./FC hack/media/赤色要塞可视化/boxFront.jpg</image>
 		<video>./FC hack/media/赤色要塞可视化/video.mp4</video>
