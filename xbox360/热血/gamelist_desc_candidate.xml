@@ -2038,7 +2038,7 @@
 	<game>
 		<path>./FC hack/特救指令变身.zip</path>
 		<name>T - 特救指令变身</name>
-		<desc>直接变身无敌版</desc>
+		<desc>直接变身无敌版。</desc>
 		<image>./FC hack/media/特救指令变身/boxFront.jpg</image>
 		<video>./FC hack/media/特救指令变身/video.mp4</video>
 		<sortname>00532</sortname>
@@ -2046,7 +2046,7 @@
 	<game>
 		<path>./FC hack/特救指令汉化版.zip</path>
 		<name>T - 特救指令汉化版</name>
-		<desc>无敌、血槽不减、变身时间不减，无敌效果包括机仔助手不会损坏，收集两次相同的助手可超强变身。</desc>
+		<desc>无敌；血槽不会减少；变身时间不会减少。辅助机器人也不会损坏；收集两个相同的辅助机器人可进行强化变身。</desc>
 		<image>./FC hack/media/特救指令汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/特救指令汉化版/video.mp4</video>
 		<sortname>00533</sortname>
@@ -2054,7 +2054,7 @@
 	<game>
 		<path>./FC hack/特救指令美日综合.zip</path>
 		<name>T - 特救指令美日综合</name>
-		<desc>综合了美版日版的关卡，是能玩全部关卡的完全版。</desc>
+		<desc>美版与日版关卡综合版，可以游玩两个版本的全部关卡。</desc>
 		<image>./FC hack/media/特救指令美日综合/boxFront.jpg</image>
 		<video>./FC hack/media/特救指令美日综合/video.mp4</video>
 		<sortname>00535</sortname>
@@ -2062,7 +2062,7 @@
 	<game>
 		<path>./FC hack/特救指令美版.zip</path>
 		<name>T - 特救指令美版</name>
-		<desc>HP不减，辅助机器人HP不减。</desc>
+		<desc>HP不会减少；辅助机器人的HP也不会减少。</desc>
 		<image>./FC hack/media/特救指令美版/boxFront.jpg</image>
 		<video>./FC hack/media/特救指令美版/video.mp4</video>
 		<sortname>00534</sortname>
@@ -2070,7 +2070,7 @@
 	<game>
 		<path>./FC hack/猫和老鼠.zip</path>
 		<name>M - 猫和老鼠</name>
-		<desc>根据同名动漫《猫和老鼠》改编，这是总能让观众开怀大笑的二人组。</desc>
+		<desc>根据《猫和老鼠》动画改编的动作游戏。操控汤姆或杰瑞在场景中追逐、躲避并利用道具与对方周旋。</desc>
 		<image>./FC hack/media/猫和老鼠/boxFront.jpg</image>
 		<video>./FC hack/media/猫和老鼠/video.mp4</video>
 		<sortname>00384</sortname>
@@ -2078,7 +2078,7 @@
 	<game>
 		<path>./FC hack/猫抓老鼠.zip</path>
 		<name>M - 猫抓老鼠</name>
-		<desc>无敌，命数不减</desc>
+		<desc>无敌；命数不会减少。</desc>
 		<sortname>00406</sortname>
 		<image>./FC hack/media/猫抓老鼠/boxFront.jpg</image>
 		<video>./FC hack/media/猫抓老鼠/video.mp4</video>
@@ -2086,7 +2086,7 @@
 	<game>
 		<path>./FC hack/盗帅.zip</path>
 		<name>D - 盗帅</name>
-		<desc>无敌</desc>
+		<desc>无敌。</desc>
 		<image>./FC hack/media/盗帅/boxFront.jpg</image>
 		<video>./FC hack/media/盗帅/video.mp4</video>
 		<sortname>00179</sortname>
@@ -2094,7 +2094,7 @@
 	<game>
 		<path>./FC hack/眼镜蛇特种部队1.zip</path>
 		<name>Y - 眼镜蛇特种部队1</name>
-		<desc>《眼镜蛇部队：特种部队》是由Konami公司在1992根据美国著名动画《G.I.JOE》改编制作的射击游戏。游戏的背景和原作一样，玩家为了挫败眼镜蛇司令的阴谋阻止他的部队对城市的攻击而和他的手下部队展开一场激烈的战斗。游戏中可选用的角色有4人，其中包括了FC版里面的DUKE(公爵)以及SNAKE EYES(忍者蛇眼)，并新增了红色美女SCARLETT以及黑人壮汉ROAD BLOCK。游戏里玩家角色都有一个对应的武器射程瞄准框，利用上下左右移动来瞄准敌人进行射击，游戏中可以捡到一红白蓝相间的火箭标志道具，这时玩家可按B键向前方发射一枚火箭，杀伤力和范围都非常大。游戏中除了敌兵外很多建筑物和树都是可以摧毁的(尤其是第一关敌人基地的绝大部分建筑)。改编的游戏，无论在画面、音效、人设、关卡等各方面都非常优秀。游戏共分为6个任务，除第6个任务外，前5个任务中每个任务分为3关，每个任务的第2关为安置炸弹关。游戏共6个人可选，但第6个人只可在第6关可选，每个任务中除固定的队长外，还要选择2人来搭档组成3人组合进行任务，可以说，合理的利用人物的不同特性来选择组合是通关的关键。</desc>
+		<desc>动作射击游戏。选择不同特种部队成员执行任务，使用各自的武器瞄准并攻击敌人，突破关卡并阻止眼镜蛇组织的计划。</desc>
 		<image>./FC hack/media/眼镜蛇特种部队1/boxFront.jpg</image>
 		<video>./FC hack/media/眼镜蛇特种部队1/video.mp4</video>
 		<sortname>00622</sortname>
@@ -2102,7 +2102,7 @@
 	<game>
 		<path>./FC hack/眼镜蛇特种部队2.zip</path>
 		<name>Y - 眼镜蛇特种部队2</name>
-		<desc>《眼镜蛇部队》是FC上比较热门的一个游戏系列，它独特之处在于每一作的制作团队都不同，但因为同是根据动漫改编而不会造成画风差异过大的现象。一代由TAXAN制作，是画面华丽动作流畅的动作过关游戏，BOSS战设计得非常有创意，每个人物的子弹和弹道都有差异，让玩家大呼过硬。二代由CAPCOM制作，叫特种部队—亚特兰蒂斯行动，带有点《西魔复活》的风格，有比较全面的人物成长系统，有的关卡有一定解谜度，也很受欢迎。一年前，特种部队攻击并毁掉了眼镜蛇部队的总部并让其所在的岛屿（蛇岛）永远沉没到水下。人们并不知道蛇岛是亚特兰蒂斯剩下的部分，那里拥有失落的古文明，所以才会被眼镜蛇部队看中。眼镜蛇部队利用发现的古文明的技术将蛇岛重新复原，并在那里重新建造了要塞和城堡，并想利用这种技术征服世界。特种部队早已派出精锐部队前往那里，可是眼镜蛇部队的战斗力已经今非昔比，事情没有理出头绪，队员们得病的得病、失踪的失踪。于是总部派遣战斗经验丰富又很有领导能力霍克将军前往那里把队员们找到，然后联合大家的力量克服困难、合力毁掉眼镜蛇的新总部。胜利后特种部队使用卫星让蛇岛再次沉没，TO BE CONTINUED，预示着将来可能有续作发布，可惜在FC上这是最后一部了。</desc>
+		<desc>动作冒险游戏。扮演特种部队成员深入敌方基地，使用武器战斗、探索场景并完成任务。角色能力和关卡机关各有不同。</desc>
 		<image>./FC hack/media/眼镜蛇特种部队2/boxFront.jpg</image>
 		<video>./FC hack/media/眼镜蛇特种部队2/video.mp4</video>
 		<sortname>00624</sortname>
@@ -2110,7 +2110,7 @@
 	<game>
 		<path>./FC hack/禁毒卫士.zip</path>
 		<name>J - 禁毒卫士</name>
-		<desc>HP不减</desc>
+		<desc>HP不会减少。</desc>
 		<image>./FC hack/media/禁毒卫士/boxFront.jpg</image>
 		<video>./FC hack/media/禁毒卫士/video.mp4</video>
 		<sortname>00247</sortname>
@@ -2118,7 +2118,7 @@
 	<game>
 		<path>./FC hack/究极虎.zip</path>
 		<name>J - 究极虎</name>
-		<desc>《究极虎》是美国游戏制造商AMERICAN公司制作的一款高难度纵卷轴射击作品。设计了战机威力提升系统。游戏除了相当优秀的操控性之外，游戏中的道具和提升火力的装备亦很丰富。其中自机的武器就分为散弹、激光、十字导弹和排弹四种，这在当时也算是超多了。保险攻击的威力也非常巨大，一颗保险可谓满屏皆花！武器提升道具基本要靠玩家途中拾取的P字宝物，10级的提升空间对于追求完美的玩家来说诱惑力实在是巨大。</desc>
+		<desc>纵向射击游戏。驾驶战机对抗地面和空中敌人，收集P道具强化火力，并在散弹、激光和导弹等武器之间选择战斗方式。</desc>
 		<image>./FC hack/media/究极虎/boxFront.jpg</image>
 		<video>./FC hack/media/究极虎/video.mp4</video>
 		<sortname>00253</sortname>
@@ -2126,7 +2126,7 @@
 	<game>
 		<path>./FC hack/空中魂斗罗可视化.zip</path>
 		<name>K - 空中魂斗罗可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<desc>可视化作弊菜单：暂停游戏后按SELECT键开启。</desc>
 		<sortname>00305</sortname>
 		<image>./FC hack/media/空中魂斗罗可视化/boxFront.jpg</image>
 		<video>./FC hack/media/空中魂斗罗可视化/video.mp4</video>
@@ -2134,7 +2134,7 @@
 	<game>
 		<path>./FC hack/空狼.zip</path>
 		<name>K - 空狼</name>
-		<desc>命数不减 非无敌</desc>
+		<desc>命数不会减少；本版本不是无敌版，角色仍会受到伤害。</desc>
 		<image>./FC hack/media/空狼/boxFront.jpg</image>
 		<video>./FC hack/media/空狼/video.mp4</video>
 		<sortname>00292</sortname>
@@ -2142,7 +2142,7 @@
 	<game>
 		<path>./FC hack/突然君.zip</path>
 		<name>T - 突然君</name>
-		<desc>《突然君》是一款横向卷轴动作游戏。使用手枪征服造型奇怪的动物和外星人之类的敌人。音乐会随角色状态而改变。吃了强化药剂能变身为所向披靡的超绝肌肉人，用孔武有力的拳头锤爆碍事的敌人吧！</desc>
+		<desc>横版动作游戏。扮演突然君，使用手枪攻击奇特的动物和外星敌人；收集强化药剂后可以变身为肌肉形态，用强力拳击消灭敌人。</desc>
 		<image>./FC hack/media/突然君/boxFront.jpg</image>
 		<video>./FC hack/media/突然君/video.mp4</video>
 		<sortname>00544</sortname>
@@ -2150,7 +2150,7 @@
 	<game>
 		<path>./FC hack/第一滴血.zip</path>
 		<name>D - 第一滴血</name>
-		<desc>开场后需要和所有人对话才能正式游戏，包括门内的npc。受伤后变成无敌，子弹不是无限的。</desc>
+		<desc>开始游戏后，需要与场景中的所有人物交谈，包括房间内的NPC，才能正式推进任务。受到伤害后会进入无敌状态；子弹数量不是无限的。</desc>
 		<image>./FC hack/media/第一滴血/boxFront.jpg</image>
 		<video>./FC hack/media/第一滴血/video.mp4</video>
 		<sortname>00184</sortname>
@@ -2158,7 +2158,7 @@
 	<game>
 		<path>./FC hack/筋肉人摔角.zip</path>
 		<name>J - 筋肉人摔角</name>
-		<desc>《筋肉人摔角》是款诞生在1985年的格斗游戏，也算是FTG这个品类的史前遗迹了。在格斗游戏尚未定型的80年代，《筋肉人摔角》就有了诸如三局两胜、飞行道具之类的超前设计，玩法上着实是划时代的作品。这是一款根据同名动漫作品《筋肉人》改编的格斗游戏。一共有八个不同的角色，玩家选择其中的两人以换人的形式进行二对二的对决。游戏共分三个场地，依次分别是普通、溜冰场（很滑，收不住脚）、电网（碰到会被电住缓慢掉血，按一下跳跃即可离开）。进行到第四关及以后，场地将随机分配。当比赛进入胶着状态后，会释放大力丸，吃掉后不同角色可使出不同必杀，往往大力丸出现的那一刻，也就是最终见分晓的那一刻。角色外观鲜亮明快、操作简便流畅、必杀易出好用，虽然在FC平台，本作仅是24KB的小容量，但纵观整部游戏，仍不失为一款上乘佳作。</desc>
+		<desc>摔角格斗游戏。选择两名角色组成队伍，进行二对二比赛，并通过摔投和特殊招式击败对手。场地包括普通场、冰面和电网场，后续比赛场地会随机变化。</desc>
 		<sortname>00267</sortname>
 		<image>./FC hack/media/筋肉人摔角/boxFront.jpg</image>
 		<video>./FC hack/media/筋肉人摔角/video.mp4</video>
@@ -2167,7 +2167,7 @@
 	<game>
 		<path>./FC hack/纽约大拳猫.zip</path>
 		<name>N - 纽约大拳猫</name>
-		<desc>《纽约大拳猫》是Atlus于1991年发售的一款动作过关类游戏。游戏的主角是一只会直立行走的猫，攻击方式很有特色，是用一个带弹簧的大拳头打击敌人，这个大拳头不但可以揍人，还可以帮助自己弹跳达到高处，更可以悬挂后将自己甩出去，有的时候还可以抓住某种物件来投掷，功能可谓多种多样。游戏的另一大特色是有商店和挑战奖励的系统，玩家在关卡中可以得到金钱，而在关与关的间隙中就可以进入这两个系统。商店内可以买到强化道具，其中包括抛物线炸弹、攻击力三倍可挡子弹但不能悬挂的铁球、可以发射子弹的新拳头以及增加滞空时间的喷气鞋，获得这几个道具对攻关有非常大的帮助。不过挑战奖励系统方面难度比较低，尤其是大转盘，可谓根本算不上赌博，因为只要坚持刷，收益肯定大大超过金钱支出。新手玩家需要靠大转盘来多得命过关，熟练后可能只要多赚点钱买满道具就行了。游戏分为五大关，流程并不算长，不过最终关因为要重复几个BOSS，给人的感觉还是有点长的。游戏中的BOSS大多只要升级了武装就可以快速收拾，但怪鸟和最终BOSS对玩家的操作考验还是不低的。通关后还有个无附加武装及生命的隐藏挑战关卡，难度有点高。总体来说算本作是FC是比较不错的平台动作游戏，可难可易算是比较创新的地方。</desc>
+		<desc>横版动作游戏。操控会使用弹簧拳的猫，在城市关卡中攻击敌人；拳头还可以帮助角色弹跳、悬挂和摆荡。关卡之间可以进入商店购买强化道具。</desc>
 		<image>./FC hack/media/纽约大拳猫/boxFront.jpg</image>
 		<video>./FC hack/media/纽约大拳猫/video.mp4</video>
 		<sortname>00425</sortname>
@@ -2175,7 +2175,7 @@
 	<game>
 		<path>./FC hack/终结者2.zip</path>
 		<name>Z - 终结者2</name>
-		<desc>游戏由同名电影好莱坞顶级大片《终结者2》改编而来。游戏按照电影中的故事展开情节，配上绚丽的游戏画面，非常优秀的操作手感。定是不可多见的顶级游戏。MD版《终结者》由Virgin制作，与FC版在同年发售，整体质量明显比后者好上许多。除了DOS版外，所有终结者的游戏都把首关的背景设定在末来——这是很自然的选择，否则仅有卡尔和终结者两人要设计出一款魂斗罗式的游戏实在是匪夷所思。不知为何FC和SFC上的《终结者》片头都没有使用电影原版的开场音乐，让人听着就觉得出戏，MD版则完全复刻电影的序幕，熟悉的音乐很快就把玩家带入未来的战场中。第一关卡尔·里斯要在天网的基地寻找时光机，他的默认武器是手雷，感觉有点像《魂斗罗力量》中的老大，那抛物线的攻击方式让人有点抓狂，尤其是对付基地里面的T-600时，必须要近身才能扔中。MD版的《终结者》画面精细、人物动作流畅，再配上世嘉式硬派的音乐还是很值得一玩，只是游戏流程比较短，熟练的玩家只需10分钟左右就能通关。</desc>
+		<desc>根据电影《终结者2》改编的动作游戏。扮演约翰或终结者，在横版关卡中战斗、躲避敌人并完成保护约翰的任务。此条目原说明混有不同平台版本资料，暂不标注移植平台。</desc>
 		<image>./FC hack/media/终结者2/boxFront.jpg</image>
 		<video>./FC hack/media/终结者2/video.mp4</video>
 		<sortname>00667</sortname>
@@ -2184,7 +2184,7 @@
 	<game>
 		<path>./FC hack/绿色兵团强化.zip</path>
 		<name>L - 绿色兵团强化</name>
-		<desc>AB键换武器，子弹无限，选择键全屏攻击</desc>
+		<desc>按A+B切换武器；子弹无限；按SELECT键进行全屏攻击。</desc>
 		<sortname>00765</sortname>
 		<image>./FC hack/media/绿色兵团强化/boxFront.jpg</image>
 		<video>./FC hack/media/绿色兵团强化/video.mp4</video>
@@ -2192,7 +2192,7 @@
 	<game>
 		<path>./FC hack/绿色兵团改版.zip</path>
 		<name>L - 绿色兵团改版</name>
-		<desc>2008年的hack版，地图关卡改变，难度加大，子弹无限。</desc>
+		<desc>2008年地图修改版：调整了地图和关卡布局，并提高了游戏难度；子弹无限。</desc>
 		<sortname>00762</sortname>
 		<image>./FC hack/media/绿色兵团改版/boxFront.jpg</image>
 		<video>./FC hack/media/绿色兵团改版/video.mp4</video>
@@ -2200,7 +2200,7 @@
 	<game>
 		<path>./FC hack/绿色兵团汉化版.zip</path>
 		<name>L - 绿色兵团汉化版</name>
-		<desc>无限金身，子弹无限。</desc>
+		<desc>无敌；子弹无限。</desc>
 		<sortname>00763</sortname>
 		<image>./FC hack/media/绿色兵团汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/绿色兵团汉化版/video.mp4</video>
@@ -2208,7 +2208,7 @@
 	<game>
 		<path>./FC hack/绿色兵团金身.zip</path>
 		<name>L - 绿色兵团金身</name>
-		<desc>金身无敌，子弹无限。</desc>
+		<desc>金身无敌；子弹无限。</desc>
 		<sortname>00764</sortname>
 		<image>./FC hack/media/绿色兵团金身/boxFront.jpg</image>
 		<video>./FC hack/media/绿色兵团金身/video.mp4</video>
@@ -2216,7 +2216,7 @@
 	<game>
 		<path>./FC hack/网球.zip</path>
 		<name>W - 网球</name>
-		<desc>《网球》是红白机上首款网球游戏。游戏使用了倾斜的俯视视角，这种视角更好地还原了网球对垒时的真实感及精彩程度。操作简单却能实现多种网球动作，是一款完成度极高的作品。难度等级共有5段可调，双人游戏模式只能合作双打。该作的裁判是马里奥客串的。</desc>
+		<desc>网球运动游戏。选择单人或双人模式进行比赛，通过移动球员、控制击球时机和方向，将球打到对方难以接到的位置。难度共有五档，双人模式为合作双打。</desc>
 		<sortname>00570</sortname>
 		<image>./FC hack/media/网球/boxFront.jpg</image>
 		<video>./FC hack/media/网球/video.mp4</video>
@@ -2225,7 +2225,7 @@
 	<game>
 		<path>./FC hack/罗宾汉.zip</path>
 		<name>L - 罗宾汉</name>
-		<desc>无敌</desc>
+		<desc>无敌。</desc>
 		<image>./FC hack/media/罗宾汉/boxFront.jpg</image>
 		<video>./FC hack/media/罗宾汉/video.mp4</video>
 		<sortname>00308</sortname>
@@ -2233,7 +2233,7 @@
 	<game>
 		<path>./FC hack/翼人.zip</path>
 		<name>Y - 翼人</name>
-		<desc>超兄贵系列的前作。1991年曾在MD上推出的清版射击游戏《Gynoug》，今日宣布将在2021年11月12日登陆Switch平台。 ?</desc>
+		<desc>原说明将本作与MD游戏《翼人》混为一谈，当前无法确认这份ROM的具体内容，暂不补写未经核实的玩法。</desc>
 		<image>./FC hack/media/翼人/boxFront.jpg</image>
 		<video>./FC hack/media/翼人/video.mp4</video>
 		<sortname>00631</sortname>
@@ -2241,7 +2241,7 @@
 	<game>
 		<path>./FC hack/老虎直升机.zip</path>
 		<name>L - 老虎直升机</name>
-		<desc>无敌</desc>
+		<desc>无敌。</desc>
 		<image>./FC hack/media/老虎直升机/boxFront.jpg</image>
 		<video>./FC hack/media/老虎直升机/video.mp4</video>
 		<sortname>00324</sortname>
@@ -2249,7 +2249,7 @@
 	<game>
 		<path>./FC hack/能源战士1.zip</path>
 		<name>N - 能源战士1</name>
-		<desc>《能源战士1》由 TAITO于1991年发售的动作过关游戏，实际制作商是 Natsume，虽然不能说 Natsume 出品的游戏必然就是精品，但一般不会差。这款力量之刃知名度虽然不算高，但实际玩起来素质还是不含糊的。游戏的剧情是人类用一个超级电脑系统来管理社会，但是这个系统失控了，于是主角的任务是寻找6个高级官员得到6张ID卡，然后潜入核心区域破坏守卫，最终打败系统。按照这个剧情，玩家需要在6个大关中自选一关攻略，在关卡中寻找到官员，得到ID卡后再找到大门击败守卫BOSS，所以游戏是需要找路的。另外这个长得像施瓦辛格的主角的能力也是可以提升，并可以在换关后被保存下来的，他的武器是回旋镖，初始状态下只能扔很近，但力量提升后就会变远，而且能一次性扔好几个，所以感觉很BT，但也非常爽，尤其是碰到BOSS时一波镖扔过去，配合一点闪避操作，真能当对方韭菜割。除了回旋镖，主角也可以得到铠甲，变成拥有发穿墙月牙波的新形态（只能承受3次攻击），道具方面可以获得全屏炸弹和满血粮食，上限4个随时取用。个人感觉这些强化全部算下来，相对来说敌人还是有点弱了的，但是要注意的是主角掉坑里就是被秒哦，这是游戏里最强大的“敌人”了。力量之刃的规格素质在FC属于中规中矩，缺点是画面普通了点，还有主角的跑步姿势太逗比。本游戏在日本没有发售，也是有点意外的。选关密码：第二关，B2712209；第三关，9BJG57KB；第四关，74F3D93J；第五关，D4JGGB8K；第六关，F0GKGF2K；第七关，77KD10GJ；音乐测试，标题画面时，按住P2的左上，A，B键，再按START键即可进入音乐测试；真接消灭首脑法：在进入首脑房间的瞬间使用手雷，首脑即被消灭，此法仅第1，2，4，5关有效。</desc>
+		<desc>横版动作游戏。扮演战士探索失控的电脑系统设施，寻找六张身份卡并击败守卫，最终进入核心区域关闭失控系统。关卡可以自行选择顺序。</desc>
 		<image>./FC hack/media/能源战士1/boxFront.jpg</image>
 		<video>./FC hack/media/能源战士1/video.mp4</video>
 		<sortname>00427</sortname>
@@ -2257,7 +2257,7 @@
 	<game>
 		<path>./FC hack/能源战士2.zip</path>
 		<name>N - 能源战士2</name>
-		<desc>《能源战士2》是TAITO于1992年推出的系列第二作，取消了绕路的设计，变成了普通一本道的攻关，画面也变得更精细。动作方面增加了滑铲，有些地方必须要滑铲才能通过。超能盔甲依然存在，而且变成了4件，每关打倒小BOSS即可获得，它们分别有攀爬、潜水、飞行、挡子弹的特性，威力也有一点差别，玩家要灵活使用它们的特性才能顺利过关。相比前作，本作的BOSS战难了不少，但让人没想到的是最终BOSS却很菜！可能因为前作口碑不错，这一作在日本也发售了，只是名字很生硬，叫 Captain Saver，译过来就是“救援队长”。游戏剧情：三角洲基金会已开发出一种对国家安全构成威胁的战斗机器人，NOVA突然接到命令将对其下属的机器军队采取行动。是时候磨刀上阵了，NOVA将摧毁三角洲基地所有五个险恶据点。幸运的是，游戏中他将使用高科技装备～这是利用最新国家顶级机密研制而成，使他能够在天花板上行走、长距离游泳和飞行。游戏中，NOVA仍将使用古老的Power Blade～一种融合了艺术和科学的武器，他必须利用技巧和机智来击败这些近乎完美的战争机器们！选关密码：第二关，E盒、镖1、汉包、星，E盒、镖1、汉包、镖2，空格、电池、镖2、星；第三关，电池、镖1、汉包、星，E盒、镖1、电池、镖2，电池、汉包、镖2、星；第四关，电池、镖1、汉包、星，E盒、镖1、镖2、空格，电池、星、镖2、星；第五关，电池、镖1、汉包、星，E盒、镖1、星、电池，电池、星、镖2、星；第六关，电池、镖1、汉包、星，L块、镖1、星、镖2，电池、汉包、镖2、L块。</desc>
+		<desc>横版动作游戏。扮演战士对抗失控的电脑系统，使用强化装甲获得攀爬、潜水、飞行和防弹等能力，突破关卡并击败首领。</desc>
 		<image>./FC hack/media/能源战士2/boxFront.jpg</image>
 		<video>./FC hack/media/能源战士2/video.mp4</video>
 		<sortname>00429</sortname>
@@ -2265,7 +2265,7 @@
 	<game>
 		<path>./FC hack/脱狱1换枪.zip</path>
 		<name>T - 脱狱1换枪</name>
-		<desc>按选择键变武器，人数99，不是无敌，但主角移动速度大幅提高。</desc>
+		<desc>按SELECT键切换武器；初始人数为99；角色移动速度大幅提高。本版本不是无敌版，主角仍会受到伤害。</desc>
 		<image>./FC hack/media/脱狱1换枪/boxFront.jpg</image>
 		<video>./FC hack/media/脱狱1换枪/video.mp4</video>
 		<sortname>00557</sortname>
@@ -2273,7 +2273,7 @@
 	<game>
 		<path>./FC hack/脱狱1汉化版.zip</path>
 		<name>T - 脱狱1汉化版</name>
-		<desc>血槽不减、全装备、匕首不减，初始拥有铁拳套和防弹衣，匕首不减造成状态栏有偶尔跳动的Bug。</desc>
+		<desc>血槽不会减少；初始拥有全部装备，包括铁拳套和防弹衣；匕首数量不会减少。匕首修改可能导致状态栏偶尔跳动。</desc>
 		<image>./FC hack/media/脱狱1汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/脱狱1汉化版/video.mp4</video>
 		<sortname>00556</sortname>
@@ -2281,7 +2281,7 @@
 	<game>
 		<path>./FC hack/脱狱2.zip</path>
 		<name>T - 脱狱2</name>
-		<desc>《脱狱2》，游戏日版名：クロスファイヤー，英文名：Cross Fire，译名有交叉火力（译自Cross Fire的日语解释『十字砲火』），其他译名还有：血火纵横，穿越火线，冲破火网等。其实这游戏和脱狱没有任何关系，只因为当年脱狱有些名气，已为大众所知，这个游戏又和脱狱有几分相似，盗版商就扣上了脱狱的帽子。游戏性比脱狱差点，但也算合格。本作是日本『九娯貿易』在FC上的第3弹作品。九娱贸易最早在1987年制作发售了AC版『エアーウルフ(Air Wolf)』，接下来，1988年FC版『エアーウルフ(Air Wolf)』，1989年FC版『忍者COPサイゾウ』，1990年本作，也就是FC上最终作，真正的最终作是1991年MD版『スーパーエアーウルフ(Super Air Wolf)』，从此九娱贸易退出游戏事业，1998年破产。本作当初在制作时，原计划以『エアーウルフ2(Air Wolf 2)』作为标题发售的，后来不知为何，游戏内容不变，新编了一个标题发售了，也就是现在人们见到与玩到的FC版『クロスファイヤー(Cross Fire)』。199X年，某国的巨大秘密组织以亚洲为中心，构建了6个秘密基地。并以此为根据地，企图征服世界。CIA获此情报，立即实行秘密组织扑灭计划。然而，CIA的通常手段全部以失败告终，无法侵入敌基地。于是，CIA打出王牌，让最优秀的特殊工作员『エリック(Eric)』去执行捣毁基地任务。于是，『エリック(Eric)』与秘密组织之间气壮山河的战斗，开始了……游戏秘籍：无敌法，只在当前关有效，在游戏中找一处可以加武器或血的地方，此时不要去加，让敌人攻击主角，当主角只剩一滴血时，在要加的武器旁边跳跃接受攻击，要让主角的尸体倒在要加的武器或血上，如果成功，主角将重新站起来，并且无敌，但掉入沟里仍死亡；穿墙法，只适用于原版，让主角来到一高墙处，同时按住连发Ｂ键和前方向键向墙内前进，如果成功，主角会钻入高墙内，当主角钻入墙内直到不能前进时，再同时按住连发Ａ键，有时会钻入幕内，有时会一直往上跳跃，这时关尾的飞机便会将主角接到下一大关；无限增加生命值，方法一，游戏中START，再按SELECT+AB+AB，再START即可充满/方法二，游戏时，随时按START键，然后同时按SELECT和A键，再按START键，生命值即充满。</desc>
+		<desc>动作射击游戏。控制角色在关卡中使用枪械和近身攻击对付敌人，穿越敌方据点并完成任务。游戏与《脱狱》并无直接关系。</desc>
 		<image>./FC hack/media/脱狱2/boxFront.jpg</image>
 		<video>./FC hack/media/脱狱2/video.mp4</video>
 		<sortname>00555</sortname>
@@ -2289,7 +2289,7 @@
 	<game>
 		<path>./FC hack/航空小英雄1.zip</path>
 		<name>H - 航空小英雄1</name>
-		<desc>HP不减，这是标题画面主角修改成红猪的版本。</desc>
+		<desc>HP不会减少；主角标题画面形象修改为红猪。</desc>
 		<image>./FC hack/media/航空小英雄1/boxFront.jpg</image>
 		<video>./FC hack/media/航空小英雄1/video.mp4</video>
 		<sortname>00740</sortname>
@@ -2297,7 +2297,7 @@
 	<game>
 		<path>./FC hack/航空小英雄2.zip</path>
 		<name>H - 航空小英雄2</name>
-		<desc>HP不减</desc>
+		<desc>HP不会减少。</desc>
 		<image>./FC hack/media/航空小英雄2/boxFront.jpg</image>
 		<video>./FC hack/media/航空小英雄2/video.mp4</video>
 		<sortname>00741</sortname>
@@ -2305,7 +2305,7 @@
 	<game>
 		<path>./FC hack/花式撞球无限杆.zip</path>
 		<name>H - 花式撞球无限杆</name>
-		<desc>无限杆</desc>
+		<desc>花式撞球游戏，球杆使用次数无限。</desc>
 		<image>./FC hack/media/花式撞球无限杆/boxFront.jpg</image>
 		<video>./FC hack/media/花式撞球无限杆/video.mp4</video>
 		<sortname>00066</sortname>
@@ -2313,7 +2313,7 @@
 	<game>
 		<path>./FC hack/花式撞球汉化版.zip</path>
 		<name>H - 花式撞球汉化版</name>
-		<desc>无限杆</desc>
+		<desc>中文版花式撞球游戏，球杆使用次数无限。</desc>
 		<sortname>00064</sortname>
 		<image>./FC hack/media/花式撞球汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/花式撞球汉化版/video.mp4</video>
@@ -2321,7 +2321,7 @@
 	<game>
 		<path>./FC hack/花式撞球随意摆球.zip</path>
 		<name>H - 花式撞球随意摆球</name>
-		<desc>按住选择键可任意摆球</desc>
+		<desc>按住SELECT键可以自由摆放球的位置。</desc>
 		<image>./FC hack/media/花式撞球随意摆球/boxFront.jpg</image>
 		<video>./FC hack/media/花式撞球随意摆球/video.mp4</video>
 		<sortname>00065</sortname>
@@ -2329,7 +2329,7 @@
 	<game>
 		<path>./FC hack/荆珂新传.zip</path>
 		<name>J - 荆珂新传</name>
-		<desc>不遇敌</desc>
+		<desc>角色不会遇到敌人。</desc>
 		<image>./FC hack/media/荆珂新传/boxFront.jpg</image>
 		<video>./FC hack/media/荆珂新传/video.mp4</video>
 		<sortname>00254</sortname>
@@ -2337,7 +2337,7 @@
 	<game>
 		<path>./FC hack/荒野大镖客无敌.zip</path>
 		<name>H - 荒野大镖客无敌</name>
-		<desc>无敌</desc>
+		<desc>无敌。</desc>
 		<image>./FC hack/media/荒野大镖客无敌/boxFront.jpg</image>
 		<video>./FC hack/media/荒野大镖客无敌/video.mp4</video>
 		<sortname>00240</sortname>
@@ -2345,7 +2345,7 @@
 	<game>
 		<path>./FC hack/荒野大镖客无限弹.zip</path>
 		<name>H - 荒野大镖客无限弹</name>
-		<desc>初始就可以按选择键使用每种枪的无限子弹，但不无敌</desc>
+		<desc>开局后按SELECT键可选择各类枪械的无限弹药；本版本不是无敌版。</desc>
 		<image>./FC hack/media/荒野大镖客无限弹/boxFront.jpg</image>
 		<video>./FC hack/media/荒野大镖客无限弹/video.mp4</video>
 		<sortname>00241</sortname>
@@ -2353,7 +2353,7 @@
 	<game>
 		<path>./FC hack/荒野大镖客汉化版.zip</path>
 		<name>H - 荒野大镖客汉化版</name>
-		<desc>无敌、能力Max、全武器，增加的是闪烁无敌效果。</desc>
+		<desc>无敌；能力最大；初始拥有全部武器。无敌采用闪烁效果。</desc>
 		<sortname>00239</sortname>
 		<image>./FC hack/media/荒野大镖客汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/荒野大镖客汉化版/video.mp4</video>
@@ -2361,7 +2361,7 @@
 	<game>
 		<path>./FC hack/菲力克斯猫.zip</path>
 		<name>F - 菲力克斯猫</name>
-		<desc>《菲力克斯猫》是由HADSON制作发售的一款动作过关游戏，本作除了不支持2P以外，可谓最佳作品！改编自半个多世纪前美国TV动画（近百年前便有其动画），1992年发售FC版，1993年发售GB版。游戏画风可爱，人物设计有趣，主角菲力克斯猫通过驾驶各种交通工具使用各种攻击技能是一大亮点，并大大降低了游戏难度。游戏的关卡很多，每一关的boss战都不太难打。国内卡带名为《黑猫警长》，感到盗版商嫌菲力克斯猫在国内缺少影响力，借国产动画名声提高影响力。感觉主角万能提包设定被蓝胖山寨，BOSS欲占为己有而不择手段。初始为肉搏，累积道具形态后依次为：魔术师/汽车/坦克。飞行关卡初始为持雨伞，累积道具后依次为：气球/飞机。水面/水下关卡，同样有多段升级形态。可惜在横版过关关卡升级到坦克就到头了，一直以为能够升级成飞机。关卡有隐藏要素，每关白猫可能藏有500分，博士形态的云可能藏有1UP并补满能量。从手提包里出来时按住上键可以跳到相当高的高度，基本达到关卡顶端。敌人的一种常见飞行道具是飞行的狗头，小时候对这种设定百思不得其解。难度不高，但最终BOSS有点难度，行动灵活且攻击速度快，小时候卡了一段时间，之后发现只要用魔术师形态在第二个包旁边连发即可轻松取胜。</desc>
+		<desc>横版动作游戏。操控菲力克斯猫在关卡中冒险，使用魔法袋和道具攻击敌人，并驾驶不同交通工具通过各类场景。</desc>
 		<image>./FC hack/media/菲力克斯猫/boxFront.jpg</image>
 		<video>./FC hack/media/菲力克斯猫/video.mp4</video>
 		<sortname>00203</sortname>
@@ -2369,7 +2369,7 @@
 	<game>
 		<path>./FC hack/蕾拉.zip</path>
 		<name>L - 蕾拉</name>
-		<desc>无敌</desc>
+		<desc>无敌。</desc>
 		<image>./FC hack/media/蕾拉/boxFront.jpg</image>
 		<video>./FC hack/media/蕾拉/video.mp4</video>
 		<sortname>00337</sortname>
@@ -2377,7 +2377,7 @@
 	<game>
 		<path>./FC hack/虎胆妙算.zip</path>
 		<name>H - 虎胆妙算</name>
-		<desc>无敌，子弹炸弹无限</desc>
+		<desc>无敌；子弹和炸弹数量无限。</desc>
 		<image>./FC hack/media/虎胆妙算/boxFront.jpg</image>
 		<video>./FC hack/media/虎胆妙算/video.mp4</video>
 		<sortname>00728</sortname>
@@ -2385,7 +2385,7 @@
 	<game>
 		<path>./FC hack/蜘蛛侠.zip</path>
 		<name>Z - 蜘蛛侠</name>
-		<desc>该游戏是根据经典电影作品《蜘蛛侠》制作而来，游戏中的内容大都取材自原作的内容，对于熟悉蜘蛛侠的朋友来说一定不会陌生。玩家在游戏中将扮演蜘蛛侠与各种各样的敌人展开战斗，虽然在游戏模式上采用了横版方式，不过其中却融入了许多跑酷元素，玩家可使用蜘蛛的特性在各种建筑上进行移动，操作体验非常出色。</desc>
+		<desc>动作平台游戏。扮演蜘蛛侠在城市建筑间移动，利用蛛丝攀爬、摆荡和跳跃，追击敌人并完成关卡任务。</desc>
 		<image>./FC hack/media/蜘蛛侠/boxFront.jpg</image>
 		<video>./FC hack/media/蜘蛛侠/video.mp4</video>
 		<sortname>00684</sortname>
@@ -2393,7 +2393,7 @@
 	<game>
 		<path>./FC hack/蝙蝠侠1超级版.zip</path>
 		<name>B - 蝙蝠侠1超级版</name>
-		<desc>无敌，无限跳，子弹不减，全屏攻击，超强攻击力。</desc>
+		<desc>无敌；无限跳跃；子弹不会减少；全屏攻击；攻击力大幅增强。</desc>
 		<sortname>00038</sortname>
 		<image>./FC hack/media/蝙蝠侠1超级版/boxFront.jpg</image>
 		<video>./FC hack/media/蝙蝠侠1超级版/video.mp4</video>
@@ -2401,7 +2401,7 @@
 	<game>
 		<path>./FC hack/蝙蝠侠2.zip</path>
 		<name>B - 蝙蝠侠2-小丑回归</name>
-		<desc>《蝙蝠侠：小丑回归》是一款由SunSoft开发并发行的FC平台的横版动作游戏，是FC平台蝙蝠侠系列的第2作。其实整个FC上面的蝙蝠侠还是1代作品更好，画面方面一代看起来会更舒服流畅，而且操作感更强，但是2 3代拥有更多更好玩更新的剧情，也是非常不错的。</desc>
+		<desc>横版动作游戏。扮演蝙蝠侠在城市中追击小丑，使用拳脚和装备攻击敌人，穿越关卡并击败首领。</desc>
 		<sortname>00040</sortname>
 		<image>./FC hack/media/蝙蝠侠2/boxFront.jpg</image>
 		<video>./FC hack/media/蝙蝠侠2/video.mp4</video>
@@ -2409,7 +2409,7 @@
 	<game>
 		<path>./FC hack/街头战士2010.zip</path>
 		<name>J - 街头战士2010</name>
-		<desc>HP不减</desc>
+		<desc>HP不会减少。</desc>
 		<image>./FC hack/media/街头战士2010/boxFront.jpg</image>
 		<video>./FC hack/media/街头战士2010/video.mp4</video>
 		<sortname>00274</sortname>
@@ -2417,7 +2417,7 @@
 	<game>
 		<path>./FC hack/西游记1.zip</path>
 		<name>X - 西游记1</name>
-		<desc>《西游记世界》是红白机上少有、相当经典的一款ARPG。相比同类的《三目童子》，游戏动作元素稍逊，但各种道具和装备更加丰富，隐藏内容更加有趣。其实呢，这是个换皮游戏，原作名叫《神奇男孩》 (Wonderboy Monster Lan)，是世嘉和Westone的联合街机游戏，与西游毫无相干。后来移植FC，因为版权的原因，才强行套上西游记的剧情和人物。然后，游戏全名《西游记世界》，另有续作叫作《西游记世界I天上界的魔神》，这个涉及西游更少，连唐僧也未登场，不过很多国内玩家只玩过1代。剧情与画风虽然严重不符合中国玩家心目中的西游记，但是如果无视剧情，把它纯粹当作一款游戏来玩的话，会发现其的闪光点的。不过，闪光点也不是那么容易发现，因为这个游戏难度高，而且敌人的攻击方式有些无赖，稍有不慎就会把主角无限攻击屈死，同时，在FC时代与西游记世界合卡的其他游戏像魂斗罗、花式撞球一类因为简单容易上手，所以西游记世界的闪光点不但不容易被人发现，而且有可能被人认为是很烂的游戏。游戏比较有特点的几个设定：1是随时间掉血，要是磨磨唧唧，等到打BOSS的时候就红血了，这个对于新手很。2是连撞系统，就是受伤没有短暂的无敌时间，一次挨打可能连续挨打甚至连死亡，这是最抓狂的(BOSS也可能被连死)。3是掉宝系统，怪物无限刷新但是越砍越差，前期可能还掉个小血什么的，后面就全是垃圾了。不过砍怪可以加经验，升级之后血条增加。本作中悟空生命值完全耗尽时，死亡的景象很有特色，整个人忽悠忽悠飘飘荡荡地升天了，不像当时其他的游戏，像马里奥、冒险岛、魂斗罗，主角死亡时都是向下掉落。悟空最初的武器是从第一关第一个房间里遇到的如来佛祖那里得到的たんけん（短剣），之后，可以陆续从以下房间或者隐藏房间里遇到隐藏BOSS，击败隐藏BOSS后，会得到更好的武器，使得悟空手里的武器得到升级，提升了攻击力与攻击距离。游戏的商店是个非常有趣的设定，里面的NPC也是各色人等，有的还是黑店，例如美女的加血一次能加满，妖女的只能加一颗而且奇贵。过去不怎么会玩，装备一般就买个普通鞋子和档远程的小盾，其他消耗类的都不舍得买。这些商店除了卖东西，还会告诉你一些有用的情报。</desc>
+		<desc>动作角色扮演游戏。扮演孙悟空在多个区域探索，收集装备和道具，提升能力并与敌人战斗，逐步完成冒险。</desc>
 		<image>./FC hack/media/西游记1/boxFront.jpg</image>
 		<video>./FC hack/media/西游记1/video.mp4</video>
 		<sortname>00892</sortname>
@@ -2425,7 +2425,7 @@
 	<game>
 		<path>./FC hack/西游记1可视化.zip</path>
 		<name>X - 西游记1可视化</name>
-		<desc>选择键+A进入可视化作弊菜单</desc>
+		<desc>按SELECT+A进入可视化作弊菜单。</desc>
 		<image>./FC hack/media/西游记1可视化/boxFront.jpg</image>
 		<video>./FC hack/media/西游记1可视化/video.mp4</video>
 		<sortname>00894</sortname>
@@ -2433,7 +2433,7 @@
 	<game>
 		<path>./FC hack/西游记1汉化版.zip</path>
 		<name>X - 西游记1汉化版</name>
-		<desc>全装备、全宝物，初始全装备需要在佛祖那领取，血槽不减会卡关，透明无敌影响视觉体验，因此都放弃。</desc>
+		<desc>初始拥有全部装备和宝物（需要到佛祖处领取）。原说明提到血槽不减可能导致卡关，因此不将该功能写入本版本说明。</desc>
 		<image>./FC hack/media/西游记1汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/西游记1汉化版/video.mp4</video>
 		<sortname>00893</sortname>
