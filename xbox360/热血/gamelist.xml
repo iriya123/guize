@@ -2534,7 +2534,7 @@
 	</game>
 	<game>
 		<path>./FC hack/超级马里奥1汉化版.zip</path>
-		<name>超级马里奥1 状态锁定版 汉化版 状态锁定</name>
+		<name>超级马里奥1 汉化版 状态锁定</name>
 		<desc>【修改说明】人物状态锁定（例如永久火力状态或无敌）。</desc>
 		<sortname>00112</sortname>
 		<image>./FC hack/media/超级马里奥1汉化版/boxFront.jpg</image>
