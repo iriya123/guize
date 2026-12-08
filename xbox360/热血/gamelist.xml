@@ -10,7 +10,7 @@
 	</game>
 	<game>
 		<path>./FC hack/1943汉化版.zip</path>
-		<name>1943 汉化版 无敌版</name>
+		<name>1943 汉化版 无敌燃油不减</name>
 		<desc>无敌、燃油不减、分配点数9，飞机升级时的分配点每次都是9点。</desc>
 		<image>./FC hack/media/1943汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/1943汉化版/video.mp4</video>
@@ -44,7 +44,7 @@
 	</game>
 	<game>
 		<path>./FC hack/JUJU传说.zip</path>
-		<name>JUJU传说 无敌版</name>
+		<name>JUJU传说 无敌无限跳</name>
 		<desc>无敌，无限跳</desc>
 		<image>./FC hack/media/JUJU传说/boxFront.jpg</image>
 		<video>./FC hack/media/JUJU传说/video.mp4</video>
@@ -122,7 +122,7 @@
 	</game>
 	<game>
 		<path>./FC hack/三目童子汉化版1.zip</path>
-		<name>三目童子1 汉化版 无敌版</name>
+		<name>三目童子1 汉化版 全武器无敌</name>
 		<desc>无敌、初始全武器、死亡后武器不掉落。PS：普通模式下悬崖营救的天人鸟使用后需要再次购买。</desc>
 		<sortname>00864</sortname>
 		<image>./FC hack/media/三目童子汉化版1/boxFront.jpg</image>
@@ -140,7 +140,7 @@
 	</game>
 	<game>
 		<path>./FC hack/三目童子超级版.zip</path>
-		<name>三目童子超级版 无敌版</name>
+		<name>三目童子超级版 无敌无限跳</name>
 		<desc>HP不减，无限跳，拥有全部装备，选择键切换全屏攻击。</desc>
 		<sortname>00863</sortname>
 		<image>./FC hack/media/三目童子超级版/boxFront.jpg</image>
@@ -182,7 +182,7 @@
 	</game>
 	<game>
 		<path>./FC hack/中东战争汉化版.zip</path>
-		<name>中东战争汉化版 无敌版</name>
+		<name>中东战争 汉化版 无敌火力Max</name>
 		<desc>无敌、火力Max，增加的是透明无敌效果。</desc>
 		<image>./FC hack/media/中东战争汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/中东战争汉化版/video.mp4</video>
@@ -230,7 +230,7 @@
 	</game>
 	<game>
 		<path>./FC hack/亚当斯一家.zip</path>
-		<name>亚当斯一家 无敌版</name>
+		<name>亚当斯一家 无敌无限跳</name>
 		<desc>无敌，自带竹蜻蜓无限跳，命数无限</desc>
 		<image>./FC hack/media/亚当斯一家/boxFront.jpg</image>
 		<video>./FC hack/media/亚当斯一家/video.mp4</video>
@@ -310,7 +310,7 @@
 	</game>
 	<game>
 		<path>./FC hack/兔宝宝2汉化版.zip</path>
-		<name>兔宝宝2汉化版 无敌版</name>
+		<name>兔宝宝2 汉化版 无敌时间不减</name>
 		<desc>血槽不减、时间不减、碰碰车Pow不减，无敌状态下城堡关卡有进不了门的Bug，因此放弃。</desc>
 		<image>./FC hack/media/兔宝宝2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/兔宝宝2汉化版/video.mp4</video>
@@ -318,7 +318,7 @@
 	</game>
 	<game>
 		<path>./FC hack/六三四之剑.zip</path>
-		<name>六三四之剑 无敌版</name>
+		<name>六三四之剑 无敌最强剑术</name>
 		<desc>选择键+↑，命数不减，HP不减，最强剑术，跑跳加强</desc>
 		<image>./FC hack/media/六三四之剑/boxFront.jpg</image>
 		<video>./FC hack/media/六三四之剑/video.mp4</video>
@@ -358,7 +358,7 @@
 	</game>
 	<game>
 		<path>./FC hack/冒险岛1无敌版.zip</path>
-		<name>冒险岛1无敌版</name>
+		<name>冒险岛1 无敌时间不减</name>
 		<desc>无敌，时间不减</desc>
 		<image>./FC hack/media/冒险岛1无敌版/boxFront.jpg</image>
 		<video>./FC hack/media/冒险岛1无敌版/video.mp4</video>
@@ -367,7 +367,7 @@
 	</game>
 	<game>
 		<path>./FC hack/冒险岛1汉化版.zip</path>
-		<name>冒险岛1汉化版 无敌版</name>
+		<name>冒险岛1 汉化版 无敌无限跳</name>
 		<desc>无敌、生命不减、时间不减、火力Max、无限跳、滑板无效。此版有两处Bug：1、要跳跃触碰仙子蛋，不然人物模型会消失，2、Boos战时触碰Boos身体会卡关。</desc>
 		<sortname>00777</sortname>
 		<image>./FC hack/media/冒险岛1汉化版/boxFront.jpg</image>
@@ -384,7 +384,7 @@
 	</game>
 	<game>
 		<path>./FC hack/冒险岛2无敌版.zip</path>
-		<name>冒险岛2无敌版</name>
+		<name>冒险岛2 无敌全屏攻击</name>
 		<desc>无敌，全屏攻击，无限跳。</desc>
 		<image>./FC hack/media/冒险岛2无敌版/boxFront.jpg</image>
 		<video>./FC hack/media/冒险岛2无敌版/video.mp4</video>
@@ -392,7 +392,7 @@
 	</game>
 	<game>
 		<path>./FC hack/冒险岛2汉化版.zip</path>
-		<name>冒险岛2汉化版 无敌版</name>
+		<name>冒险岛2 汉化版 无敌时间不减</name>
 		<desc>无敌、时间不减，此版时间不减不影响过关结算。</desc>
 		<sortname>00778</sortname>
 		<image>./FC hack/media/冒险岛2汉化版/boxFront.jpg</image>
@@ -413,7 +413,7 @@
 	</game>
 	<game>
 		<path>./FC hack/冒险岛3汉化版.zip</path>
-		<name>冒险岛3汉化版 无敌版</name>
+		<name>冒险岛3 汉化版 可切无敌</name>
 		<desc>无敌、时间不减、按Start关闭无敌（只限本关卡有效），Boos战时触碰Boos身体无敌会无效，最终Boos打败后跳入飞碟前，必须关闭无敌，不然会卡结局。</desc>
 		<sortname>00779</sortname>
 		<image>./FC hack/media/冒险岛3汉化版/boxFront.jpg</image>
@@ -439,7 +439,7 @@
 	</game>
 	<game>
 		<path>./FC hack/凯蒂猫冒险.zip</path>
-		<name>凯蒂猫冒险 无敌版</name>
+		<name>凯蒂猫冒险 无敌无限跳</name>
 		<desc>无敌无限跳</desc>
 		<image>./FC hack/media/凯蒂猫冒险/boxFront.jpg</image>
 		<video>./FC hack/media/凯蒂猫冒险/video.mp4</video>
@@ -447,7 +447,7 @@
 	</game>
 	<game>
 		<path>./FC hack/列车寻宝.zip</path>
-		<name>列车寻宝 无敌版</name>
+		<name>列车寻宝 无敌最强状态</name>
 		<desc>无敌，初始最强，命数不减，时间不减。</desc>
 		<image>./FC hack/media/列车寻宝/boxFront.jpg</image>
 		<video>./FC hack/media/列车寻宝/video.mp4</video>
@@ -487,7 +487,7 @@
 	</game>
 	<game>
 		<path>./FC hack/加州提子.zip</path>
-		<name>加州提子 无敌版</name>
+		<name>加州提子 可切无敌无限跳</name>
 		<desc>选择键切无敌，可能不成功，需多按几次。无限跳，命数不减。</desc>
 		<image>./FC hack/media/加州提子/boxFront.jpg</image>
 		<video>./FC hack/media/加州提子/video.mp4</video>
@@ -519,7 +519,7 @@
 	</game>
 	<game>
 		<path>./FC hack/北斗神拳2.zip</path>
-		<name>北斗神拳2 无敌版</name>
+		<name>北斗神拳2 无敌最强状态</name>
 		<desc>HP不减，最强状态</desc>
 		<image>./FC hack/media/北斗神拳2/boxFront.jpg</image>
 		<video>./FC hack/media/北斗神拳2/video.mp4</video>
@@ -553,7 +553,7 @@
 	</game>
 	<game>
 		<path>./FC hack/双截龙2汉化版.zip</path>
-		<name>双截龙2汉化版 无敌版</name>
+		<name>双截龙2 汉化版 无敌生命不减</name>
 		<desc>无敌、生命不减，增加的是透明无敌效果，被擒拿抓住后还是会受伤。</desc>
 		<image>./FC hack/media/双截龙2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/双截龙2汉化版/video.mp4</video>
@@ -587,7 +587,7 @@
 	</game>
 	<game>
 		<path>./FC hack/双截龙3汉化版.zip</path>
-		<name>双截龙3汉化版 无敌版</name>
+		<name>双截龙3 汉化版 无敌武器不减</name>
 		<desc>无敌、血槽不减、武器数不减，增加的是透明无敌效果。</desc>
 		<image>./FC hack/media/双截龙3汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/双截龙3汉化版/video.mp4</video>
@@ -619,7 +619,7 @@
 	</game>
 	<game>
 		<path>./FC hack/古巴英雄汉化版.zip</path>
-		<name>古巴英雄汉化版 无敌版</name>
+		<name>古巴英雄 汉化版 无敌坦克不爆</name>
 		<desc>无敌、坦克时间不减，增加的是透明无敌效果，驾驶的坦克也不会自爆。</desc>
 		<image>./FC hack/media/古巴英雄汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/古巴英雄汉化版/video.mp4</video>
@@ -655,7 +655,7 @@
 	</game>
 	<game>
 		<path>./FC hack/合金风暴.zip</path>
-		<name>合金风暴 无敌版</name>
+		<name>合金风暴 无敌无限跳</name>
 		<desc>无敌，无限跳</desc>
 		<image>./FC hack/media/合金风暴/boxFront.jpg</image>
 		<video>./FC hack/media/合金风暴/video.mp4</video>
@@ -855,7 +855,7 @@
 	</game>
 	<game>
 		<path>./FC hack/大金刚1汉化版.zip</path>
-		<name>大金刚1汉化版 无敌版</name>
+		<name>大金刚1 汉化版 无敌版</name>
 		<desc>生命不减、无敌，增加的是透明无敌效果。</desc>
 		<sortname>00158</sortname>
 		<image>./FC hack/media/大金刚1汉化版/boxFront.jpg</image>
@@ -871,7 +871,7 @@
 	</game>
 	<game>
 		<path>./FC hack/大金刚2汉化版.zip</path>
-		<name>大金刚2汉化版 无敌版</name>
+		<name>大金刚2 汉化版 无敌版</name>
 		<desc>生命不减、无敌，增加的是透明无敌效果。</desc>
 		<sortname>00159</sortname>
 		<image>./FC hack/media/大金刚2汉化版/boxFront.jpg</image>
@@ -927,7 +927,7 @@
 	</game>
 	<game>
 		<path>./FC hack/宇宙巡航机2汉化版.zip</path>
-		<name>宇宙巡航机2汉化版 无敌版</name>
+		<name>宇宙巡航机2 汉化版 无敌火力全满</name>
 		<desc>无敌、生命不减、能力Max，增加的是透明无敌效果，初始火力Max僚机Max速度Max。</desc>
 		<image>./FC hack/media/宇宙巡航机2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/宇宙巡航机2汉化版/video.mp4</video>
@@ -1007,7 +1007,7 @@
 	</game>
 	<game>
 		<path>./FC hack/平成天才.zip</path>
-		<name>平成天才 无敌版</name>
+		<name>平成天才 可切无敌无限跳</name>
 		<desc>选择键切无敌，无限跳。画面有花版，不影响玩。</desc>
 		<image>./FC hack/media/平成天才/boxFront.jpg</image>
 		<video>./FC hack/media/平成天才/video.mp4</video>
@@ -1055,7 +1055,7 @@
 	</game>
 	<game>
 		<path>./FC hack/忍者猫汉化版.zip</path>
-		<name>忍者猫汉化版 无敌版</name>
+		<name>忍者猫 汉化版 无敌忍术Max</name>
 		<desc>无敌、忍术Max、能量不减、援助不减、无限跳，增加的是透明无敌效果，有无法拾取道具和踩不到掉落踏板的Bug。</desc>
 		<image>./FC hack/media/忍者猫汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/忍者猫汉化版/video.mp4</video>
@@ -1176,7 +1176,7 @@
 	</game>
 	<game>
 		<path>./FC hack/忍者龙剑传2汉化版.zip</path>
-		<name>忍者龙剑传2汉化版 无敌版</name>
+		<name>忍者龙剑传2 汉化版 无敌忍术不减</name>
 		<desc>无敌、生命不减、忍术不减、分身2个，增加的是透明无敌效果。</desc>
 		<image>./FC hack/media/忍者龙剑传2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/忍者龙剑传2汉化版/video.mp4</video>
@@ -1192,7 +1192,7 @@
 	</game>
 	<game>
 		<path>./FC hack/忍者龙剑传3汉化版.zip</path>
-		<name>忍者龙剑传3汉化版 无敌版</name>
+		<name>忍者龙剑传3 汉化版 无敌忍术不减</name>
 		<desc>无敌、生命不减、忍术不减、初始龙剑，增加的是透明无敌效果。</desc>
 		<image>./FC hack/media/忍者龙剑传3汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/忍者龙剑传3汉化版/video.mp4</video>
@@ -1208,7 +1208,7 @@
 	</game>
 	<game>
 		<path>./FC hack/快打旋风汉化版.zip</path>
-		<name>快打旋风汉化版 无敌版</name>
+		<name>快打旋风 汉化版 无敌经验Max</name>
 		<desc>无敌、血槽不减、经验Max，直接修改人物等级对市长无效，无奈只能修改经验自己再升级了。</desc>
 		<sortname>00283</sortname>
 		<image>./FC hack/media/快打旋风汉化版/boxFront.jpg</image>
@@ -1256,7 +1256,7 @@
 	</game>
 	<game>
 		<path>./FC hack/怪鸭历险记1.zip</path>
-		<name>怪鸭历险记1 无敌版</name>
+		<name>怪鸭历险记1 可切无敌无限跳</name>
 		<desc>↑+B切换无敌，无限跳。该游戏不切换至无敌的话，部分元素显示为花版。</desc>
 		<image>./FC hack/media/怪鸭历险记1/boxFront.jpg</image>
 		<video>./FC hack/media/怪鸭历险记1/video.mp4</video>
@@ -1683,7 +1683,7 @@
 	</game>
 	<game>
 		<path>./FC hack/梦之勇士汉化版.zip</path>
-		<name>梦之勇士汉化版 无敌版</name>
+		<name>梦之勇士 汉化版 无敌钥匙不减</name>
 		<desc>无敌、血槽不减、钥匙不减、蜜蜂体力不减，修正无敌时爬墙人物模型会花屏Bug。</desc>
 		<image>./FC hack/media/梦之勇士汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/梦之勇士汉化版/video.mp4</video>
@@ -1723,7 +1723,7 @@
 	</game>
 	<game>
 		<path>./FC hack/沙罗曼蛇汉化版.zip</path>
-		<name>沙罗曼蛇汉化版 无敌版</name>
+		<name>沙罗曼蛇 汉化版 无敌火力全满</name>
 		<desc>无敌、能力Max，增加的是透明无敌效果，初始火力Max速度Max僚机Max。</desc>
 		<image>./FC hack/media/沙罗曼蛇汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/沙罗曼蛇汉化版/video.mp4</video>
@@ -1747,7 +1747,7 @@
 	</game>
 	<game>
 		<path>./FC hack/泡泡龙1汉化版.zip</path>
-		<name>泡泡龙1汉化版 无敌版</name>
+		<name>泡泡龙1 汉化版 无敌闪电泡泡</name>
 		<desc>无敌、生命不减、火力Max，无限跳、按Select闪电泡泡，增加的是透明无敌效果，第99关有个水晶，吃后有隐藏门，可以进入隐藏关卡。</desc>
 		<image>./FC hack/media/泡泡龙1汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/泡泡龙1汉化版/video.mp4</video>
@@ -1827,7 +1827,7 @@
 	</game>
 	<game>
 		<path>./FC hack/溜溜球大师.zip</path>
-		<name>溜溜球大师 无敌版</name>
+		<name>溜溜球大师 无敌无限跳</name>
 		<desc>无敌，无限跳</desc>
 		<image>./FC hack/media/溜溜球大师/boxFront.jpg</image>
 		<video>./FC hack/media/溜溜球大师/video.mp4</video>
@@ -1939,7 +1939,7 @@
 	</game>
 	<game>
 		<path>./FC hack/炸弹人1汉化版.zip</path>
-		<name>炸弹人1汉化版 无敌版</name>
+		<name>炸弹人1 汉化版 无敌穿墙</name>
 		<desc>无敌、能力Max、透视墙壁，初始火力Max炸弹数Max速度Max，可以遥控炸弹、穿墙、穿炸弹。</desc>
 		<image>./FC hack/media/炸弹人1汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/炸弹人1汉化版/video.mp4</video>
@@ -1955,7 +1955,7 @@
 	</game>
 	<game>
 		<path>./FC hack/炸弹人2汉化版.zip</path>
-		<name>炸弹人2汉化版 无敌版</name>
+		<name>炸弹人2 汉化版 无敌炸弹全满</name>
 		<desc>无敌、威力5、炸弹数8，初始就炸弹火力Max和炸弹数Max。</desc>
 		<image>./FC hack/media/炸弹人2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/炸弹人2汉化版/video.mp4</video>
@@ -2043,7 +2043,7 @@
 	</game>
 	<game>
 		<path>./FC hack/特救指令汉化版.zip</path>
-		<name>特救指令汉化版 无敌版</name>
+		<name>特救指令 汉化版 无敌变身时间不减</name>
 		<desc>无敌、血槽不减、变身时间不减，无敌效果包括机仔助手不会损坏，收集两次相同的助手可超强变身。</desc>
 		<image>./FC hack/media/特救指令汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/特救指令汉化版/video.mp4</video>
@@ -2390,7 +2390,7 @@
 	</game>
 	<game>
 		<path>./FC hack/蝙蝠侠1超级版.zip</path>
-		<name>蝙蝠侠1超级版 无敌版</name>
+		<name>蝙蝠侠1 超级无敌无限跳</name>
 		<desc>无敌，无限跳，子弹不减，全屏攻击，超强攻击力。</desc>
 		<sortname>00038</sortname>
 		<image>./FC hack/media/蝙蝠侠1超级版/boxFront.jpg</image>
@@ -2446,7 +2446,7 @@
 	</game>
 	<game>
 		<path>./FC hack/西游记2汉化版.zip</path>
-		<name>西游记2汉化版 无敌版</name>
+		<name>西游记2 汉化版 无敌全道具</name>
 		<desc>无敌、血槽不减、全道具，全武器效果有卡关Bug，因此需要慢慢收集。</desc>
 		<image>./FC hack/media/西游记2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/西游记2汉化版/video.mp4</video>
@@ -2478,7 +2478,7 @@
 	</game>
 	<game>
 		<path>./FC hack/赤色要塞汉化版.zip</path>
-		<name>赤色要塞汉化版 无敌版</name>
+		<name>赤色要塞 汉化版 无敌火力全满</name>
 		<desc>无敌，火力Max，增加的是透明无敌效果，救一个特殊俘虏火力直接满级，但是游戏有无法卸载俘虏的Bug。</desc>
 		<image>./FC hack/media/赤色要塞汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/赤色要塞汉化版/video.mp4</video>
@@ -2885,7 +2885,7 @@
 	</game>
 	<game>
 		<path>./FC hack/魂斗罗3力量汉化版.zip</path>
-		<name>魂斗罗3力量汉化版 无敌版</name>
+		<name>魂斗罗3力量 汉化版 无敌火力全满</name>
 		<desc>无敌、生命不减、初始角色火力Max、死亡后武器不掉落，本想修改全员火力Max，无奈技术有限，超频会导致第三关卡关，关闭或更换超频模式即可。</desc>
 		<sortname>00725</sortname>
 		<image>./FC hack/media/魂斗罗3力量汉化版/boxFront.jpg</image>
@@ -7454,7 +7454,7 @@
 	</game>
 	<game>
 		<path>./FC hack/挑战巨龙.zip</path>
-		<name>挑战巨龙 无敌版</name>
+		<name>挑战巨龙 无敌无限跳</name>
 		<desc>HP不减，无限跳，命数不减。</desc>
 		<sortname>00562</sortname>
 		<image>./FC hack/media/挑战巨龙/boxFront.jpg</image>
