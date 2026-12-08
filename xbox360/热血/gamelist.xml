@@ -3123,7 +3123,7 @@
 	</game>
 	<game>
 		<path>./FC/Q版沙罗曼蛇.zip</path>
-		<name>Q版沙罗曼蛇 汉化版</name>
+		<name>Q版沙罗曼蛇 欧版汉化版</name>
 		<desc>《Q版沙罗曼蛇》中文翻译版。原作Parodius（パロディウス）是Konami推出的横向卷轴射击游戏，以幽默风格和对经典射击游戏的戏仿为特色。本ROM内部文件对应欧洲版，并带有简体中文翻译，属于FC/NES版本，不是PCE版本。</desc>
 		<image>./FC/media/Q版沙罗曼蛇/boxFront.jpg</image>
 		<video>./FC/media/Q版沙罗曼蛇/video.mp4</video>
