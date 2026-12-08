@@ -2441,7 +2441,7 @@
 	<game>
 		<path>./FC hack/西游记2.zip</path>
 		<name>X - 西游记2</name>
-		<desc>《西游记2》是一款横板动作游戏，PCE上的《西游记2》可完全不是FC上那个《新西游记2 天上的诸神》。角色造型很丰满，用色也很到位。不过妖魔鬼怪的形象也都变成了日本神话中的妖怪形象，赤鬼、青鬼、独角怪。基本可以称为日本游记了。</desc>
+		<desc>横版动作冒险游戏。扮演孙悟空在不同场景中战斗，使用棍棒和特殊招式击败妖怪，探索关卡并营救同伴。</desc>
 		<image>./FC hack/media/西游记2/boxFront.jpg</image>
 		<video>./FC hack/media/西游记2/video.mp4</video>
 		<sortname>00102</sortname>
@@ -2449,7 +2449,7 @@
 	<game>
 		<path>./FC hack/西游记2汉化版.zip</path>
 		<name>X - 西游记2汉化版</name>
-		<desc>无敌、血槽不减、全道具，全武器效果有卡关Bug，因此需要慢慢收集。</desc>
+		<desc>无敌；血槽不会减少；初始拥有全部道具。全武器效果可能造成卡关，因此需要在游戏过程中逐步收集武器。</desc>
 		<image>./FC hack/media/西游记2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/西游记2汉化版/video.mp4</video>
 		<sortname>00103</sortname>
@@ -2457,7 +2457,7 @@
 	<game>
 		<path>./FC hack/赤影战士可视化.zip</path>
 		<name>C - 赤影战士可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<desc>可视化作弊菜单：暂停游戏后按SELECT键开启。</desc>
 		<sortname>00140</sortname>
 		<image>./FC hack/media/赤影战士可视化/boxFront.jpg</image>
 		<video>./FC hack/media/赤影战士可视化/video.mp4</video>
@@ -2465,7 +2465,7 @@
 	<game>
 		<path>./FC hack/赤色要塞EX.zip</path>
 		<name>C - 赤色要塞EX</name>
-		<desc>关卡改动版，地图改变，增加了难度。</desc>
+		<desc>关卡改动版：调整地图和关卡布局，并提高了游戏难度。</desc>
 		<sortname>00133</sortname>
 		<image>./FC hack/media/赤色要塞EX/boxFront.jpg</image>
 		<video>./FC hack/media/赤色要塞EX/video.mp4</video>
@@ -2473,7 +2473,7 @@
 	<game>
 		<path>./FC hack/赤色要塞坦克版.zip</path>
 		<name>C - 赤色要塞坦克版</name>
-		<desc>坦克无敌，可撞死敌人，全屏攻击，机枪子弹变爆破弹，按开始键可直接过关。</desc>
+		<desc>坦克无敌；可以撞击消灭敌人；全屏攻击；机枪子弹改为爆破弹；按START键可直接通过当前关卡。</desc>
 		<image>./FC hack/media/赤色要塞坦克版/boxFront.jpg</image>
 		<video>./FC hack/media/赤色要塞坦克版/video.mp4</video>
 		<sortname>00138</sortname>
@@ -2481,7 +2481,7 @@
 	<game>
 		<path>./FC hack/赤色要塞汉化版.zip</path>
 		<name>C - 赤色要塞汉化版</name>
-		<desc>无敌，火力Max，增加的是透明无敌效果，救一个特殊俘虏火力直接满级，但是游戏有无法卸载俘虏的Bug。</desc>
+		<desc>无敌；火力最大；无敌采用透明效果。救出一名特殊俘虏后火力会直接升至满级；游戏存在俘虏无法卸下的异常。</desc>
 		<image>./FC hack/media/赤色要塞汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/赤色要塞汉化版/video.mp4</video>
 		<sortname>00135</sortname>
@@ -2489,7 +2489,7 @@
 	<game>
 		<path>./FC hack/超惑星战记.zip</path>
 		<name>C - 超惑星战记</name>
-		<desc>《超惑星战记》(原名：Blaster Master)，1988年登陆任天堂FC。在FC时代，不仅各大一线厂商出品了大批的经典名作，也有不少的二线第三方作品具备成为经典的实力。Sunsoft的这款《超惑星战记》就是这样一款游戏。Sunsoft在FC时代制作了不少脍炙人口的作品，其中最优秀的当数《超惑星战记》。在当时这款游戏的流行程度丝毫不逊于任天堂的自社大作。游戏融合了俯视点RPG那样的迷宫探索要素和横卷轴动作游戏的良好操作感。这款游戏发售时Sunsoft也达到了其事业的颠峰，不久后即陷入窘境，将其在美国的店铺全部关门大吉，在日本国内也陷入苦战。</desc>
+		<desc>动作冒险游戏。驾驶装甲车在地面关卡战斗，也需要离开车辆进入迷宫探索，寻找道具并击败守卫，逐步完成任务。</desc>
 		<image>./FC hack/media/超惑星战记/boxFront.jpg</image>
 		<video>./FC hack/media/超惑星战记/video.mp4</video>
 		<sortname>00047</sortname>
@@ -2497,7 +2497,7 @@
 	<game>
 		<path>./FC hack/超时空要塞.zip</path>
 		<name>C - 超时空要塞</name>
-		<desc>《超时空要塞》（日语：超時空要塞マクロス，英语：Super Dimension Fortress Macross）是一款由南梦宫制作和出品的横向卷轴射击游戏。游戏于1985年在fc游戏机发行。玩家控制着一个名为VF-1女武神的可变战机。游戏中有被称为杰特拉帝人的外星人入侵，玩家需要将它们击败。作为一款横板射击游戏，《超时空要塞》的内容是如此单薄，但还有那么多的玩家对它念念不忘，连对游戏质量这么苛刻的长鼻君也不忍心毒舌。理由不外乎四个字——忠实还原。在只认识《太空堡垒》的年纪里，一看到可以三段变身的机体，便会脱口而出——骷髅战机！这款游戏的制作者大概把精力都花在怎么还原VF-1的三个形态和动画经典曲目上，内容的设计都围绕三段变形展开，无暇顾及其他方面。但是对于IP游戏来说，这点就足够了。这游戏的开发人员几乎都把精力和容量放在怎么还原《小白龙》和VF-1上了，剩下的关卡、敌人、武器都非常敷衍。整个《超时空要塞》就只有一关。也就是从宇宙空域打到布利泰战舰的甲板，然后钻进去把内核打掉就算过关了，接下去就是无限循环。这么坑爹的流程大概只有《前线》可以比，而一关的长度甚至还不如后者。但是，对动画粉丝来说这都不算什么。只要有明美娃娃、女武神什么的就够了。信不信按下select键放个反应弹，粉丝能给你脑补出板野马戏来。</desc>
+		<desc>横向射击游戏。驾驶可变形战机对抗外星入侵者，在空中击落敌机并躲避攻击，逐步突破关卡。</desc>
 		<image>./FC hack/media/超时空要塞/boxFront.jpg</image>
 		<video>./FC hack/media/超时空要塞/video.mp4</video>
 		<sortname>00057</sortname>
@@ -2505,7 +2505,7 @@
 	<game>
 		<path>./FC hack/超狼人战记.zip</path>
 		<name>C - 超狼人战记</name>
-		<desc>无敌</desc>
+		<desc>无敌。</desc>
 		<image>./FC hack/media/超狼人战记/boxFront.jpg</image>
 		<video>./FC hack/media/超狼人战记/video.mp4</video>
 		<sortname>00127</sortname>
@@ -2513,7 +2513,7 @@
 	<game>
 		<path>./FC hack/超级婴儿.zip</path>
 		<name>C - 超级婴儿</name>
-		<desc>HP不减</desc>
+		<desc>HP不会减少。</desc>
 		<image>./FC hack/media/超级婴儿/boxFront.jpg</image>
 		<video>./FC hack/media/超级婴儿/video.mp4</video>
 		<sortname>00126</sortname>
@@ -2521,7 +2521,7 @@
 	<game>
 		<path>./FC hack/超级间谍猎人.zip</path>
 		<name>C - 超级间谍猎人</name>
-		<desc>《超级间谍猎人（Super Spy Hunter）》是SUNSOFT（阳光软件）公司在1991年推出的一款纵版射击游戏，之所以叫超级间谍猎人，是因为这部作品本就是《间谍猎人（Spy Hunter）》的续作。顺便一提《超惑星战纪》、《蝙蝠侠》也是SUNSOFT制作并发行的游戏。游戏设计师乔治?戈麦斯因为听了詹姆斯?邦德007系列电影的主题曲，产生了“武器+汽车追逐+射击”的游戏设计灵感，他伴着音乐在纸上就勾勒出了关卡路线图。最初是想直接用007电影的主题曲做游戏音乐，但因为没有获得版权，最后使用了亨利曼奇尼的Peter Gunn作为游戏音乐，但这首音乐意境与游戏也是非常匹配的。故事背景讲的是在2525年，一个名为“X”的邪恶国际恐怖分子组织出现。中情局得到消息称“X”组织计划用核武器对联合国发动秘密攻击！联合国为了阻止恐怖分的计划，派出顶尖特工去阻止“X”的计划，但都失败了，关键时刻他们想到了你。游戏中除了本身的火炮之外，还可以附加各种副武器。这些道具都要从油罐车上取得，油罐车上的字母会不断变化，打掉后吃掉字母可以获得对应的效果。其中红色油罐车R（连发速度）、C（自动瞄准）、P（火力提升）、L（体力全满并增加上限）；蓝色油罐车可以获得G（炮台护体，可以挡子弹）、B（全屏伤害）、T（轮子伸出齿轮）、L（体力回复）、O（喷射油污）。每次吃P升级火力时，汽车外形也会发生变化，打出的炮弹也更大。对这游戏的印象是在第一关的卡车BOSS卡了很久，每次感觉就是差那么一点就能过。在一遍遍的尝试之后，终于过了第一关。还有一关是驾驶汽车从跳台上一跃而起之后飞到蓝天上去打飞机，然后慢慢降下去看到地上的公路越来越宽，当时真的很惊叹，感觉超级刺激。游戏共有6关，在后面的关卡中汽车还会变成战船和飞机。每一关都会有一个乃至多个体积巨大的BOSS出现，整体给人相当激烈而且漫长的感觉。游戏场景丰富多变，刺激紧张的音乐恰到好处，高速行驶的速度感十足，游戏整体素质很不错。</desc>
+		<desc>纵向射击与车辆动作结合的游戏。驾驶武装汽车在道路上追逐敌人，使用车载武器攻击敌车和路障，完成各阶段任务。</desc>
 		<image>./FC hack/media/超级间谍猎人/boxFront.jpg</image>
 		<video>./FC hack/media/超级间谍猎人/video.mp4</video>
 		<sortname>00105</sortname>
@@ -2529,7 +2529,7 @@
 	<game>
 		<path>./FC hack/超级阿拉伯人.zip</path>
 		<name>C - 超级阿拉伯人</name>
-		<desc>无敌</desc>
+		<desc>无敌。</desc>
 		<image>./FC hack/media/超级阿拉伯人/boxFront.jpg</image>
 		<video>./FC hack/media/超级阿拉伯人/video.mp4</video>
 		<sortname>00048</sortname>
@@ -2537,7 +2537,7 @@
 	<game>
 		<path>./FC hack/超级马里奥1汉化版.zip</path>
 		<name>超级马里奥1 状态锁定版</name>
-		<desc>【修改说明】人物状态锁定（例如永久火力状态或无敌）。</desc>
+		<desc>人物状态锁定版：角色当前状态会保持不变，例如火力状态或无敌状态；具体锁定内容取决于进入修改版时的角色状态。</desc>
 		<sortname>00112</sortname>
 		<image>./FC hack/media/超级马里奥1汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/超级马里奥1汉化版/video.mp4</video>
@@ -2548,7 +2548,7 @@
 	<game>
 		<path>./FC hack/超级马里奥1超级版.zip</path>
 		<name>C - 超级马里奥1超级版</name>
-		<desc>10命，火力花全屏攻击，无限跳</desc>
+		<desc>初始拥有10条命；火力花可进行全屏攻击；无限跳跃。</desc>
 		<sortname>00109</sortname>
 		<image>./FC hack/media/超级马里奥1超级版/boxFront.jpg</image>
 		<video>./FC hack/media/超级马里奥1超级版/video.mp4</video>
@@ -2559,7 +2559,7 @@
 	<game>
 		<path>./FC hack/超级马里奥3换装超级版.zip</path>
 		<name>C - 超级马里奥3换装超级版</name>
-		<desc>30命，无限道具，按选择键换装，火球和锤子全屏攻击，无限跳</desc>
+		<desc>初始拥有30条命和无限道具；按SELECT键切换服装；火球和锤子可以全屏攻击；无限跳跃。</desc>
 		<sortname>00114</sortname>
 		<image>./FC hack/media/超级马里奥3换装超级版/boxFront.jpg</image>
 		<video>./FC hack/media/超级马里奥3换装超级版/video.mp4</video>
@@ -2567,7 +2567,7 @@
 	<game>
 		<path>./FC hack/超级马里奥3汉化版.zip</path>
 		<name>C - 超级马里奥3汉化版</name>
-		<desc>调宝物、状态锁定、飞行能量不减（需要有尾巴，起飞一次），按B键后再按Select键可调宝物，遇敌后状态不变，但也有拾取道具无效的Bug。</desc>
+		<desc>可调取宝物和锁定角色状态；飞行能量不会减少（需要先获得尾巴并起飞一次）。按B键后再按SELECT键调宝。遇敌后状态保持不变，但可能导致部分道具无法拾取。</desc>
 		<sortname>00113</sortname>
 		<image>./FC hack/media/超级马里奥3汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/超级马里奥3汉化版/video.mp4</video>
@@ -2575,7 +2575,7 @@
 	<game>
 		<path>./FC hack/超级马里奥水管工汉化版.zip</path>
 		<name>C - 超级马里奥水管工汉化版</name>
-		<desc>Pow不减、生命不减、时间不减，无敌效果有卡关Bug，因此放弃。</desc>
+		<desc>POW不会减少；生命不会减少；时间不会减少。原说明指出无敌效果可能导致卡关，因此不启用该功能。</desc>
 		<sortname>00120</sortname>
 		<image>./FC hack/media/超级马里奥水管工汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/超级马里奥水管工汉化版/video.mp4</video>
@@ -2583,7 +2583,7 @@
 	<game>
 		<path>./FC hack/越野摩托.zip</path>
 		<name>Y - 越野摩托</name>
-		<desc>《越野摩托》（日语：エキサイトバイク，英语：Excitebike，或译“越野摩托车”、“火暴机车赛”）是任天堂开发并发行的摩托竞速游戏。游戏1984年在日本发行，1985年在北美发行，为两地FC的首发游戏。游戏是越野摩托系列的首作，之后的作品包括直系续作《越野摩托64》，以及精神续作《越野卡车》和《激情漫游 特技竞速》，以及WiiWare作品《越野摩托 世界拉力赛》。3D重制版《3D Classics 越野摩托》于2011年6月在任天堂eShop推出。GamesRadar将游戏列为史上最佳红白机游戏第15名。职员称游戏被低估，并称赞了作品挑战性。相信大部分玩家都接触过《暴力摩托》这款游戏吧！但是又有多少玩家将这款游戏和FC平台的《越野摩托》联想在一起呢？没错后期的《暴力摩托》在很大程度上借鉴了这款看起来非常简单的FC游戏。《越野摩托》又叫《越野摩托》，是八十年代非常经典的赛车类游戏。和其他游戏不同的是，这款游戏的玩法有很多，有的玩家喜欢整对手，有的玩家喜欢超越自己，而有的玩家则是享受过程。这款游戏的精髓绝不仅限于获取名次，在游戏中掌握各种场地的状况，对车身进行调整最大程度的适应场景就可以畅通无阻的保持最佳速度。这才是游戏最大的乐趣。游戏中玩家只要获取到前三名就可以继续游戏，要是在三名以外的话就只能重新开始了，不过可以直接选择场景进行挑战。因此玩家都会尽力让自己进入前三名。游戏中的只有两个档位，B键使用会耗油，不过在开局冲刺的时候必须要使用，然后在各种飞跃的障碍物的时候可以使用，据说可以飞得更远，一旦没有注意将油箱耗尽了，就只能停下脚步加油，会耽搁不少的时间。而A键不会耗油，速度一直都是比较稳定的。游戏中的障碍物有很多，减速带就是比较麻烦的，玩家必须将前轮稍微抬起一点要不然就会摔倒，而沙坑会减速，因此尽量不要走到沙坑中去。很多场景中的建筑其实都是有办法破解的，玩家只要用对了方法就可以快速通过，最低限度是保持自己不被摔倒。对应这些场景玩家都要想到最实用的方式。游戏中比较有意思的就是撞人，后面的人物永远撞不赢前面的人物，因此我们只要跑到别人前面，然后突然停下来就能将其撞到。虽然对自己没有任何好处，但是看到这个场面就算比赛输了，玩家心中也是暗爽的。当年有多少玩家可以在这款游戏中游刃有余呢？稳扎稳打不摔倒的话，就有可能导致速度起不来。而玩家要是一路冲刺，就完全靠运气了。不过只要应变能力够强是完全可以应付的。在前期玩家就算摔几次，后面发挥好了一样可以得第一名，但是后期玩家只要摔一次基本上就告别前三了。另外，在街机平台也有这款游戏的除了片头和场景颜色，其他的基本都差不多。不过街机版中双人和单人都是结合在一起的。而并非是通过选项。</desc>
+		<desc>越野摩托竞速游戏。驾驶摩托车通过泥地、坡道和障碍，控制油门与车身姿势，尽量保持速度并率先到达终点。可以自定义赛道。</desc>
 		<image>./FC hack/media/越野摩托/boxFront.jpg</image>
 		<video>./FC hack/media/越野摩托/video.mp4</video>
 		<sortname>00642</sortname>
@@ -2591,7 +2591,7 @@
 	<game>
 		<path>./FC hack/跳跳虫.zip</path>
 		<name>T - 跳跳虫</name>
-		<desc>无敌</desc>
+		<desc>无敌。</desc>
 		<image>./FC hack/media/跳跳虫/boxFront.jpg</image>
 		<video>./FC hack/media/跳跳虫/video.mp4</video>
 		<sortname>00548</sortname>
@@ -2599,7 +2599,7 @@
 	<game>
 		<path>./FC hack/踢王无敌.zip</path>
 		<name>T - 踢王无敌</name>
-		<desc>无敌，不闪光，中文</desc>
+		<desc>中文版；无敌，且不会出现受击闪烁效果。</desc>
 		<image>./FC hack/media/踢王无敌/boxFront.jpg</image>
 		<video>./FC hack/media/踢王无敌/video.mp4</video>
 		<sortname>00551</sortname>
@@ -2607,7 +2607,7 @@
 	<game>
 		<path>./FC hack/踢王无限.zip</path>
 		<name>T - 踢王无限</name>
-		<desc>无限道具魔法</desc>
+		<desc>道具和魔法使用次数无限。</desc>
 		<image>./FC hack/media/踢王无限/boxFront.jpg</image>
 		<video>./FC hack/media/踢王无限/video.mp4</video>
 		<sortname>00552</sortname>
@@ -2615,7 +2615,7 @@
 	<game>
 		<path>./FC hack/转转乐园.zip</path>
 		<name>Z - 转转乐园</name>
-		<desc>命数无限</desc>
+		<desc>命数无限。</desc>
 		<image>./FC hack/media/转转乐园/boxFront.jpg</image>
 		<video>./FC hack/media/转转乐园/video.mp4</video>
 		<sortname>00683</sortname>
@@ -2623,7 +2623,7 @@
 	<game>
 		<path>./FC hack/迷糊蛋.zip</path>
 		<name>M - 迷糊蛋</name>
-		<desc>《迷糊蛋 》（Hebereke）英文名Ufouria，由SUNSOFT于1991年9月20日发售的一款动作类游戏，SUNSOFT三幻作之一。游戏画面精美，兼具良好的操作性和可爱的画面风格，即使名气不大，但却是款相当优秀的作品，甚至被人评价为“Q版的银河战士”，非常值得一玩，后来在SFC平台上也发布了续作。游戏的主角们是SUNSOFT 的吉祥物，一开始玩家只有糊涂蛋一个小伙子可供操作，其他三个小伙伴都在不同的地方等待着糊涂蛋呢。天然萌呆而形似企鹅的迷糊蛋，特殊能力是陆上移动力和跳跃力很高，并可以使用吸盘来攀岩，必杀技是远距离攻击飞弹；穿着布偶装的少女猫女，特殊能力可以在水上游泳，可以在冰地灵活行走，必杀技是可以冻结敌人作为踏石的冻气；外表很脆弱的幽灵，特殊能力是滞空时间相当长，必杀技是可以自动追踪攻击敌人的眼球；感觉迟钝而形似半鱼人的蛙人 ，特殊能力可以在水中游泳必杀技是可以爆开岩石的爆弹。</desc>
+		<desc>动作冒险游戏。操控迷糊蛋在各个区域探索，寻找并救出三名伙伴；每名伙伴都有不同能力，可以利用这些能力通过障碍和机关。</desc>
 		<image>./FC hack/media/迷糊蛋/boxFront.jpg</image>
 		<video>./FC hack/media/迷糊蛋/video.mp4</video>
 		<sortname>00382</sortname>
@@ -2631,7 +2631,7 @@
 	<game>
 		<path>./FC hack/追击HQ.zip</path>
 		<name>Z - 追击HQ</name>
-		<desc>时间不减加速次数不减</desc>
+		<desc>时间不会减少；加速次数不会减少。</desc>
 		<image>./FC hack/media/追击HQ/boxFront.jpg</image>
 		<video>./FC hack/media/追击HQ/video.mp4</video>
 		<sortname>00665</sortname>
@@ -2639,7 +2639,7 @@
 	<game>
 		<path>./FC hack/重装机兵 稀有物品版.zip</path>
 		<name>Z - 重装机兵 稀有物品版</name>
-		<desc>1.添加了稀有物品（装备、道具、钢甲,V100等超级装备都可买到,而且不破坏游戏平衡）2.人物属性略调整 3.添加稀有炮弹（水泥弹,据测试人员说此弹效果是使中弹者无法逃跑,无法攻击,无法防御） 4.添加超强V48（在MM里有两种V48，我们在游戏里所见和买的都是弱型，强的没卖的,此种可以改造到V100）</desc>
+		<desc>稀有物品修改版：商店增加稀有装备、道具、钢甲和高级引擎等物品；调整了人物属性，并加入特殊炮弹和强化引擎。整体仍保留原有战斗与改装玩法。</desc>
 		<image>./FC hack/media/重装机兵 稀有物品版/boxFront.jpg</image>
 		<video>./FC hack/media/重装机兵 稀有物品版/video.mp4</video>
 		<sortname>00926</sortname>
@@ -2647,7 +2647,7 @@
 	<game>
 		<path>./FC hack/重装机兵 超级加强版.zip</path>
 		<name>Z - 重装机兵 超级加强版</name>
-		<desc>能力全满，商店最强武器全开，特殊炮弹全开，怪变强。</desc>
+		<desc>超级加强版：人物能力全部提升至最大；商店开放最强武器和特殊炮弹；敌人也得到强化，战斗难度更高。</desc>
 		<image>./FC hack/media/重装机兵 超级加强版/boxFront.jpg</image>
 		<video>./FC hack/media/重装机兵 超级加强版/video.mp4</video>
 		<sortname>00925</sortname>
@@ -2655,7 +2655,7 @@
 	<game>
 		<path>./FC hack/重装机兵superhack.zip</path>
 		<name>Z - 重装机兵superhack</name>
-		<desc>网友改版，地图改动非常大。游戏加入了很多新要素，难度也比较高，值得一玩。</desc>
+		<desc>大型同人修改版：大幅调整地图，并加入新的游戏内容；整体难度较高。</desc>
 		<image>./FC hack/media/重装机兵superhack/boxFront.jpg</image>
 		<video>./FC hack/media/重装机兵superhack/video.mp4</video>
 		<sortname>00923</sortname>
@@ -2663,7 +2663,7 @@
 	<game>
 		<path>./FC hack/野狼特工队.zip</path>
 		<name>Y - 野狼特工队</name>
-		<desc>《野狼特工队》是1987年由TAITO开发的一款冒险动作过关游戏。游戏中，某国的重要人物在战争中被敌人俘虏，作为部队精英中的精英，你和你的队友组成一支特攻队，奉命空投前往营救。此次任务的代号为“野狼行动”。由于是光枪射击游戏，因此你代表的角色将将不会在游戏里出现。游戏初始可以在四个关卡里自由选择，当你全部通过以后，将出现隐藏关卡战俘营，在这一关要特别小心，你不仅要掩护他们突围，还要注意不能误伤战俘。拯救战俘成功后，出现第二个隐藏关卡机场，能不能成功将战俘带上飞机并击毁最终boss，就看你自己在最关键时刻能不能挺住了。游戏里充斥很多真人语音，因此临场感很足。全部通关后，最高司令官会给予褒奖和授勋，你不必谦虚，一切都是你努力的结果，这是应得的！</desc>
+		<desc>光枪射击游戏。扮演特种部队成员执行营救任务，可从多个区域选择行动路线。完成初始关卡后会出现隐藏的战俘营和机场任务，射击时要注意不要误伤战俘。</desc>
 		<image>./FC hack/media/野狼特工队/boxFront.jpg</image>
 		<video>./FC hack/media/野狼特工队/video.mp4</video>
 		<sortname>00628</sortname>
@@ -2671,7 +2671,7 @@
 	<game>
 		<path>./FC hack/金刚2代.zip</path>
 		<name>J - 金刚2代</name>
-		<desc>HP不减，石头不减</desc>
+		<desc>HP不会减少；石头数量不会减少。</desc>
 		<image>./FC hack/media/金刚2代/boxFront.jpg</image>
 		<video>./FC hack/media/金刚2代/video.mp4</video>
 		<sortname>00248</sortname>
@@ -2679,7 +2679,7 @@
 	<game>
 		<path>./FC hack/铁臂阿童木.zip</path>
 		<name>T - 铁臂阿童木</name>
-		<desc>HP不减</desc>
+		<desc>HP不会减少。</desc>
 		<image>./FC hack/media/铁臂阿童木/boxFront.jpg</image>
 		<video>./FC hack/media/铁臂阿童木/video.mp4</video>
 		<sortname>00514</sortname>
@@ -2687,7 +2687,7 @@
 	<game>
 		<path>./FC hack/银河号.zip</path>
 		<name>Y - 银河号</name>
-		<desc>《银河号》（ZANAC）是1988年发售于FC平台的一款纵版STG游戏，由COMPILE出品，该公司后来在此作的基础上制作了《嘉蒂外传》。游戏画面精美，音乐悦耳动听，丰富的子弹（枪），众多隐藏要素，使其成为当年FC上最热门的STG游戏之一。游戏一共12个关卡,关卡难度依次增加,敌方飞行物种类繁多。玩家控制的飞行器拥有主副两种武器:主武器可以吃道具逐渐加强,副武器一共有8种,分别为: 0:快炮弹 1:强力炮弹(200个限制) 2:防护罩(HP限制) 3环绕弹(250s限制) 4.迂回弹(HP限制) 5.回收弹(后期为激光,可穿透BOSS) 6.炸弹(20个限制) 7.穿透波(200s连续使用限制) 。游戏秘籍：按住A B的同时按START开始游戏的话就可以使自机造型改变。</desc>
+		<desc>纵向射击游戏。驾驶战机挑战多个关卡，使用主武器和不同副武器攻击敌人，收集道具强化火力，并寻找隐藏要素。</desc>
 		<image>./FC hack/media/银河号/boxFront.jpg</image>
 		<video>./FC hack/media/银河号/video.mp4</video>
 		<sortname>00615</sortname>
@@ -2695,7 +2695,7 @@
 	<game>
 		<path>./FC hack/银河武士.zip</path>
 		<name>银河武士</name>
-		<desc>《银河武士》的这个版本是汉化版，由于修改的程序指令的原因，游戏在NTSC制式下会有闪屏现象，主要是在设定和关卡选择的画面中会出现，但不影响正常游戏。解决此问题可有两个方案：一是切换PAL制式即可，但如果在选关画面快速切换关卡选择依然会闪屏；二是给模拟器超频，这个解决效果是最好的且不会闪屏。KONAMI于1993年发售的游戏，此游戏美版独占，没有日版，但存在有欧版，区别在于选关地图上BOSS所在的位置不同而已。Zen Intergalactic Ninja本是在Baltoon星球出生的试管婴儿，但因为当地科学家认为其是失败作，所以将其流放在宇宙中。他被一位叫Om的大师所捡走，然后教其各种知识包括武术。游戏中是要打倒破坏星球和平的反派，解救世界。游戏中的主角除了棍棒还有超能力。</desc>
+		<desc>横版动作游戏。扮演银河战士在外星基地探索，寻找武器和能力升级，打开新的区域并击败敌人。汉化版在NTSC制式下的设置和选关画面可能闪屏，切换PAL制式通常可以改善。</desc>
 		<image>./FC hack/media/银河武士/boxFront.jpg</image>
 		<video>./FC hack/media/银河武士/video.mp4</video>
 		<sortname>00617</sortname>
@@ -2703,7 +2703,7 @@
 	<game>
 		<path>./FC hack/锡鲁巴船长.zip</path>
 		<name>X - 锡鲁巴船长</name>
-		<desc>HP不减</desc>
+		<desc>HP不会减少。</desc>
 		<image>./FC hack/media/锡鲁巴船长/boxFront.jpg</image>
 		<video>./FC hack/media/锡鲁巴船长/video.mp4</video>
 		<sortname>00588</sortname>
@@ -2711,7 +2711,7 @@
 	<game>
 		<path>./FC hack/阿尔戈斯战士.zip</path>
 		<name>A - 阿尔戈斯战士</name>
-		<desc>《阿尔戈斯战士》，又叫未来战士，是日本著名游戏公司TECMO在1986年于街机平台上推出的一款非常著名的动作游戏，操作性非常好。1987年4月17日TECMO又将其移植到任天堂的FC平台，依旧受到了众多玩家的好评。移植版融合了许多RPG要素，拥有升级系统和攻关的特殊道具。游戏地图是开放式的，虽然各个区域之间是互通的，但是由于特殊道具的限制，使得必须按照流程顺序，获得相应的宝物后才能到达，可以看出以后的许多RPG游戏都采用了类似的设定。而且游戏的迷宫在FC中也算比较复杂的了，所以通关时间在FC的动作游戏中还是算比较长的了。游戏中主角给人最大的印象就是他那个连着锁链可以自由飞出的盾牌了，是主角的武器，当然这也是游戏的标志之一。</desc>
+		<desc>动作冒险游戏。扮演阿尔戈斯战士在开放地图中探索，收集宝物和特殊道具，提升能力并解锁新的区域，最终挑战敌人首领。</desc>
 		<image>./FC hack/media/阿尔戈斯战士/boxFront.jpg</image>
 		<video>./FC hack/media/阿尔戈斯战士/video.mp4</video>
 		<sortname>00216</sortname>
@@ -2719,7 +2719,7 @@
 	<game>
 		<path>./FC hack/阿拉丁.zip</path>
 		<name>阿拉丁 修改版</name>
-		<desc>【修改说明】基础作弊版，可能在生命、无敌或道具上有所修改，具体未说明。</desc>
+		<desc>基础修改版；原说明未列出具体修改项目，因此不推测是否包含无敌、无限命或其他功能。</desc>
 		<sortname>00009</sortname>
 		<image>./FC hack/media/阿拉丁/boxFront.jpg</image>
 		<video>./FC hack/media/阿拉丁/video.mp4</video>
@@ -2731,7 +2731,7 @@
 	<game>
 		<path>./FC hack/阿贝道X.zip</path>
 		<name>A - 阿贝道X</name>
-		<desc>老字号经典射击作品，和沙罗曼蛇齐名，记得N多人都在苦苦寻找。游戏难度不低，音乐非常好听，重音优美，NSF推荐收藏。强烈推荐!</desc>
+		<desc>纵向射击游戏。驾驶战机穿越关卡，击落敌机并躲避密集弹幕，挑战高难度空战。</desc>
 		<image>./FC hack/media/阿贝道X/boxFront.jpg</image>
 		<video>./FC hack/media/阿贝道X/video.mp4</video>
 		<sortname>00214</sortname>
@@ -2739,7 +2739,7 @@
 	<game>
 		<path>./FC hack/雅典娜.zip</path>
 		<name>Y - 雅典娜</name>
-		<desc>HP不减，无限跳，命数不减。</desc>
+		<desc>HP不会减少；无限跳跃；命数不会减少。</desc>
 		<image>./FC hack/media/雅典娜/boxFront.jpg</image>
 		<video>./FC hack/media/雅典娜/video.mp4</video>
 		<sortname>00607</sortname>
@@ -2747,7 +2747,7 @@
 	<game>
 		<path>./FC hack/雪人兄弟可视化.zip</path>
 		<name>X - 雪人兄弟可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<desc>可视化作弊菜单：暂停游戏后按SELECT键开启。</desc>
 		<sortname>00603</sortname>
 		<image>./FC hack/media/雪人兄弟可视化/boxFront.jpg</image>
 		<video>./FC hack/media/雪人兄弟可视化/video.mp4</video>
@@ -2756,7 +2756,7 @@
 	<game>
 		<path>./FC hack/雷电节奏.zip</path>
 		<name>L - 雷电节奏</name>
-		<desc>《雷电节奏》也叫特殊部队，英文名thundercade（正好字面翻译就是雷电节奏），是SETA出厂的一款（强制）纵版卷轴射击游戏，和前面写的加纳战机和变形坦克不同，这是一款可以支持双人游戏的射击游戏，控制摩托车闯关击破突破层层难关直到最后摧毁敌军基地。摩托车形式的纵版射击，难度不小。玩家可通过检取挂件提升火力。除了摩托车这一载具形式较为新颖以外，游戏还有两个特色，一个是玩家拾取挂件有方向的区分，玩家要保证拾取时的挂靠方向，要保证左右都有武器；第二是在后面的关卡中会出现摩托腾空的情形，此时可以闪避地面的子弹，但也要注意落地方位。</desc>
+		<desc>双人纵向射击游戏。驾驶武装摩托车向前推进，击破敌方部队和基地，收集挂件强化火力；拾取挂件时要留意其左右方向。</desc>
 		<image>./FC hack/media/雷电节奏/boxFront.jpg</image>
 		<video>./FC hack/media/雷电节奏/video.mp4</video>
 		<sortname>00314</sortname>
@@ -2764,7 +2764,7 @@
 	<game>
 		<path>./FC hack/雷鸟号.zip</path>
 		<name>L - 雷鸟号</name>
-		<desc>命数不减</desc>
+		<desc>命数不会减少。</desc>
 		<image>./FC hack/media/雷鸟号/boxFront.jpg</image>
 		<video>./FC hack/media/雷鸟号/video.mp4</video>
 		<sortname>00345</sortname>
@@ -2772,7 +2772,7 @@
 	<game>
 		<path>./FC hack/霹雳神兵.zip</path>
 		<name>P - 霹雳神兵</name>
-		<desc>《霹雳神兵》（Heavy Barrel），又叫《重武器》、《重装战士》，是Data East制作的一款上帝视角射击游戏，因为有午夜魂斗罗的翻译，本作在国内被称之为魂斗罗4。手握一挺机枪横扫战场上的敌人。打倒红色士兵掉落的钥匙可以打开物品箱（箱子里的内容完全随机）。收集6个零件可以启动大型兵器重装炮台。支持双人游戏。恐怖分子占领了一个核导弹站点的地下控制区，你的任务是渗透进入控制区并消除恐怖头目，终止敌人的破坏计划。强大的坦克，险恶的水路和桥梁现在都已成为敌人的领土，游任务并不简单。游戏开始时，玩家使用的激光枪弹药是无限的，手榴弹也有数量限制，但加强型武器和手榴弹道具可以在游戏拾取，被空投在游戏各个关卡指定位置的板条箱内，必须使用钥匙才能打开，钥匙通过击倒红色的敌人收集。此外，板条箱可能装了旋转球或是1/6的重装超武器的部件。重装超武器是一门能消灭游戏中任何敌人的能量大炮（最终敌人除外，部分关卡小头目可能需要两次射击才级击毙）。该武器具有宽广的射程范围，可以在玩家尽可能的最大按键速度下快速进行射击，但是三十秒钟后，武器能量消耗殆尽，此时持有者将恢复为先前的武器。在两人游戏中，无论谁获得第六张，都将优先装备重装超武器。像SNK的Ikari Warriors一样，该游戏具有8方向旋转操作。游戏可玩性非常高，也具有一定的难度，强烈推荐给喜欢战争射击的玩家。游戏秘籍：选无数人，标题画面时，按住P2的A键，再按P1的START键，开始游戏兵源即为无穷大；第一关，按住P2的上键，然后连续按P1的START键；第二关，按住P2的右上键，然后连续按P1的START键；第三关，按住P2的右键，然后连续按P1的START键；第四关，按住P2的右下键，然后连续按P1的START键；第五关，按住P2的下键，然后连续按P1的START键；第六关，按住P2的左下键，然后连续按P1的START键；第七关，按住P2的左键，然后连续按P1的START键；？？，按住P2的左上键，然后连续按P1的START键；无数人法和选关可以同时使用。</desc>
+		<desc>俯视角动作射击游戏。控制士兵深入敌方基地，击败敌军并收集钥匙打开补给箱；收集六个零件后可以启动强力武器。支持双人合作。</desc>
 		<image>./FC hack/media/霹雳神兵/boxFront.jpg</image>
 		<video>./FC hack/media/霹雳神兵/video.mp4</video>
 		<sortname>00435</sortname>
@@ -2780,7 +2780,7 @@
 	<game>
 		<path>./FC hack/霹雳神兵汉化版.zip</path>
 		<name>P - 霹雳神兵汉化版</name>
-		<desc>钥匙无限，武器、炸弹无限，超级武器获得后无限使用，无敌。</desc>
+		<desc>钥匙数量无限；武器和炸弹数量无限；获得超级武器后可以无限使用；无敌。</desc>
 		<image>./FC hack/media/霹雳神兵汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/霹雳神兵汉化版/video.mp4</video>
 		<sortname>00436</sortname>
@@ -2788,7 +2788,7 @@
 	<game>
 		<path>./FC hack/音乐欣赏50合1.zip</path>
 		<name>Y - 音乐欣赏50合1</name>
-		<desc>琵琶行论坛大神FlameCyclone制作的音乐欣赏50合1 rom，收录了50个好听的FC游戏BGM。</desc>
+		<desc>FC游戏音乐合集，收录了50首游戏背景音乐，可用于欣赏经典游戏配乐。</desc>
 		<image>./FC hack/media/音乐欣赏50合1/boxFront.jpg</image>
 		<video>./FC hack/media/音乐欣赏50合1/video.mp4</video>
 		<sortname>00629</sortname>
@@ -2796,7 +2796,7 @@
 	<game>
 		<path>./FC hack/顽皮狗.zip</path>
 		<name>W - 顽皮狗</name>
-		<desc>《顽皮狗》（Wacky Races）国内也有翻译成恶狗游世界，是1991年由ATLUS发行于的一款动作过关游戏，游戏题材来源于美国动画公司 Hanna-Barbera 在 1968 年 9 月播出的季番动画，一共 17 话（34 个短篇故事），曾通过小神龙俱乐部的方式引进到国内播放。由于小神龙俱乐部曾是国内一代人的童年回忆，因此只要是经历过那个时代的玩家，相信应该会看过这部《Wacky Races》。大家已经知道《Wacky Races》是一款赛车题材动画，赛车动画要是做成游戏的话，最理想的类型想必是赛车游戏吧？然而 FC 版《Wacky Races》却是一款很正经八百的横版闯关游戏，这种操作难得一见，这可是系列第一款作品啊。《顽皮狗》设有 ABC 三条路线，游戏中允许玩家自由选择，这就意味着剧情其实并不重要：A 路线：Dick 为了捉信鸽而驾驶飞机追了上去，结果坠机了，Muttley一边嘲笑一边打算救助Dick，然而Dick却让它继续捉鸟去……（PS：信鸽是外传动画《Dastardly and Muttley in Their Flying Machines》登场的角色》）；B 路线：The Mean Machine 引擎坏了，Dick 要 Muttley 去找新的引擎，结果 Muttley 找了一个帆船的帆，自己一边凉快去了；C 路线：Dick 被印第安人给捉住了，他想要 Muttley 来救他，结果最终 Muttley 也捉住了。总体而言，这是一款特别幽默的游戏，会让人觉得很放松，游戏里增加了各种互动，比如被压扁，被扎，以及动画里经常出现的狗的傻笑…游戏难度并不是很高，注意点有些地方专用来坑你的怪就行！</desc>
+		<desc>动作竞速游戏。选择不同赛车手参加比赛，在赛道上躲避障碍并与对手竞速，利用车辆性能和路线选择争取胜利。</desc>
 		<image>./FC hack/media/顽皮狗/boxFront.jpg</image>
 		<video>./FC hack/media/顽皮狗/video.mp4</video>
 		<sortname>00568</sortname>
@@ -2804,7 +2804,7 @@
 	<game>
 		<path>./FC hack/香蕉王子大冒险.zip</path>
 		<name>X - 香蕉王子大冒险</name>
-		<desc>《蕉王子大冒险》原名：バナナン王子の大冒険，是TAKARA于1991年制作发行的动作过关游戏，有一定的解迷要素。故事大纲说的是在香蕉王国里，代表着和平象征的“香蕉宝”守护这大家，大家每一天都自由自在快乐的生活着。但有一天，青椒大魔王突然对香蕉王国发起了进攻，青椒大王的手下还把最重要的“香蕉宝”和三神器抢走了。香蕉王国因此陷入了混乱与危机之中。这个时候，有一位勇士挺身而出，没错，他就是香蕉王子！于是他和他的同伴们为了夺回原来的和平生活开始了冒险。香蕉树：按下 “下+B”就可以“召唤”出香蕉树，在生长的过程中，王子会跟随树一起往上，在最高点停留，在树上可以上下移动，也可以挥刀，十分方便。它最大的作用是可以帮助你跳到远处。大回转攻击：只有在香蕉树的最高点的时候按下A在会出现（一定要爬到最高），可以跳到非常远的地方，而且回转的过程中是有攻击力的，可以作为攻击手段使用。爷爷的必杀攻击：在有爷爷的状态时，一直按住”上“大约2秒然后按”下“，爷爷就会以王子为中心转，可以帮王子收集到无法到达的地点的道具之余还能攻击。但是，没使用完一次之后爷爷就会头晕目眩，要恢复了才能再次发动。最强免答题关卡密码（0整香蕉1剥皮香蕉 2香蕉肉3香蕉皮）：1-1，0 200 2 3 0 3；1-2，1 201 2 3 0 3；1-3，2 202 2 3 0 3；2-1，3 203 2 3 0 3；2-2，1 210 2 3 0 3；2-3，2 211 2 3 0 3；3-1，3 212 2 3 0 3；3-2，0 213 3 3 0 3；3-3，2 220 2 3 0 3；4-1，3 221 2 3 0 3；4-2，0 222 3 3 0 3；4-3，1 223 3 3 0 3；5-1，3 230 2 3 0 3；5-2，0 231 3 3 0 3；5-3，1 232 3 3 0 3；6-1，2 233 3 3 0 3；6-2，1 300 2 3 0 3；6-3，2 301 2 3 0 3；7-1，3 302 2 3 0 3；7-2，0 303 3 3 0 3；7-3，2 310 2 3 0 3。</desc>
+		<desc>动作冒险游戏。扮演香蕉王子，在王国各地探索并击败青椒大魔王的手下，寻找被抢走的香蕉宝和三件神器，途中需要解决机关和谜题。</desc>
 		<image>./FC hack/media/香蕉王子大冒险/boxFront.jpg</image>
 		<video>./FC hack/media/香蕉王子大冒险/video.mp4</video>
 		<sortname>00586</sortname>
@@ -2812,7 +2812,7 @@
 	<game>
 		<path>./FC hack/马戏团.zip</path>
 		<name>M - 马戏团</name>
-		<desc>《马戏团》的英文标题《Circus charlie》使用的是主人公的本名，也就是小丑查理。这个长相可爱又身手矫健的查理堪称是全能型选手：驯兽、钢丝、骑马、跳球这样的难度的操作，在他眼里可都是小菜一碟！但是如果我们看过真正的马戏表演我们就会知道，这个设定是有一定问题的，因为在马戏团当中，小丑这个角色是一个绿叶的存在。变变小戏法、发发小礼物、哄哄孩子，调节气氛这些不怎么“体面”的活儿一般都是小丑干的。而像踩钢丝，驯兽跳火圈，踩大球跳跃这样的重头可都得是整个戏团头牌明星干的事情，精通一样就很不错，可小丑查理却样样精通完全不含糊，这是不是很不符合逻辑。况且，整个马戏团这么多高难度项目就让人一个人表演，是不是忒狠了点儿？说到这里有人就会说了，早期这么小容量的FC游戏，好玩就可以了，游戏设定之类的细节完全不用在意。《马戏团》有着早期FC游戏都有的槽点，那就是流程重复。看上去能一关一关一直这么玩下去，但是实际上就那么五关，过完之后再继续轮回一次，难度稍微升高一些。每一关都有不同的BGM，其洗脑到了什么程度呢？看看上面这张图闭着眼睛再假装自己握着手柄，耳畔不一会儿就会环绕起那个经典的旋律。而那个经典的旋律倒也不是游戏的开发商自己谱写的，而是改编自美国作曲家在1885年创作的著名曲目《美国巡逻兵进行曲》，简洁明快的曲目用来表现美国巡逻兵欢快的步伐。呃！说实话这也确实欢快过头了，听得我满脑子都是巡逻兵手拉手在跳踢踏舞的画面......要说日本这些给游戏配乐的制作人可真的够鸡贼，专门喜欢选择一些经典但是不需要任何版权的古典乐，明显嘛，如果你用别人的就会闹官司，自己原创又累又难，用古典音乐又好听又免版权，简直一举两得！马戏团只是其中之一，当然还不止于此，比如南极大冒险的主题曲是著名的《溜冰进行曲》。如果你技术好能打到这款游戏的第五关的话，那你还能听到又一世界名曲——《蓝色多瑙河》，原来，我们的音乐素养早在FC时代就已经开始了培养了，游戏机简直功不可没。那么这款游戏有没有故事背景呢？答案是：有的。说是有个地方名叫“梦想马戏团”，里面有个屌丝名叫小丑查理。因为身份比较卑微，毫不起眼的他只能扮丑，逗人发笑。不曾想，这个屌丝却默默的爱上了团长的千金：美丽的杰妮。团长说，他的女儿要嫁给最棒的男人。查理似乎看到了希望，或许只要自己好好努力，终有一天自己能够成为名角，或许那时候才有资格追求杰妮。“女士们，先生们，今晚最大的娱乐节目……”主持人的声音在会场回响，马戏团的大幕就要拉开。“啊，神呐，无论如何请帮帮我！”查理虽然经过刻苦训练，但是他并不能完全掌握这些技能，只能默默祈祷，希望自己能一战功成。他不怕狮子、也不怕高台，甚至死都不怕。但他只害怕演出一旦失败，就失去了扬名立万的好机会，再也没有机会追求杰妮。查理再次祈祷，用一生只有一次的绝技，将空中秋千变成最美的时刻！如果对电影有些研究的话，这很明显的就能看出来游戏是在致敬喜剧大师查理.卓别林的经典喜剧《马戏团》。这样一来，游戏的元素也罢、主角的名称也好、一切都有了答案，难怪游戏的名称叫做《小丑查理》。结局不同的是，在影片的最后查理爆发了小宇宙用自己最精彩的表演征服了观众们，拯救了剧团的生意..........但遗憾的，在查理拼命练习的时候女神杰妮早已和另一个高富帅走到了一起！虽说是一部喜剧，但是结局的扎心程度完全可以让它成为一部悲剧。而在游戏中，有情人终成眷属，查理终于获得了杰妮的放心，通关的时候在高台上迎接胜利而归的查理。话说在FC的版本当中，我们并没有见到所谓的女神“杰妮”，那她去哪儿了？其实这也因为是FC移植版本的原因，在街机版的《马戏团》中，杰尼就坐在最后的平台高点等着查理，表演结束之后会用一个大大的香吻来嘉奖查理，然后两人就幸福的生活在一起......在电影中未能达成的完美结局，在游戏中终于是实现了。</desc>
+		<desc>动作闯关游戏。操控小丑查理完成走钢丝、骑马、跳火圈和弹跳等马戏表演项目，注意把握移动和跳跃时机，避免失误。</desc>
 		<sortname>00093</sortname>
 		<image>./FC hack/media/马戏团/boxFront.jpg</image>
 		<video>./FC hack/media/马戏团/video.mp4</video>
@@ -2823,7 +2823,7 @@
 	<game>
 		<path>./FC hack/骷髅13第2章-迷宫组曲.zip</path>
 		<name>K - 骷髅13第2章-迷宫组曲</name>
-		<desc>按选择键HP不减无限跳</desc>
+		<desc>按SELECT键可使HP不会减少，并可无限跳跃。</desc>
 		<image>./FC hack/media/骷髅13第2章-迷宫组曲/boxFront.jpg</image>
 		<video>./FC hack/media/骷髅13第2章-迷宫组曲/video.mp4</video>
 		<sortname>00294</sortname>
@@ -2831,7 +2831,7 @@
 	<game>
 		<path>./FC hack/鬼屋冒险.zip</path>
 		<name>G - 鬼屋冒险</name>
-		<desc>无敌</desc>
+		<desc>无敌。</desc>
 		<image>./FC hack/media/鬼屋冒险/boxFront.jpg</image>
 		<video>./FC hack/media/鬼屋冒险/video.mp4</video>
 		<sortname>00707</sortname>
@@ -2839,7 +2839,7 @@
 	<game>
 		<path>./FC hack/魁!男塾.zip</path>
 		<name>K - 魁!男塾</name>
-		<desc>HP不减</desc>
+		<desc>HP不会减少。</desc>
 		<image>./FC hack/media/魁!男塾/boxFront.jpg</image>
 		<video>./FC hack/media/魁!男塾/video.mp4</video>
 		<sortname>00304</sortname>
@@ -2847,7 +2847,7 @@
 	<game>
 		<path>./FC hack/魂斗罗1可视化.zip</path>
 		<name>H - 魂斗罗1可视化</name>
-		<desc>可视化可在暂停后按选择键，开启作弊选项。</desc>
+		<desc>可视化作弊菜单：暂停游戏后按SELECT键开启。</desc>
 		<sortname>00721</sortname>
 		<image>./FC hack/media/魂斗罗1可视化/boxFront.jpg</image>
 		<video>./FC hack/media/魂斗罗1可视化/video.mp4</video>
