@@ -1411,7 +1411,7 @@
 	</game>
 	<game>
 		<path>./FC hack/打空气.zip</path>
-		<name>打空气</name>
+		<name>打空气 全屏攻击</name>
 		<desc>全屏攻击</desc>
 		<image>./FC hack/media/打空气/boxFront.jpg</image>
 		<video>./FC hack/media/打空气/video.mp4</video>
@@ -1923,7 +1923,7 @@
 	</game>
 	<game>
 		<path>./FC hack/炸弹人1强化1.zip</path>
-		<name>炸弹人1强化1</name>
+		<name>炸弹人1强化1 全屏攻击</name>
 		<desc>选择键变最强状态，全屏攻击，但会死。</desc>
 		<image>./FC hack/media/炸弹人1强化1/boxFront.jpg</image>
 		<video>./FC hack/media/炸弹人1强化1/video.mp4</video>
@@ -1979,7 +1979,7 @@
 	</game>
 	<game>
 		<path>./FC hack/热血格斗.zip</path>
-		<name>热血格斗 玩法</name>
+		<name>热血格斗 招式强化</name>
 		<desc>单人出合体技 fight字样时  选择+B变老虎  选择+↑合体跳  选择+↓乱踩  ↑+b重击  ↓+b俯冲  ↑+ab带电  选择+←全技能1  选择+→全技能2 进入游戏后 出现FIGHT字样 时按SELECT+B 我方就变老虎了 因为在战斗中按S+左和S+右 就能获得全技能 所以也不在乎 虎1和虎2了。不管什么模式都可以出合体技，而且是单人就可以出，只要连按拳就可以了 但是只有有马赫拳技能 的人才可以出。并且把某些需要冲刺跳起后才能出的招改成原地跳起就能使出,修改了踩地雷受火属性 撞墙为电属性 撞针刺地形为风属性，马赫技能能解除任何硬直 角落无限连技。锁定了中间那颗地雷 可以无限踩，减小了地雷的伤害。过了一关后变会原来的人物，想用虎了就按一下，不想用了就不按，但是全技能貌似保留的 不用再按了 因为这些技能能随时出 也就可以取消任何硬直。</desc>
 		<sortname>00789</sortname>
 		<image>./FC hack/media/热血格斗/boxFront.jpg</image>
@@ -2181,7 +2181,7 @@
 	</game>
 	<game>
 		<path>./FC hack/绿色兵团强化.zip</path>
-		<name>绿色兵团强化</name>
+		<name>绿色兵团强化 无限子弹</name>
 		<desc>AB键换武器，子弹无限，选择键全屏攻击</desc>
 		<sortname>00765</sortname>
 		<image>./FC hack/media/绿色兵团强化/boxFront.jpg</image>
@@ -3022,7 +3022,7 @@
 	</game>
 	<game>
 		<path>./FC hack/龙牙不死.zip</path>
-		<name>龙牙不死 摔不死</name>
+		<name>龙牙不死 无敌摔不死</name>
 		<desc>无敌，摔不死</desc>
 		<image>./FC hack/media/龙牙不死/boxFront.jpg</image>
 		<video>./FC hack/media/龙牙不死/video.mp4</video>
