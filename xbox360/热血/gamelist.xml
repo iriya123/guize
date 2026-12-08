@@ -831,7 +831,7 @@
 	</game>
 	<game>
 		<path>./FC hack/大蜜蜂无敌汉化版.zip</path>
-		<name>大蜜蜂无敌汉化版 无敌版</name>
+		<name>大蜜蜂 汉化版 无敌</name>
 		<desc>无敌</desc>
 		<image>./FC hack/media/大蜜蜂无敌汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/大蜜蜂无敌汉化版/video.mp4</video>
@@ -839,7 +839,7 @@
 	</game>
 	<game>
 		<path>./FC hack/大蜜蜂无限命汉化版.zip</path>
-		<name>大蜜蜂无限命汉化版</name>
+		<name>大蜜蜂 汉化版 无限命</name>
 		<desc>不是无敌，但是无限命版，适合反复挑战。</desc>
 		<image>./FC hack/media/大蜜蜂无限命汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/大蜜蜂无限命汉化版/video.mp4</video>
