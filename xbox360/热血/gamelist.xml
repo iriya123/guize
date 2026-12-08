@@ -140,7 +140,7 @@
 	</game>
 	<game>
 		<path>./FC hack/三目童子超级版.zip</path>
-		<name>三目童子超级版</name>
+		<name>三目童子超级版 无敌版</name>
 		<desc>HP不减，无限跳，拥有全部装备，选择键切换全屏攻击。</desc>
 		<sortname>00863</sortname>
 		<image>./FC hack/media/三目童子超级版/boxFront.jpg</image>
@@ -439,7 +439,7 @@
 	</game>
 	<game>
 		<path>./FC hack/凯蒂猫冒险.zip</path>
-		<name>凯蒂猫冒险</name>
+		<name>凯蒂猫冒险 无敌版</name>
 		<desc>无敌无限跳</desc>
 		<image>./FC hack/media/凯蒂猫冒险/boxFront.jpg</image>
 		<video>./FC hack/media/凯蒂猫冒险/video.mp4</video>
@@ -447,7 +447,7 @@
 	</game>
 	<game>
 		<path>./FC hack/列车寻宝.zip</path>
-		<name>列车寻宝</name>
+		<name>列车寻宝 无敌版</name>
 		<desc>无敌，初始最强，命数不减，时间不减。</desc>
 		<image>./FC hack/media/列车寻宝/boxFront.jpg</image>
 		<video>./FC hack/media/列车寻宝/video.mp4</video>
@@ -767,7 +767,7 @@
 	</game>
 	<game>
 		<path>./FC hack/塞尔达传说.zip</path>
-		<name>塞尔达传说</name>
+		<name>塞尔达传说 汉化版 HP不减</name>
 		<desc>中文，HP不减，碰到敌人后武器等级不减。</desc>
 		<image>./FC hack/media/塞尔达传说/boxFront.jpg</image>
 		<video>./FC hack/media/塞尔达传说/video.mp4</video>
@@ -1931,7 +1931,7 @@
 	</game>
 	<game>
 		<path>./FC hack/炸弹人1强化2.zip</path>
-		<name>炸弹人1强化2</name>
+		<name>炸弹人1强化2 可切无敌</name>
 		<desc>火力最强，AB开启无敌，炸不死自己，但碰到敌人会死，选择键开启全屏攻击。</desc>
 		<image>./FC hack/media/炸弹人1强化2/boxFront.jpg</image>
 		<video>./FC hack/media/炸弹人1强化2/video.mp4</video>
@@ -2059,7 +2059,7 @@
 	</game>
 	<game>
 		<path>./FC hack/特救指令美版.zip</path>
-		<name>特救指令美版</name>
+		<name>特救指令美版 HP不减</name>
 		<desc>HP不减，辅助机器人HP不减。</desc>
 		<image>./FC hack/media/特救指令美版/boxFront.jpg</image>
 		<video>./FC hack/media/特救指令美版/video.mp4</video>
@@ -2147,7 +2147,7 @@
 	</game>
 	<game>
 		<path>./FC hack/第一滴血.zip</path>
-		<name>第一滴血</name>
+		<name>第一滴血 受伤无敌</name>
 		<desc>开场后需要和所有人对话才能正式游戏，包括门内的npc。受伤后变成无敌，子弹不是无限的。</desc>
 		<image>./FC hack/media/第一滴血/boxFront.jpg</image>
 		<video>./FC hack/media/第一滴血/video.mp4</video>
@@ -2262,7 +2262,7 @@
 	</game>
 	<game>
 		<path>./FC hack/脱狱1换枪.zip</path>
-		<name>脱狱1换枪</name>
+		<name>脱狱1换枪 99人</name>
 		<desc>按选择键变武器，人数99，不是无敌，但主角移动速度大幅提高。</desc>
 		<image>./FC hack/media/脱狱1换枪/boxFront.jpg</image>
 		<video>./FC hack/media/脱狱1换枪/video.mp4</video>
@@ -2390,7 +2390,7 @@
 	</game>
 	<game>
 		<path>./FC hack/蝙蝠侠1超级版.zip</path>
-		<name>蝙蝠侠1超级版</name>
+		<name>蝙蝠侠1超级版 无敌版</name>
 		<desc>无敌，无限跳，子弹不减，全屏攻击，超强攻击力。</desc>
 		<sortname>00038</sortname>
 		<image>./FC hack/media/蝙蝠侠1超级版/boxFront.jpg</image>
@@ -2470,7 +2470,7 @@
 	</game>
 	<game>
 		<path>./FC hack/赤色要塞坦克版.zip</path>
-		<name>赤色要塞坦克版</name>
+		<name>赤色要塞坦克版 坦克无敌</name>
 		<desc>坦克无敌，可撞死敌人，全屏攻击，机枪子弹变爆破弹，按开始键可直接过关。</desc>
 		<image>./FC hack/media/赤色要塞坦克版/boxFront.jpg</image>
 		<video>./FC hack/media/赤色要塞坦克版/video.mp4</video>
@@ -2534,7 +2534,7 @@
 	</game>
 	<game>
 		<path>./FC hack/超级马里奥1汉化版.zip</path>
-		<name>超级马里奥1 状态锁定版</name>
+		<name>超级马里奥1 状态锁定版 汉化版 状态锁定</name>
 		<desc>【修改说明】人物状态锁定（例如永久火力状态或无敌）。</desc>
 		<sortname>00112</sortname>
 		<image>./FC hack/media/超级马里奥1汉化版/boxFront.jpg</image>
@@ -2545,7 +2545,7 @@
 	</game>
 	<game>
 		<path>./FC hack/超级马里奥1超级版.zip</path>
-		<name>超级马里奥1超级版</name>
+		<name>超级马里奥1超级版 无限跳</name>
 		<desc>10命，火力花全屏攻击，无限跳</desc>
 		<sortname>00109</sortname>
 		<image>./FC hack/media/超级马里奥1超级版/boxFront.jpg</image>
@@ -2556,7 +2556,7 @@
 	</game>
 	<game>
 		<path>./FC hack/超级马里奥3换装超级版.zip</path>
-		<name>超级马里奥3换装超级版</name>
+		<name>超级马里奥3换装超级版 无限跳</name>
 		<desc>30命，无限道具，按选择键换装，火球和锤子全屏攻击，无限跳</desc>
 		<sortname>00114</sortname>
 		<image>./FC hack/media/超级马里奥3换装超级版/boxFront.jpg</image>
@@ -2572,7 +2572,7 @@
 	</game>
 	<game>
 		<path>./FC hack/超级马里奥水管工汉化版.zip</path>
-		<name>超级马里奥水管工汉化版</name>
+		<name>超级马里奥水管工汉化版 生命不减</name>
 		<desc>Pow不减、生命不减、时间不减，无敌效果有卡关Bug，因此放弃。</desc>
 		<sortname>00120</sortname>
 		<image>./FC hack/media/超级马里奥水管工汉化版/boxFront.jpg</image>
@@ -2828,7 +2828,7 @@
 	</game>
 	<game>
 		<path>./FC hack/鬼屋冒险.zip</path>
-		<name>鬼屋冒险</name>
+		<name>鬼屋冒险 无敌版</name>
 		<desc>无敌</desc>
 		<image>./FC hack/media/鬼屋冒险/boxFront.jpg</image>
 		<video>./FC hack/media/鬼屋冒险/video.mp4</video>
@@ -2836,7 +2836,7 @@
 	</game>
 	<game>
 		<path>./FC hack/魁!男塾.zip</path>
-		<name>魁!男塾</name>
+		<name>魁!男塾 HP不减</name>
 		<desc>HP不减</desc>
 		<image>./FC hack/media/魁!男塾/boxFront.jpg</image>
 		<video>./FC hack/media/魁!男塾/video.mp4</video>
@@ -2876,7 +2876,7 @@
 	</game>
 	<game>
 		<path>./FC hack/魂斗罗3力量.zip</path>
-		<name>魂斗罗3力量</name>
+		<name>魂斗罗3力量 无限命</name>
 		<desc>命数不减，无限跳，大跳，死后枪不掉，无限使用道具</desc>
 		<sortname>00723</sortname>
 		<image>./FC hack/media/魂斗罗3力量/boxFront.jpg</image>
@@ -2894,7 +2894,7 @@
 	</game>
 	<game>
 		<path>./FC hack/魂斗罗7超级战魂.zip</path>
-		<name>魂斗罗7超级战魂</name>
+		<name>魂斗罗7超级战魂 无限命</name>
 		<desc>命数不减</desc>
 		<image>./FC hack/media/魂斗罗7超级战魂/boxFront.jpg</image>
 		<video>./FC hack/media/魂斗罗7超级战魂/video.mp4</video>
@@ -3022,7 +3022,7 @@
 	</game>
 	<game>
 		<path>./FC hack/龙牙不死.zip</path>
-		<name>龙牙不死</name>
+		<name>龙牙不死 摔不死</name>
 		<desc>无敌，摔不死</desc>
 		<image>./FC hack/media/龙牙不死/boxFront.jpg</image>
 		<video>./FC hack/media/龙牙不死/video.mp4</video>
@@ -7454,7 +7454,7 @@
 	</game>
 	<game>
 		<path>./FC hack/挑战巨龙.zip</path>
-		<name>挑战巨龙</name>
+		<name>挑战巨龙 无敌版</name>
 		<desc>HP不减，无限跳，命数不减。</desc>
 		<sortname>00562</sortname>
 		<image>./FC hack/media/挑战巨龙/boxFront.jpg</image>
@@ -7472,7 +7472,7 @@
 	</game>
 	<game>
 		<path>./FC hack/超级马里奥2美版强化1.zip</path>
-		<name>超级马里奥2美版强化1</name>
+		<name>超级马里奥2美版强化1 HP不减</name>
 		<desc>HP不减，所有人可无限浮空</desc>
 		<sortname>00116</sortname>
 		<image>./FC hack/media/超级马里奥2美版强化1/boxFront.jpg</image>
@@ -7481,7 +7481,7 @@
 	</game>
 	<game>
 		<path>./FC hack/超级马里奥2美版强化2.zip</path>
-		<name>超级马里奥2美版强化2</name>
+		<name>超级马里奥2美版强化2 无限跳</name>
 		<desc>所有人可无限跳，全屏攻击，选择键换人。</desc>
 		<sortname>00117</sortname>
 		<image>./FC hack/media/超级马里奥2美版强化2/boxFront.jpg</image>
