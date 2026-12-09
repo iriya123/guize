@@ -1055,7 +1055,7 @@
 	</game>
 	<game>
 		<path>./FC hack/忍者猫汉化版.zip</path>
-		<name>忍者猫 汉化版 无敌无限跳版</name>
+		<name>忍者猫 汉化版 无限跳版</name>
 		<desc>修改说明（未实测）：透明无敌、忍术Max、能量与援助不减、无限跳。注意：存在无法拾取道具及踩不到掉落踏板的Bug。</desc>
 		<image>./FC hack/media/忍者猫汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/忍者猫汉化版/video.mp4</video>
@@ -2478,7 +2478,7 @@
 	</game>
 	<game>
 		<path>./FC hack/赤色要塞汉化版.zip</path>
-		<name>赤色要塞 汉化版 无敌火力全满版</name>
+		<name>赤色要塞 汉化版 无敌版</name>
 		<desc>修改说明（未实测）：透明无敌效果；救出特殊俘虏后火力满级。注意：存在无法卸载俘虏的Bug。</desc>
 		<image>./FC hack/media/赤色要塞汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/赤色要塞汉化版/video.mp4</video>
