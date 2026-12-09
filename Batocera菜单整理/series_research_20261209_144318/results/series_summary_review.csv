@@ -32,6 +32,7 @@ series,game_count,platform_count,platforms
 俄罗斯方块系列,19,9,dreamcast;fbneo;mame;megadrive;n64;naomi;nds;nes;wii
 龙虎之拳系列,19,7,fbneo;mame;megadrive;neogeo;neogeocd;openbor;snes
 冒险岛系列,19,3,nes;pcengine;snes
+异形系列,19,6,fbneo;fds;mame;megadrive;nes;snes
 雷电系列,18,10,fbneo;mame;megadrive;n64;nes;pcengine;pcenginecd;ps2;psx;snes
 重装机兵系列,18,5,gba;nds;nes;ps2;snes
 蝙蝠侠系列,17,5,fbneo;megacd;megadrive;nes;snes
@@ -42,6 +43,7 @@ X战警系列,16,6,cps2;fbneo;mame;megadrive;sega32x;snes
 世界英雄系列,16,4,fbneo;neogeo;neogeocd;openbor
 星球大战系列,15,8,gamecube;gba;megadrive;model3;n64;sega32x;snes;wii
 实况足球系列,15,4,ps2;psp;psx;snes
+豪血寺一族系列,15,5,fbneo;mame;megadrive;neogeo;snes
 194X系列,14,6,cps1;cps2;fbneo;mame;nes;pcengine
 蜘蛛侠系列,13,8,fbneo;gamecube;gba;megacd;megadrive;nes;sega32x;snes
 忍者龙剑传系列,13,5,megadrive;nds;nes;pcengine;snes
@@ -49,6 +51,8 @@ X战警系列,16,6,cps2;fbneo;mame;megadrive;sega32x;snes
 战国传承系列,13,5,fbneo;mame;neogeo;neogeocd;snes
 银河战士系列,13,7,fds;gamecube;gba;nds;nes;snes;wii
 大盗伍佑卫门系列,13,4,gba;n64;nes;snes
+牧场物语系列,13,6,gamecube;gba;n64;nds;psx;snes
+机械战警系列,13,3,megadrive;nes;snes
 古惑狼系列,12,3,gba;nds;psx
 鬼武者系列,12,2,gba;ps2
 舞蹈革命系列,12,2,psx;wii
@@ -59,6 +63,7 @@ X战警系列,16,6,cps2;fbneo;mame;megadrive;sega32x;snes
 打击者1945系列,11,4,fbneo;mame;neogeo;nes
 月华剑士系列,11,6,dreamcast;fbneo;mame;neogeocd;ngpc;ps2
 梦幻模拟战系列,11,4,megadrive;psx;saturn;snes
+终结者系列,11,5,fbneo;megacd;megadrive;nes;snes
 女神转生系列,10,3,gba;nds;snes
 三国战纪系列,10,4,atomiswave;dreamcast;mame;naomi
 哆啦A梦系列,10,6,dreamcast;megadrive;nds;nes;pcenginecd;snes
@@ -80,6 +85,7 @@ VR战士系列,9,7,dreamcast;megadrive;model2;model3;naomi;saturn;sega32x
 死神系列,9,3,gba;nds;psp
 皇家骑士团系列,9,5,gba;n64;ngpc;psx;snes
 天使之翼系列,9,5,megacd;megadrive;nds;nes;snes
+大航海时代系列,9,5,megadrive;nds;psx;saturn;snes
 圆桌骑士系列,8,5,cps1;fbneo;mame;openbor;snes
 假面骑士系列,8,3,fbneo;psx;snes
 赤色要塞系列,8,3,fbneo;fds;nes
@@ -91,6 +97,7 @@ VR战士系列,9,7,dreamcast;megadrive;model2;model3;naomi;saturn;sega32x
 棉花小魔女系列,8,6,fbneo;mame;megadrive;ngpc;pcenginecd;snes
 龙战士系列,8,4,gba;nes;psx;snes
 米老鼠系列,8,3,megadrive;nes;snes
+松鼠大战系列,8,2,nes;snes
 名将系列,7,4,cps1;fbneo;mame;snes
 海贼王系列,7,3,gamecube;gba;nds
 古墓丽影系列,7,2,gba;psx
@@ -103,6 +110,8 @@ VR战士系列,9,7,dreamcast;megadrive;model2;model3;naomi;saturn;sega32x
 奇奇怪界系列,7,4,fbneo;gba;pcengine;snes
 梦幻战士系列,7,3,megadrive;pcenginecd;snes
 前线任务系列,7,2,psx;snes
+电精系列,7,3,fbneo;mame;snes
+美少女战士系列,7,4,fbneo;mame;megadrive;snes
 大蜜蜂系列,6,2,fbneo;nes
 魔兽系列,6,2,fbneo;snes
 极品飞车系列,6,3,gamecube;gba;ps2
@@ -114,6 +123,7 @@ VR战士系列,9,7,dreamcast;megadrive;model2;model3;naomi;saturn;sega32x
 怪兽之王系列,6,3,fbneo;neogeo;snes
 灌篮高手系列,6,4,mame;megadrive;saturn;snes
 战国BASARA系列,6,2,ps2;psp
+浪漫沙加系列,6,1,snes
 幽游白书系列,5,3,3do;megadrive;snes
 恐龙快打系列,5,5,cps1;fbneo;mame;megadrive;openbor
 雷曼系列,5,3,dreamcast;gba;n64
@@ -131,6 +141,7 @@ PC原人系列,5,3,gamecube;pcengine;pcenginecd
 海豚历险记系列,5,3,megacd;megadrive;sega32x
 火箭骑士系列,5,2,megadrive;snes
 钟楼系列,5,3,ps2;psx;snes
+恐龙战队系列,5,3,megadrive;nes;snes
 龙与地下城系列,4,2,cps2;fbneo
 吃豆人系列,4,4,gba;nes;ngpc;pcengine
 寂静岭系列,4,3,gba;ps2;psx
@@ -153,6 +164,11 @@ PC原人系列,5,3,gamecube;pcengine;pcenginecd
 风之克罗诺亚系列,4,3,gba;psx;wii
 雷顿教授系列,4,1,nds
 无双大蛇系列,4,2,ps2;psp
+大流士系列,4,2,fbneo;snes
+英雄传说系列,4,3,fbneo;megadrive;snes
+阿源君系列,4,2,nes;snes
+魔装机神系列,4,2,psx;snes
+乱马系列,4,1,snes
 漫威对卡普空系列,3,3,cps2;fbneo;naomi
 暗黑破坏神系列,3,2,devilutionx;psx
 DC超人系列,3,2,fbneo;snes
@@ -193,6 +209,10 @@ GT赛车系列,3,3,ps2;psp;psx
 樱花大战系列,3,3,nds;ps2;psp
 超兄贵系列,3,2,pcenginecd;snes
 妖精战士系列,3,1,psx
+铁臂阿童木系列,3,3,gba;nes;snes
+鬼太郎系列,3,3,gba;nes;snes
+大力水手系列,3,2,nes;snes
+魔神转生系列,3,1,snes
 八超人系列,2,2,fbneo;neogeo
 星际争霸系列,2,2,fbneo;n64
 超人学园钢帝王系列,2,2,fbneo;neogeo
@@ -236,6 +256,11 @@ VR特警系列,2,1,model2
 皇牌空战系列,2,1,psx
 血腥咆哮系列,2,1,psx
 变相怪杰系列,2,1,snes
+零式赛车系列,2,1,snes
+旅鼠系列,2,1,snes
+天地无用系列,2,1,snes
+天使之诗系列,2,1,snes
+四狂神传说系列,2,1,snes
 NBA 2K系列,1,1,dreamcast
 变形金刚系列,1,1,fds
 侦探神宫寺三郎系列,1,1,gba
@@ -262,3 +287,10 @@ VR网球系列,1,1,dreamcast
 路易鬼屋系列,1,1,gamecube
 月光少女战士系列,1,1,pcenginecd
 太阳的表决系列,1,1,psx
+风来之西林系列,1,1,snes
+高智能方程式系列,1,1,snes
+海腹川背系列,1,1,snes
+机甲警察系列,1,1,snes
+魔法骑士雷阿斯系列,1,1,snes
+赛马大亨系列,1,1,snes
+闪灵悍将系列,1,1,snes
