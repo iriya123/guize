@@ -170,7 +170,7 @@ fbneo,FBNEO ACT/blktiger.zip,blktiger.zip,A - 暗黑之虎,暗黑之虎,,,,,,,�
 fbneo,FBNEO ACT/bmaster.zip,bmaster.zip,D - 刀锋领主,刀锋领主,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/btoads.zip,btoads.zip,R - 忍者蛙,忍者蛙,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/bucky.zip,bucky.zip,Y - 宇宙野兔,宇宙野兔,,,1,4,外部资料核实：Museum of the Game；MAME Arcade Italia（最多4人同时）,双人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME Arcade Italia亦列最多4人同时
-fbneo,FBNEO ACT/burningf.zip,burningf.zip,R - 热血快打,热血快打,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；含“热血”字样但不是国夫君系列，已排除
+fbneo,FBNEO ACT/burningf.zip,burningf.zip,R - 热血快打,热血快打,,,,,,,系列归属已核实,系列归属已核实（不加入热血系列）；《热血快打》对应 Burning Fight，是SNK独立街机动作/横版清关作品，不属于国夫君系列；官方SNK将其归为Action。系列归属已核实；玩家人数与精确类型仍待补证。https://www.snk-corp.co.jp/us/games/acaneogeo/burning_fight/
 fbneo,FBNEO ACT/bygone.zip,bygone.zip,D - 弹弹环,弹弹环,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/cadash.zip,cadash.zip,K - 卡达叙传说,卡达叙传说,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/captaven.zip,captaven.zip,M - 美国队长与复仇者联盟,美国队长与复仇者联盟,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -232,7 +232,7 @@ fbneo,FBNEO ACT/kotm2.zip,kotm2.zip,G - 怪兽之王2(NGM-039,怪兽之王2(NGM-
 fbneo,FBNEO ACT/kov.zip,kov.zip,S - 三国战记1,三国战记1,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/kov2.zip,kov2.zip,S - 三国战记2,三国战记2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/kov2p.zip,kov2p.zip,S - 三国战记2-群雄争霸,三国战记2-群雄争霸,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/kovlsqho.zip,kovlsqho.zip,S - 三国战纪1 乱世拳皇特别版,三国战纪1 乱世拳皇特别版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；名称含拳皇但属于三国战纪改版，不计入拳皇系列
+fbneo,FBNEO ACT/kovlsqho.zip,kovlsqho.zip,S - 三国战纪1 乱世拳皇特别版,三国战纪1 乱世拳皇特别版,,,,,,,系列归属已核实,系列归属已核实（不加入热血系列）；《三国战纪1 乱世拳皇特别版》是三国战纪改版，标题中的“拳皇”不代表KOF系列；系列归属已核实，不计入拳皇系列。
 fbneo,FBNEO ACT/kovplus.zip,kovplus.zip,S - 三国战记1-正宗Plus版,三国战记1-正宗Plus版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/kovsh.zip,kovsh.zip,S - 三国战记1-风云再起,三国战记1-风云再起,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/kozure.zip,kozure.zip,D - 带子雄狼,带子雄狼,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1386,7 +1386,7 @@ fbneo,FBNEO STG/bankp.zip,bankp.zip,Y - 银行惊魂记,银行惊魂记,,,,,,,�
 fbneo,FBNEO STG/bayroute.zip,bayroute.zip,H - 海湾战争,海湾战争,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG/biomtoy.zip,biomtoy.zip,S - 生化玩具兵,生化玩具兵,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG/bionicc.zip,bionicc.zip,X - 希特勒复活,希特勒复活,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO STG/bloodbro.zip,bloodbro.zip,R - 热血兄弟,热血兄弟,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；含“热血”字样但不是国夫君系列，已排除
+fbneo,FBNEO STG/bloodbro.zip,bloodbro.zip,R - 热血兄弟,热血兄弟,,,,,,,系列归属已核实,系列归属已核实（不加入热血系列）；《热血兄弟》对应 Blood Bros.，是TAD Corporation射击游戏，不属于国夫君系列；系列归属已核实。https://www.arcade-museum.com/Videogame/blood-bros
 fbneo,FBNEO STG/bonzeadv.zip,bonzeadv.zip,D - 地狱小和尚,地狱小和尚,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG/bshark.zip,bshark.zip,L - 猎鲨行动,猎鲨行动,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG/burnforc.zip,burnforc.zip,R - 燃烧之魂,燃烧之魂,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1912,7 +1912,7 @@ mame,bgaregga.zip,bgaregga.zip,K 空战之路,K 空战之路,,,,,,,待核实,缺
 mame,biomtoy.zip,biomtoy.zip,S 生化玩具兵,S 生化玩具兵,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,bittboy.zip,bittboy.zip,F BittBoy_Mini_FC_300_in_1,F BittBoy_Mini_FC_300_in_1,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,blktiger.zip,blktiger.zip,H 暗黑之虎,H 暗黑之虎,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,bloodbro.zip,bloodbro.zip,R 热血兄弟,R 热血兄弟,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；含“热血”字样但不是国夫君系列，已排除
+mame,bloodbro.zip,bloodbro.zip,R 热血兄弟,R 热血兄弟,,,,,,,系列归属已核实,系列归属已核实（不加入热血系列）；《热血兄弟》对应 Blood Bros.，是TAD Corporation射击游戏，不属于国夫君系列；系列归属已核实。https://www.arcade-museum.com/Videogame/blood-bros
 mame,bloodwar.zip,bloodwar.zip,D 大江户格斗,D 大江户格斗,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,blswhstl.zip,blswhstl.zip,C 出击兵蜂,C 出击兵蜂,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,bnzabros.zip,bnzabros.zip,L 龙凤神偷,L 龙凤神偷,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -4568,7 +4568,7 @@ psx,PS1 hack/洛克人X5 HACK.chd,洛克人X5 HACK.chd,L - 洛克人X5 HACK,洛�
 psx,PS1 hack/洛克人X6 HACK.chd,洛克人X6 HACK.chd,L - 洛克人X6 HACK,洛克人X6 HACK,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 psx,PS1 hack/洛克人传奇合集 HACK.chd,洛克人传奇合集 HACK.chd,L - 洛克人传奇合集 HACK,洛克人传奇合集 HACK,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 psx,PS1 hack/热力公园 HACK.chd,热力公园 HACK.chd,R - 热力公园 HACK,热力公园 HACK,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-psx,PS1 hack/热血亲子 HACK.chd,热血亲子 HACK.chd,R - 热血亲子 HACK,热血亲子 HACK,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；含“热血”字样但不是国夫君系列，已排除
+psx,PS1 hack/热血亲子 HACK.chd,热血亲子 HACK.chd,R - 热血亲子 HACK,热血亲子 HACK,,,,,,,系列归属已核实,系列归属已核实（不加入热血系列）；《热血亲子》对应 Nekketsu Oyako，是Technosoft独立作品，不属于国夫君系列；系列归属已核实。https://titlescreen.org/release/rwxzssds/nekketsu-oyako
 psx,PS1 hack/独臂擎天 HACK.chd,独臂擎天 HACK.chd,D - 独臂擎天 HACK,独臂擎天 HACK,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 psx,PS1 hack/生化危机1 重制版 HACK.chd,生化危机1 重制版 HACK.chd,S - 生化危机1 重制版 HACK,生化危机1 重制版 HACK,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 psx,PS1 hack/生化危机3 导剪版 HACK.chd,生化危机3 导剪版 HACK.chd,S - 生化危机3 导剪版 HACK,生化危机3 导剪版 HACK,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -4930,7 +4930,7 @@ snes,SFC hack/灭火英雄.zip,灭火英雄.zip,M - 灭火英雄,灭火英雄,,,
 snes,SFC hack/灵魂与剑.zip,灵魂与剑.zip,L - 灵魂与剑,灵魂与剑,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 snes,SFC hack/炸弹动物大会.zip,炸弹动物大会.zip,Z - 炸弹动物大会,炸弹动物大会,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 snes,SFC hack/炼金术士.zip,炼金术士.zip,L - 炼金术士,炼金术士,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-snes,SFC hack/热血大陆.zip,热血大陆.zip,R - 热血大陆,热血大陆,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；含“热血”字样但不是国夫君系列，已排除
+snes,SFC hack/热血大陆.zip,热血大陆.zip,R - 热血大陆,热血大陆,,,,,,,系列归属已核实,系列归属已核实（不加入热血系列）；《热血大陆》对应 Nekketsu Tairiku: Burning Heroes，为Enix发行的独立SFC RPG，不属于国夫君系列；系列归属已核实。https://zh.wikipedia.org/wiki/超級任天堂遊戲列表
 snes,SFC hack/牧场物语.zip,牧场物语.zip,M - 牧场物语,牧场物语,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 snes,SFC hack/特鲁尼克大冒险.zip,特鲁尼克大冒险.zip,T - 特鲁尼克大冒险,特鲁尼克大冒险,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 snes,SFC hack/狂野特攻队.zip,狂野特攻队.zip,K - 狂野特攻队,狂野特攻队,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
