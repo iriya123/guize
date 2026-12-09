@@ -150,7 +150,7 @@
 	<game>
 		<path>./FC hack/三目童子速射版.zip</path>
 		<name>三目童子速射版</name>
-		<desc>子弹连射，不是无敌</desc>
+		<desc>修改说明（未实测）：速射（非无敌）。子弹连射，不是无敌</desc>
 		<sortname>00866</sortname>
 		<image>./FC hack/media/三目童子速射版/boxFront.jpg</image>
 		<video>./FC hack/media/三目童子速射版/video.mp4</video>
