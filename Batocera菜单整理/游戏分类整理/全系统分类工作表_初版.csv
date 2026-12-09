@@ -2792,7 +2792,7 @@ n64,任天堂明星大乱斗.z64,任天堂明星大乱斗.z64,R - 任天堂明�
 n64,动物之森.z64,动物之森.z64,D - 动物之森,动物之森,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,唐老鸭大冒险 嘎嘎攻击.n64,唐老鸭大冒险 嘎嘎攻击.n64,T - 唐老鸭大冒险 嘎嘎攻击,唐老鸭大冒险 嘎嘎攻击,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,喷射力量 双子星.n64,喷射力量 双子星.n64,P - 喷射力量 双子星,喷射力量 双子星,Action / Shooter,1-4,1,4,https://www.videogamemanual.com/n64/Jet%20Force%20Gemini%20%28USA%29.pdf；N64说明书明确支持2、3、4人模式；任天堂官方游戏页面标注Simultaneous、1–4 Players。,双人游戏|多人游戏,已外部核实,外部核实：N64说明书明确支持2、3、4人模式；任天堂官方游戏页面标注Simultaneous、1–4 Players。 来源：https://www.videogamemanual.com/n64/Jet%20Force%20Gemini%20%28USA%29.pdf
-n64,围水方块.n64,围水方块.n64,W - 围水方块,围水方块,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+n64,围水方块.n64,围水方块.n64,W - 围水方块,围水方块,Puzzle,1-2,1,2,https://www.mobygames.com/game/3164/wetrix/specs/；MobyGames的Nintendo 64规格列出Same/Split-Screen及1–2 Players。,双人游戏,已外部核实,外部核实：MobyGames的Nintendo 64规格列出Same/Split-Screen及1–2 Players。 来源：https://www.mobygames.com/game/3164/wetrix/specs/
 n64,塞尔达传说 时之笛.z64,塞尔达传说 时之笛.z64,S - 塞尔达传说 时之笛,塞尔达传说 时之笛,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,塞尔达传说 梅祖拉的假面.n64,塞尔达传说 梅祖拉的假面.n64,S - 塞尔达传说 梅祖拉的假面,塞尔达传说 梅祖拉的假面,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,大盗伍佑卫门1.n64,大盗伍佑卫门1.n64,D - 大盗伍佑卫门1,大盗伍佑卫门1,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -2812,8 +2812,8 @@ n64,星际战士 失落的地球.n64,星际战士 失落的地球.n64,X - 星际
 n64,星际火狐64.z64,星际火狐64.z64,X - 星际火狐64,星际火狐64,Shooter / Space combat,1-4,1,4,https://www.videogamemanual.com/n64/Star%20Fox%2064%20%28USA%29.pdf；N64说明书明确2、3、4人Battle模式；最多4名玩家同时对战。,双人游戏|多人游戏,已外部核实,外部核实：N64说明书明确2、3、4人Battle模式；最多4名玩家同时对战。 来源：https://www.videogamemanual.com/n64/Star%20Fox%2064%20%28USA%29.pdf
 n64,未来赛车 F-Zero X.z64,未来赛车 F-Zero X.z64,W - 未来赛车 F-Zero X,未来赛车 F-Zero X,Racing / Futuristic,1-4,1,4,"Nintendo official F-Zero X N64 manual: requires 2, 3 or 4 controllers for 2P/3P/4P modes; VS Battle section documents 3P and 4P. https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_FZeroX_EN.pdf",双人游戏|多人游戏,已外部核实,外部核实：最多4人同时本地游玩；依据见players_source。
 n64,松鼠库克倒霉的一天.n64,松鼠库克倒霉的一天.n64,S - 松鼠库克倒霉的一天,松鼠库克倒霉的一天,Platform / Adventure,1-4,1,4,Conker's Bad Fur Day说明书明确列出2、3、4人游戏模式；多人模式需每位真人玩家连接独立控制器。 https://www.videogamemanual.com/n64/Conker%27s%20Bad%20Fur%20Day%20%28USA%29.pdf,双人游戏|多人游戏,已外部核实,最多4人同时本地游玩，依据见players_source。
-n64,格斗传承1.n64,格斗传承1.n64,G - 格斗传承1,格斗传承1,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-n64,格斗传承2.n64,格斗传承2.n64,G - 格斗传承2,格斗传承2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+n64,格斗传承1.n64,格斗传承1.n64,G - 格斗传承1,格斗传承1,Fighting / 3D,1-2,1,2,https://emulation64.fr/pdf/N64%20-%20Fighters%20Destiny%20%28Anglais%29.pdf；N64说明书明确VS Battle为两名真人玩家互相对战。,格斗游戏|双人游戏,已外部核实,外部核实：N64说明书明确VS Battle为两名真人玩家互相对战。 来源：https://emulation64.fr/pdf/N64%20-%20Fighters%20Destiny%20%28Anglais%29.pdf
+n64,格斗传承2.n64,格斗传承2.n64,G - 格斗传承2,格斗传承2,Fighting / 3D,1-2,1,2,https://www.nostalgiabit.com/nintendo-64/fighter-destiny-2；N64版本标注1–2人；游戏为格斗类型，支持本地对战。,格斗游戏|双人游戏,已外部核实,外部核实：N64版本标注1–2人；游戏为格斗类型，支持本地对战。 来源：https://www.nostalgiabit.com/nintendo-64/fighter-destiny-2
 n64,毁灭磁浮赛车64.n64,毁灭磁浮赛车64.n64,H - 毁灭磁浮赛车64,毁灭磁浮赛车64,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,水上摩托64.z64,水上摩托64.z64,S - 水上摩托64,水上摩托64,Racing / Watercraft,1-2,1,2,任天堂官方说明书2P VS章节：两名玩家使用两个控制器进行分屏竞速；任天堂官方页面标注Simultaneous、1–2 Players。 https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_WaveRace64_EN.pdf,双人游戏,已外部核实,最多2人同时本地游玩。
 n64,洛克人Dash 钢铁之心.n64,洛克人Dash 钢铁之心.n64,,,,,,,,,待核实,缺少对应gamelist元数据；缺少玩家人数资料；缺少genre，游戏类型需核实
