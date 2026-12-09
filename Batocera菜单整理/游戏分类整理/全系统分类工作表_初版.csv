@@ -35,7 +35,7 @@ cps1,forgottn.zip,forgottn.zip,S - 失落的世界,失落的世界,Shoot'em up /
 cps1,ghouls.zip,ghouls.zip,D - 大魔界村,大魔界村,Platform / Fighter Scrolling,1-2,1,2,,双人游戏,初步识别,
 cps1,knights.zip,knights.zip,Y - 圆桌骑士,圆桌骑士,Beat'em Up,1-3,1,3,https://www.left4rcade.com/games.html,双人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多3名玩家；多人分类仅在支持3人及以上同时游玩时加入。
 cps1,kod.zip,kod.zip,L - 龙王战士,龙王战士,Fight / 2.5D,1-3,1,3,https://www.left4rcade.com/games.html,双人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多3名玩家；多人分类仅在支持3人及以上同时游玩时加入。
-cps1,mbombrd.zip,mbombrd.zip,S - 摔角霸王-最终之战,摔角霸王-最终之战,Sports / Wrestling,1-4,1,4,,双人游戏|多人游戏,初步识别,
+cps1,mbombrd.zip,mbombrd.zip,S - 摔角霸王-最终之战,摔角霸王-最终之战,Sports / Wrestling,1-4,1,4,"https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=mbombrd&lang=en；Arcade Italia MAME资料列最多4人同时游玩（solo, 2-4 concurrents）；Museum of the Game MAME machine data列4组玩家控制输入。该作属摔角运动，不归普通对战格斗。",双人游戏|多人游戏,已外部核实,"Arcade Italia MAME资料列最多4人同时游玩（solo, 2-4 concurrents）；Museum of the Game MAME machine data列4组玩家控制输入。该作属摔角运动，不归普通对战格斗。"
 cps1,megaman.zip,megaman.zip,L - 洛克人大战-力量之战,洛克人大战-力量之战,Fight / Co-op,1-2,1,2,,双人游戏,待核实,非明确对战格斗标签，不自动计入格斗游戏
 cps1,mercs.zip,mercs.zip,Z - 战场之狼,战场之狼,Shooter / Run and Gun,1-3,1,3,,双人游戏|多人游戏,初步识别,
 cps1,msword.zip,msword.zip,M - 魔法之剑-英雄幻想,魔法之剑-英雄幻想,Platform / Fighter Scrolling,1-2,1,2,,双人游戏,初步识别,
@@ -50,7 +50,7 @@ cps1,sf2.zip,sf2.zip,J - 街头霸王2-天下斗士 / 8人街霸,街头霸王2-�
 cps1,sf2ce.zip,sf2ce.zip,J - 街头霸王-12人街霸,街头霸王-12人街霸,Fight / Versus,1-2,1,2,,街霸系列|双人游戏,初步识别,
 cps1,sf2hf.zip,sf2hf.zip,J - 街头霸王-12人街霸超级战斗,街头霸王-12人街霸超级战斗,Fight / Versus,1-2,1,2,,街霸系列|双人游戏,初步识别,
 cps1,sfzch.zip,sfzch.zip,S - 少年街霸Zero,少年街霸Zero,Fight / 2D,1-2,1,2,,街霸系列|双人游戏,待核实,非明确对战格斗标签，不自动计入格斗游戏
-cps1,slammast.zip,slammast.zip,S - 摔角霸王,摔角霸王,Sports / Wrestling,1-4,1,4,,双人游戏|多人游戏,初步识别,
+cps1,slammast.zip,slammast.zip,S - 摔角霸王,摔角霸王,Sports / Wrestling,1-4,1,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=slammast&lang=en；Arcade Italia/MAME machine data列4组玩家控制输入，最多4人同时游玩；该作属摔角运动，不归普通对战格斗。,双人游戏|多人游戏,已外部核实,Arcade Italia/MAME machine data列4组玩家控制输入，最多4人同时游玩；该作属摔角运动，不归普通对战格斗。
 cps1,strider.zip,strider.zip,C - 出击飞龙,出击飞龙,Platform / Fighter Scrolling,1-2,1,2,,双人游戏,初步识别,
 cps1,unsquad.zip,unsquad.zip,Z - 战区88,战区88,Shoot'em up / Horizontal,1-2,1,2,,双人游戏,初步识别,
 cps1,varth.zip,varth.zip,W - 威虎战机,威虎战机,Shoot'em up / Vertical,1-2,1,2,,双人游戏,初步识别,
