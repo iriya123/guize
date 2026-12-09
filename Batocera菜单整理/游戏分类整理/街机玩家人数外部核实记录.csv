@@ -33,3 +33,7 @@ fbneo,FBNEO ACT/knights.zip,knights.zip,圆桌骑士,3,https://adb.arcadeitalia.
 mame,knights.zip,knights.zip,圆桌骑士,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=knights,Arcade Italia MAME machine data: up to 3 simultaneous players; 3 player controls
 fbneo,FBNEO ACT/xmen.zip,xmen.zip,X战警,4,https://github.com/mamedev/mame/blob/master/src/mame/konami/xmen.cpp,MAME xmen.cpp identifies xmen parent as 4-player version; 6-player versions are separate xmen6p/xmen6pu sets
 mame,xmen.zip,xmen.zip,X战警,4,https://github.com/mamedev/mame/blob/master/src/mame/konami/xmen.cpp,MAME xmen.cpp identifies xmen parent as 4-player version; 6-player versions are separate xmen6p/xmen6pu sets
+fbneo,FBNEO ACT/tmnt2.zip,tmnt2.zip,忍者神龟2：时空武士,4,https://www.arcade-museum.com/Videogame/teenage-mutant-ninja-turtles-turtles-in-time,Museum of the Game: Turtles in Time 4 simultaneous players; MAME machine tmnt2 has 4 player controls
+mame,tmnt2.zip,tmnt2.zip,忍者神龟2：时空武士,4,https://www.arcade-museum.com/tech-center/machine/tmnt2o,Museum of the Game: Turtles in Time 4 simultaneous players; MAME machine tmnt2 has 4 player controls
+fbneo,FBNEO SPO/nbajam.zip,nbajam.zip,NBA Jam,4,https://www.arcade-museum.com/Videogame/nba-jam,Museum of the Game: NBA Jam supports 4 simultaneous players
+fbneo,FBNEO SPO/nbajamte.zip,nbajamte.zip,NBA Jam Tournament Edition,4,https://www.arcade-museum.com/tech-center/machine/nbajamte,Museum of the Game MAME machine data: 4 player inputs; MobyGames confirms up to 4 human players
