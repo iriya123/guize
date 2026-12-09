@@ -4,17 +4,17 @@ cps1,dino.zip,dino.zip,,1,3,,,,
 cps1,knights.zip,knights.zip,,1,3,,,,
 cps1,kod.zip,kod.zip,,1,3,,,,非明确对战格斗标签，不自动计入格斗游戏
 cps1,mbombrd.zip,mbombrd.zip,,1,4,,,,
-cps1,mercs.zip,mercs.zip,,1,3,,,,
+cps1,mercs.zip,mercs.zip,战场之狼,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=mercs&lang=en,Shooter / Run and Gun,已外部核实,Arcade Italia MAME：3 concurrents，确认最多3人同时游玩。
 cps1,slammast.zip,slammast.zip,,1,4,,,,
 cps1,wof.zip,wof.zip,,1,3,,,,
 cps1,wof3js.zip,wof3js.zip,,1,3,,,,
 cps1,wofch.zip,wofch.zip,,1,3,,,,
 cps1,wofhfh.zip,wofhfh.zip,,1,3,,,,
 cps1,wofj.zip,wofj.zip,,1,3,,,,
-cps2,armwar.zip,armwar.zip,,1,3,,,,
-cps2,avsp.zip,avsp.zip,,1,3,,,,
-cps2,batcir.zip,batcir.zip,,1,4,,,,
-cps2,ddsom.zip,ddsom.zip,,1,4,,,,
+cps2,armwar.zip,armwar.zip,装甲战士,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=armwar&lang=en,Beat'em Up,已外部核实,Arcade Italia MAME：3 concurrents，确认最多3人同时游玩。
+cps2,avsp.zip,avsp.zip,异形对铁血战士,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=avsp&lang=en,Beat'em Up,已外部核实,Arcade Italia MAME：3 concurrents，确认最多3人同时游玩。
+cps2,batcir.zip,batcir.zip,战斗回路,1,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=batcir&lang=en,Beat'em Up,已外部核实,Arcade Italia MAME：4 concurrents，确认最多4人同时游玩。
+cps2,ddsom.zip,ddsom.zip,龙与地下城2：暗黑秘影,1,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=ddsom&lang=en,Beat'em Up,已外部核实,Arcade Italia MAME：4 concurrents，确认最多4人同时游玩。
 cps2,ddtod.zip,ddtod.zip,,1,4,,,,
 fbneo,FBNEO ACT/bucky.zip,bucky.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME Arcade Italia亦列最多4人同时
 fbneo,FBNEO ACT/captcomm.zip,captcomm.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine data确认4个玩家输入
@@ -38,7 +38,7 @@ mame,captcomm.zip,captcomm.zip,,1,4,,,,缺少玩家人数资料；缺少genre，
 mame,dino.zip,dino.zip,,1,3,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多3人同时游玩。MobyGames：Arcade离线玩家1-3，支持合作；GameFAQs说明可设为2或3人
 mame,ga2.zip,ga2.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MobyGames列Arcade离线1-4人
 mame,hook.zip,hook.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME机器资料列出4组玩家控制
-mrboom,MrBoom.libretro,MrBoom.libretro,,8,8,,,,
+mrboom,MrBoom.libretro,MrBoom.libretro,Mr.Boom,8,8,https://docs.libretro.com/library/mr_boom/,Action,已外部核实,Libretro官方核心文档：最多8名玩家；Bomberman式同场对战。
 neogeo,lbowling.zip,lbowling.zip,,1,2,https://www.arcade-museum.com/Videogame/league-bowling,Sports / Bowling,已外部核实（2人同时，最多4人轮流）,外部核实：League Bowling最多4名参与者，但仅2人同时游玩；另2人轮流等待。按同时游玩口径记1–2人，只纳入“双人游戏”，不纳入“多人游戏”。Museum of the Game列Simultaneous Players=2、Maximum Players=4；MobyGames列Hot Seat及1–4人。
 prboom,doom1_shareware.wad,doom1_shareware.wad,,1,4,,,,
 prboom,prboom.wad,prboom.wad,,1,4,,,,
