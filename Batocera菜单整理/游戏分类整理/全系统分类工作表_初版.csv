@@ -2828,7 +2828,7 @@ n64,特技赛车64.n64,特技赛车64.n64,T - 特技赛车64,特技赛车64,Raci
 n64,玩具总动员2.n64,玩具总动员2.n64,W - 玩具总动员2,玩具总动员2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,班卓熊大冒险1.n64,班卓熊大冒险1.n64,B - 班卓熊大冒险1,班卓熊大冒险1,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,班卓熊大冒险2.n64,班卓熊大冒险2.n64,B - 班卓熊大冒险2,班卓熊大冒险2,Action / Platformer,1-4,1,4,https://www.mobygames.com/game/3993/banjo-tooie/specs/；MobyGames列出N64同屏1–4人；游戏说明包含四人迷你游戏。,双人游戏|多人游戏,已外部核实,外部核实：MobyGames列出N64同屏1–4人；游戏说明包含四人迷你游戏。 来源：https://www.mobygames.com/game/3993/banjo-tooie/specs/
-n64,电流急急棒.n64,电流急急棒.n64,D - 电流急急棒,电流急急棒,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+n64,电流急急棒.n64,电流急急棒.n64,D - 电流急急棒,电流急急棒,Action / Puzzle,1-2,1,2,https://uniquerui.com/tblog/nintendo64-software-database/,双人游戏,已外部核实,日文游戏资料库列出2人VS模式；N64双人实机对战视频交叉确认，按1–2人同时游玩计入双人游戏。
 n64,皇家骑士团64.n64,皇家骑士团64.n64,H - 皇家骑士团64,皇家骑士团64,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,硅谷太空站.n64,硅谷太空站.n64,G - 硅谷太空站,硅谷太空站,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,神奇计划J2 科鲁罗之森的朱赛特.z64,神奇计划J2 科鲁罗之森的朱赛特.z64,S - 神奇计划J2 科鲁罗之森的朱赛特,神奇计划J2 科鲁罗之森的朱赛特,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -2850,7 +2850,7 @@ n64,马里奥医生64.z64,马里奥医生64.z64,M - 马里奥医生64,马里奥�
 n64,马里奥派对64.v64,马里奥派对64.v64,M - 马里奥派对64,马里奥派对64,Party / Board Game,1-4,1,4,"Nintendo UK: simultaneous multiplayer, 1–4 players. https://www.nintendo.com/en-gb/Games/Nintendo-64/Mario-Party-269569.html",马里奥系列|双人游戏|多人游戏,已外部核实,任天堂官方资料确认：同时游玩1–4人；马里奥系列作品，计入双人及3人以上多人标签。
 n64,马里奥网球64.n64,马里奥网球64.n64,M - 马里奥网球64,马里奥网球64,Sports / Tennis,1-4,1,4,Nintendo official Mario Tennis N64 manual: Exhibition supports 1–4 players and includes doubles (two-on-two). https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_MarioTennis_EN.pdf,马里奥系列|双人游戏|多人游戏,已外部核实,外部核实：最多4人同时本地游玩；依据见players_source。
 n64,马里奥赛车64.z64,马里奥赛车64.z64,M - 马里奥赛车64,马里奥赛车64,Racing / Kart,1-4,1,4,Nintendo official N64 manual: VS supports 2–4 simultaneous players. https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_MarioKart64_EN.pdf,马里奥系列|双人游戏|多人游戏,已外部核实,任天堂官方说明书确认VS模式支持2、3或4人同时比赛；马里奥系列，计入双人及多人标签。
-n64,马里奥高尔夫64.n64,马里奥高尔夫64.n64,M - 马里奥高尔夫64,马里奥高尔夫64,,,,,,马里奥系列,待核实,缺少玩家人数资料
+n64,马里奥高尔夫64.n64,马里奥高尔夫64.n64,M - 马里奥高尔夫64,马里奥高尔夫64,Sports / Golf,1-4,1,4,https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_MarioGolf_EN.pdf,马里奥系列|双人游戏|多人游戏,已外部核实,任天堂N64原版说明书列出Stroke、Skins Match、Club Slots、Mini-Golf等3–4人模式；确认支持最多4人同时游玩。
 n64,魔法米老鼠俄罗斯方块.n64,魔法米老鼠俄罗斯方块.n64,M - 魔法米老鼠俄罗斯方块,魔法米老鼠俄罗斯方块,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 naomi,anmlbskt.zip,anmlbskt.zip,D - 动物篮球,动物篮球,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 naomi,ausfache.zip,ausfache.zip,D - 电光战记,电光战记,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
