@@ -1,0 +1,13 @@
+system,rom_path,filename,game_name,max_simultaneous_players,source_url,verification_basis
+fbneo,FBNEO ACT/bucky.zip,bucky.zip,宇宙野兔,4,https://www.arcade-museum.com/Videogame/bucky-ohare,Museum of the Game：同时4人；MAME Arcade Italia亦列最多4人同时
+fbneo,FBNEO ACT/captcomm.zip,captcomm.zip,名将(世界版911202),4,https://www.arcade-museum.com/Videogame/captain-commando,Museum of the Game：同时4人；MAME machine data确认4个玩家输入
+fbneo,FBNEO ACT/captcommc.zip,captcommc.zip,名将 中文版,4,https://www.arcade-museum.com/Videogame/captain-commando,名将中文版本，基于同一Captain Commando游戏/ROM变体；沿用原作4人支持
+fbneo,FBNEO ACT/dino.zip,dino.zip,恐龙新世纪,3,https://www.mobygames.com/game/63236/cadillacs-and-dinosaurs/specs/,MobyGames：Arcade离线玩家1-3，支持合作；GameFAQs说明可设为2或3人
+fbneo,FBNEO ACT/punisher.zip,punisher.zip,飙风战警(惩罚者),2,https://www.arcade-museum.com/Videogame/punisher-the,Museum of the Game：同时2人；MobyGames也列1-2人
+fbneo,FBNEO ACT/simpsons.zip,simpsons.zip,辛普森一家,4,https://www.arcade-museum.com/Videogame/simpsons-the,Museum of the Game：同时4人；不同改装柜存在2人版本，本条按标准4人版记录
+fbneo,FBNEO ACT/tmnt.zip,tmnt.zip,忍者神龟1,4,https://www.arcade-museum.com/Videogame/teenage-mutant-ninja-turtles,Museum of the Game：同时4人；MAME machine资料确认4组玩家控制
+fbneo,名将 全屏攻击版/captcomm/captcomm.zip,captcomm.zip,Captain Commando (World),4,https://www.arcade-museum.com/Videogame/captain-commando,Museum of the Game：同时4人；MAME machine data确认4个玩家输入
+mame,bucky.zip,bucky.zip,W 外星战将,4,https://www.arcade-museum.com/Videogame/bucky-ohare,Museum of the Game：同时4人；MAME Arcade Italia亦列最多4人同时
+mame,captcomm.zip,captcomm.zip,M 名将,4,https://www.arcade-museum.com/Videogame/captain-commando,Museum of the Game：同时4人；MAME machine data确认4个玩家输入
+mame,dino.zip,dino.zip,K 恐龙快打,3,https://www.mobygames.com/game/63236/cadillacs-and-dinosaurs/specs/,MobyGames：Arcade离线玩家1-3，支持合作；GameFAQs说明可设为2或3人
+mame,punisher.zip,punisher.zip,C 惩罚者,2,https://www.arcade-museum.com/Videogame/punisher-the,Museum of the Game：同时2人；MobyGames也列1-2人
