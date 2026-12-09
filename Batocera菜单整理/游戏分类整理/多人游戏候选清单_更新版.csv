@@ -1,11 +1,11 @@
 system,rom_path,filename,game_name,players_min,players_max,player_data_source,genre,classification_status,notes
-cps1,captcomm.zip,captcomm.zip,,1,4,,,,
-cps1,dino.zip,dino.zip,,1,3,,,,
-cps1,knights.zip,knights.zip,,1,3,,,,
-cps1,kod.zip,kod.zip,,1,3,,,,非明确对战格斗标签，不自动计入格斗游戏
-cps1,mbombrd.zip,mbombrd.zip,,1,4,,,,
+cps1,captcomm.zip,captcomm.zip,名将,1,4,https://www.left4rcade.com/games.html,Beat'em Up,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。
+cps1,dino.zip,dino.zip,恐龙快打 / 恐龙新世纪,1,3,https://www.left4rcade.com/games.html,Beat'em Up,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多3名玩家；多人分类仅在支持3人及以上同时游玩时加入。
+cps1,knights.zip,knights.zip,圆桌骑士,1,3,https://www.left4rcade.com/games.html,Beat'em Up,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多3名玩家；多人分类仅在支持3人及以上同时游玩时加入。
+cps1,kod.zip,kod.zip,龙王战士,1,3,https://www.left4rcade.com/games.html,Fight / 2.5D,已外部核实,非明确对战格斗标签，不自动计入格斗游戏
+cps1,mbombrd.zip,mbombrd.zip,摔角霸王-最终之战,1,4,"https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=mbombrd&lang=en；Arcade Italia MAME资料列最多4人同时游玩（solo, 2-4 concurrents）；Museum of the Game MAME machine data列4组玩家控制输入。该作属摔角运动，不归普通对战格斗。",Sports / Wrestling,已外部核实,"Arcade Italia MAME资料列最多4人同时游玩（solo, 2-4 concurrents）；Museum of the Game MAME machine data列4组玩家控制输入。该作属摔角运动，不归普通对战格斗。"
 cps1,mercs.zip,mercs.zip,战场之狼,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=mercs&lang=en,Shooter / Run and Gun,已外部核实,Arcade Italia MAME：3 concurrents，确认最多3人同时游玩。
-cps1,slammast.zip,slammast.zip,,1,4,,,,
+cps1,slammast.zip,slammast.zip,摔角霸王,1,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=slammast&lang=en；Arcade Italia/MAME machine data列4组玩家控制输入，最多4人同时游玩；该作属摔角运动，不归普通对战格斗。,Sports / Wrestling,已外部核实,Arcade Italia/MAME machine data列4组玩家控制输入，最多4人同时游玩；该作属摔角运动，不归普通对战格斗。
 cps1,wof.zip,wof.zip,三国志2：赤壁之战,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=wof&lang=en,Beat'em Up,已外部核实,Arcade Italia MAME：最多3人同时（2-3 concurrents）。
 cps1,wof3js.zip,wof3js.zip,,1,3,,,,
 cps1,wofch.zip,wofch.zip,三国志2：赤壁之战（CPS Changer版）,1,2,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=wofch&lang=en,Action,已外部核实,Arcade Italia MAME将CPS Changer家用版单独列为最多2人同时；不能沿用街机父版3人数据，移除多人游戏标签。
@@ -16,42 +16,42 @@ cps2,avsp.zip,avsp.zip,异形对铁血战士,1,3,https://adb.arcadeitalia.net/de
 cps2,batcir.zip,batcir.zip,战斗回路,1,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=batcir&lang=en,Beat'em Up,已外部核实,Arcade Italia MAME：4 concurrents，确认最多4人同时游玩。
 cps2,ddsom.zip,ddsom.zip,龙与地下城2：暗黑秘影,1,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=ddsom&lang=en,Beat'em Up,已外部核实,Arcade Italia MAME：4 concurrents，确认最多4人同时游玩。
 cps2,ddtod.zip,ddtod.zip,龙与地下城：毁灭之塔,1,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=ddtod&lang=en,Beat'em Up,已外部核实,Arcade Italia MAME：最多4人同时（2-4 concurrents）。
-fbneo,FBNEO ACT/bucky.zip,bucky.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME Arcade Italia亦列最多4人同时
-fbneo,FBNEO ACT/captcomm.zip,captcomm.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine data确认4个玩家输入
-fbneo,FBNEO ACT/captcommc.zip,captcommc.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。名将中文版本，基于同一Captain Commando游戏/ROM变体；沿用原作4人支持
-fbneo,FBNEO ACT/dino.zip,dino.zip,,1,3,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多3人同时游玩。MobyGames：Arcade离线玩家1-3，支持合作；GameFAQs说明可设为2或3人
-fbneo,FBNEO ACT/ga2j.zip,ga2j.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Golden Axe: The Revenge of Death Adder日版ROM变体；原作同时4人
-fbneo,FBNEO ACT/growl.zip,growl.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Arcade Italia MAME资料：最多4人同时游玩
-fbneo,FBNEO ACT/hook.zip,hook.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME机器资料列出4组玩家控制
-fbneo,FBNEO ACT/simpsons.zip,simpsons.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；不同改装柜存在2人版本，本条按标准4人版记录
-fbneo,FBNEO ACT/tmnt.zip,tmnt.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine资料确认4组玩家控制
-fbneo,FBNEO ACT/vendetta.zip,vendetta.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；Konami授权的Arcade Archives官方页面亦明确最多4人同时
-fbneo,FBNEO STG V/mercs.zip,mercs.zip,,1,3,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多3人同时游玩。MobyGames Arcade规格：离线玩家1-3人
-fbneo,FBNEO STG V/mercsc.zip,mercsc.zip,,1,3,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多3人同时游玩。Mercs同一街机游戏ROM变体；MobyGames Arcade规格：离线玩家1-3人
-fbneo,名将 全屏攻击版/captcomm/captcomm.zip,captcomm.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine data确认4个玩家输入
-fds,Big Challenge! Go! Go! Bowling (Japan).zip,Big Challenge! Go! Go! Bowling (Japan).zip,,1,1,https://www.gavas.jp/products/detail.php?product_id=4575,Sports / Bowling,已外部核实（轮流游玩，不纳入双人/多人）,外部核实：4人Party模式为保龄球轮流投球，属于轮流/热座游玩；不是3人以上同时操作。按同时游玩口径记1人，不纳入双人/多人。来源：PicoPico大百科说明最大4人、4人Party模式。
-fds,Exciting Billiard (Japan).zip,Exciting Billiard (Japan).zip,,1,1,https://www.mobygames.com/game/61314/exciting-billiards/,Sports / Pool,已外部核实（Hot Seat，不纳入双人/多人）,外部核实：MobyGames将多人选项标为Hot Seat，支持1–4人轮流，不代表4人同时游玩；按同时游玩口径记1人，不纳入双人/多人。来源：MobyGames Exciting Billiards规格。
-fds,Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan).zip,Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan).zip,,1,3,https://www.arcade-history.com/game/48226/moero-twinbee-cinnamon-hakase-o-sukue-model-kds-tin,Shooter,已外部核实（3人同时）,Famicom Disk System日版支持3人同时操作：TwinBee、WinBee、GwinBee；第三人连接Famicom扩展接口。美版NES删去3人模式，不能把美版限制套用于日版FDS。
-fds,Professional Mahjong Gokuu (Japan).zip,Professional Mahjong Gokuu (Japan).zip,,1,1,https://gamefaqs.gamespot.com/famicomds/578364-professional-mahjong-gokuu/data,Board / Mahjong,已外部核实（单人游戏，不纳入双人/多人）,GameFAQs FDS release data 明确 Local Players: 1 Player；四人麻将是游戏规则桌人数，实际真人玩家为1人，其余3席由电脑控制。
-mame,bucky.zip,bucky.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME Arcade Italia亦列最多4人同时
-mame,captcomm.zip,captcomm.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine data确认4个玩家输入
-mame,dino.zip,dino.zip,,1,3,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多3人同时游玩。MobyGames：Arcade离线玩家1-3，支持合作；GameFAQs说明可设为2或3人
-mame,ga2.zip,ga2.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MobyGames列Arcade离线1-4人
-mame,hook.zip,hook.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME机器资料列出4组玩家控制
+fbneo,FBNEO ACT/bucky.zip,bucky.zip,宇宙野兔,1,4,外部资料核实：Museum of the Game；MAME Arcade Italia（最多4人同时）,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME Arcade Italia亦列最多4人同时
+fbneo,FBNEO ACT/captcomm.zip,captcomm.zip,名将(世界版911202),1,4,https://www.left4rcade.com/games.html,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine data确认4个玩家输入
+fbneo,FBNEO ACT/captcommc.zip,captcommc.zip,名将 中文版,1,4,外部资料核实：Captain Commando 同一游戏中文ROM变体；Museum of the Game（同时4人）,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。名将中文版本，基于同一Captain Commando游戏/ROM变体；沿用原作4人支持
+fbneo,FBNEO ACT/dino.zip,dino.zip,恐龙新世纪,1,3,https://www.left4rcade.com/games.html,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多3人同时游玩。MobyGames：Arcade离线玩家1-3，支持合作；GameFAQs说明可设为2或3人
+fbneo,FBNEO ACT/ga2j.zip,ga2j.zip,战斧后传,1,4,外部资料核实：Golden Axe: The Revenge of Death Adder日版ROM变体；原作同时4人,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Golden Axe: The Revenge of Death Adder日版ROM变体；原作同时4人
+fbneo,FBNEO ACT/growl.zip,growl.zip,森林保护者,1,4,https://www.left4rcade.com/games.html,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Arcade Italia MAME资料：最多4人同时游玩
+fbneo,FBNEO ACT/hook.zip,hook.zip,铁钩船长,1,4,外部资料核实：Museum of the Game：同时4人；MAME机器资料列出4组玩家控制,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME机器资料列出4组玩家控制
+fbneo,FBNEO ACT/simpsons.zip,simpsons.zip,辛普森一家,1,4,https://www.left4rcade.com/games.html,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；不同改装柜存在2人版本，本条按标准4人版记录
+fbneo,FBNEO ACT/tmnt.zip,tmnt.zip,忍者神龟1,1,4,外部资料核实：Museum of the Game（同时4人）,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine资料确认4组玩家控制
+fbneo,FBNEO ACT/vendetta.zip,vendetta.zip,罪恶战士,1,4,https://www.left4rcade.com/games.html,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；Konami授权的Arcade Archives官方页面亦明确最多4人同时
+fbneo,FBNEO STG V/mercs.zip,mercs.zip,战场之狼II(世界版900302),1,3,外部资料核实：MobyGames Arcade规格：离线玩家1-3人,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多3人同时游玩。MobyGames Arcade规格：离线玩家1-3人
+fbneo,FBNEO STG V/mercsc.zip,mercsc.zip,mercsc,1,3,外部资料核实：Mercs同一街机游戏ROM变体；MobyGames Arcade规格：离线玩家1-3人,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多3人同时游玩。Mercs同一街机游戏ROM变体；MobyGames Arcade规格：离线玩家1-3人
+fbneo,名将 全屏攻击版/captcomm/captcomm.zip,captcomm.zip,Captain Commando (World),1,4,https://www.left4rcade.com/games.html,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine data确认4个玩家输入
+fds,Big Challenge! Go! Go! Bowling (Japan).zip,Big Challenge! Go! Go! Bowling (Japan).zip,大挑战GoGo保龄球[DTZBLQ],1,1,https://www.gavas.jp/products/detail.php?product_id=4575；外部核实：4人Party模式为保龄球轮流投球，属于轮流/热座游玩；不是3人以上同时操作。按同时游玩口径记1人，不纳入双人/多人。来源：PicoPico大百科说明最大4人、4人Party模式。,Sports / Bowling,已外部核实,外部核实：4人Party模式为保龄球轮流投球，属于轮流/热座游玩；不是3人以上同时操作。按同时游玩口径记1人，不纳入双人/多人。来源：PicoPico大百科说明最大4人、4人Party模式。
+fds,Exciting Billiard (Japan).zip,Exciting Billiard (Japan).zip,刺激桌球[CJZQ],1,1,https://www.mobygames.com/game/61314/exciting-billiards/；外部核实：MobyGames将多人选项标为Hot Seat，支持1–4人轮流，不代表4人同时游玩；按同时游玩口径记1人，不纳入双人/多人。来源：MobyGames Exciting Billiards规格。,Sports / Pool,已外部核实,外部核实：MobyGames将多人选项标为Hot Seat，支持1–4人轮流，不代表4人同时游玩；按同时游玩口径记1人，不纳入双人/多人。来源：MobyGames Exciting Billiards规格。
+fds,Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan).zip,Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan).zip,兵蜂2:拯救辛纳蒙博士[BF2],1,3,https://www.arcade-history.com/game/48226/moero-twinbee-cinnamon-hakase-o-sukue-model-kds-tin；https://gamefaqs.gamespot.com/famicomds/578333-moero-twinbee-cinnamon-hakase-o-sukue/data,Shooter,已外部核实,Famicom Disk System日版支持3人同时操作：TwinBee、WinBee、GwinBee；第三人连接Famicom扩展接口。美版NES删去3人模式，不能把美版限制套用于日版FDS。
+fds,Professional Mahjong Gokuu (Japan).zip,Professional Mahjong Gokuu (Japan).zip,麻将悟空[MJWK],1,1,https://gamefaqs.gamespot.com/famicomds/578364-professional-mahjong-gokuu/data；GameFAQs FDS release data 明确 Local Players: 1 Player。,Board / Mahjong,已外部核实,GameFAQs FDS release data 明确 Local Players: 1 Player；四人麻将是游戏规则桌人数，实际真人玩家为1人，其余3席由电脑控制。
+mame,bucky.zip,bucky.zip,W 外星战将,1,4,外部资料核实：Museum of the Game；MAME Arcade Italia（最多4人同时）,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME Arcade Italia亦列最多4人同时
+mame,captcomm.zip,captcomm.zip,M 名将,1,4,https://www.left4rcade.com/games.html,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine data确认4个玩家输入
+mame,dino.zip,dino.zip,K 恐龙快打,1,3,https://www.left4rcade.com/games.html,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多3人同时游玩。MobyGames：Arcade离线玩家1-3，支持合作；GameFAQs说明可设为2或3人
+mame,ga2.zip,ga2.zip,Z 战斧2-死亡骑士的复仇,1,4,外部资料核实：Museum of the Game：同时4人；MobyGames列Arcade离线1-4人,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MobyGames列Arcade离线1-4人
+mame,hook.zip,hook.zip,T 铁钩船长,1,4,外部资料核实：Museum of the Game：同时4人；MAME机器资料列出4组玩家控制,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME机器资料列出4组玩家控制
 mrboom,MrBoom.libretro,MrBoom.libretro,Mr.Boom,8,8,https://docs.libretro.com/library/mr_boom/,Action,已外部核实,Libretro官方核心文档：最多8名玩家；Bomberman式同场对战。
-neogeo,lbowling.zip,lbowling.zip,,1,2,https://www.arcade-museum.com/Videogame/league-bowling,Sports / Bowling,已外部核实（2人同时，最多4人轮流）,外部核实：League Bowling最多4名参与者，但仅2人同时游玩；另2人轮流等待。按同时游玩口径记1–2人，只纳入“双人游戏”，不纳入“多人游戏”。Museum of the Game列Simultaneous Players=2、Maximum Players=4；MobyGames列Hot Seat及1–4人。
+neogeo,lbowling.zip,lbowling.zip,保龄球联盟,1,2,https://www.arcade-museum.com/Videogame/league-bowling；外部核实：League Bowling最多4名参与者，但仅2人同时游玩；另2人轮流等待。按同时游玩口径记1–2人，只纳入“双人游戏”，不纳入“多人游戏”。Museum of the Game列Simultaneous Players=2、Maximum Players=4；MobyGames列Hot Seat及1–4人。,Sports / Bowling,已外部核实,外部核实：League Bowling最多4名参与者，但仅2人同时游玩；另2人轮流等待。按同时游玩口径记1–2人，只纳入“双人游戏”，不纳入“多人游戏”。Museum of the Game列Simultaneous Players=2、Maximum Players=4；MobyGames列Hot Seat及1–4人。
 prboom,doom1_shareware.wad,doom1_shareware.wad,,1,4,,,,
 prboom,prboom.wad,prboom.wad,,1,4,,,,
-fbneo,FBNEO ACT/armwar.zip,armwar.zip,机甲战士,1,3,Museum of the Game MAME machine data: 3 player inputs; MobyGames Arcade offline players 1–3,Beat'em Up,已外部核实,已核实最多3人同时游玩；Museum of the Game MAME machine data: 3 player inputs; MobyGames Arcade offline players 1–3。
-mame,armwar.zip,armwar.zip,机甲战士,1,3,Museum of the Game MAME machine data: 3 player inputs; MobyGames Arcade offline players 1–3,Beat'em Up,已外部核实,已核实最多3人同时游玩；Museum of the Game MAME machine data: 3 player inputs; MobyGames Arcade offline players 1–3。
+fbneo,FBNEO ACT/armwar.zip,armwar.zip,机甲战士,1,3,https://www.left4rcade.com/games.html,Beat'em Up,已外部核实,已核实最多3人同时游玩；Museum of the Game MAME machine data: 3 player inputs; MobyGames Arcade offline players 1–3。
+mame,armwar.zip,armwar.zip,机甲战士,1,3,https://www.left4rcade.com/games.html,Beat'em Up,已外部核实,已核实最多3人同时游玩；Museum of the Game MAME machine data: 3 player inputs; MobyGames Arcade offline players 1–3。
 fbneo,FBNEO ACT/avsp.zip,avsp.zip,异形VS铁血战士,1,3,Museum of the Game: 3 simultaneous players; joint co-op,Beat'em Up,已外部核实,已核实最多3人同时游玩；Museum of the Game: 3 simultaneous players; joint co-op。
 mame,avsp.zip,avsp.zip,异形VS铁血战士,1,3,Museum of the Game: 3 simultaneous players; joint co-op,Beat'em Up,已外部核实,已核实最多3人同时游玩；Museum of the Game: 3 simultaneous players; joint co-op。
-fbneo,FBNEO ACT/batcir.zip,batcir.zip,战斗回路,1,4,Museum of the Game: 4 simultaneous players; joint co-op,Beat'em Up,已外部核实,已核实最多4人同时游玩；Museum of the Game: 4 simultaneous players; joint co-op。
-mame,batcir.zip,batcir.zip,战斗回路,1,4,Museum of the Game: 4 simultaneous players; joint co-op,Beat'em Up,已外部核实,已核实最多4人同时游玩；Museum of the Game: 4 simultaneous players; joint co-op。
-fbneo,FBNEO ACT/knights.zip,knights.zip,圆桌骑士,1,3,Arcade Italia MAME machine data: up to 3 simultaneous players,Beat'em Up,已外部核实,已核实最多3人同时游玩；Arcade Italia MAME machine data: up to 3 simultaneous players。
-mame,knights.zip,knights.zip,圆桌骑士,1,3,Arcade Italia MAME machine data: up to 3 simultaneous players,Beat'em Up,已外部核实,已核实最多3人同时游玩；Arcade Italia MAME machine data: up to 3 simultaneous players。
-fbneo,FBNEO ACT/xmen.zip,xmen.zip,X战警,1,4,MAME xmen.cpp: xmen parent is 4-player version; 6-player sets are xmen6p/xmen6pu,Beat'em Up,已外部核实,已核实最多4人同时游玩；MAME xmen.cpp: xmen parent is 4-player version; 6-player sets are xmen6p/xmen6pu。
-mame,xmen.zip,xmen.zip,X战警,1,4,MAME xmen.cpp: xmen parent is 4-player version; 6-player sets are xmen6p/xmen6pu,Beat'em Up,已外部核实,已核实最多4人同时游玩；MAME xmen.cpp: xmen parent is 4-player version; 6-player sets are xmen6p/xmen6pu。
+fbneo,FBNEO ACT/batcir.zip,batcir.zip,战斗回路,1,4,https://www.left4rcade.com/games.html,Beat'em Up,已外部核实,已核实最多4人同时游玩；Museum of the Game: 4 simultaneous players; joint co-op。
+mame,batcir.zip,batcir.zip,战斗回路,1,4,https://www.left4rcade.com/games.html,Beat'em Up,已外部核实,已核实最多4人同时游玩；Museum of the Game: 4 simultaneous players; joint co-op。
+fbneo,FBNEO ACT/knights.zip,knights.zip,圆桌骑士,1,3,https://www.left4rcade.com/games.html,Beat'em Up,已外部核实,已核实最多3人同时游玩；Arcade Italia MAME machine data: up to 3 simultaneous players。
+mame,knights.zip,knights.zip,圆桌骑士,1,3,https://www.left4rcade.com/games.html,Beat'em Up,已外部核实,已核实最多3人同时游玩；Arcade Italia MAME machine data: up to 3 simultaneous players。
+fbneo,FBNEO ACT/xmen.zip,xmen.zip,X战警,1,4,https://www.left4rcade.com/games.html,Beat'em Up,已外部核实,已核实最多4人同时游玩；MAME xmen.cpp: xmen parent is 4-player version; 6-player sets are xmen6p/xmen6pu。
+mame,xmen.zip,xmen.zip,X战警,1,4,https://www.left4rcade.com/games.html,Beat'em Up,已外部核实,已核实最多4人同时游玩；MAME xmen.cpp: xmen parent is 4-player version; 6-player sets are xmen6p/xmen6pu。
 fbneo,FBNEO ACT/tmnt2.zip,tmnt2.zip,忍者神龟2：时空武士,1,4,Museum of the Game: Turtles in Time 4 simultaneous players; MAME machine tmnt2 has 4 player controls,Beat'em Up,已外部核实,已核实最多4人同时游玩；Museum of the Game: Turtles in Time 4 simultaneous players; MAME machine tmnt2 has 4 player controls。
 mame,tmnt2.zip,tmnt2.zip,忍者神龟2：时空武士,1,4,Museum of the Game: Turtles in Time 4 simultaneous players; MAME machine tmnt2 has 4 player controls,Beat'em Up,已外部核实,已核实最多4人同时游玩；Museum of the Game: Turtles in Time 4 simultaneous players; MAME machine tmnt2 has 4 player controls。
 fbneo,FBNEO SPO/nbajam.zip,nbajam.zip,NBA Jam,1,4,Museum of the Game: NBA Jam supports 4 simultaneous players,Sports / Basketball,已外部核实,已核实最多4人同时游玩；Museum of the Game: NBA Jam supports 4 simultaneous players。
