@@ -2814,7 +2814,7 @@ n64,未来赛车 F-Zero X.z64,未来赛车 F-Zero X.z64,W - 未来赛车 F-Zero 
 n64,松鼠库克倒霉的一天.n64,松鼠库克倒霉的一天.n64,S - 松鼠库克倒霉的一天,松鼠库克倒霉的一天,Platform / Adventure,1-4,1,4,Conker's Bad Fur Day说明书明确列出2、3、4人游戏模式；多人模式需每位真人玩家连接独立控制器。 https://www.videogamemanual.com/n64/Conker%27s%20Bad%20Fur%20Day%20%28USA%29.pdf,双人游戏|多人游戏,已外部核实,最多4人同时本地游玩，依据见players_source。
 n64,格斗传承1.n64,格斗传承1.n64,G - 格斗传承1,格斗传承1,Fighting / 3D,1-2,1,2,https://emulation64.fr/pdf/N64%20-%20Fighters%20Destiny%20%28Anglais%29.pdf；N64说明书明确VS Battle为两名真人玩家互相对战。,格斗游戏|双人游戏,已外部核实,外部核实：N64说明书明确VS Battle为两名真人玩家互相对战。 来源：https://emulation64.fr/pdf/N64%20-%20Fighters%20Destiny%20%28Anglais%29.pdf
 n64,格斗传承2.n64,格斗传承2.n64,G - 格斗传承2,格斗传承2,Fighting / 3D,1-2,1,2,https://www.nostalgiabit.com/nintendo-64/fighter-destiny-2；N64版本标注1–2人；游戏为格斗类型，支持本地对战。,格斗游戏|双人游戏,已外部核实,外部核实：N64版本标注1–2人；游戏为格斗类型，支持本地对战。 来源：https://www.nostalgiabit.com/nintendo-64/fighter-destiny-2
-n64,毁灭磁浮赛车64.n64,毁灭磁浮赛车64.n64,H - 毁灭磁浮赛车64,毁灭磁浮赛车64,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+n64,毁灭磁浮赛车64.n64,毁灭磁浮赛车64.n64,H - 毁灭磁浮赛车64,毁灭磁浮赛车64,Racing / Futuristic,1-4,1,4,https://www.mobygames.com/game/9195/extreme-g/；MobyGames N64规格列出Same/Split-Screen及1–4 Players；游戏说明书设有Multi-Player模式。,双人游戏|多人游戏,已外部核实,外部核实：MobyGames N64规格列出Same/Split-Screen及1–4 Players；游戏说明书设有Multi-Player模式。 来源：https://www.mobygames.com/game/9195/extreme-g/
 n64,水上摩托64.z64,水上摩托64.z64,S - 水上摩托64,水上摩托64,Racing / Watercraft,1-2,1,2,任天堂官方说明书2P VS章节：两名玩家使用两个控制器进行分屏竞速；任天堂官方页面标注Simultaneous、1–2 Players。 https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_WaveRace64_EN.pdf,双人游戏,已外部核实,最多2人同时本地游玩。
 n64,洛克人Dash 钢铁之心.n64,洛克人Dash 钢铁之心.n64,,,,,,,,,待核实,缺少对应gamelist元数据；缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,混沌天堂.n64,混沌天堂.n64,H - 混沌天堂,混沌天堂,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -2824,7 +2824,7 @@ n64,炸弹人64.n64,炸弹人64.n64,Z - 炸弹人64,炸弹人64,Action / Maze,1-
 n64,炸弹人英雄.n64,炸弹人英雄.n64,Z - 炸弹人英雄,炸弹人英雄,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,爆破推土机.n64,爆破推土机.n64,B - 爆破推土机,爆破推土机,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,牧场物语64.n64,牧场物语64.n64,M - 牧场物语64,牧场物语64,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-n64,特技赛车64.n64,特技赛车64.n64,T - 特技赛车64,特技赛车64,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+n64,特技赛车64.n64,特技赛车64.n64,T - 特技赛车64,特技赛车64,Racing / Driving,1-4,1,4,https://www.nesworld.com/n64list-game.php?gameid=234；NESWorld N64发行资料明确Players 1–4、Multiplayer Mode Simultaneously；说明书另列Bonus Multi-Player赛道。,双人游戏|多人游戏,已外部核实,外部核实：NESWorld N64发行资料明确Players 1–4、Multiplayer Mode Simultaneously；说明书另列Bonus Multi-Player赛道。 来源：https://www.nesworld.com/n64list-game.php?gameid=234
 n64,玩具总动员2.n64,玩具总动员2.n64,W - 玩具总动员2,玩具总动员2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,班卓熊大冒险1.n64,班卓熊大冒险1.n64,B - 班卓熊大冒险1,班卓熊大冒险1,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,班卓熊大冒险2.n64,班卓熊大冒险2.n64,B - 班卓熊大冒险2,班卓熊大冒险2,Action / Platformer,1-4,1,4,https://www.mobygames.com/game/3993/banjo-tooie/specs/；MobyGames列出N64同屏1–4人；游戏说明包含四人迷你游戏。,双人游戏|多人游戏,已外部核实,外部核实：MobyGames列出N64同屏1–4人；游戏说明包含四人迷你游戏。 来源：https://www.mobygames.com/game/3993/banjo-tooie/specs/
