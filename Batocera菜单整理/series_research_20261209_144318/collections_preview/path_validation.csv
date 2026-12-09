@@ -1,0 +1,70 @@
+system,path,series,validation,inventory_in_gamelist
+cps1,wof.zip,吞食天地系列,exact_match,yes
+cps1,wofch.zip,吞食天地系列,exact_match,yes
+cps1,wofj.zip,吞食天地系列,exact_match,yes
+cps1,wofhfh.zip,吞食天地系列,exact_match,yes
+cps1,wof3js.zip,吞食天地系列,exact_match,yes
+fbneo,FBNEO ACT/eightman.zip,八超人系列,exact_match,yes
+fbneo,FBNEO ACT/superman.zip,DC超人系列,exact_match,yes
+fbneo,FBNEO ACT hack/wof.zip,吞食天地系列,not_found,
+fbneo,FBNEO FLY V/ultrax.zip,奥特曼系列,exact_match,yes
+fbneo,FBNEO FLY V/bgareggabl.zip,打击者1945系列,exact_match,yes
+fbneo,FBNEO ACT/wof.zip,吞食天地系列,exact_match,yes
+fbneo,FBNEO ACT/wofa.zip,吞食天地系列,exact_match,yes
+fbneo,FBNEO ACT/wofch.zip,吞食天地系列,exact_match,yes
+fbneo,FBNEO FTG hack/gowcaizr.zip,超人学园钢帝王系列,exact_match,yes
+fbneo,FBNEO ETC/umanclub.zip,奥特曼系列,exact_match,yes
+fds,Ultraman 2 - Shutsugeki Katoku Tai (Japan).zip,奥特曼系列,exact_match,yes
+gba,三国志 孔明传.zip,三国志系列,not_found,
+gba,三国志 英杰传.zip,三国志系列,not_found,
+gba,三国志.zip,三国志系列,not_found,
+gba,超人特攻队.zip,超人特攻队系列,exact_match,yes
+mame,wofa.zip,吞食天地系列,exact_match,yes
+megadrive,MD/脉冲超人.zip,脉冲超人系列,exact_match,yes
+megadrive,MD hack(picodrive)/脉冲超人.zip,脉冲超人系列,exact_match,yes
+megadrive,MD/三国志4.zip,三国志系列,exact_match,yes
+megadrive,MD/三国志5.zip,三国志系列,exact_match,yes
+megadrive,MD/三国志列传-乱世群英.zip,三国志系列,exact_match,yes
+megadrive,MD/三国志3(小鬼混修正).zip,三国志系列,exact_match,yes
+megadrive,MD hack(picodrive)/三国志3.zip,三国志系列,exact_match,yes
+nds,三国志1.nds,三国志系列,not_found,
+nds,三国志2.nds,三国志系列,not_found,
+nds,三国志大战 天.nds,三国志大战系列,not_found,
+nds,三国志大战.nds,三国志大战系列,not_found,
+neogeo,eightman.zip,八超人系列,exact_match,yes
+neogeo,gowcaizr.zip,超人学园钢帝王系列,exact_match,yes
+nes,FC hack/三国志2 霸王的大陆.zip,霸王大陆系列,exact_match,yes
+nes,FC hack/三国志2 霸王的大陆超级版.zip,霸王大陆系列,exact_match,yes
+nes,FC hack/地球超人.zip,地球超人系列,exact_match,yes
+nes,FC/1944.zip,194X系列,exact_match,yes
+nes,FC/三国志 曹操传.zip,三国志曹操传系列,exact_match,yes
+nes,FC/三国志1 中原之霸者.zip,霸王大陆系列,exact_match,yes
+nes,FC/三国志2 霸王的大陆.zip,霸王大陆系列,exact_match,yes
+nes,FC/小超人帕门.zip,帕门系列,exact_match,yes
+nes,FC/小超人帕门2.zip,帕门系列,exact_match,yes
+pcengine,改造超人2.pce,改造超人系列,exact_match,yes
+pcengine,改造超人1.pce,改造超人系列,exact_match,yes
+pcenginecd,改造超人3.chd,改造超人系列,exact_match,yes
+ps2,三国志战记.chd,三国志系列,not_found,
+ps2,三国志战记2.chd,三国志系列,not_found,
+ps2,三国志8pk.chd,三国志系列,exact_match,yes
+ps2,PS2《三国志9PK》@燚汉化版V1.18 繁体.chd,三国志系列,exact_match,yes
+psx,PS1/百事超人 汉化版.chd,百事超人系列,not_found,
+psx,PS1 hack/三国志2 霸王的大陆 HACK.chd,霸王大陆系列,exact_match,yes
+psx,PS1/三国志 孔明传 汉化版.chd,三国志系列,exact_match,yes
+psx,PS1 hack/三国志2 赤壁之战 HACK.chd,吞食天地系列,exact_match,yes
+psx,PS1/三国志4 汉化版.chd,三国志系列,exact_match,yes
+psx,PS1/三国志5PK 汉化版.chd,三国志系列,exact_match,yes
+psx,PS1/三国志7 汉化版.chd,三国志系列,exact_match,yes
+psx,PS1/三国志2 霸王的大陆 汉化版.chd,霸王大陆系列,exact_match,yes
+saturn,三国志2 吞食天地 赤壁之战.chd,吞食天地系列,exact_match,yes
+sega32x,三国志4.zip,三国志系列,exact_match,yes
+snes,SFC/超人绝处逢生.zip,DC超人系列,exact_match,yes
+snes,SFC/横山光辉三国志汉化.zip,横山光辉三国志系列,exact_match,yes
+snes,SFC/三国志英杰传.zip,三国志系列,exact_match,yes
+snes,SFC/吞食天地3 三国志群雄传.zip,吞食天地系列,exact_match,yes
+snes,SFC hack/横山光辉三国志.zip,横山光辉三国志系列,exact_match,yes
+snes,SFC hack/三国志3.zip,三国志系列,exact_match,yes
+snes,SFC hack/三国志4.zip,三国志系列,exact_match,yes
+snes,SFC hack/三国志英杰传.zip,三国志系列,exact_match,yes
+wii,三国志11 威力加强版 中文语音版.wbfs,三国志系列,not_found,
