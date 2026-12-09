@@ -6,16 +6,16 @@ cps1,kod.zip,kod.zip,,1,3,,,,非明确对战格斗标签，不自动计入格斗
 cps1,mbombrd.zip,mbombrd.zip,,1,4,,,,
 cps1,mercs.zip,mercs.zip,战场之狼,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=mercs&lang=en,Shooter / Run and Gun,已外部核实,Arcade Italia MAME：3 concurrents，确认最多3人同时游玩。
 cps1,slammast.zip,slammast.zip,,1,4,,,,
-cps1,wof.zip,wof.zip,,1,3,,,,
+cps1,wof.zip,wof.zip,三国志2：赤壁之战,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=wof&lang=en,Beat'em Up,已外部核实,Arcade Italia MAME：最多3人同时（2-3 concurrents）。
 cps1,wof3js.zip,wof3js.zip,,1,3,,,,
-cps1,wofch.zip,wofch.zip,,1,3,,,,
-cps1,wofhfh.zip,wofhfh.zip,,1,3,,,,
-cps1,wofj.zip,wofj.zip,,1,3,,,,
+cps1,wofch.zip,wofch.zip,三国志2：赤壁之战（CPS Changer版）,1,2,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=wofch&lang=en,Action,已外部核实,Arcade Italia MAME将CPS Changer家用版单独列为最多2人同时；不能沿用街机父版3人数据，移除多人游戏标签。
+cps1,wofhfh.zip,wofhfh.zip,火凤凰,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=wofhfh&lang=en,Beat'em Up,已外部核实,Arcade Italia MAME：该中国bootleg明确为wof的克隆，最多3人同时（2-3 concurrents）。
+cps1,wofj.zip,wofj.zip,三国志2：赤壁之战（日版）,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=wofj&lang=en,Beat'em Up,已外部核实,Arcade Italia MAME：最多3人同时（2-3 concurrents）；该日版为wof父ROM的官方克隆版本。
 cps2,armwar.zip,armwar.zip,装甲战士,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=armwar&lang=en,Beat'em Up,已外部核实,Arcade Italia MAME：3 concurrents，确认最多3人同时游玩。
 cps2,avsp.zip,avsp.zip,异形对铁血战士,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=avsp&lang=en,Beat'em Up,已外部核实,Arcade Italia MAME：3 concurrents，确认最多3人同时游玩。
 cps2,batcir.zip,batcir.zip,战斗回路,1,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=batcir&lang=en,Beat'em Up,已外部核实,Arcade Italia MAME：4 concurrents，确认最多4人同时游玩。
 cps2,ddsom.zip,ddsom.zip,龙与地下城2：暗黑秘影,1,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=ddsom&lang=en,Beat'em Up,已外部核实,Arcade Italia MAME：4 concurrents，确认最多4人同时游玩。
-cps2,ddtod.zip,ddtod.zip,,1,4,,,,
+cps2,ddtod.zip,ddtod.zip,龙与地下城：毁灭之塔,1,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=ddtod&lang=en,Beat'em Up,已外部核实,Arcade Italia MAME：最多4人同时（2-4 concurrents）。
 fbneo,FBNEO ACT/bucky.zip,bucky.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME Arcade Italia亦列最多4人同时
 fbneo,FBNEO ACT/captcomm.zip,captcomm.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine data确认4个玩家输入
 fbneo,FBNEO ACT/captcommc.zip,captcommc.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。名将中文版本，基于同一Captain Commando游戏/ROM变体；沿用原作4人支持
