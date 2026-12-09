@@ -13,7 +13,7 @@ atomiswave,awbios.zip,awbios.zip,,,,,,,,,待核实,缺少对应gamelist元数据
 atomiswave,demofist.zip,demofist.zip,P-破坏拳,破坏拳,Beat'em Up,1-2,1,2,GameEdu Project Atomiswave: 2P; Atomiswave Archive identifies beat 'em up. https://video.gameedu.eu/platforms/atomiswave/,双人游戏,已外部核实,外部核实：GameEdu Project Atomiswave: 2P; Atomiswave Archive identifies beat 'em up. https://video.gameedu.eu/platforms/atomiswave/
 atomiswave,dolphin.zip,dolphin.zip,L-蓝海豚,蓝海豚,Run and gun,1-2,1,2,GameEdu Project Atomiswave: 2P; Atomiswave Archive identifies run and gun. https://video.gameedu.eu/platforms/atomiswave/,双人游戏,已外部核实,外部核实：GameEdu Project Atomiswave: 2P; Atomiswave Archive identifies run and gun. https://video.gameedu.eu/platforms/atomiswave/
 atomiswave,fotns.zip,fotns.zip,B-新北斗神拳,新北斗神拳,Fight,1-2,1,2,GameEdu Project Atomiswave: 2P / Fight. https://video.gameedu.eu/platforms/atomiswave/,格斗游戏|双人游戏,已外部核实,外部核实：GameEdu Project Atomiswave: 2P / Fight. https://video.gameedu.eu/platforms/atomiswave/
-atomiswave,ggisuka.zip,ggisuka.zip,Z-罪恶装备 Isuka,罪恶装备 Isuka,Fight,1-4,1,4,"Unofficial Atomiswave Archive: Fighting, 1–4 simultaneous local players; GameEdu also lists four-player fighting. https://atomiswave.info/games/guilty-gear-isuka/",多人游戏|格斗游戏,已外部核实,"外部核实：Unofficial Atomiswave Archive: Fighting, 1–4 simultaneous local players; GameEdu also lists four-player fighting. https://atomiswave.info/games/guilty-gear-isuka/"
+atomiswave,ggisuka.zip,ggisuka.zip,Z-罪恶装备 Isuka,罪恶装备 Isuka,Fight,1-4,1,4,"Unofficial Atomiswave Archive: Fighting, 1–4 simultaneous local players; GameEdu also lists four-player fighting. https://atomiswave.info/games/guilty-gear-isuka/",四人游戏|格斗游戏|多人游戏,已外部核实,"外部核实：Unofficial Atomiswave Archive: Fighting, 1–4 simultaneous local players; GameEdu also lists four-player fighting. https://atomiswave.info/games/guilty-gear-isuka/"
 atomiswave,ggx15.zip,ggx15.zip,Z-罪恶装备 X 1.5 版,罪恶装备 X 1.5 版,Fight,1-2,1,2,GameEdu Project Atomiswave: 2P / Fight. https://video.gameedu.eu/platforms/atomiswave/,格斗游戏|双人游戏,已外部核实,外部核实：GameEdu Project Atomiswave: 2P / Fight. https://video.gameedu.eu/platforms/atomiswave/
 atomiswave,kofnw.zip,kofnw.zip,Q-拳皇 - 新浪,拳皇 - 新浪,Fight,1-2,1,2,GameEdu Project Atomiswave: 2P / Fight. https://video.gameedu.eu/platforms/atomiswave/,拳皇系列|双人游戏,已外部核实,外部核实：GameEdu Project Atomiswave: 2P / Fight. https://video.gameedu.eu/platforms/atomiswave/
 atomiswave,kofxi.zip,kofxi.zip,Q-拳皇 XI,拳皇 XI,Fight,1-2,1,2,GameEdu Project Atomiswave: 2P / Fight. https://video.gameedu.eu/platforms/atomiswave/,拳皇系列|双人游戏,已外部核实,外部核实：GameEdu Project Atomiswave: 2P / Fight. https://video.gameedu.eu/platforms/atomiswave/
@@ -25,7 +25,7 @@ atomiswave,rumblef2.zip,rumblef2.zip,D-斗鱼 2,斗鱼 2,Fight,1-2,1,2,GameEdu P
 atomiswave,samsptk.zip,samsptk.zip,S-侍魂 - 天下一剑客传,侍魂 - 天下一剑客传,Fight,1-2,1,2,GameEdu Project Atomiswave: 2P / Fight. https://video.gameedu.eu/platforms/atomiswave/,格斗游戏|双人游戏,已外部核实,外部核实：GameEdu Project Atomiswave: 2P / Fight. https://video.gameedu.eu/platforms/atomiswave/
 cps1,1941.zip,1941.zip,1 - 1941-反击战,1 - 1941-反击战,Shoot'em up / Vertical,1-2,1,2,,双人游戏,初步识别,
 cps1,3wonders.zip,3wonders.zip,Q - 奇迹三世界,奇迹三世界,Platform,1-2,1,2,,双人游戏,初步识别,
-cps1,captcomm.zip,captcomm.zip,M - 名将,名将,Beat'em Up,1-4,1,4,https://www.left4rcade.com/games.html,多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。
+cps1,captcomm.zip,captcomm.zip,M - 名将,名将,Beat'em Up,1-4,1,4,https://www.left4rcade.com/games.html,四人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。
 cps1,cawing.zip,cawing.zip,M - 美国海军,美国海军,Shoot'em up / Horizontal,1-2,1,2,,双人游戏,初步识别,
 cps1,cworld2j.zip,cworld2j.zip,K - 卡普空世界2,卡普空世界2,Quiz / Japanese,1-2,1,2,,双人游戏,初步识别,
 cps1,dino.zip,dino.zip,K - 恐龙快打 / 恐龙新世纪,恐龙快打 / 恐龙新世纪,Beat'em Up,1-3,1,3,https://www.left4rcade.com/games.html,多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多3名玩家；多人分类仅在支持3人及以上同时游玩时加入。
@@ -35,7 +35,7 @@ cps1,forgottn.zip,forgottn.zip,S - 失落的世界,失落的世界,Shoot'em up /
 cps1,ghouls.zip,ghouls.zip,D - 大魔界村,大魔界村,Platform / Fighter Scrolling,1-2,1,2,,双人游戏,初步识别,
 cps1,knights.zip,knights.zip,Y - 圆桌骑士,圆桌骑士,Beat'em Up,1-3,1,3,https://www.left4rcade.com/games.html,多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多3名玩家；多人分类仅在支持3人及以上同时游玩时加入。
 cps1,kod.zip,kod.zip,L - 龙王战士,龙王战士,Fight / 2.5D,1-3,1,3,https://www.left4rcade.com/games.html,多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多3名玩家；多人分类仅在支持3人及以上同时游玩时加入。
-cps1,mbombrd.zip,mbombrd.zip,S - 摔角霸王-最终之战,摔角霸王-最终之战,Sports / Wrestling,1-4,1,4,"https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=mbombrd&lang=en；Arcade Italia MAME资料列最多4人同时游玩（solo, 2-4 concurrents）；Museum of the Game MAME machine data列4组玩家控制输入。该作属摔角运动，不归普通对战格斗。",多人游戏,已外部核实,"Arcade Italia MAME资料列最多4人同时游玩（solo, 2-4 concurrents）；Museum of the Game MAME machine data列4组玩家控制输入。该作属摔角运动，不归普通对战格斗。"
+cps1,mbombrd.zip,mbombrd.zip,S - 摔角霸王-最终之战,摔角霸王-最终之战,Sports / Wrestling,1-4,1,4,"https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=mbombrd&lang=en；Arcade Italia MAME资料列最多4人同时游玩（solo, 2-4 concurrents）；Museum of the Game MAME machine data列4组玩家控制输入。该作属摔角运动，不归普通对战格斗。",四人游戏|多人游戏,已外部核实,"Arcade Italia MAME资料列最多4人同时游玩（solo, 2-4 concurrents）；Museum of the Game MAME machine data列4组玩家控制输入。该作属摔角运动，不归普通对战格斗。"
 cps1,megaman.zip,megaman.zip,L - 洛克人大战-力量之战,洛克人大战-力量之战,Fight / Co-op,1-2,1,2,,双人游戏,待核实,非明确对战格斗标签，不自动计入格斗游戏
 cps1,mercs.zip,mercs.zip,Z - 战场之狼,战场之狼,Shooter / Run and Gun,1-3,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=mercs&lang=en,多人游戏,已外部核实,Arcade Italia MAME资料明确最多3人同时游玩（3 concurrents），已按同时人数口径核实。
 cps1,msword.zip,msword.zip,M - 魔法之剑-英雄幻想,魔法之剑-英雄幻想,Platform / Fighter Scrolling,1-2,1,2,,双人游戏,初步识别,
@@ -50,7 +50,7 @@ cps1,sf2.zip,sf2.zip,J - 街头霸王2-天下斗士 / 8人街霸,街头霸王2-�
 cps1,sf2ce.zip,sf2ce.zip,J - 街头霸王-12人街霸,街头霸王-12人街霸,Fight / Versus,1-2,1,2,,街霸系列|双人游戏,初步识别,
 cps1,sf2hf.zip,sf2hf.zip,J - 街头霸王-12人街霸超级战斗,街头霸王-12人街霸超级战斗,Fight / Versus,1-2,1,2,,街霸系列|双人游戏,初步识别,
 cps1,sfzch.zip,sfzch.zip,S - 少年街霸Zero,少年街霸Zero,Fight / 2D,1-2,1,2,,街霸系列|双人游戏,待核实,非明确对战格斗标签，不自动计入格斗游戏
-cps1,slammast.zip,slammast.zip,S - 摔角霸王,摔角霸王,Sports / Wrestling,1-4,1,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=slammast&lang=en；Arcade Italia/MAME machine data列4组玩家控制输入，最多4人同时游玩；该作属摔角运动，不归普通对战格斗。,多人游戏,已外部核实,Arcade Italia/MAME machine data列4组玩家控制输入，最多4人同时游玩；该作属摔角运动，不归普通对战格斗。
+cps1,slammast.zip,slammast.zip,S - 摔角霸王,摔角霸王,Sports / Wrestling,1-4,1,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=slammast&lang=en；Arcade Italia/MAME machine data列4组玩家控制输入，最多4人同时游玩；该作属摔角运动，不归普通对战格斗。,四人游戏|多人游戏,已外部核实,Arcade Italia/MAME machine data列4组玩家控制输入，最多4人同时游玩；该作属摔角运动，不归普通对战格斗。
 cps1,strider.zip,strider.zip,C - 出击飞龙,出击飞龙,Platform / Fighter Scrolling,1-2,1,2,,双人游戏,初步识别,
 cps1,unsquad.zip,unsquad.zip,Z - 战区88,战区88,Shoot'em up / Horizontal,1-2,1,2,,双人游戏,初步识别,
 cps1,varth.zip,varth.zip,W - 威虎战机,威虎战机,Shoot'em up / Vertical,1-2,1,2,,双人游戏,初步识别,
@@ -65,12 +65,12 @@ cps2,19xx.zip,19xx.zip,1 - 19XX-命运否决战,1 - 19XX-命运否决战,Shoot'e
 cps2,armwar.zip,armwar.zip,Z - 装甲战士 / 机甲战士,装甲战士 / 机甲战士,Beat'em Up,1-3,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=armwar&lang=en,多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多3名玩家；多人分类仅在支持3人及以上同时游玩时加入。；Arcade Italia MAME资料明确最多3人同时游玩（3 concurrents），已按同时人数口径核实。
 cps2,avsp.zip,avsp.zip,Y - 异形对铁血战士,异形对铁血战士,Beat'em Up,1-3,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=avsp&lang=en,多人游戏,已外部核实,Arcade Italia MAME资料明确最多3人同时游玩（3 concurrents），已按同时人数口径核实。
 cps2,avspirit.zip,avspirit.zip,,,,,,,,,待核实,缺少对应gamelist元数据；缺少玩家人数资料；缺少genre，游戏类型需核实
-cps2,batcir.zip,batcir.zip,Z - 战斗回路,战斗回路,Beat'em Up,1-4,1,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=batcir&lang=en,多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。；Arcade Italia MAME资料明确最多4人同时游玩（4 concurrents），已按同时人数口径核实。
+cps2,batcir.zip,batcir.zip,Z - 战斗回路,战斗回路,Beat'em Up,1-4,1,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=batcir&lang=en,四人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。；Arcade Italia MAME资料明确最多4人同时游玩（4 concurrents），已按同时人数口径核实。
 cps2,choko.zip,choko.zip,Z - 长江,长江,Puzzle-Game / Equalize,1,1,1,,,初步识别,
 cps2,csclub.zip,csclub.zip,K - 卡普空运动俱乐部,卡普空运动俱乐部,Sports / Multisports,1-2,1,2,,双人游戏,初步识别,
 cps2,cybots.zip,cybots.zip,J - 机甲战士-全金属狂潮,机甲战士-全金属狂潮,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
-cps2,ddsom.zip,ddsom.zip,L - 龙与地下城2-暗黑秘影,龙与地下城2-暗黑秘影,Beat'em Up,1-4,1,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=ddsom&lang=en,多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。；Arcade Italia MAME资料明确最多4人同时游玩（4 concurrents），已按同时人数口径核实。
-cps2,ddtod.zip,ddtod.zip,L - 龙与地下城-毁灭之塔,龙与地下城-毁灭之塔,Beat'em Up,1-4,1,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=ddtod&lang=en,多人游戏,已外部核实,Arcade Italia MAME：最多4人同时（2-4 concurrents）。
+cps2,ddsom.zip,ddsom.zip,L - 龙与地下城2-暗黑秘影,龙与地下城2-暗黑秘影,Beat'em Up,1-4,1,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=ddsom&lang=en,四人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。；Arcade Italia MAME资料明确最多4人同时游玩（4 concurrents），已按同时人数口径核实。
+cps2,ddtod.zip,ddtod.zip,L - 龙与地下城-毁灭之塔,龙与地下城-毁灭之塔,Beat'em Up,1-4,1,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=ddtod&lang=en,四人游戏|多人游戏,已外部核实,Arcade Italia MAME：最多4人同时（2-4 concurrents）。
 cps2,dimahoo.zip,dimahoo.zip,M - 魔法大作战,魔法大作战,Shoot'em up / Vertical,1-2,1,2,,双人游戏,初步识别,
 cps2,dstlk.zip,dstlk.zip,E - 恶魔战士-午夜战士,恶魔战士-午夜战士,Fight / Versus,1-2,1,2,,格斗游戏|双人游戏,初步识别,
 cps2,ecofghtr.zip,ecofghtr.zip,E - ECO战士 / 环保战士,ECO战士 / 环保战士,Shoot'em up / Horizontal,1-2,1,2,,双人游戏,初步识别,
@@ -161,7 +161,7 @@ fbneo,FBNEO ACT/astyanax.zip,astyanax.zip,Z - 战王之王,战王之王,,,,,,,�
 fbneo,FBNEO ACT/athena.zip,athena.zip,Y - 雅典娜,雅典娜,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/avsp.zip,avsp.zip,Y - 异形VS铁血战士,异形VS铁血战士,,,1,3,Museum of the Game: 3 simultaneous players; joint co-op,多人游戏,已外部核实,最大3人同时游玩；Museum of the Game: 3 simultaneous players; joint co-op。
 fbneo,FBNEO ACT/baddudes.zip,baddudes.zip,L - 龙行忍者,龙行忍者,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/batcir.zip,batcir.zip,Z - 战斗回路,战斗回路,,1-4,1,4,https://www.left4rcade.com/games.html,多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。
+fbneo,FBNEO ACT/batcir.zip,batcir.zip,Z - 战斗回路,战斗回路,,1-4,1,4,https://www.left4rcade.com/games.html,四人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。
 fbneo,FBNEO ACT/batman.zip,batman.zip,B - 蝙蝠侠,蝙蝠侠,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/berabohm.zip,berabohm.zip,C - 超绝伦人,超绝伦人,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/bigkarnk.zip,bigkarnk.zip,G - 古埃及卡纳克传说,古埃及卡纳克传说,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -169,13 +169,13 @@ fbneo,FBNEO ACT/bjourney.zip,bjourney.zip,L - 蓝色之旅-拉吉少年,蓝色�
 fbneo,FBNEO ACT/blktiger.zip,blktiger.zip,A - 暗黑之虎,暗黑之虎,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/bmaster.zip,bmaster.zip,D - 刀锋领主,刀锋领主,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/btoads.zip,btoads.zip,R - 忍者蛙,忍者蛙,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/bucky.zip,bucky.zip,Y - 宇宙野兔,宇宙野兔,Shooter,,1,4,外部资料核实：Museum of the Game；MAME Arcade Italia（最多4人同时）,多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME Arcade Italia亦列最多4人同时；MAME Arcade Italia原始类型：Shooter；仅记录数据库类型，不自动改变项目分类标签。
+fbneo,FBNEO ACT/bucky.zip,bucky.zip,Y - 宇宙野兔,宇宙野兔,Shooter,,1,4,外部资料核实：Museum of the Game；MAME Arcade Italia（最多4人同时）,四人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME Arcade Italia亦列最多4人同时；MAME Arcade Italia原始类型：Shooter；仅记录数据库类型，不自动改变项目分类标签。
 fbneo,FBNEO ACT/burningf.zip,burningf.zip,R - 热血快打,热血快打,,,,,,,系列归属已核实,系列归属已核实（不加入热血系列）；《热血快打》对应 Burning Fight，是SNK独立街机动作/横版清关作品，不属于国夫君系列；官方SNK将其归为Action。系列归属已核实；玩家人数与精确类型仍待补证。https://www.snk-corp.co.jp/us/games/acaneogeo/burning_fight/
 fbneo,FBNEO ACT/bygone.zip,bygone.zip,D - 弹弹环,弹弹环,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/cadash.zip,cadash.zip,K - 卡达叙传说,卡达叙传说,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/captaven.zip,captaven.zip,M - 美国队长与复仇者联盟,美国队长与复仇者联盟,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/captcomm.zip,captcomm.zip,M - 名将(世界版911202),名将(世界版911202),Fighter,1-4,1,4,https://www.left4rcade.com/games.html,多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
-fbneo,FBNEO ACT/captcommc.zip,captcommc.zip,M - 名将 中文版,名将 中文版,Fighter,,1,4,外部资料核实：Captain Commando 同一游戏中文ROM变体；Museum of the Game（同时4人）,多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。名将中文版本，基于同一Captain Commando游戏/ROM变体；沿用原作4人支持；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
+fbneo,FBNEO ACT/captcomm.zip,captcomm.zip,M - 名将(世界版911202),名将(世界版911202),Fighter,1-4,1,4,https://www.left4rcade.com/games.html,四人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
+fbneo,FBNEO ACT/captcommc.zip,captcommc.zip,M - 名将 中文版,名将 中文版,Fighter,,1,4,外部资料核实：Captain Commando 同一游戏中文ROM变体；Museum of the Game（同时4人）,四人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。名将中文版本，基于同一Captain Commando游戏/ROM变体；沿用原作4人支持；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
 fbneo,FBNEO ACT/cbuster.zip,cbuster.zip,B - 暴力克星,暴力克星,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/chinagat.zip,chinagat.zip,Z - 中华门(美版),中华门(美版),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/crimfght.zip,crimfght.zip,Z - 罪恶战士,罪恶战士,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -187,7 +187,7 @@ fbneo,FBNEO ACT/ddcrew.zip,ddcrew.zip,C - 除暴部队,除暴部队,,1-3,1,3,htt
 fbneo,FBNEO ACT/ddragon.zip,ddragon.zip,S - 双截龙,双截龙,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/ddragon2.zip,ddragon2.zip,S - 双截龙2-复仇,双截龙2-复仇,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/ddragon3.zip,ddragon3.zip,S - 双截龙3-罗塞塔之石,双截龙3-罗塞塔之石,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/ddsom.zip,ddsom.zip,L - 龙与地下城-暗黑秘影(欧版960619),龙与地下城-暗黑秘影(欧版960619),,1-4,1,4,https://www.left4rcade.com/games.html,多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。
+fbneo,FBNEO ACT/ddsom.zip,ddsom.zip,L - 龙与地下城-暗黑秘影(欧版960619),龙与地下城-暗黑秘影(欧版960619),,1-4,1,4,https://www.left4rcade.com/games.html,四人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。
 fbneo,FBNEO ACT/ddtod.zip,ddtod.zip,L - 龙与地下城-毁灭之塔(欧版940412),龙与地下城-毁灭之塔(欧版940412),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/ddux.zip,ddux.zip,G - 怪鸭冒险记,怪鸭冒险记,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/denjinmk.zip,denjinmk.zip,D - 电精1,电精1,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -203,7 +203,7 @@ fbneo,FBNEO ACT/ffight.zip,ffight.zip,K - 快打旋风(世界版-第1套),快打
 fbneo,FBNEO ACT/ffightae.zip,ffightae.zip,K - 快打旋风 30周年纪念版,快打旋风 30周年纪念版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/ffightaec2.zip,ffightaec2.zip,K - 快打旋风 CPS2版,快打旋风 CPS2版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/ffightaemgc.zip,ffightaemgc.zip,K - 快打旋风 AE DIY版,快打旋风 AE DIY版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/ga2j.zip,ga2j.zip,Z - 战斧后传,战斧后传,Fighter,,1,4,外部资料核实：Golden Axe: The Revenge of Death Adder日版ROM变体；原作同时4人,多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Golden Axe: The Revenge of Death Adder日版ROM变体；原作同时4人；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
+fbneo,FBNEO ACT/ga2j.zip,ga2j.zip,Z - 战斧后传,战斧后传,Fighter,,1,4,外部资料核实：Golden Axe: The Revenge of Death Adder日版ROM变体；原作同时4人,四人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Golden Axe: The Revenge of Death Adder日版ROM变体；原作同时4人；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
 fbneo,FBNEO ACT/gaia.zip,gaia.zip,Z - 征战者,征战者,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/gangwars.zip,gangwars.zip,B - 暴徒之战,暴徒之战,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/ganryu.zip,ganryu.zip,W - 武藏严流记,武藏严流记,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -211,15 +211,15 @@ fbneo,FBNEO ACT/genpeitd.zip,genpeitd.zip,Y - 源平讨魔传,源平讨魔传,,,
 fbneo,FBNEO ACT/ginganin.zip,ginganin.zip,Y - 银河任侠传,银河任侠传,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/goldnaxe.zip,goldnaxe.zip,Z - 战斧,战斧,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/grdians.zip,grdians.zip,D - 电神魔傀,电神魔傀,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/growl.zip,growl.zip,S - 森林保护者,森林保护者,Fighter,1-4,1,4,https://www.left4rcade.com/games.html,多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
+fbneo,FBNEO ACT/growl.zip,growl.zip,S - 森林保护者,森林保护者,Fighter,1-4,1,4,https://www.left4rcade.com/games.html,四人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
 fbneo,FBNEO ACT/hachoo.zip,hachoo.zip,P - 破兆,破兆,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/hangzo.zip,hangzo.zip,R - 忍者除妖传,忍者除妖传,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/hardhea2.zip,hardhea2.zip,T - 铁头小子2,铁头小子2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/hardhead.zip,hardhead.zip,T - 铁头小子1,铁头小子1,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/hcastle.zip,hcastle.zip,E - 恶魔城,恶魔城,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/hharry.zip,hharry.zip,D - 大工之源先生-部乱目町骚动记,大工之源先生-部乱目町骚动记,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/hook.zip,hook.zip,T - 铁钩船长,铁钩船长,Fighter,,1,4,外部资料核实：Museum of the Game：同时4人；MAME机器资料列出4组玩家控制,多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME机器资料列出4组玩家控制；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
-fbneo,FBNEO ACT/hookj.zip,hookj.zip,T - 铁钩船长日版,铁钩船长日版,,,1,4,Museum of the Game MAME machine data: Hook Japan has 4 player controls; ROM Of hook.,多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；外部核实：Museum of the Game MAME machine data: Hook Japan has 4 player controls; ROM Of hook.
+fbneo,FBNEO ACT/hook.zip,hook.zip,T - 铁钩船长,铁钩船长,Fighter,,1,4,外部资料核实：Museum of the Game：同时4人；MAME机器资料列出4组玩家控制,四人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME机器资料列出4组玩家控制；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
+fbneo,FBNEO ACT/hookj.zip,hookj.zip,T - 铁钩船长日版,铁钩船长日版,,,1,4,Museum of the Game MAME machine data: Hook Japan has 4 player controls; ROM Of hook.,四人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；外部核实：Museum of the Game MAME machine data: Hook Japan has 4 player controls; ROM Of hook.
 fbneo,FBNEO ACT/karatblz.zip,karatblz.zip,D - 斗神光辉,斗神光辉,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/karnov.zip,karnov.zip,K - 卡洛夫,卡洛夫,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/kbash.zip,kbash.zip,K - kbash,kbash,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -285,7 +285,7 @@ fbneo,FBNEO ACT/shadfrce.zip,shadfrce.zip,B - 变身忍者,变身忍者,,,,,,,�
 fbneo,FBNEO ACT/shinobi.zip,shinobi.zip,C - 超级忍,超级忍,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/silentd.zip,silentd.zip,C - 沉默之龙,沉默之龙,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/silkroad.zip,silkroad.zip,S - 丝绸之路传说,丝绸之路传说,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/simpsons.zip,simpsons.zip,X - 辛普森一家,辛普森一家,Fighter,1-4,1,4,https://www.left4rcade.com/games.html,多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
+fbneo,FBNEO ACT/simpsons.zip,simpsons.zip,X - 辛普森一家,辛普森一家,Fighter,1-4,1,4,https://www.left4rcade.com/games.html,四人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
 fbneo,FBNEO ACT/sonic.zip,sonic.zip,S - 索尼克闯关,索尼克闯关,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/spidman.zip,spidman.zip,Z - 蜘蛛侠,蜘蛛侠,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/spinmast.zip,spinmast.zip,Q - 强尼大冒险,强尼大冒险,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -297,8 +297,8 @@ fbneo,FBNEO ACT/syvalion.zip,syvalion.zip,H - 黄金龙战记,黄金龙战记,,,
 fbneo,FBNEO ACT/theglad.zip,theglad.zip,S - 神剑伏魔录,神剑伏魔录,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/theroes.zip,theroes.zip,P - 霹雳英雄 (征战者改版),霹雳英雄 (征战者改版),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/tigeroad.zip,tigeroad.zip,H - 虎之道,虎之道,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/tmnt.zip,tmnt.zip,R - 忍者神龟1,忍者神龟1,Fighter,,1,4,外部资料核实：Museum of the Game（同时4人）,多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine资料确认4组玩家控制；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
-fbneo,FBNEO ACT/tmnt2.zip,tmnt2.zip,R - 忍者神龟2,忍者神龟2,,,1,4,Museum of the Game: Turtles in Time 4 simultaneous players; MAME machine tmnt2 has 4 player controls,多人游戏,已外部核实,最多4人同时游玩；Museum of the Game: Turtles in Time 4 simultaneous players; MAME machine tmnt2 has 4 player controls。
+fbneo,FBNEO ACT/tmnt.zip,tmnt.zip,R - 忍者神龟1,忍者神龟1,Fighter,,1,4,外部资料核实：Museum of the Game（同时4人）,四人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine资料确认4组玩家控制；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
+fbneo,FBNEO ACT/tmnt2.zip,tmnt2.zip,R - 忍者神龟2,忍者神龟2,,,1,4,Museum of the Game: Turtles in Time 4 simultaneous players; MAME machine tmnt2 has 4 player controls,四人游戏|多人游戏,已外部核实,最多4人同时游玩；Museum of the Game: Turtles in Time 4 simultaneous players; MAME machine tmnt2 has 4 player controls。
 fbneo,FBNEO ACT/toki.zip,toki.zip,J - JUJU传说,JUJU传说,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/tophuntr.zip,tophuntr.zip,D - 顶尖猎人-罗迪与凯茜(NGM-046),顶尖猎人-罗迪与凯茜(NGM-046),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/triothep.zip,triothep.zip,W - 勿忘我,勿忘我,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -306,7 +306,7 @@ fbneo,FBNEO ACT/trojan.zip,trojan.zip,D - 斗者挽歌,斗者挽歌,,,,,,,待核
 fbneo,FBNEO ACT/tturfu.zip,tturfu.zip,Y - 硬汉,硬汉,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/uccops.zip,uccops.zip,B - 暴力刑警,暴力刑警,,1-3,1,3,https://www.left4rcade.com/games.html,多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多3名玩家；多人分类仅在支持3人及以上同时游玩时加入。
 fbneo,FBNEO ACT/vamphalf.zip,vamphalf.zip,L - 狼拳,狼拳,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/vendetta.zip,vendetta.zip,Z - 罪恶战士,罪恶战士,Fighter,1-4,1,4,https://www.left4rcade.com/games.html,多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
+fbneo,FBNEO ACT/vendetta.zip,vendetta.zip,Z - 罪恶战士,罪恶战士,Fighter,1-4,1,4,https://www.left4rcade.com/games.html,四人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
 fbneo,FBNEO ACT/vigilant.zip,vigilant.zip,Z - 自卫队员,自卫队员,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/viostorm.zip,viostorm.zip,B - 暴力风暴,暴力风暴,,1-3,1,3,https://www.left4rcade.com/games.html,多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多3名玩家；多人分类仅在支持3人及以上同时游玩时加入。
 fbneo,FBNEO ACT/wardner.zip,wardner.zip,W - 威特纳之森林,威特纳之森林,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -319,7 +319,7 @@ fbneo,FBNEO ACT/wofabl.7z,wofabl.7z,Sangokushi II (bootleg),Sangokushi II (bootl
 fbneo,FBNEO ACT/wofch.zip,wofch.zip,S - 三国志II赤壁之战,三国志II赤壁之战,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/wofhfh.7z,wofhfh.7z,Huo Feng Huang (Chinese bootleg of Sangokushi II),Huo Feng Huang (Chinese bootleg of Sangokushi II),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/wofj.zip,wofj.zip,T - 吞食天地2 三美版,吞食天地2 三美版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/xmen.zip,xmen.zip,X - X战警,X战警,,1-4,1,4,https://www.left4rcade.com/games.html,多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。
+fbneo,FBNEO ACT/xmen.zip,xmen.zip,X - X战警,X战警,,1-4,1,4,https://www.left4rcade.com/games.html,四人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。
 fbneo,FBNEO ETC V/angelkds.zip,angelkds.zip,T - 天使奇妙冒险,天使奇妙冒险,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ETC V/arkanoid.zip,arkanoid.zip,D - 打砖块1,打砖块1,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ETC V/arkatour.zip,arkatour.zip,A - arkatour,arkatour,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1177,7 +1177,7 @@ fbneo,FBNEO SPO/bladestl.zip,bladestl.zip,J - 金牌冰上曲棍球,金牌冰上
 fbneo,FBNEO SPO/blzntrnd.zip,blzntrnd.zip,S - 摔跤旋风,摔跤旋风,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO SPO/bottom9.zip,bottom9.zip,S - 世界棒球,世界棒球,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO SPO/bowlrama.zip,bowlrama.zip,B - 保龄之道,保龄之道,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO SPO/bssoccer.zip,bssoccer.zip,H - 后街足球,后街足球,,,1,4,"MAME machine driver bssoccer reports 4 player control sets; Arcade Italia also says up to 4 concurrent. A separate title-level MOG page reports 2 simultaneous, so retained source-discrepancy note; machine driver/control data supports 4.",多人游戏,已外部核实,"缺少玩家人数资料；缺少genre，游戏类型需核实；外部核实：MAME machine driver bssoccer reports 4 player control sets; Arcade Italia also says up to 4 concurrent. A separate title-level MOG page reports 2 simultaneous, so retained source-discrepancy note; machine driver/control data supports 4."
+fbneo,FBNEO SPO/bssoccer.zip,bssoccer.zip,H - 后街足球,后街足球,,,1,4,"MAME machine driver bssoccer reports 4 player control sets; Arcade Italia also says up to 4 concurrent. A separate title-level MOG page reports 2 simultaneous, so retained source-discrepancy note; machine driver/control data supports 4.",四人游戏|多人游戏,已外部核实,"缺少玩家人数资料；缺少genre，游戏类型需核实；外部核实：MAME machine driver bssoccer reports 4 player control sets; Arcade Italia also says up to 4 concurrent. A separate title-level MOG page reports 2 simultaneous, so retained source-discrepancy note; machine driver/control data supports 4."
 fbneo,FBNEO SPO/bstars.zip,bstars.zip,B - 棒球之星,棒球之星,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO SPO/bstars2.zip,bstars2.zip,B - 棒球之星2,棒球之星2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO SPO/bullfgt.zip,bullfgt.zip,D - 斗牛,斗牛,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1231,8 +1231,8 @@ fbneo,FBNEO SPO/majtitle.zip,majtitle.zip,Z - 主题高尔夫,主题高尔夫,,,
 fbneo,FBNEO SPO/maniach.zip,maniach.zip,F - 疯狂摔跤 2,疯狂摔跤 2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO SPO/mvp.zip,mvp.zip,M - MVP棒球,MVP棒球,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO SPO/nbahangt.zip,nbahangt.zip,N - NBA篮球 1996,NBA篮球 1996,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO SPO/nbajam.zip,nbajam.zip,L - 篮球,篮球,,,1,4,Museum of the Game: NBA Jam supports 4 simultaneous players,多人游戏,已外部核实,最多4人同时游玩；Museum of the Game: NBA Jam supports 4 simultaneous players。
-fbneo,FBNEO SPO/nbajamte.zip,nbajamte.zip,N - NBA嘉年华锦标赛,NBA嘉年华锦标赛,,,1,4,Museum of the Game MAME machine data: 4 player inputs; MobyGames confirms up to 4 human players,多人游戏,已外部核实,最多4人同时游玩；Museum of the Game MAME machine data: 4 player inputs; MobyGames confirms up to 4 human players。
+fbneo,FBNEO SPO/nbajam.zip,nbajam.zip,L - 篮球,篮球,,,1,4,Museum of the Game: NBA Jam supports 4 simultaneous players,四人游戏|多人游戏,已外部核实,最多4人同时游玩；Museum of the Game: NBA Jam supports 4 simultaneous players。
+fbneo,FBNEO SPO/nbajamte.zip,nbajamte.zip,N - NBA嘉年华锦标赛,NBA嘉年华锦标赛,,,1,4,Museum of the Game MAME machine data: 4 player inputs; MobyGames confirms up to 4 human players,四人游戏|多人游戏,已外部核实,最多4人同时游玩；Museum of the Game MAME machine data: 4 player inputs; MobyGames confirms up to 4 human players。
 fbneo,FBNEO SPO/nbamht.zip,nbamht.zip,N - NBA极限滞空,NBA极限滞空,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO SPO/neocup98.zip,neocup98.zip,9 - 98机皇杯-胜利之路,9 - 98机皇杯-胜利之路,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO SPO/numanath.zip,numanath.zip,C - 超能运动会,超能运动会,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1502,7 +1502,7 @@ fbneo,nmk004.zip,nmk004.zip,,,,,,,,,待核实,缺少对应gamelist元数据；�
 fbneo,pgm.zip,pgm.zip,,,,,,,,,待核实,缺少对应gamelist元数据；缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,skns.zip,skns.zip,,,,,,,,,待核实,缺少对应gamelist元数据；缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,ym2608.zip,ym2608.zip,,,,,,,,,待核实,缺少对应gamelist元数据；缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,名将 全屏攻击版/captcomm/captcomm.zip,captcomm.zip,Captain Commando (World),Captain Commando (World),Fighter,1-4,1,4,https://www.left4rcade.com/games.html,多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
+fbneo,名将 全屏攻击版/captcomm/captcomm.zip,captcomm.zip,Captain Commando (World),Captain Commando (World),Fighter,1-4,1,4,https://www.left4rcade.com/games.html,四人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
 fbneo,吞食天地2 多功能加强版/wofj/wofj.zip,wofj.zip,Tenchi wo Kurau II - Sekiheki no Tatakai (Japan),Tenchi wo Kurau II - Sekiheki no Tatakai (Japan),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fds,Adian no Tsue (Japan).zip,Adian no Tsue (Japan).zip,Y - 亚迪安之杖[YDAZZ],亚迪安之杖[YDAZZ],Adventure,1,1,1,,,初步识别,
 fds,Ai Senshi Nicol (Japan) [b].zip,Ai Senshi Nicol (Japan) [b].zip,A - 爱战士[AZS],爱战士[AZS],Shooter,1,1,1,,,初步识别,
@@ -1905,7 +1905,7 @@ mame,asurabld.zip,asurabld.zip,X 血剑王朝-魔刃降临,X 血剑王朝-魔刃
 mame,asurabus.zip,asurabus.zip,X 血剑王朝2-永恒的战士,X 血剑王朝2-永恒的战士,,1-2,1,2,Arcade Italia：Fighter / Versus；最多2人同时游玩。 https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=asurabus,格斗游戏|双人游戏,已外部核实,外部核实：Arcade Italia：1对1格斗，最多2人同时游玩。 https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=asurabus
 mame,athena.zip,athena.zip,Y 雅典娜,Y 雅典娜,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,avsp.zip,avsp.zip,Y 异型对战铁血战士,Y 异型对战铁血战士,,,1,3,Museum of the Game: 3 simultaneous players; joint co-op,多人游戏,已外部核实,最大3人同时游玩；Museum of the Game: 3 simultaneous players; joint co-op。
-mame,batcir.zip,batcir.zip,Z 战斗回路,Z 战斗回路,,1-4,1,4,https://www.left4rcade.com/games.html,多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。
+mame,batcir.zip,batcir.zip,Z 战斗回路,Z 战斗回路,,1-4,1,4,https://www.left4rcade.com/games.html,四人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。
 mame,batsugun.zip,batsugun.zip,F 疯狂枪支,F 疯狂枪支,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,bbakraid.zip,bbakraid.zip,Z 战斗翔鹰,Z 战斗翔鹰,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,bgaregga.zip,bgaregga.zip,K 空战之路,K 空战之路,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1917,11 +1917,11 @@ mame,bloodwar.zip,bloodwar.zip,D 大江户格斗,D 大江户格斗,Fighting / Ve
 mame,blswhstl.zip,blswhstl.zip,C 出击兵蜂,C 出击兵蜂,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,bnzabros.zip,bnzabros.zip,L 龙凤神偷,L 龙凤神偷,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,breakers.zip,breakers.zip,B 爆裂者,B 爆裂者,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,bucky.zip,bucky.zip,W 外星战将,W 外星战将,Shooter,,1,4,外部资料核实：Museum of the Game；MAME Arcade Italia（最多4人同时）,多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME Arcade Italia亦列最多4人同时；MAME Arcade Italia原始类型：Shooter；仅记录数据库类型，不自动改变项目分类标签。
+mame,bucky.zip,bucky.zip,W 外星战将,W 外星战将,Shooter,,1,4,外部资料核实：Museum of the Game；MAME Arcade Italia（最多4人同时）,四人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME Arcade Italia亦列最多4人同时；MAME Arcade Italia原始类型：Shooter；仅记录数据库类型，不自动改变项目分类标签。
 mame,cafetime.zip,cafetime.zip,M 麻将咖啡时间,M 麻将咖啡时间,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,calibr50.zip,calibr50.zip,K 口径50,K 口径50,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,captaven.zip,captaven.zip,S 上尉密令,S 上尉密令,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,captcomm.zip,captcomm.zip,M 名将,M 名将,Fighter,1-4,1,4,https://www.left4rcade.com/games.html,多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
+mame,captcomm.zip,captcomm.zip,M 名将,M 名将,Fighter,1-4,1,4,https://www.left4rcade.com/games.html,四人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
 mame,cbasebal.zip,cbasebal.zip,C Capcom 棒球,C Capcom 棒球,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,charlien.zip,charlien.zip,H 糊涂忍者,H 糊涂忍者,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,chukatai.zip,chukatai.zip,Z 中华大仙,Z 中华大仙,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1957,7 +1957,7 @@ mame,fatfury1.zip,fatfury1.zip,E 饿狼传说-宿命之战,E 饿狼传说-宿命
 mame,fatfury2.zip,fatfury2.zip,E 饿狼传说2-新的战斗,E 饿狼传说2-新的战斗,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
 mame,fatfury3.zip,fatfury3.zip,E 饿狼传说3-远古征战,E 饿狼传说3-远古征战,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
 mame,ffight.zip,ffight.zip,K 快打旋风,K 快打旋风,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,ga2.zip,ga2.zip,Z 战斧2-死亡骑士的复仇,Z 战斧2-死亡骑士的复仇,Fighter,,1,4,外部资料核实：Museum of the Game：同时4人；MobyGames列Arcade离线1-4人,多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MobyGames列Arcade离线1-4人；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
+mame,ga2.zip,ga2.zip,Z 战斧2-死亡骑士的复仇,Z 战斧2-死亡骑士的复仇,Fighter,,1,4,外部资料核实：Museum of the Game：同时4人；MobyGames列Arcade离线1-4人,四人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MobyGames列Arcade离线1-4人；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
 mame,gaia.zip,gaia.zip,Z 征战者,Z 征战者,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,gaiapols.zip,gaiapols.zip,J 金鹰之剑,J 金鹰之剑,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,gberet.zip,gberet.zip,L 绿色兵团,L 绿色兵团,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1978,7 +1978,7 @@ mame,hharry.zip,hharry.zip,D 大力工头阿源,D 大力工头阿源,,,,,,,待�
 mame,hidctch2.zip,hidctch2.zip,C 超级比一比2,C 超级比一比2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,hidctch3.zip,hidctch3.zip,C 超级比一比3,C 超级比一比3,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,hidnctch.zip,hidnctch.zip,C 超级比一比,C 超级比一比,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,hook.zip,hook.zip,T 铁钩船长,T 铁钩船长,Fighter,,1,4,外部资料核实：Museum of the Game：同时4人；MAME机器资料列出4组玩家控制,多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME机器资料列出4组玩家控制；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
+mame,hook.zip,hook.zip,T 铁钩船长,T 铁钩船长,Fighter,,1,4,外部资料核实：Museum of the Game：同时4人；MAME机器资料列出4组玩家控制,四人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME机器资料列出4组玩家控制；MAME Arcade Italia原始类型：Fighter；仅记录数据库类型，不自动改变项目分类标签。
 mame,hoops96.zip,hoops96.zip,M 梦幻篮球'96,M 梦幻篮球'96,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,inthunt.zip,inthunt.zip,H 海底大作战,H 海底大作战,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,jjsquawk.zip,jjsquawk.zip,Y 鹦鹉历险记,Y 鹦鹉历险记,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -2123,7 +2123,7 @@ mame,tengaij.zip,tengaij.zip,Z 战国之刃,Z 战国之刃,,,,,,,待核实,缺�
 mame,tenkai.zip,tenkai.zip,T 天开眼,T 天开眼,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,tetrisp2.zip,tetrisp2.zip,E 俄罗斯方块PLUS 2,E 俄罗斯方块PLUS 2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,tgm2.zip,tgm2.zip,E 俄罗斯方块2,E 俄罗斯方块2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,tmnt2.zip,tmnt2.zip,R 忍者神龟2,R 忍者神龟2,,,1,4,Museum of the Game: Turtles in Time 4 simultaneous players; MAME machine tmnt2 has 4 player controls,多人游戏,已外部核实,最多4人同时游玩；Museum of the Game: Turtles in Time 4 simultaneous players; MAME machine tmnt2 has 4 player controls。
+mame,tmnt2.zip,tmnt2.zip,R 忍者神龟2,R 忍者神龟2,,,1,4,Museum of the Game: Turtles in Time 4 simultaneous players; MAME machine tmnt2 has 4 player controls,四人游戏|多人游戏,已外部核实,最多4人同时游玩；Museum of the Game: Turtles in Time 4 simultaneous players; MAME machine tmnt2 has 4 player controls。
 mame,tps.zip,tps.zip,,,,,,,,,待核实,缺少对应gamelist元数据；缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,tumblep.zip,tumblep.zip,Z 捉鬼大师,Z 捉鬼大师,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,uccops.zip,uccops.zip,B 暴力刑警,B 暴力刑警,,1-3,1,3,https://www.left4rcade.com/games.html,多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多3名玩家；多人分类仅在支持3人及以上同时游玩时加入。
@@ -2136,7 +2136,7 @@ mame,wofa.zip,wofa.zip,S 三国志2,S 三国志2,,,,,,,待核实,缺少玩家人
 mame,wofch.zip,wofch.zip,T 吞食天地 II - 赤壁之战,T 吞食天地 II - 赤壁之战,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,wwfmania.zip,wwfmania.zip,W WWF 疯狂摔跤,W WWF 疯狂摔跤,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,wwfwfest.zip,wwfwfest.zip,W WWF 狂热摔跤,W WWF 狂热摔跤,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,xmen.zip,xmen.zip,X X-MEN,X X-MEN,,1-4,1,4,https://www.left4rcade.com/games.html,多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。
+mame,xmen.zip,xmen.zip,X X-MEN,X X-MEN,,1-4,1,4,https://www.left4rcade.com/games.html,四人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。
 mame,xmvsf.zip,xmvsf.zip,X X-MEN Vs. 街霸,X X-MEN Vs. 街霸,,,1,2,Arcade Italia MAME machine data: Fighter / Versus; up to 2 concurrent players. https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=xmvsfu&lang=en,格斗游戏|双人游戏,已外部核实,缺少玩家人数资料；外部核实：Arcade Italia MAME machine data: Fighter / Versus; up to 2 concurrent players. https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=xmvsfu&lang=en
 mame,xymg.zip,xymg.zip,X 幸运满贯,X 幸运满贯,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 megacd,光明力量.chd,光明力量.chd,G - 光明力量,光明力量,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -2782,52 +2782,52 @@ model3,von2.zip,von2.zip,D - 电脑战机2,电脑战机2,,,,,,,待核实,缺少�
 model3,vs2.zip,vs2.zip,V - VR射手2,VR射手2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 model3,vs298.zip,vs298.zip,V - VR射手2(98版),VR射手2(98版),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mrboom,MrBoom.libretro,MrBoom.libretro,MrBoom,MrBoom,Action,8,8,8,https://docs.libretro.com/library/mr_boom/,多人游戏,已外部核实,Libretro官方核心文档明确：Mr.Boom最多支持8名玩家；游戏为Bomberman对战，最多8人同场参与。
-n64,007黄金眼.v64,007黄金眼.v64,0 - 007黄金眼,0 - 007黄金眼,Shooter / First-person,1-4,1,4,"GoldenEye 007 instruction booklet, Multiplayer Game: explicitly states up to four players; lists free-for-all and team scenarios. https://www.videogamemanual.com/n64/GoldenEye%20007%20%28USA%29.pdf",多人游戏,已外部核实,外部核实：最多4人同时本地游玩；依据见players_source。
+n64,007黄金眼.v64,007黄金眼.v64,0 - 007黄金眼,0 - 007黄金眼,Shooter / First-person,1-4,1,4,"GoldenEye 007 instruction booklet, Multiplayer Game: explicitly states up to four players; lists free-for-all and team scenarios. https://www.videogamemanual.com/n64/GoldenEye%20007%20%28USA%29.pdf",四人游戏|多人游戏,已外部核实,外部核实：最多4人同时本地游玩；依据见players_source。
 n64,1080度滑雪.n64,1080度滑雪.n64,1 - 1080度滑雪,1 - 1080度滑雪,Sports / Snowboarding,1-2,1,2,任天堂官方说明书2P VS章节：需要两个控制器，双方在分屏中同时进行比赛。 https://www.videogamemanual.com/n64/1080%20Snowboarding%20%28USA%29.pdf,双人游戏,已外部核实,最多2人同时本地游玩。
 n64,F1国际赛车大奖赛.n64,F1国际赛车大奖赛.n64,F - F1国际赛车大奖赛,F1国际赛车大奖赛,Racing / Formula One,1-2,1,2,游戏模式资料明确有2 Player split-screen racing；两名玩家同时进行分屏比赛。 https://gamefaqs.gamespot.com/n64/197275-f-1-world-grand-prix/faqs/13738,双人游戏,已外部核实,最多2人同时本地游玩。
 n64,不可思议的迷宫 风来的西林2 鬼袭来!西林城!.n64,不可思议的迷宫 风来的西林2 鬼袭来!西林城!.n64,B - 不可思议的迷宫 风来的西林2,不可思议的迷宫 风来的西林2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,世界车手竞标赛.n64,世界车手竞标赛.n64,S - 世界车手竞标赛,世界车手竞标赛,Racing / Simulation,1-2,1,2,https://nintendo64.pl/wp-content/uploads/World-Driver-Championship-USA.pdf；N64说明书列出2P VERSUS模式，需控制器插入1、2号接口；支持双人分屏竞速。,双人游戏,已外部核实,外部核实：N64说明书列出2P VERSUS模式，需控制器插入1、2号接口；支持双人分屏竞速。 来源：https://nintendo64.pl/wp-content/uploads/World-Driver-Championship-USA.pdf
 n64,人猿泰山.n64,人猿泰山.n64,R - 人猿泰山,人猿泰山,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-n64,任天堂明星大乱斗.z64,任天堂明星大乱斗.z64,R - 任天堂明星大乱斗,任天堂明星大乱斗,Fighting / Platform fighter,1-4,1,4,Nintendo UK: simultaneous 1–4 players; official publisher description identifies it as a tournament fighter. https://www.nintendo.com/en-gb/Games/Nintendo-64/Super-Smash-Bros-269756/,多人游戏|格斗游戏,已外部核实,任天堂官方资料确认：对战格斗，2–4人可在同一画面同时游玩；标签按最多4人同时游玩计入多人游戏。
+n64,任天堂明星大乱斗.z64,任天堂明星大乱斗.z64,R - 任天堂明星大乱斗,任天堂明星大乱斗,Fighting / Platform fighter,1-4,1,4,Nintendo UK: simultaneous 1–4 players; official publisher description identifies it as a tournament fighter. https://www.nintendo.com/en-gb/Games/Nintendo-64/Super-Smash-Bros-269756/,四人游戏|格斗游戏|多人游戏,已外部核实,任天堂官方资料确认：对战格斗，2–4人可在同一画面同时游玩；标签按最多4人同时游玩计入多人游戏。
 n64,动物之森.z64,动物之森.z64,D - 动物之森,动物之森,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,唐老鸭大冒险 嘎嘎攻击.n64,唐老鸭大冒险 嘎嘎攻击.n64,T - 唐老鸭大冒险 嘎嘎攻击,唐老鸭大冒险 嘎嘎攻击,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-n64,喷射力量 双子星.n64,喷射力量 双子星.n64,P - 喷射力量 双子星,喷射力量 双子星,Action / Shooter,1-4,1,4,https://www.videogamemanual.com/n64/Jet%20Force%20Gemini%20%28USA%29.pdf；N64说明书明确支持2、3、4人模式；任天堂官方游戏页面标注Simultaneous、1–4 Players。,多人游戏,已外部核实,外部核实：N64说明书明确支持2、3、4人模式；任天堂官方游戏页面标注Simultaneous、1–4 Players。 来源：https://www.videogamemanual.com/n64/Jet%20Force%20Gemini%20%28USA%29.pdf
+n64,喷射力量 双子星.n64,喷射力量 双子星.n64,P - 喷射力量 双子星,喷射力量 双子星,Action / Shooter,1-4,1,4,https://www.videogamemanual.com/n64/Jet%20Force%20Gemini%20%28USA%29.pdf；N64说明书明确支持2、3、4人模式；任天堂官方游戏页面标注Simultaneous、1–4 Players。,四人游戏|多人游戏,已外部核实,外部核实：N64说明书明确支持2、3、4人模式；任天堂官方游戏页面标注Simultaneous、1–4 Players。 来源：https://www.videogamemanual.com/n64/Jet%20Force%20Gemini%20%28USA%29.pdf
 n64,围水方块.n64,围水方块.n64,W - 围水方块,围水方块,Puzzle,1-2,1,2,https://www.mobygames.com/game/3164/wetrix/specs/；MobyGames的Nintendo 64规格列出Same/Split-Screen及1–2 Players。,双人游戏,已外部核实,外部核实：MobyGames的Nintendo 64规格列出Same/Split-Screen及1–2 Players。 来源：https://www.mobygames.com/game/3164/wetrix/specs/
 n64,塞尔达传说 时之笛.z64,塞尔达传说 时之笛.z64,S - 塞尔达传说 时之笛,塞尔达传说 时之笛,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,塞尔达传说 梅祖拉的假面.n64,塞尔达传说 梅祖拉的假面.n64,S - 塞尔达传说 梅祖拉的假面,塞尔达传说 梅祖拉的假面,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,大盗伍佑卫门1.n64,大盗伍佑卫门1.n64,D - 大盗伍佑卫门1,大盗伍佑卫门1,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,大盗伍佑卫门2.n64,大盗伍佑卫门2.n64,D - 大盗伍佑卫门2,大盗伍佑卫门2,Action / Adventure,1-2,1,2,游戏说明书明确写明本作支持1或2名玩家同时游玩，第二名玩家可加入冒险。 https://www.gamesdatabase.org/Media/SYSTEM/Nintendo_N64/Manual/formated/Mystical_Ninja_2_Starring_Goemon_-_1999_-_Konami.pdf,双人游戏,已外部核实,最多2人同时本地游玩。
-n64,大金刚64.n64,大金刚64.n64,D - 大金刚64,大金刚64,Action / Platformer,1-4,1,4,任天堂官方说明书第19页“Monkey Multiplayer”明确列出Monkey Smash与Battle Arena两类多人模式；任天堂官方游戏页面标注Simultaneous、1–4 Players。 https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_DonkeyKong64_EN.pdf,多人游戏,已外部核实,最多4人同时本地游玩，依据见players_source。
-n64,完美黑暗.n64,完美黑暗.n64,W - 完美黑暗,完美黑暗,Shooter / First-person,1-4,1,4,说明书明确Combat Simulator支持1–4名真人玩家；3–4人模式需要N64 Expansion Pak。无Expansion Pak时仅支持1–2名真人玩家。 https://world-of-nintendo.com/manuals/nintendo_64/perfect_dark.shtml,多人游戏,已外部核实,最多4人同时本地对战；3–4人需要N64 Expansion Pak。
-n64,山脊赛车64.n64,山脊赛车64.n64,S - 山脊赛车64,山脊赛车64,Racing / Driving,1-4,1,4,说明书Multi-Player章节明确2、3或4名玩家可同时比赛，含Battle、Stage与Team模式。 https://nintendo64.pl/wp-content/uploads/RR64-Ridge-Racer-64-USA.pdf,多人游戏,已外部核实,最多4人同时本地游玩。
+n64,大金刚64.n64,大金刚64.n64,D - 大金刚64,大金刚64,Action / Platformer,1-4,1,4,任天堂官方说明书第19页“Monkey Multiplayer”明确列出Monkey Smash与Battle Arena两类多人模式；任天堂官方游戏页面标注Simultaneous、1–4 Players。 https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_DonkeyKong64_EN.pdf,四人游戏|多人游戏,已外部核实,最多4人同时本地游玩，依据见players_source。
+n64,完美黑暗.n64,完美黑暗.n64,W - 完美黑暗,完美黑暗,Shooter / First-person,1-4,1,4,说明书明确Combat Simulator支持1–4名真人玩家；3–4人模式需要N64 Expansion Pak。无Expansion Pak时仅支持1–2名真人玩家。 https://world-of-nintendo.com/manuals/nintendo_64/perfect_dark.shtml,四人游戏|多人游戏,已外部核实,最多4人同时本地对战；3–4人需要N64 Expansion Pak。
+n64,山脊赛车64.n64,山脊赛车64.n64,S - 山脊赛车64,山脊赛车64,Racing / Driving,1-4,1,4,说明书Multi-Player章节明确2、3或4名玩家可同时比赛，含Battle、Stage与Team模式。 https://nintendo64.pl/wp-content/uploads/RR64-Ridge-Racer-64-USA.pdf,四人游戏|多人游戏,已外部核实,最多4人同时本地游玩。
 n64,恐龙猎人1.n64,恐龙猎人1.n64,K - 恐龙猎人1,恐龙猎人1,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-n64,恐龙猎人2 邪恶的种子.n64,恐龙猎人2 邪恶的种子.n64,K - 恐龙猎人2 邪恶的种子,恐龙猎人2 邪恶的种子,Shooter / First-person,1-4,1,4,https://www.notice-facile.com/en/manual/2743837/nintendo%2Bturok-2-seeds-of-evil；N64说明书注明最多4人；游戏内多人模式支持分屏对战。,多人游戏,已外部核实,外部核实：N64说明书注明最多4人；游戏内多人模式支持分屏对战。 来源：https://www.notice-facile.com/en/manual/2743837/nintendo%2Bturok-2-seeds-of-evil
+n64,恐龙猎人2 邪恶的种子.n64,恐龙猎人2 邪恶的种子.n64,K - 恐龙猎人2 邪恶的种子,恐龙猎人2 邪恶的种子,Shooter / First-person,1-4,1,4,https://www.notice-facile.com/en/manual/2743837/nintendo%2Bturok-2-seeds-of-evil；N64说明书注明最多4人；游戏内多人模式支持分屏对战。,四人游戏|多人游戏,已外部核实,外部核实：N64说明书注明最多4人；游戏内多人模式支持分屏对战。 来源：https://www.notice-facile.com/en/manual/2743837/nintendo%2Bturok-2-seeds-of-evil
 n64,恶魔城 默示录.n64,恶魔城 默示录.n64,E - 恶魔城 默示录,恶魔城 默示录,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,恶魔城 默示录外传.n64,恶魔城 默示录外传.n64,E - 恶魔城 默示录外传,恶魔城 默示录外传,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-n64,新俄罗斯方块.n64,新俄罗斯方块.n64,X - 新俄罗斯方块,新俄罗斯方块,Puzzle,1-4,1,4,任天堂说明书明确可选择2、3或4人Multi Player；最多4人同时竞争，并可互相发送垃圾行。 https://manualzz.com/doc/22162295/nintendo-the-new-tetris-video-game-instruction-booklet,多人游戏,已外部核实,最多4人同时本地游玩，依据见players_source。
-n64,星之卡比64 水晶碎片.n64,星之卡比64 水晶碎片.n64,X - 星之卡比64 水晶碎片,星之卡比64 水晶碎片,Platformer / Mini-game,1-4,1,4,https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_Kirby64TheCrystalShards_EN.pdf,多人游戏,已外部核实,主线为单人；原版说明书明确列出3款Mini-Games支持1–4名真人玩家同时参与，因此按整款游戏支持的多人模式计入双人及多人分类。
+n64,新俄罗斯方块.n64,新俄罗斯方块.n64,X - 新俄罗斯方块,新俄罗斯方块,Puzzle,1-4,1,4,任天堂说明书明确可选择2、3或4人Multi Player；最多4人同时竞争，并可互相发送垃圾行。 https://manualzz.com/doc/22162295/nintendo-the-new-tetris-video-game-instruction-booklet,四人游戏|多人游戏,已外部核实,最多4人同时本地游玩，依据见players_source。
+n64,星之卡比64 水晶碎片.n64,星之卡比64 水晶碎片.n64,X - 星之卡比64 水晶碎片,星之卡比64 水晶碎片,Platformer / Mini-game,1-4,1,4,https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_Kirby64TheCrystalShards_EN.pdf,四人游戏|多人游戏,已外部核实,主线为单人；原版说明书明确列出3款Mini-Games支持1–4名真人玩家同时参与，因此按整款游戏支持的多人模式计入双人及多人分类。
 n64,星球大战 侠盗中队.n64,星球大战 侠盗中队.n64,X - 星球大战 侠盗中队,星球大战 侠盗中队,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,星际争霸64.n64,星际争霸64.n64,X - 星际争霸64,星际争霸64,Strategy / Real-time strategy,1-2,1,2,https://www.videogamemanual.com/n64/StarCraft%2064%20%28USA%29.pdf；N64说明书明确可由两名玩家进行游戏，并要求双人模式使用两个控制器。,双人游戏,已外部核实,外部核实：N64说明书明确支持两名玩家，双人模式必须连接两个控制器。
 n64,星际战士 失落的地球.n64,星际战士 失落的地球.n64,X - 星际战士 失落的地球,星际战士 失落的地球,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-n64,星际火狐64.z64,星际火狐64.z64,X - 星际火狐64,星际火狐64,Shooter / Space combat,1-4,1,4,https://www.videogamemanual.com/n64/Star%20Fox%2064%20%28USA%29.pdf；N64说明书明确2、3、4人Battle模式；最多4名玩家同时对战。,多人游戏,已外部核实,外部核实：N64说明书明确2、3、4人Battle模式；最多4名玩家同时对战。 来源：https://www.videogamemanual.com/n64/Star%20Fox%2064%20%28USA%29.pdf
-n64,未来赛车 F-Zero X.z64,未来赛车 F-Zero X.z64,W - 未来赛车 F-Zero X,未来赛车 F-Zero X,Racing / Futuristic,1-4,1,4,"Nintendo official F-Zero X N64 manual: requires 2, 3 or 4 controllers for 2P/3P/4P modes; VS Battle section documents 3P and 4P. https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_FZeroX_EN.pdf",多人游戏,已外部核实,外部核实：最多4人同时本地游玩；依据见players_source。
-n64,松鼠库克倒霉的一天.n64,松鼠库克倒霉的一天.n64,S - 松鼠库克倒霉的一天,松鼠库克倒霉的一天,Platform / Adventure,1-4,1,4,Conker's Bad Fur Day说明书明确列出2、3、4人游戏模式；多人模式需每位真人玩家连接独立控制器。 https://www.videogamemanual.com/n64/Conker%27s%20Bad%20Fur%20Day%20%28USA%29.pdf,多人游戏,已外部核实,最多4人同时本地游玩，依据见players_source。
+n64,星际火狐64.z64,星际火狐64.z64,X - 星际火狐64,星际火狐64,Shooter / Space combat,1-4,1,4,https://www.videogamemanual.com/n64/Star%20Fox%2064%20%28USA%29.pdf；N64说明书明确2、3、4人Battle模式；最多4名玩家同时对战。,四人游戏|多人游戏,已外部核实,外部核实：N64说明书明确2、3、4人Battle模式；最多4名玩家同时对战。 来源：https://www.videogamemanual.com/n64/Star%20Fox%2064%20%28USA%29.pdf
+n64,未来赛车 F-Zero X.z64,未来赛车 F-Zero X.z64,W - 未来赛车 F-Zero X,未来赛车 F-Zero X,Racing / Futuristic,1-4,1,4,"Nintendo official F-Zero X N64 manual: requires 2, 3 or 4 controllers for 2P/3P/4P modes; VS Battle section documents 3P and 4P. https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_FZeroX_EN.pdf",四人游戏|多人游戏,已外部核实,外部核实：最多4人同时本地游玩；依据见players_source。
+n64,松鼠库克倒霉的一天.n64,松鼠库克倒霉的一天.n64,S - 松鼠库克倒霉的一天,松鼠库克倒霉的一天,Platform / Adventure,1-4,1,4,Conker's Bad Fur Day说明书明确列出2、3、4人游戏模式；多人模式需每位真人玩家连接独立控制器。 https://www.videogamemanual.com/n64/Conker%27s%20Bad%20Fur%20Day%20%28USA%29.pdf,四人游戏|多人游戏,已外部核实,最多4人同时本地游玩，依据见players_source。
 n64,格斗传承1.n64,格斗传承1.n64,G - 格斗传承1,格斗传承1,Fighting / 3D,1-2,1,2,https://emulation64.fr/pdf/N64%20-%20Fighters%20Destiny%20%28Anglais%29.pdf；N64说明书明确VS Battle为两名真人玩家互相对战。,格斗游戏|双人游戏,已外部核实,外部核实：N64说明书明确VS Battle为两名真人玩家互相对战。 来源：https://emulation64.fr/pdf/N64%20-%20Fighters%20Destiny%20%28Anglais%29.pdf
 n64,格斗传承2.n64,格斗传承2.n64,G - 格斗传承2,格斗传承2,Fighting / 3D,1-2,1,2,https://www.nostalgiabit.com/nintendo-64/fighter-destiny-2；N64版本标注1–2人；游戏为格斗类型，支持本地对战。,格斗游戏|双人游戏,已外部核实,外部核实：N64版本标注1–2人；游戏为格斗类型，支持本地对战。 来源：https://www.nostalgiabit.com/nintendo-64/fighter-destiny-2
-n64,毁灭磁浮赛车64.n64,毁灭磁浮赛车64.n64,H - 毁灭磁浮赛车64,毁灭磁浮赛车64,Racing / Futuristic,1-4,1,4,https://www.videogamemanual.com/n64/Wipeout%2064%20%28USA%29.pdf；说明书明确多人模式最多4名飞行员，并说明2、3、4人分屏布局。,多人游戏,已外部核实,英文原名已纠正为 Wipeout 64（毁灭磁浮赛车64），不是 Extreme-G；说明书确认最多4人同时分屏竞速。
+n64,毁灭磁浮赛车64.n64,毁灭磁浮赛车64.n64,H - 毁灭磁浮赛车64,毁灭磁浮赛车64,Racing / Futuristic,1-4,1,4,https://www.videogamemanual.com/n64/Wipeout%2064%20%28USA%29.pdf；说明书明确多人模式最多4名飞行员，并说明2、3、4人分屏布局。,四人游戏|多人游戏,已外部核实,英文原名已纠正为 Wipeout 64（毁灭磁浮赛车64），不是 Extreme-G；说明书确认最多4人同时分屏竞速。
 n64,水上摩托64.z64,水上摩托64.z64,S - 水上摩托64,水上摩托64,Racing / Watercraft,1-2,1,2,任天堂官方说明书2P VS章节：两名玩家使用两个控制器进行分屏竞速；任天堂官方页面标注Simultaneous、1–2 Players。 https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_WaveRace64_EN.pdf,双人游戏,已外部核实,最多2人同时本地游玩。
 n64,洛克人Dash 钢铁之心.n64,洛克人Dash 钢铁之心.n64,,,,,,,,,待核实,缺少对应gamelist元数据；缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,混沌天堂.n64,混沌天堂.n64,H - 混沌天堂,混沌天堂,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,火箭 滑轮机器人.n64,火箭 滑轮机器人.n64,H - 火箭 滑轮机器人,火箭 滑轮机器人,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-n64,炸弹人64 二次冲击.n64,炸弹人64 二次冲击.n64,Z - 炸弹人64 二次冲击,炸弹人64 二次冲击,Action / Adventure,1-4,1,4,Bomberman 64: The Second Attack! instruction manual: Battle Mode allows play against one to three human opponents. https://emulation64.fr/pdf/N64%20-%20Bomberman%2064%20-%20The%20Second%20Attack%20%28Anglais%29.pdf,多人游戏,已外部核实,说明书明确Battle Mode可与1至3名真人对手同场对战，即最多4人同时游玩。
-n64,炸弹人64.n64,炸弹人64.n64,Z - 炸弹人64,炸弹人64,Action / Maze,1-4,1,4,"Nintendo 64 instruction manual: Battle mode supports up to four players, Single Battle and Team Battle. https://www.world-of-nintendo.com/manuals/nintendo_64/bomberman_64.shtml",多人游戏,已外部核实,说明书确认Battle模式最多4人，含单人对战与团队战；多人标签依据实际本地同时对战模式。
+n64,炸弹人64 二次冲击.n64,炸弹人64 二次冲击.n64,Z - 炸弹人64 二次冲击,炸弹人64 二次冲击,Action / Adventure,1-4,1,4,Bomberman 64: The Second Attack! instruction manual: Battle Mode allows play against one to three human opponents. https://emulation64.fr/pdf/N64%20-%20Bomberman%2064%20-%20The%20Second%20Attack%20%28Anglais%29.pdf,四人游戏|多人游戏,已外部核实,说明书明确Battle Mode可与1至3名真人对手同场对战，即最多4人同时游玩。
+n64,炸弹人64.n64,炸弹人64.n64,Z - 炸弹人64,炸弹人64,Action / Maze,1-4,1,4,"Nintendo 64 instruction manual: Battle mode supports up to four players, Single Battle and Team Battle. https://www.world-of-nintendo.com/manuals/nintendo_64/bomberman_64.shtml",四人游戏|多人游戏,已外部核实,说明书确认Battle模式最多4人，含单人对战与团队战；多人标签依据实际本地同时对战模式。
 n64,炸弹人英雄.n64,炸弹人英雄.n64,Z - 炸弹人英雄,炸弹人英雄,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,爆破推土机.n64,爆破推土机.n64,B - 爆破推土机,爆破推土机,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,牧场物语64.n64,牧场物语64.n64,M - 牧场物语64,牧场物语64,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-n64,特技赛车64.n64,特技赛车64.n64,T - 特技赛车64,特技赛车64,Racing / Driving,1-4,1,4,https://www.nesworld.com/n64list-game.php?gameid=234；NESWorld N64发行资料明确Players 1–4、Multiplayer Mode Simultaneously；说明书另列Bonus Multi-Player赛道。,多人游戏,已外部核实,外部核实：NESWorld N64发行资料明确Players 1–4、Multiplayer Mode Simultaneously；说明书另列Bonus Multi-Player赛道。 来源：https://www.nesworld.com/n64list-game.php?gameid=234
+n64,特技赛车64.n64,特技赛车64.n64,T - 特技赛车64,特技赛车64,Racing / Driving,1-4,1,4,https://www.nesworld.com/n64list-game.php?gameid=234；NESWorld N64发行资料明确Players 1–4、Multiplayer Mode Simultaneously；说明书另列Bonus Multi-Player赛道。,四人游戏|多人游戏,已外部核实,外部核实：NESWorld N64发行资料明确Players 1–4、Multiplayer Mode Simultaneously；说明书另列Bonus Multi-Player赛道。 来源：https://www.nesworld.com/n64list-game.php?gameid=234
 n64,玩具总动员2.n64,玩具总动员2.n64,W - 玩具总动员2,玩具总动员2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,班卓熊大冒险1.n64,班卓熊大冒险1.n64,B - 班卓熊大冒险1,班卓熊大冒险1,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-n64,班卓熊大冒险2.n64,班卓熊大冒险2.n64,B - 班卓熊大冒险2,班卓熊大冒险2,Action / Platformer,1-4,1,4,https://www.mobygames.com/game/3993/banjo-tooie/specs/；MobyGames列出N64同屏1–4人；游戏说明包含四人迷你游戏。,多人游戏,已外部核实,外部核实：MobyGames列出N64同屏1–4人；游戏说明包含四人迷你游戏。 来源：https://www.mobygames.com/game/3993/banjo-tooie/specs/
+n64,班卓熊大冒险2.n64,班卓熊大冒险2.n64,B - 班卓熊大冒险2,班卓熊大冒险2,Action / Platformer,1-4,1,4,https://www.mobygames.com/game/3993/banjo-tooie/specs/；MobyGames列出N64同屏1–4人；游戏说明包含四人迷你游戏。,四人游戏|多人游戏,已外部核实,外部核实：MobyGames列出N64同屏1–4人；游戏说明包含四人迷你游戏。 来源：https://www.mobygames.com/game/3993/banjo-tooie/specs/
 n64,电流急急棒.n64,电流急急棒.n64,D - 电流急急棒,电流急急棒,Action / Puzzle,1-2,1,2,https://uniquerui.com/tblog/nintendo64-software-database/,双人游戏,已外部核实,日文游戏资料库列出2人VS模式；N64双人实机对战视频交叉确认，按1–2人同时游玩计入双人游戏。
 n64,皇家骑士团64.n64,皇家骑士团64.n64,H - 皇家骑士团64,皇家骑士团64,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,硅谷太空站.n64,硅谷太空站.n64,G - 硅谷太空站,硅谷太空站,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -2840,17 +2840,17 @@ n64,超级机器人大战64.n64,超级机器人大战64.n64,C - 超级机器人�
 n64,超级杰克龙3.n64,超级杰克龙3.n64,C - 超级杰克龙3,超级杰克龙3,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,超级杰克龙64.n64,超级杰克龙64.n64,C - 超级杰克龙64,超级杰克龙64,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,超级马里奥64.z64,超级马里奥64.z64,C - 超级马里奥64 DS,超级马里奥64 DS,,,,,,马里奥系列,待核实,缺少玩家人数资料
-n64,越野机车64.z64,越野机车64.z64,Y - 越野机车64,越野机车64,Racing / Motorcycle,1-4,1,4,https://www.nintendo.com/en-gb/Games/Nintendo-64/Excitebike-64-269470.html；任天堂官方页面标注可最多4人同时竞赛；N64说明书明确2、3、4人模式及四人Exhibition Race。,多人游戏,已外部核实,外部核实：任天堂官方页面标注可最多4人同时竞赛；N64说明书明确2、3、4人模式及四人Exhibition Race。 来源：https://www.nintendo.com/en-gb/Games/Nintendo-64/Excitebike-64-269470.html
+n64,越野机车64.z64,越野机车64.z64,Y - 越野机车64,越野机车64,Racing / Motorcycle,1-4,1,4,https://www.nintendo.com/en-gb/Games/Nintendo-64/Excitebike-64-269470.html；任天堂官方页面标注可最多4人同时竞赛；N64说明书明确2、3、4人模式及四人Exhibition Race。,四人游戏|多人游戏,已外部核实,外部核实：任天堂官方页面标注可最多4人同时竞赛；N64说明书明确2、3、4人模式及四人Exhibition Race。 来源：https://www.nintendo.com/en-gb/Games/Nintendo-64/Excitebike-64-269470.html
 n64,跳跳虎的蜂蜜狩猎.n64,跳跳虎的蜂蜜狩猎.n64,T - 跳跳虎的蜂蜜狩猎,跳跳虎的蜂蜜狩猎,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-n64,迪迪刚赛车.n64,迪迪刚赛车.n64,D - 迪迪刚赛车,迪迪刚赛车,Racing / Driving,1-4,1,4,"Nintendo UK: simultaneous multiplayer mode, 1–4 players; Versus Mode supports 2–4 competitors. https://www.nintendo.com/en-gb/Games/Nintendo-64/Diddy-Kong-Racing-269448.html",多人游戏,已外部核实,任天堂官方页面明确标注多人模式为同时游玩、1–4人；Versus模式支持2–4人竞赛。
+n64,迪迪刚赛车.n64,迪迪刚赛车.n64,D - 迪迪刚赛车,迪迪刚赛车,Racing / Driving,1-4,1,4,"Nintendo UK: simultaneous multiplayer mode, 1–4 players; Versus Mode supports 2–4 competitors. https://www.nintendo.com/en-gb/Games/Nintendo-64/Diddy-Kong-Racing-269448.html",四人游戏|多人游戏,已外部核实,任天堂官方页面明确标注多人模式为同时游玩、1–4人；Versus模式支持2–4人竞赛。
 n64,雷曼2 胜利大逃亡.n64,雷曼2 胜利大逃亡.n64,L - 雷曼2 胜利大逃亡,雷曼2 胜利大逃亡,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,雷电战机3D.n64,雷电战机3D.n64,L - 雷电战机3D,雷电战机3D,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,飞行俱乐部64.n64,飞行俱乐部64.n64,F - 飞行俱乐部64,飞行俱乐部64,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-n64,马里奥医生64.z64,马里奥医生64.z64,M - 马里奥医生64,马里奥医生64,Puzzle,1-4,1,4,"Dr. Mario 64 instruction manual: Multiplayer supports up to four players, including 4P Vs. and Team Battle. https://www.videogamemanual.com/n64/Dr.%20Mario%2064%20%28USA%29.pdf",多人游戏|马里奥系列,已外部核实,说明书明确列出最多4人多人模式，包括4P对战及团队战；计入双人和3人以上多人标签。
-n64,马里奥派对64.v64,马里奥派对64.v64,M - 马里奥派对64,马里奥派对64,Party / Board Game,1-4,1,4,"Nintendo UK: simultaneous multiplayer, 1–4 players. https://www.nintendo.com/en-gb/Games/Nintendo-64/Mario-Party-269569.html",多人游戏|马里奥系列,已外部核实,任天堂官方资料确认：同时游玩1–4人；马里奥系列作品，计入双人及3人以上多人标签。
-n64,马里奥网球64.n64,马里奥网球64.n64,M - 马里奥网球64,马里奥网球64,Sports / Tennis,1-4,1,4,Nintendo official Mario Tennis N64 manual: Exhibition supports 1–4 players and includes doubles (two-on-two). https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_MarioTennis_EN.pdf,多人游戏|马里奥系列,已外部核实,外部核实：最多4人同时本地游玩；依据见players_source。
-n64,马里奥赛车64.z64,马里奥赛车64.z64,M - 马里奥赛车64,马里奥赛车64,Racing / Kart,1-4,1,4,Nintendo official N64 manual: VS supports 2–4 simultaneous players. https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_MarioKart64_EN.pdf,多人游戏|马里奥系列,已外部核实,任天堂官方说明书确认VS模式支持2、3或4人同时比赛；马里奥系列，计入双人及多人标签。
-n64,马里奥高尔夫64.n64,马里奥高尔夫64.n64,M - 马里奥高尔夫64,马里奥高尔夫64,Sports / Golf,1-4,1,4,https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_MarioGolf_EN.pdf,多人游戏|马里奥系列,已外部核实,任天堂N64原版说明书列出Stroke、Skins Match、Club Slots、Mini-Golf等3–4人模式；确认支持最多4人同时游玩。
+n64,马里奥医生64.z64,马里奥医生64.z64,M - 马里奥医生64,马里奥医生64,Puzzle,1-4,1,4,"Dr. Mario 64 instruction manual: Multiplayer supports up to four players, including 4P Vs. and Team Battle. https://www.videogamemanual.com/n64/Dr.%20Mario%2064%20%28USA%29.pdf",四人游戏|马里奥系列|多人游戏,已外部核实,说明书明确列出最多4人多人模式，包括4P对战及团队战；计入双人和3人以上多人标签。
+n64,马里奥派对64.v64,马里奥派对64.v64,M - 马里奥派对64,马里奥派对64,Party / Board Game,1-4,1,4,"Nintendo UK: simultaneous multiplayer, 1–4 players. https://www.nintendo.com/en-gb/Games/Nintendo-64/Mario-Party-269569.html",四人游戏|马里奥系列|多人游戏,已外部核实,任天堂官方资料确认：同时游玩1–4人；马里奥系列作品，计入双人及3人以上多人标签。
+n64,马里奥网球64.n64,马里奥网球64.n64,M - 马里奥网球64,马里奥网球64,Sports / Tennis,1-4,1,4,Nintendo official Mario Tennis N64 manual: Exhibition supports 1–4 players and includes doubles (two-on-two). https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_MarioTennis_EN.pdf,四人游戏|马里奥系列|多人游戏,已外部核实,外部核实：最多4人同时本地游玩；依据见players_source。
+n64,马里奥赛车64.z64,马里奥赛车64.z64,M - 马里奥赛车64,马里奥赛车64,Racing / Kart,1-4,1,4,Nintendo official N64 manual: VS supports 2–4 simultaneous players. https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_MarioKart64_EN.pdf,四人游戏|马里奥系列|多人游戏,已外部核实,任天堂官方说明书确认VS模式支持2、3或4人同时比赛；马里奥系列，计入双人及多人标签。
+n64,马里奥高尔夫64.n64,马里奥高尔夫64.n64,M - 马里奥高尔夫64,马里奥高尔夫64,Sports / Golf,1-4,1,4,https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_MarioGolf_EN.pdf,四人游戏|马里奥系列|多人游戏,已外部核实,任天堂N64原版说明书列出Stroke、Skins Match、Club Slots、Mini-Golf等3–4人模式；确认支持最多4人同时游玩。
 n64,魔法米老鼠俄罗斯方块.n64,魔法米老鼠俄罗斯方块.n64,M - 魔法米老鼠俄罗斯方块,魔法米老鼠俄罗斯方块,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 naomi,anmlbskt.zip,anmlbskt.zip,D - 动物篮球,动物篮球,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 naomi,ausfache.zip,ausfache.zip,D - 电光战记,电光战记,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
