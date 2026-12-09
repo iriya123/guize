@@ -221,6 +221,9 @@ SNK vs. Capcom系列,5,1,ngpc
 SD英雄之挑战系列,4,1,snes
 雷莎出击系列,4,1,snes
 战斗原始人系列,4,1,snes
+眼镜蛇特种部队系列,4,1,nes
+英雄圣战系列,4,1,snes
+SD英雄大战系列,4,1,snes
 漫威对卡普空系列,3,3,cps2;fbneo;naomi
 暗黑破坏神系列,3,2,devilutionx;psx
 DC超人系列,3,2,fbneo;snes
@@ -282,12 +285,16 @@ VR射手系列,3,2,model2;model3
 突击骑兵系列,3,2,fbneo;mame
 中国龙系列,3,1,fbneo
 我们的太阳系列,3,1,gba
+龙凤神偷系列,3,2,mame;megadrive
 孔雀王系列,3,1,megadrive
 猫里奥系列,3,1,nes
 罗罗大冒险系列,3,1,nes
 阿蕾莎系列,3,1,snes
 超级中国人世界系列,3,1,snes
 魔剑道系列,3,1,snes
+粒子战士系列,3,1,megadrive
+超越巅峰系列,3,1,snes
+恶魔少年系列,3,1,snes
 八超人系列,2,2,fbneo;neogeo
 星际争霸系列,2,2,fbneo;n64
 超人学园钢帝王系列,2,2,fbneo;neogeo
@@ -391,6 +398,29 @@ Punch-Out系列,2,2,fbneo;snes
 寄生前夜系列,2,1,psx
 浪漫沙迦开拓者系列,2,1,psx
 超级原人系列,2,1,snes
+1000英里大师赛车系列,2,1,fbneo
+雷霆战机系列,2,1,fbneo
+长空超翼神系列,2,1,fbneo
+铁头小子系列,2,1,fbneo
+一级方程式GP大赛系列,2,1,fbneo
+打砖块战斗台系列,2,1,fbneo
+曲吉鼠解谜系列,2,1,fbneo
+滚雷行动系列,2,1,megadrive
+格斗传承系列,2,1,n64
+病房系列,2,1,nds
+魔法汽泡系列,2,1,neogeo
+世界之梦系列,2,1,nes
+公路之星系列,2,1,nes
+地底探险系列,2,1,nes
+大眼蛙冒险系列,2,1,nes
+战地小子系列,2,1,nes
+热带之星系列,2,1,nes
+超级中国人系列,2,1,nes
+机甲世纪系列,2,1,ngpc
+Puzzle Link系列,2,1,ngpc
+枪下游魂系列,2,1,ps2
+舞王系列,2,1,psx
+钢铁骑士系列,2,1,snes
 NBA 2K系列,1,1,dreamcast
 变形金刚系列,1,1,fds
 侦探神宫寺三郎系列,1,1,gba
@@ -464,7 +494,6 @@ Go!Go!恶魔少年系列,1,1,snes
 斯塔非的传说系列,1,1,gba
 龙虎榜系列,1,1,mame
 电梯大战系列,1,1,mame
-龙凤神偷系列,1,1,mame
 恐龙兄弟系列,1,1,megadrive
 小原始人系列,1,1,megadrive
 V网球系列,1,1,naomi
