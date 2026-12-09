@@ -839,7 +839,7 @@ fbneo,FBNEO FTG hack/kof95sp.zip,kof95sp.zip,Q - 拳皇95 SP,拳皇95 SP,,,,,,�
 fbneo,FBNEO FTG hack/kof96.zip,kof96.zip,Q - 拳皇96,拳皇96,,,,,,拳皇系列,待核实,缺少玩家人数资料
 fbneo,FBNEO FTG hack/kof96ae20.zip,kof96ae20.zip,Q - 拳皇96(改版-周年纪念版2.0),拳皇96(改版-周年纪念版2.0),,,,,,拳皇系列,待核实,缺少玩家人数资料
 fbneo,FBNEO FTG hack/kof96rp08sp.zip,kof96rp08sp.zip,Q - 拳皇96 混合加强版08SP,拳皇96 混合加强版08SP,,,,,,拳皇系列,待核实,缺少玩家人数资料
-fbneo,FBNEO FTG hack/kof96rss.zip,kof96rss.zip,K - kof96rss,kof96rss,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO FTG hack/kof96rss.zip,kof96rss.zip,K - kof96rss,kof96rss,,,,,,拳皇系列,系列归属已核实,"缺少玩家人数资料；缺少genre，游戏类型需核实；系列归属核实：FBNeo 数据库确认该 ROM 为 The King of Fighters '96 (Remix Spring Special, Version 1.5, Hack)，父 ROM 为 kof96；归入拳皇系列。玩家人数仍待独立核实。来源：https://data.spludlow.co.uk/fbneo/neogeo/kof96rss"
 fbneo,FBNEO FTG hack/kof97.zip,kof97.zip,Q - 拳皇97,拳皇97,,,,,,拳皇系列,待核实,缺少玩家人数资料
 fbneo,FBNEO FTG hack/kof97ae.zip,kof97ae.zip,Q - 拳皇97 AE 简化版,拳皇97 AE 简化版,,,,,,拳皇系列,待核实,缺少玩家人数资料
 fbneo,FBNEO FTG hack/kof97aef.zip,kof97aef.zip,Q - 拳皇97 AE 2.1,拳皇97 AE 2.1,,,,,,拳皇系列,待核实,缺少玩家人数资料
@@ -859,7 +859,7 @@ fbneo,FBNEO FTG hack/kof98ult.zip,kof98ult.zip,Q - 拳皇98 UM,拳皇98 UM,,,,,,
 fbneo,FBNEO FTG hack/kof99.zip,kof99.zip,Q - 拳皇99-千年之战,拳皇99-千年之战,,,,,,拳皇系列,待核实,缺少玩家人数资料
 fbneo,FBNEO FTG hack/kof99ae.zip,kof99ae.zip,Q - 拳皇99-千年之战(改版-周年纪念版),拳皇99-千年之战(改版-周年纪念版),,,,,,拳皇系列,待核实,缺少玩家人数资料
 fbneo,FBNEO FTG hack/kof99ka.zip,kof99ka.zip,Q - 拳皇99 简化版,拳皇99 简化版,,,,,,拳皇系列,待核实,缺少玩家人数资料
-fbneo,FBNEO FTG hack/kof99rp.zip,kof99rp.zip,K - kof99rp,kof99rp,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO FTG hack/kof99rp.zip,kof99rp.zip,K - kof99rp,kof99rp,,,,,,拳皇系列,系列归属已核实,"缺少玩家人数资料；缺少genre，游戏类型需核实；系列归属核实：Neo-Source/FBNeo 资料确认该 ROM 为 The King of Fighters '99 (Remix Pro v2.01 Final, Hack)，父 ROM 为 kof99；归入拳皇系列。玩家人数仍待独立核实。来源：https://wiki.neo-source.com/database/view/arcade/kof99rp"
 fbneo,FBNEO FTG hack/kog.zip,kog.zip,Q - 拳皇97(改版-格斗之王),拳皇97(改版-格斗之王),,,,,,拳皇系列,待核实,缺少玩家人数资料
 fbneo,FBNEO FTG hack/lastblad.zip,lastblad.zip,Y - 月华剑士I,月华剑士I,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
 fbneo,FBNEO FTG hack/lastbld2.zip,lastbld2.zip,Y - 月华剑士2,月华剑士2,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
@@ -2975,7 +2975,7 @@ nds,弧光之源1.nds,弧光之源1.nds,H - 弧光之源1,弧光之源1,,,,,,,�
 nds,弧光之源2.nds,弧光之源2.nds,H - 弧光之源2,弧光之源2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 nds,弧光之源3.nds,弧光之源3.nds,H - 弧光之源3,弧光之源3,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 nds,怪兽传说.nds,怪兽传说.nds,G - 怪兽传说,怪兽传说,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-nds,怪盗瓦里奥 变相七杰.nds,怪盗瓦里奥 变相七杰.nds,G - 怪盗瓦里奥 变相七杰,怪盗瓦里奥 变相七杰,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+nds,怪盗瓦里奥 变相七杰.nds,怪盗瓦里奥 变相七杰.nds,G - 怪盗瓦里奥 变相七杰,怪盗瓦里奥 变相七杰,,,,,,马里奥系列,系列归属已核实,缺少玩家人数资料；缺少genre，游戏类型需核实；系列归属核实：本作是 Wario: Master of Disguise，属于瓦里奥支系；按本项目已将瓦里奥之森纳入马里奥系列的统一口径，归入马里奥系列。玩家人数仍待独立核实。来源：https://www.nintendo.com/en-gb/News/2007/Wario-becomes-the-master-of-many-disguises--250212.html
 nds,恐怖校园 禁锢都市传说.nds,恐怖校园 禁锢都市传说.nds,K - 恐怖校园 禁锢都市传说,恐怖校园 禁锢都市传说,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 nds,恶魔城 苍月的十字架.nds,恶魔城 苍月的十字架.nds,E - 恶魔城 苍月的十字架,恶魔城 苍月的十字架,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 nds,恶魔城 被夺走的刻印.nds,恶魔城 被夺走的刻印.nds,E - 恶魔城 被夺走的刻印,恶魔城 被夺走的刻印,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
