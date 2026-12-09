@@ -2819,8 +2819,8 @@ n64,水上摩托64.z64,水上摩托64.z64,S - 水上摩托64,水上摩托64,,,,,
 n64,洛克人Dash 钢铁之心.n64,洛克人Dash 钢铁之心.n64,,,,,,,,,待核实,缺少对应gamelist元数据；缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,混沌天堂.n64,混沌天堂.n64,H - 混沌天堂,混沌天堂,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,火箭 滑轮机器人.n64,火箭 滑轮机器人.n64,H - 火箭 滑轮机器人,火箭 滑轮机器人,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-n64,炸弹人64 二次冲击.n64,炸弹人64 二次冲击.n64,Z - 炸弹人64 二次冲击,炸弹人64 二次冲击,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-n64,炸弹人64.n64,炸弹人64.n64,Z - 炸弹人64,炸弹人64,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+n64,炸弹人64 二次冲击.n64,炸弹人64 二次冲击.n64,Z - 炸弹人64 二次冲击,炸弹人64 二次冲击,Action / Adventure,1-4,1,4,Bomberman 64: The Second Attack! instruction manual: Battle Mode allows play against one to three human opponents. https://emulation64.fr/pdf/N64%20-%20Bomberman%2064%20-%20The%20Second%20Attack%20%28Anglais%29.pdf,双人游戏|多人游戏,已外部核实,说明书明确Battle Mode可与1至3名真人对手同场对战，即最多4人同时游玩。
+n64,炸弹人64.n64,炸弹人64.n64,Z - 炸弹人64,炸弹人64,Action / Maze,1-4,1,4,"Nintendo 64 instruction manual: Battle mode supports up to four players, Single Battle and Team Battle. https://www.world-of-nintendo.com/manuals/nintendo_64/bomberman_64.shtml",双人游戏|多人游戏,已外部核实,说明书确认Battle模式最多4人，含单人对战与团队战；多人标签依据实际本地同时对战模式。
 n64,炸弹人英雄.n64,炸弹人英雄.n64,Z - 炸弹人英雄,炸弹人英雄,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,爆破推土机.n64,爆破推土机.n64,B - 爆破推土机,爆破推土机,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,牧场物语64.n64,牧场物语64.n64,M - 牧场物语64,牧场物语64,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -2842,11 +2842,11 @@ n64,超级杰克龙64.n64,超级杰克龙64.n64,C - 超级杰克龙64,超级杰�
 n64,超级马里奥64.z64,超级马里奥64.z64,C - 超级马里奥64 DS,超级马里奥64 DS,,,,,,马里奥系列,待核实,缺少玩家人数资料
 n64,越野机车64.z64,越野机车64.z64,Y - 越野机车64,越野机车64,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,跳跳虎的蜂蜜狩猎.n64,跳跳虎的蜂蜜狩猎.n64,T - 跳跳虎的蜂蜜狩猎,跳跳虎的蜂蜜狩猎,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-n64,迪迪刚赛车.n64,迪迪刚赛车.n64,D - 迪迪刚赛车,迪迪刚赛车,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+n64,迪迪刚赛车.n64,迪迪刚赛车.n64,D - 迪迪刚赛车,迪迪刚赛车,Racing / Driving,1-4,1,4,"Nintendo UK: simultaneous multiplayer mode, 1–4 players; Versus Mode supports 2–4 competitors. https://www.nintendo.com/en-gb/Games/Nintendo-64/Diddy-Kong-Racing-269448.html",双人游戏|多人游戏,已外部核实,任天堂官方页面明确标注多人模式为同时游玩、1–4人；Versus模式支持2–4人竞赛。
 n64,雷曼2 胜利大逃亡.n64,雷曼2 胜利大逃亡.n64,L - 雷曼2 胜利大逃亡,雷曼2 胜利大逃亡,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,雷电战机3D.n64,雷电战机3D.n64,L - 雷电战机3D,雷电战机3D,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,飞行俱乐部64.n64,飞行俱乐部64.n64,F - 飞行俱乐部64,飞行俱乐部64,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-n64,马里奥医生64.z64,马里奥医生64.z64,M - 马里奥医生64,马里奥医生64,,,,,,马里奥系列,待核实,缺少玩家人数资料
+n64,马里奥医生64.z64,马里奥医生64.z64,M - 马里奥医生64,马里奥医生64,Puzzle,1-4,1,4,"Dr. Mario 64 instruction manual: Multiplayer supports up to four players, including 4P Vs. and Team Battle. https://www.videogamemanual.com/n64/Dr.%20Mario%2064%20%28USA%29.pdf",马里奥系列|双人游戏|多人游戏,已外部核实,说明书明确列出最多4人多人模式，包括4P对战及团队战；计入双人和3人以上多人标签。
 n64,马里奥派对64.v64,马里奥派对64.v64,M - 马里奥派对64,马里奥派对64,Party / Board Game,1-4,1,4,"Nintendo UK: simultaneous multiplayer, 1–4 players. https://www.nintendo.com/en-gb/Games/Nintendo-64/Mario-Party-269569.html",马里奥系列|双人游戏|多人游戏,已外部核实,任天堂官方资料确认：同时游玩1–4人；马里奥系列作品，计入双人及3人以上多人标签。
 n64,马里奥网球64.n64,马里奥网球64.n64,M - 马里奥网球64,马里奥网球64,,,,,,马里奥系列,待核实,缺少玩家人数资料
 n64,马里奥赛车64.z64,马里奥赛车64.z64,M - 马里奥赛车64,马里奥赛车64,Racing / Kart,1-4,1,4,Nintendo official N64 manual: VS supports 2–4 simultaneous players. https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_MarioKart64_EN.pdf,马里奥系列|双人游戏|多人游戏,已外部核实,任天堂官方说明书确认VS模式支持2、3或4人同时比赛；马里奥系列，计入双人及多人标签。
