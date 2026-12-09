@@ -154,14 +154,14 @@ fbneo,FBNEO ACT/altbeast.zip,altbeast.zip,S - 兽王记,兽王记,,,,,,,待核�
 fbneo,FBNEO ACT/aoh.zip,aoh.zip,S - 丝绸之路传说2,丝绸之路传说2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/arabfgt.zip,arabfgt.zip,A - 阿拉伯战士,阿拉伯战士,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/arabianm.zip,arabianm.zip,A - 阿拉伯魔法,阿拉伯魔法,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/armwar.zip,armwar.zip,Z - 装甲勇士,装甲勇士,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO ACT/armwar.zip,armwar.zip,Z - 装甲勇士,装甲勇士,,,1,3,Museum of the Game MAME machine data (armwar: 3 player inputs); MobyGames Arcade offline players 1–3,双人游戏|多人游戏,已外部核实,最大3人同时游玩；Museum of the Game MAME machine data (armwar: 3 player inputs); MobyGames Arcade offline players 1–3。
 fbneo,FBNEO ACT/asterix.zip,asterix.zip,M - 美丽新世界,美丽新世界,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/astorm.zip,astorm.zip,Y - 异形风暴,异形风暴,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/astyanax.zip,astyanax.zip,Z - 战王之王,战王之王,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/athena.zip,athena.zip,Y - 雅典娜,雅典娜,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/avsp.zip,avsp.zip,Y - 异形VS铁血战士,异形VS铁血战士,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO ACT/avsp.zip,avsp.zip,Y - 异形VS铁血战士,异形VS铁血战士,,,1,3,Museum of the Game: 3 simultaneous players; joint co-op,双人游戏|多人游戏,已外部核实,最大3人同时游玩；Museum of the Game: 3 simultaneous players; joint co-op。
 fbneo,FBNEO ACT/baddudes.zip,baddudes.zip,L - 龙行忍者,龙行忍者,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/batcir.zip,batcir.zip,Z - 战斗回路,战斗回路,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO ACT/batcir.zip,batcir.zip,Z - 战斗回路,战斗回路,,,1,4,Museum of the Game: 4 simultaneous players; joint co-op,双人游戏|多人游戏,已外部核实,最大4人同时游玩；Museum of the Game: 4 simultaneous players; joint co-op。
 fbneo,FBNEO ACT/batman.zip,batman.zip,B - 蝙蝠侠,蝙蝠侠,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/berabohm.zip,berabohm.zip,C - 超绝伦人,超绝伦人,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/bigkarnk.zip,bigkarnk.zip,G - 古埃及卡纳克传说,古埃及卡纳克传说,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -224,7 +224,7 @@ fbneo,FBNEO ACT/karatblz.zip,karatblz.zip,D - 斗神光辉,斗神光辉,,,,,,,�
 fbneo,FBNEO ACT/karnov.zip,karnov.zip,K - 卡洛夫,卡洛夫,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/kbash.zip,kbash.zip,K - kbash,kbash,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/kengo.zip,kengo.zip,J - 剑豪,剑豪,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/knights.zip,knights.zip,Y - 圆桌骑士(世界版911127),圆桌骑士(世界版911127),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO ACT/knights.zip,knights.zip,Y - 圆桌骑士(世界版911127),圆桌骑士(世界版911127),,,1,3,Arcade Italia MAME machine data: up to 3 simultaneous players; 3 player controls,双人游戏|多人游戏,已外部核实,最大3人同时游玩；Arcade Italia MAME machine data: up to 3 simultaneous players; 3 player controls。
 fbneo,FBNEO ACT/knightsc.zip,knightsc.zip,Y - 圆桌骑士 中文版,圆桌骑士 中文版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/kod.zip,kod.zip,L - 龙王战士(世界版910805),龙王战士(世界版910805),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/kotm.zip,kotm.zip,G - 怪兽之王(第1套),怪兽之王(第1套),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -319,7 +319,7 @@ fbneo,FBNEO ACT/wofabl.7z,wofabl.7z,Sangokushi II (bootleg),Sangokushi II (bootl
 fbneo,FBNEO ACT/wofch.zip,wofch.zip,S - 三国志II赤壁之战,三国志II赤壁之战,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/wofhfh.7z,wofhfh.7z,Huo Feng Huang (Chinese bootleg of Sangokushi II),Huo Feng Huang (Chinese bootleg of Sangokushi II),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/wofj.zip,wofj.zip,T - 吞食天地2 三美版,吞食天地2 三美版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/xmen.zip,xmen.zip,X - X战警,X战警,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO ACT/xmen.zip,xmen.zip,X - X战警,X战警,,,1,4,MAME xmen.cpp identifies xmen parent as 4-player version; 6-player versions are separate xmen6p/xmen6pu sets,双人游戏|多人游戏,已外部核实,最大4人同时游玩；MAME xmen.cpp identifies xmen parent as 4-player version; 6-player versions are separate xmen6p/xmen6pu sets。
 fbneo,FBNEO ETC V/angelkds.zip,angelkds.zip,T - 天使奇妙冒险,天使奇妙冒险,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ETC V/arkanoid.zip,arkanoid.zip,D - 打砖块1,打砖块1,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ETC V/arkatour.zip,arkatour.zip,A - arkatour,arkatour,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1900,12 +1900,12 @@ mame,aof2.zip,aof2.zip,L 龙虎之拳2,L 龙虎之拳2,,,,,,,待核实,缺少玩
 mame,aof3.zip,aof3.zip,L 龙虎之拳3,L 龙虎之拳3,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,arabfgt.zip,arabfgt.zip,A 阿拉丁传奇,A 阿拉丁传奇,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,area88.zip,area88.zip,Z 战区88,Z 战区88,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,armwar.zip,armwar.zip,J 机甲战士,J 机甲战士,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+mame,armwar.zip,armwar.zip,J 机甲战士,J 机甲战士,,,1,3,Museum of the Game MAME machine data (armwar: 3 player inputs); MobyGames Arcade offline players 1–3,双人游戏|多人游戏,已外部核实,最大3人同时游玩；Museum of the Game MAME machine data (armwar: 3 player inputs); MobyGames Arcade offline players 1–3。
 mame,asurabld.zip,asurabld.zip,X 血剑王朝-魔刃降临,X 血剑王朝-魔刃降临,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,asurabus.zip,asurabus.zip,X 血剑王朝2-永恒的战士,X 血剑王朝2-永恒的战士,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,athena.zip,athena.zip,Y 雅典娜,Y 雅典娜,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,avsp.zip,avsp.zip,Y 异型对战铁血战士,Y 异型对战铁血战士,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,batcir.zip,batcir.zip,Z 战斗回路,Z 战斗回路,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+mame,avsp.zip,avsp.zip,Y 异型对战铁血战士,Y 异型对战铁血战士,,,1,3,Museum of the Game: 3 simultaneous players; joint co-op,双人游戏|多人游戏,已外部核实,最大3人同时游玩；Museum of the Game: 3 simultaneous players; joint co-op。
+mame,batcir.zip,batcir.zip,Z 战斗回路,Z 战斗回路,,,1,4,Museum of the Game: 4 simultaneous players; joint co-op,双人游戏|多人游戏,已外部核实,最大4人同时游玩；Museum of the Game: 4 simultaneous players; joint co-op。
 mame,batsugun.zip,batsugun.zip,F 疯狂枪支,F 疯狂枪支,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,bbakraid.zip,bbakraid.zip,Z 战斗翔鹰,Z 战斗翔鹰,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,bgaregga.zip,bgaregga.zip,K 空战之路,K 空战之路,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1987,7 +1987,7 @@ mame,kabukikl.zip,kabukikl.zip,T 天外魔境真传,T 天外魔境真传,,,,,,,�
 mame,karatblz.zip,karatblz.zip,D 斗神光辉,D 斗神光辉,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,kbash.zip,kbash.zip,M 猫王BASH,M 猫王BASH,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,killbld.zip,killbld.zip,A 傲剑狂刀,A 傲剑狂刀,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,knights.zip,knights.zip,Y 圆桌骑士,Y 圆桌骑士,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+mame,knights.zip,knights.zip,Y 圆桌骑士,Y 圆桌骑士,,,1,3,Arcade Italia MAME machine data: up to 3 simultaneous players; 3 player controls,双人游戏|多人游戏,已外部核实,最大3人同时游玩；Arcade Italia MAME machine data: up to 3 simultaneous players; 3 player controls。
 mame,kod.zip,kod.zip,L 龙王战士,L 龙王战士,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,kof2000.zip,kof2000.zip,Q 拳皇2000,Q 拳皇2000,,,,,,拳皇系列,待核实,缺少玩家人数资料
 mame,kof2001.zip,kof2001.zip,Q 拳皇2001,Q 拳皇2001,,,,,,拳皇系列,待核实,缺少玩家人数资料
@@ -2136,7 +2136,7 @@ mame,wofa.zip,wofa.zip,S 三国志2,S 三国志2,,,,,,,待核实,缺少玩家人
 mame,wofch.zip,wofch.zip,T 吞食天地 II - 赤壁之战,T 吞食天地 II - 赤壁之战,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,wwfmania.zip,wwfmania.zip,W WWF 疯狂摔跤,W WWF 疯狂摔跤,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,wwfwfest.zip,wwfwfest.zip,W WWF 狂热摔跤,W WWF 狂热摔跤,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,xmen.zip,xmen.zip,X X-MEN,X X-MEN,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+mame,xmen.zip,xmen.zip,X X-MEN,X X-MEN,,,1,4,MAME xmen.cpp identifies xmen parent as 4-player version; 6-player versions are separate xmen6p/xmen6pu sets,双人游戏|多人游戏,已外部核实,最大4人同时游玩；MAME xmen.cpp identifies xmen parent as 4-player version; 6-player versions are separate xmen6p/xmen6pu sets。
 mame,xmvsf.zip,xmvsf.zip,X X-MEN Vs. 街霸,X X-MEN Vs. 街霸,,,,,,街霸系列,待核实,缺少玩家人数资料
 mame,xymg.zip,xymg.zip,X 幸运满贯,X 幸运满贯,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 megacd,光明力量.chd,光明力量.chd,G - 光明力量,光明力量,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
