@@ -292,6 +292,7 @@ VR射手系列,3,2,model2;model3
 阿蕾莎系列,3,1,snes
 超级中国人世界系列,3,1,snes
 魔剑道系列,3,1,snes
+滚雷行动系列,3,2,megadrive;nes
 粒子战士系列,3,1,megadrive
 超越巅峰系列,3,1,snes
 恶魔少年系列,3,1,snes
@@ -405,7 +406,6 @@ Punch-Out系列,2,2,fbneo;snes
 一级方程式GP大赛系列,2,1,fbneo
 打砖块战斗台系列,2,1,fbneo
 曲吉鼠解谜系列,2,1,fbneo
-滚雷行动系列,2,1,megadrive
 格斗传承系列,2,1,n64
 病房系列,2,1,nds
 魔法汽泡系列,2,1,neogeo
@@ -421,6 +421,8 @@ Puzzle Link系列,2,1,ngpc
 枪下游魂系列,2,1,ps2
 舞王系列,2,1,psx
 钢铁骑士系列,2,1,snes
+细胞分裂系列,2,1,gba
+沙迦系列,2,1,nds
 NBA 2K系列,1,1,dreamcast
 变形金刚系列,1,1,fds
 侦探神宫寺三郎系列,1,1,gba
