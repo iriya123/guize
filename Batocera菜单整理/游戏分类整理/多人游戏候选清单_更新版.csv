@@ -1,0 +1,36 @@
+system,rom_path,filename,game_name,players_min,players_max,player_data_source,genre,classification_status,notes
+cps1,captcomm.zip,captcomm.zip,名将,1,4,原始gamelist元数据,Beat'em Up,初步识别,
+cps1,dino.zip,dino.zip,恐龙快打 / 恐龙新世纪,1,3,原始gamelist元数据,Beat'em Up,初步识别,
+cps1,knights.zip,knights.zip,圆桌骑士,1,3,原始gamelist元数据,Beat'em Up,初步识别,
+cps1,kod.zip,kod.zip,龙王战士,1,3,原始gamelist元数据,Fight / 2.5D,待核实,非明确对战格斗标签，不自动计入格斗游戏
+cps1,mbombrd.zip,mbombrd.zip,摔角霸王-最终之战,1,4,原始gamelist元数据,Sports / Wrestling,初步识别,
+cps1,mercs.zip,mercs.zip,战场之狼,1,3,原始gamelist元数据,Shooter / Run and Gun,初步识别,
+cps1,slammast.zip,slammast.zip,摔角霸王,1,4,原始gamelist元数据,Sports / Wrestling,初步识别,
+cps1,wof.zip,wof.zip,三国志2-赤壁之战 / 吞食天地2-赤壁之战,1,3,原始gamelist元数据,Beat'em Up,初步识别,
+cps1,wof3js.zip,wof3js.zip,三国志：火凤凰-三剑圣,1,3,原始gamelist元数据,Beat'em Up,初步识别,
+cps1,wofch.zip,wofch.zip,三国志：火凤凰 改,1,3,原始gamelist元数据,Beat'em Up,初步识别,
+cps1,wofhfh.zip,wofhfh.zip,三国志：火凤凰 H,1,3,原始gamelist元数据,Beat'em Up,初步识别,
+cps1,wofj.zip,wofj.zip,三国志：火凤凰 J,1,3,原始gamelist元数据,Beat'em Up,初步识别,
+cps2,armwar.zip,armwar.zip,装甲战士 / 机甲战士,1,3,原始gamelist元数据,Beat'em Up,初步识别,
+cps2,avsp.zip,avsp.zip,异形对铁血战士,1,3,原始gamelist元数据,Beat'em Up,初步识别,
+cps2,batcir.zip,batcir.zip,战斗回路,1,4,原始gamelist元数据,Beat'em Up,初步识别,
+cps2,ddsom.zip,ddsom.zip,龙与地下城2-暗黑秘影,1,4,原始gamelist元数据,Beat'em Up,初步识别,
+cps2,ddtod.zip,ddtod.zip,龙与地下城-毁灭之塔,1,4,原始gamelist元数据,Beat'em Up,初步识别,
+fbneo,FBNEO ACT/bucky.zip,bucky.zip,宇宙野兔,1,4,外部资料核实：Museum of the Game；MAME Arcade Italia（最多4人同时）,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME Arcade Italia亦列最多4人同时
+fbneo,FBNEO ACT/captcomm.zip,captcomm.zip,名将(世界版911202),1,4,外部资料核实：Museum of the Game（同时4人）,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine data确认4个玩家输入
+fbneo,FBNEO ACT/captcommc.zip,captcommc.zip,名将 中文版,1,4,外部资料核实：Captain Commando 同一游戏中文ROM变体；Museum of the Game（同时4人）,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。名将中文版本，基于同一Captain Commando游戏/ROM变体；沿用原作4人支持
+fbneo,FBNEO ACT/dino.zip,dino.zip,恐龙新世纪,1,3,外部资料核实：MobyGames（Arcade 1-3人）；GameFAQs（2或3人设定）,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多3人同时游玩。MobyGames：Arcade离线玩家1-3，支持合作；GameFAQs说明可设为2或3人
+fbneo,FBNEO ACT/simpsons.zip,simpsons.zip,辛普森一家,1,4,外部资料核实：Museum of the Game（标准4人柜；另有2人改装版）,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；不同改装柜存在2人版本，本条按标准4人版记录
+fbneo,FBNEO ACT/tmnt.zip,tmnt.zip,忍者神龟1,1,4,外部资料核实：Museum of the Game（同时4人）,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine资料确认4组玩家控制
+fbneo,名将 全屏攻击版/captcomm/captcomm.zip,captcomm.zip,Captain Commando (World),1,4,外部资料核实：Captain Commando 同一游戏ROM变体；Museum of the Game（同时4人）,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine data确认4个玩家输入
+fds,Big Challenge! Go! Go! Bowling (Japan).zip,Big Challenge! Go! Go! Bowling (Japan).zip,大挑战GoGo保龄球[DTZBLQ],1,4,原始gamelist元数据,Sports / Bowling,初步识别,
+fds,Exciting Billiard (Japan).zip,Exciting Billiard (Japan).zip,刺激桌球[CJZQ],1,4,原始gamelist元数据,Sports / Pool,初步识别,
+fds,Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan).zip,Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan).zip,兵蜂2:拯救辛纳蒙博士[BF2],1,3,原始gamelist元数据,Shooter,初步识别,
+fds,Professional Mahjong Gokuu (Japan).zip,Professional Mahjong Gokuu (Japan).zip,麻将悟空[MJWK],1,4,原始gamelist元数据,Asiatic board game / Mahjong,初步识别,
+mame,bucky.zip,bucky.zip,W 外星战将,1,4,外部资料核实：Museum of the Game；MAME Arcade Italia（最多4人同时）,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME Arcade Italia亦列最多4人同时
+mame,captcomm.zip,captcomm.zip,M 名将,1,4,外部资料核实：Museum of the Game（同时4人）,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine data确认4个玩家输入
+mame,dino.zip,dino.zip,K 恐龙快打,1,3,外部资料核实：MobyGames（Arcade 1-3人）；GameFAQs（2或3人设定）,,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多3人同时游玩。MobyGames：Arcade离线玩家1-3，支持合作；GameFAQs说明可设为2或3人
+mrboom,MrBoom.libretro,MrBoom.libretro,MrBoom,8,8,原始gamelist元数据,Action,初步识别,
+neogeo,lbowling.zip,lbowling.zip,保龄球联盟,1,4,原始gamelist元数据,Sports / Bowling,初步识别,
+prboom,doom1_shareware.wad,doom1_shareware.wad,Doom,1,4,原始gamelist元数据,Shooter / 1st person,初步识别,
+prboom,prboom.wad,prboom.wad,Doom,1,4,原始gamelist元数据,Shooter / 1st person,初步识别,
