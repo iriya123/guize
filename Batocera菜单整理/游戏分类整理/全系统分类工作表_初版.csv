@@ -115,7 +115,7 @@ dreamcast,DC/Capcom格斗合集.chd,Capcom格斗合集.chd,C - Capcom格斗合�
 dreamcast,DC/Marvel vs Capcom 2 超级漫画英雄对卡普空2.chd,Marvel vs Capcom 2 超级漫画英雄对卡普空2.chd,C - 超级漫画英雄VS卡普空2,超级漫画英雄VS卡普空2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 dreamcast,DC/NBA 2k2.chd,NBA 2k2.chd,N - NBA 2k2,NBA 2k2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 dreamcast,DC/NEO XYX.cdi,NEO XYX.cdi,N - NEO XYX,NEO XYX,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-dreamcast,DC/NEO格斗竞技场.chd,NEO格斗竞技场.chd,N - NEO格斗竞技场,NEO格斗竞技场,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+dreamcast,DC/NEO格斗竞技场.chd,NEO格斗竞技场.chd,N - NEO格斗竞技场,NEO格斗竞技场,Fighting / Versus,1-2,1,2,"Unofficial Atomiswave Archive: NeoGeo Battle Coliseum, fighting/tag fighter, 1–2 local versus players. https://atomiswave.info/games/neogeo-battle-coliseum/",格斗游戏|双人游戏,已外部核实,外部核实：《NEO格斗竞技场》是SNK跨作品联动的2对2组队对战格斗游戏，实际本地操控为1–2人；不因此归入拳皇系列。
 dreamcast,DC/VR战士3.chd,VR战士3.chd,V - VR战士3,VR战士3,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 dreamcast,DC/VR战警2.chd,VR战警2.chd,V - VR战警2,VR战警2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 dreamcast,DC/世嘉嘉嘉 汉化版.cdi,世嘉嘉嘉 汉化版.cdi,S - 世嘉嘉嘉 汉化版,世嘉嘉嘉 汉化版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -2733,7 +2733,7 @@ model2,doa.zip,doa.zip,D - doa,doa,,,,,,,待核实,缺少玩家人数资料；�
 model2,doaa.zip,doaa.zip,S - 死或生,死或生,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 model2,dynabb97.zip,dynabb97.zip,B - 爆裂棒球97,爆裂棒球97,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 model2,dynamcop.zip,dynamcop.zip,K - 快打刑事2,快打刑事2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-model2,fvipers.zip,fvipers.zip,G - 格斗之蛇1,格斗之蛇1,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+model2,fvipers.zip,fvipers.zip,G - 格斗之蛇1,格斗之蛇1,Fighting / Versus,1-2,1,2,"Arcade Italia MAME: Fighting Vipers, Fighter/Versus, up to 2 players. https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=fvipers&lang=en",格斗游戏|双人游戏,已外部核实,外部核实：明确3D对战格斗游戏，最多2人同时本地对战；不属于街霸或拳皇系列。
 model2,gunblade.zip,gunblade.zip,N - 纽约风暴,纽约风暴,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 model2,hotd.zip,hotd.zip,S - 死亡之屋1,死亡之屋1,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 model2,indy500.zip,indy500.zip,Y - 印第安纳500,印第安纳500,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -2746,7 +2746,7 @@ model2,pltkids.zip,pltkids.zip,F - 飞行小子,飞行小子,,,,,,,待核实,缺
 model2,rchase2.zip,rchase2.zip,T - 铁道逃生2,铁道逃生2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 model2,schamp.zip,schamp.zip,S - schamp,schamp,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 model2,segawski.zip,segawski.zip,S - 世嘉冲浪板大赛,世嘉冲浪板大赛,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-model2,sfight.zip,sfight.zip,S - 索尼克格斗,索尼克格斗,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+model2,sfight.zip,sfight.zip,S - 索尼克格斗,索尼克格斗,Fighting / Versus,1-2,1,2,"Arcade Italia MAME: Sonic the Fighters, Fighter/Versus, up to 2 players. https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=sfight&lang=en",格斗游戏|双人游戏,已外部核实,外部核实：《索尼克格斗》是世嘉索尼克角色的对战格斗游戏，最多2人同时本地对战；不属于街霸或拳皇系列。
 model2,sgt24h.zip,sgt24h.zip,C - 超级GT24小时赛,超级GT24小时赛,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 model2,skisuprg.zip,skisuprg.zip,S - 世嘉超级滑雪G,世嘉超级滑雪G,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 model2,skytargt.zip,skytargt.zip,T - 铁翼雄风,铁翼雄风,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -2764,7 +2764,7 @@ model3,bass.zip,bass.zip,H - 黑巴斯钓鱼,黑巴斯钓鱼,,,,,,,待核实,缺
 model3,dayto2pe.zip,dayto2pe.zip,M - 梦游美国2加强版,梦游美国2加强版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 model3,dirtdvls.zip,dirtdvls.zip,Y - 越野障碍赛,越野障碍赛,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 model3,eca.zip,eca.zip,F - 非常急救车,非常急救车,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-model3,fvipers2.zip,fvipers2.zip,G - 格斗之蛇2,格斗之蛇2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+model3,fvipers2.zip,fvipers2.zip,G - 格斗之蛇2,格斗之蛇2,Fighting / Versus,1-2,1,2,"Arcade Italia MAME: Fighting Vipers 2, Fighter/3D, up to 2 players. https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=fvipers2&lang=en",格斗游戏|双人游戏,已外部核实,外部核实：明确3D对战格斗游戏，最多2人同时本地对战；不属于街霸或拳皇系列。
 model3,harley.zip,harley.zip,H - 哈雷骑士,哈雷骑士,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 model3,lamachin.zip,lamachin.zip,L - 洛杉矶机枪手,洛杉矶机枪手,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 model3,lemans24.zip,lemans24.zip,L - 勒芒24小时耐力赛,勒芒24小时耐力赛,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -4008,7 +4008,7 @@ nes,FC/猫里奥1.zip,猫里奥1.zip,猫里奥1,猫里奥1,,,,,,,待核实,缺�
 nes,FC/猫里奥2.zip,猫里奥2.zip,猫里奥2,猫里奥2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 nes,FC/猫里奥3.zip,猫里奥3.zip,猫里奥3,猫里奥3,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 nes,FC/瓦强世界3.zip,瓦强世界3.zip,瓦强世界3 日版,瓦强世界3 日版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-nes,FC/瓦里奥之森.zip,瓦里奥之森.zip,瓦里奥之森 美版,瓦里奥之森 美版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+nes,FC/瓦里奥之森.zip,瓦里奥之森.zip,瓦里奥之森 美版,瓦里奥之森 美版,Puzzle / Matching,1-2,1,2,Nintendo Wario's Woods manual lists VS Battle (2 Player Mode); Nintendo UK lists simultaneous 1–2 players. https://www.thegameisafootarcade.com/wp-content/uploads/2017/03/Warios-Woods-Game-Manual.pdf https://www.nintendo.com/en-gb/Games/NES/Wario-s-Woods-820999.html,马里奥系列|双人游戏,已外部核实,外部核实：《瓦里奥之森》属于任天堂马里奥/瓦里奥系列作品；说明书有双人VS模式，任天堂页面标明同时1–2人。
 nes,FC/生化战士丹.zip,生化战士丹.zip,生化战士丹 美版原型版,生化战士丹 美版原型版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 nes,FC/电击作战.zip,电击作战.zip,电击作战 美版,电击作战 美版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 nes,FC/男孩和他的软泥.zip,男孩和他的软泥.zip,男孩和他的软泥 美版,男孩和他的软泥 美版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -5362,7 +5362,7 @@ snes,SFC/特技立体赛车.zip,特技立体赛车.zip,T - 特技立体赛车,�
 snes,SFC/狮子王.zip,狮子王.zip,S - 狮子王,狮子王,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 snes,SFC/王子外传.zip,王子外传.zip,W - 王子外传,王子外传,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 snes,SFC/瑜伽熊.zip,瑜伽熊.zip,Y - 瑜伽熊,瑜伽熊,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-snes,SFC/瓦里奥之森.zip,瓦里奥之森.zip,W - 瓦里奥之森,瓦里奥之森,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+snes,SFC/瓦里奥之森.zip,瓦里奥之森.zip,W - 瓦里奥之森,瓦里奥之森,Puzzle / Matching,1-2,1,2,GameFAQs SNES release data: local players 1–2; Nintendo Wario's Woods manual documents two-player VS mode. https://gamefaqs.gamespot.com/snes/588833-warios-woods/data https://www.thegameisafootarcade.com/wp-content/uploads/2017/03/Warios-Woods-Game-Manual.pdf,马里奥系列|双人游戏,已外部核实,外部核实：《瓦里奥之森》属于马里奥/瓦里奥系列；SNES版本本地支持1–2人，按双人本地对战模式归类。
 snes,SFC/电精.zip,电精.zip,D - 电精,电精,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 snes,SFC/电脑战机.zip,电脑战机.zip,D - 电脑战机,电脑战机,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 snes,SFC/白痴殿下总动员.zip,白痴殿下总动员.zip,B - 白痴殿下总动员,白痴殿下总动员,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
