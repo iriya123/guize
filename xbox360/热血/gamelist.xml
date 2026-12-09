@@ -113,8 +113,8 @@
 	</game>
 	<game>
 		<path>./FC hack/三国志2 霸王的大陆超级版.zip</path>
-		<name>三国志2 霸王的大陆超级版</name>
-		<desc>日文版，资源999</desc>
+		<name>三国志2 霸王的大陆 日版 资源999版</name>
+		<desc>修改说明（未实测）：日版、资源999。日文版，资源999</desc>
 		<image>./FC hack/media/三国志2 霸王的大陆超级版/boxFront.jpg</image>
 		<video>./FC hack/media/三国志2 霸王的大陆超级版/video.mp4</video>
 		<sortname>00843</sortname>
@@ -895,8 +895,8 @@
 	</game>
 	<game>
 		<path>./FC hack/天使之翼2汉化版.zip</path>
-		<name>天使之翼2 汉化版</name>
-		<desc>体力不减、经验共享，修改器已经完美，无需再修改，一人升级全队有效。</desc>
+		<name>天使之翼2 汉化体力不减版</name>
+		<desc>修改说明（未实测）：体力不减。体力不减、经验共享，修改器已经完美，无需再修改，一人升级全队有效。</desc>
 		<image>./FC hack/media/天使之翼2汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/天使之翼2汉化版/video.mp4</video>
 		<sortname>00547</sortname>
@@ -1127,8 +1127,8 @@
 	</game>
 	<game>
 		<path>./FC hack/忍者神龟格斗汉化版.zip</path>
-		<name>忍者神龟格斗 汉化版</name>
-		<desc>血量不减，时间不减，珠子无限。</desc>
+		<name>忍者神龟格斗 汉化锁血无限珠版</name>
+		<desc>修改说明（未实测）：锁血、无限珠。血量不减，时间不减，珠子无限。</desc>
 		<sortname>00826</sortname>
 		<image>./FC hack/media/忍者神龟格斗汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/忍者神龟格斗汉化版/video.mp4</video>
@@ -1264,8 +1264,8 @@
 	</game>
 	<game>
 		<path>./FC hack/怪鸭历险记2.zip</path>
-		<name>怪鸭历险记2</name>
-		<desc>同人hack版，全新的冒险</desc>
+		<name>怪鸭历险记2 同人改版</name>
+		<desc>修改说明（未实测）：同人改版。同人hack版，全新的冒险</desc>
 		<image>./FC hack/media/怪鸭历险记2/boxFront.jpg</image>
 		<video>./FC hack/media/怪鸭历险记2/video.mp4</video>
 		<sortname>00710</sortname>
@@ -1915,8 +1915,8 @@
 	</game>
 	<game>
 		<path>./FC hack/炸弹人1不死.zip</path>
-		<name>炸弹人1不死</name>
-		<desc>不会死，但状态不是最强。</desc>
+		<name>炸弹人1 不死版</name>
+		<desc>修改说明（未实测）：不死。不会死，但状态不是最强。</desc>
 		<image>./FC hack/media/炸弹人1不死/boxFront.jpg</image>
 		<video>./FC hack/media/炸弹人1不死/video.mp4</video>
 		<sortname>00915</sortname>
@@ -2051,8 +2051,8 @@
 	</game>
 	<game>
 		<path>./FC hack/特救指令美日综合.zip</path>
-		<name>特救指令美日综合</name>
-		<desc>综合了美版日版的关卡，是能玩全部关卡的完全版。</desc>
+		<name>特救指令 美日综合版</name>
+		<desc>修改说明（未实测）：美日综合。综合了美版日版的关卡，是能玩全部关卡的完全版。</desc>
 		<image>./FC hack/media/特救指令美日综合/boxFront.jpg</image>
 		<video>./FC hack/media/特救指令美日综合/video.mp4</video>
 		<sortname>00535</sortname>
@@ -2197,8 +2197,8 @@
 	</game>
 	<game>
 		<path>./FC hack/绿色兵团汉化版.zip</path>
-		<name>绿色兵团 汉化版</name>
-		<desc>无限金身，子弹无限。</desc>
+		<name>绿色兵团 汉化金身无限弹版</name>
+		<desc>修改说明（未实测）：金身无限弹。无限金身，子弹无限。</desc>
 		<sortname>00763</sortname>
 		<image>./FC hack/media/绿色兵团汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/绿色兵团汉化版/video.mp4</video>
@@ -2310,8 +2310,8 @@
 	</game>
 	<game>
 		<path>./FC hack/花式撞球汉化版.zip</path>
-		<name>花式撞球 汉化版</name>
-		<desc>无限杆</desc>
+		<name>花式撞球 汉化无限杆版</name>
+		<desc>修改说明（未实测）：无限杆。无限杆</desc>
 		<sortname>00064</sortname>
 		<image>./FC hack/media/花式撞球汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/花式撞球汉化版/video.mp4</video>
@@ -2326,8 +2326,8 @@
 	</game>
 	<game>
 		<path>./FC hack/荆珂新传.zip</path>
-		<name>荆珂新传</name>
-		<desc>不遇敌</desc>
+		<name>荆珂新传 不遇敌版</name>
+		<desc>修改说明（未实测）：不遇敌。不遇敌</desc>
 		<image>./FC hack/media/荆珂新传/boxFront.jpg</image>
 		<video>./FC hack/media/荆珂新传/video.mp4</video>
 		<sortname>00254</sortname>
@@ -2572,8 +2572,8 @@
 	</game>
 	<game>
 		<path>./FC hack/超级马里奥水管工汉化版.zip</path>
-		<name>超级马里奥水管工汉化版 生命不减</name>
-		<desc>Pow不减、生命不减、时间不减，无敌效果有卡关Bug，因此放弃。</desc>
+		<name>超级马里奥水管工 汉化多项不减版</name>
+		<desc>修改说明（未实测）：多项不减。Pow不减、生命不减、时间不减，无敌效果有卡关Bug，因此放弃。</desc>
 		<sortname>00120</sortname>
 		<image>./FC hack/media/超级马里奥水管工汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/超级马里奥水管工汉化版/video.mp4</video>
@@ -2612,8 +2612,8 @@
 	</game>
 	<game>
 		<path>./FC hack/转转乐园.zip</path>
-		<name>转转乐园</name>
-		<desc>命数无限</desc>
+		<name>转转乐园 无限命版</name>
+		<desc>修改说明（未实测）：无限命。命数无限</desc>
 		<image>./FC hack/media/转转乐园/boxFront.jpg</image>
 		<video>./FC hack/media/转转乐园/video.mp4</video>
 		<sortname>00683</sortname>
@@ -2644,8 +2644,8 @@
 	</game>
 	<game>
 		<path>./FC hack/重装机兵 超级加强版.zip</path>
-		<name>重装机兵 超级加强版</name>
-		<desc>能力全满，商店最强武器全开，特殊炮弹全开，怪变强。</desc>
+		<name>重装机兵 全能力强化版</name>
+		<desc>修改说明（未实测）：全能力强化。能力全满，商店最强武器全开，特殊炮弹全开，怪变强。</desc>
 		<image>./FC hack/media/重装机兵 超级加强版/boxFront.jpg</image>
 		<video>./FC hack/media/重装机兵 超级加强版/video.mp4</video>
 		<sortname>00925</sortname>
@@ -2856,8 +2856,8 @@
 	</game>
 	<game>
 		<path>./FC hack/魂斗罗1红隼的复仇.zip</path>
-		<name>魂斗罗1红隼的复仇</name>
-		<desc>红隼的复仇，是国外HACK大神Trax制作的FC初代魂斗罗超强改版，游戏的难度非常之大，每关的关卡的长度最少是原版的3倍，敌方的子弹速度变快，尤其是坦克，调整炮头的速度非常之快，在第1关和第3关让人防不胜防。特点：1、每一关的长度增长了接近3倍；2、小兵发射子弹速度加快，每次发射子弹数量增加；3、路上有很多突然飞出的炸弹，要特别小心；4、boss难度略有增加，某些关卡boss攻击有先后顺序的要求，否则攻击无效；5、小兵发射子弹的范围变大，玩家躲避的空间变小 6、游戏奖励人命的分数更加合理了，一般过一关可以奖励两条命。</desc>
+		<name>魂斗罗1 红隼的复仇 难度魔改版</name>
+		<desc>修改说明（未实测）：难度魔改。红隼的复仇，是国外HACK大神Trax制作的FC初代魂斗罗超强改版，游戏的难度非常之大，每关的关卡的长度最少是原版的3倍，敌方的子弹速度变快，尤其是坦克，调整炮头的速度非常之快，在第1关和第3关让人防不胜防。特点：1、每一关的长度增长了接近3倍；2、小兵发射子弹速度加快，每次发射子弹数量增加；3、路上有很多突然飞出的炸弹，要特别小心；4、boss难度略有增加，某些关卡boss攻击有先后顺序的要求，否则攻击无效；5、小兵发射子弹的范围变大，玩家躲避的空间变小 6、游戏奖励人命的分数更加合理了，一般过一关可以奖励两条命。</desc>
 		<image>./FC hack/media/魂斗罗1红隼的复仇/boxFront.jpg</image>
 		<video>./FC hack/media/魂斗罗1红隼的复仇/video.mp4</video>
 		<sortname>00720</sortname>
@@ -2942,8 +2942,8 @@
 	</game>
 	<game>
 		<path>./FC hack/魔神英雄传汉化版.zip</path>
-		<name>魔神英雄传 汉化版</name>
-		<desc>一战快速升级，金钱最大。</desc>
+		<name>魔神英雄传 汉化快速升级版</name>
+		<desc>修改说明（未实测）：快速升级。一战快速升级，金钱最大。</desc>
 		<image>./FC hack/media/魔神英雄传汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/魔神英雄传汉化版/video.mp4</video>
 		<sortname>00394</sortname>
@@ -3046,8 +3046,8 @@
 	</game>
 	<game>
 		<path>./FC hack/龙珠Z外传.zip</path>
-		<name>龙珠Z外传</name>
-		<desc>训练简化，气功波出手必中，木板气力最大，初始7牌，逃跑必成功。</desc>
+		<name>龙珠Z外传 气功必中版</name>
+		<desc>修改说明（未实测）：气功必中。训练简化，气功波出手必中，木板气力最大，初始7牌，逃跑必成功。</desc>
 		<image>./FC hack/media/龙珠Z外传/boxFront.jpg</image>
 		<video>./FC hack/media/龙珠Z外传/video.mp4</video>
 		<sortname>00091</sortname>
