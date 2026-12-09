@@ -2782,7 +2782,7 @@ model3,von2.zip,von2.zip,D - 电脑战机2,电脑战机2,,,,,,,待核实,缺少�
 model3,vs2.zip,vs2.zip,V - VR射手2,VR射手2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 model3,vs298.zip,vs298.zip,V - VR射手2(98版),VR射手2(98版),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mrboom,MrBoom.libretro,MrBoom.libretro,MrBoom,MrBoom,Action,8,8,8,,双人游戏|多人游戏,初步识别,
-n64,007黄金眼.v64,007黄金眼.v64,0 - 007黄金眼,0 - 007黄金眼,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+n64,007黄金眼.v64,007黄金眼.v64,0 - 007黄金眼,0 - 007黄金眼,Shooter / First-person,1-4,1,4,"GoldenEye 007 instruction booklet, Multiplayer Game: explicitly states up to four players; lists free-for-all and team scenarios. https://www.videogamemanual.com/n64/GoldenEye%20007%20%28USA%29.pdf",双人游戏|多人游戏,已外部核实,外部核实：最多4人同时本地游玩；依据见players_source。
 n64,1080度滑雪.n64,1080度滑雪.n64,1 - 1080度滑雪,1 - 1080度滑雪,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,F1国际赛车大奖赛.n64,F1国际赛车大奖赛.n64,F - F1国际赛车大奖赛,F1国际赛车大奖赛,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,不可思议的迷宫 风来的西林2 鬼袭来!西林城!.n64,不可思议的迷宫 风来的西林2 鬼袭来!西林城!.n64,B - 不可思议的迷宫 风来的西林2,不可思议的迷宫 风来的西林2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -2810,7 +2810,7 @@ n64,星球大战 侠盗中队.n64,星球大战 侠盗中队.n64,X - 星球大战
 n64,星际争霸64.n64,星际争霸64.n64,X - 星际争霸64,星际争霸64,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,星际战士 失落的地球.n64,星际战士 失落的地球.n64,X - 星际战士 失落的地球,星际战士 失落的地球,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,星际火狐64.z64,星际火狐64.z64,X - 星际火狐64,星际火狐64,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-n64,未来赛车 F-Zero X.z64,未来赛车 F-Zero X.z64,W - 未来赛车 F-Zero X,未来赛车 F-Zero X,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+n64,未来赛车 F-Zero X.z64,未来赛车 F-Zero X.z64,W - 未来赛车 F-Zero X,未来赛车 F-Zero X,Racing / Futuristic,1-4,1,4,"Nintendo official F-Zero X N64 manual: requires 2, 3 or 4 controllers for 2P/3P/4P modes; VS Battle section documents 3P and 4P. https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_FZeroX_EN.pdf",双人游戏|多人游戏,已外部核实,外部核实：最多4人同时本地游玩；依据见players_source。
 n64,松鼠库克倒霉的一天.n64,松鼠库克倒霉的一天.n64,S - 松鼠库克倒霉的一天,松鼠库克倒霉的一天,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,格斗传承1.n64,格斗传承1.n64,G - 格斗传承1,格斗传承1,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,格斗传承2.n64,格斗传承2.n64,G - 格斗传承2,格斗传承2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -2848,7 +2848,7 @@ n64,雷电战机3D.n64,雷电战机3D.n64,L - 雷电战机3D,雷电战机3D,,,,,
 n64,飞行俱乐部64.n64,飞行俱乐部64.n64,F - 飞行俱乐部64,飞行俱乐部64,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 n64,马里奥医生64.z64,马里奥医生64.z64,M - 马里奥医生64,马里奥医生64,Puzzle,1-4,1,4,"Dr. Mario 64 instruction manual: Multiplayer supports up to four players, including 4P Vs. and Team Battle. https://www.videogamemanual.com/n64/Dr.%20Mario%2064%20%28USA%29.pdf",马里奥系列|双人游戏|多人游戏,已外部核实,说明书明确列出最多4人多人模式，包括4P对战及团队战；计入双人和3人以上多人标签。
 n64,马里奥派对64.v64,马里奥派对64.v64,M - 马里奥派对64,马里奥派对64,Party / Board Game,1-4,1,4,"Nintendo UK: simultaneous multiplayer, 1–4 players. https://www.nintendo.com/en-gb/Games/Nintendo-64/Mario-Party-269569.html",马里奥系列|双人游戏|多人游戏,已外部核实,任天堂官方资料确认：同时游玩1–4人；马里奥系列作品，计入双人及3人以上多人标签。
-n64,马里奥网球64.n64,马里奥网球64.n64,M - 马里奥网球64,马里奥网球64,,,,,,马里奥系列,待核实,缺少玩家人数资料
+n64,马里奥网球64.n64,马里奥网球64.n64,M - 马里奥网球64,马里奥网球64,Sports / Tennis,1-4,1,4,Nintendo official Mario Tennis N64 manual: Exhibition supports 1–4 players and includes doubles (two-on-two). https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_MarioTennis_EN.pdf,马里奥系列|双人游戏|多人游戏,已外部核实,外部核实：最多4人同时本地游玩；依据见players_source。
 n64,马里奥赛车64.z64,马里奥赛车64.z64,M - 马里奥赛车64,马里奥赛车64,Racing / Kart,1-4,1,4,Nintendo official N64 manual: VS supports 2–4 simultaneous players. https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_MarioKart64_EN.pdf,马里奥系列|双人游戏|多人游戏,已外部核实,任天堂官方说明书确认VS模式支持2、3或4人同时比赛；马里奥系列，计入双人及多人标签。
 n64,马里奥高尔夫64.n64,马里奥高尔夫64.n64,M - 马里奥高尔夫64,马里奥高尔夫64,,,,,,马里奥系列,待核实,缺少玩家人数资料
 n64,魔法米老鼠俄罗斯方块.n64,魔法米老鼠俄罗斯方块.n64,M - 魔法米老鼠俄罗斯方块,魔法米老鼠俄罗斯方块,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
