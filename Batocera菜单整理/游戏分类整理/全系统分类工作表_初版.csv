@@ -56,7 +56,7 @@ cps1,unsquad.zip,unsquad.zip,Z - 战区88,战区88,Shoot'em up / Horizontal,1-2,
 cps1,varth.zip,varth.zip,W - 威虎战机,威虎战机,Shoot'em up / Vertical,1-2,1,2,,双人游戏,初步识别,
 cps1,willow.zip,willow.zip,W - 威洛之旅,威洛之旅,Platform / Shooter Scrolling,1-2,1,2,,双人游戏,初步识别,
 cps1,wof.zip,wof.zip,S - 三国志2-赤壁之战 / 吞食天地2-赤壁之战,三国志2-赤壁之战 / 吞食天地2-赤壁之战,Beat'em Up,1-3,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=wof&lang=en,双人游戏|多人游戏,已外部核实,Arcade Italia MAME：最多3人同时（2-3 concurrents）。
-cps1,wof3js.zip,wof3js.zip,S - 三国志：火凤凰-三剑圣,三国志：火凤凰-三剑圣,Beat'em Up,1-3,1,3,,双人游戏|多人游戏,初步识别,
+cps1,wof3js.zip,wof3js.zip,S - 三国志：火凤凰-三剑圣,三国志：火凤凰-三剑圣,Beat'em Up,,,,,,待核实,已确认是1997年bootleg《Three Sword Masters / San Jian Sheng》，父ROM为wof；目前只找到ROM身份与父子关系资料，未找到该改版可支持同时游玩人数的可靠证据。不得直接继承父版1–3人规格，暂不标双人/多人。
 cps1,wofch.zip,wofch.zip,S - 三国志：火凤凰 改,三国志：火凤凰 改,Beat'em Up,1-2,1,2,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=wofch&lang=en,双人游戏,已外部核实,Arcade Italia MAME将CPS Changer家用版单独列为最多2人同时；不能沿用街机父版3人数据，移除多人游戏标签。
 cps1,wofhfh.zip,wofhfh.zip,S - 三国志：火凤凰 H,三国志：火凤凰 H,Beat'em Up,1-3,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=wofhfh&lang=en,双人游戏|多人游戏,已外部核实,Arcade Italia MAME：该中国bootleg明确为wof的克隆，最多3人同时（2-3 concurrents）。
 cps1,wofj.zip,wofj.zip,S - 三国志：火凤凰 J,三国志：火凤凰 J,Beat'em Up,1-3,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=wofj&lang=en,双人游戏|多人游戏,已外部核实,Arcade Italia MAME：最多3人同时（2-3 concurrents）；该日版为wof父ROM的官方克隆版本。
