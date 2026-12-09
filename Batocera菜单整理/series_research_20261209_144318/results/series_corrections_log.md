@@ -104,3 +104,9 @@
 本轮继续从未匹配记录中提取具有明确编号关系的作品，新增 69 条候选关联，涉及 69 个ROM路径。重点包括滚雷行动、Puzzle Link、病房（Dementium）、枪下游魂、地底探险、眼镜蛇特种部队、超级中国人、公路之星、超越巅峰、SD英雄大战、魔法汽泡等；另外保留若干街机编号作品待抽检。对无法可靠确认系列关系的相似编号标题仍不做自动归类。
 
 所有新增均标记为待抽检；没有提升为已确认，也没有改动设备文件。
+
+## 第十一轮：跨平台补齐已知系列条目（2026-12-09）
+
+新增 5 条关联，涉及 5 个ROM路径：GBA《细胞分裂》《细胞分裂：明日潘多拉》归入细胞分裂系列；NDS《沙迦2》《沙迦3》归入沙迦系列；NES《滚雷行动》补入滚雷行动系列，与MD的2、3代形成同系列跨平台集合。滚雷行动2/3的续作关系参考 StrategyWiki（https://strategywiki.org/wiki/Rolling_Thunder_2）及世嘉MD mini 2官方说明书（https://www.sega.jp/genesismini2/jp/assets/manual/pdf/JP_Rolling-Thunder-2.pdf）；Puzzle Link 2与前作的直接续作关系参考游戏资料（https://en.wikipedia.org/wiki/Puzzle_Link_2）。
+
+新增条目全部保持待抽检，不提升为已确认。
