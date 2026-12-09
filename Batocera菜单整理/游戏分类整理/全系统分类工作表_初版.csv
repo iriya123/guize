@@ -977,7 +977,7 @@ fbneo,FBNEO FTG/fghthist.7z,fghthist.7z,Fighter's History (US),Fighter's History
 fbneo,FBNEO FTG/fightfev.zip,fightfev.zip,K - 狂热格斗(第1套),狂热格斗(第1套),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/finalb.zip,finalb.zip,Z - 最终打击,最终打击,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/fjbuster.zip,fjbuster.zip,M - 幕府快打,幕府快打,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO FTG/galaxyfg.zip,galaxyfg.zip,Y - 银河快打-星系格斗,银河快打-星系格斗,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO FTG/galaxyfg.zip,galaxyfg.zip,Y - 银河快打-星系格斗,银河快打-星系格斗,Fight / Versus,1-2,1,2,"Arcade Italia MAME database: Galaxy Fight - Universal Warriors, Fighter / Versus, up to 2 simultaneous players. https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=galaxyfg",格斗游戏|双人游戏,已外部核实,"外部核实：银河快打-星系格斗属于一对一对战格斗；本地同时支持1–2人。Arcade Italia MAME database: Galaxy Fight - Universal Warriors, Fighter / Versus, up to 2 simultaneous players. https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=galaxyfg"
 fbneo,FBNEO FTG/garou.zip,garou.zip,E - 饿狼-狼之烙印(NGM-2530),饿狼-狼之烙印(NGM-2530),Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
 fbneo,FBNEO FTG/godzilla.zip,godzilla.zip,G - 哥斯拉,哥斯拉,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/gowcaizr.zip,gowcaizr.zip,C - 超人学园钢帝王,超人学园钢帝王,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -3261,7 +3261,7 @@ neogeocd,神凰拳.chd,神凰拳.chd,S - 神凰拳,神凰拳,,,,,,,待核实,缺
 neogeocd,视觉战机.chd,视觉战机.chd,S - 视觉战机,视觉战机,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 neogeocd,谍报飞龙.chd,谍报飞龙.chd,D - 谍报飞龙,谍报飞龙,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 neogeocd,超铁战机.chd,超铁战机.chd,C - 超铁战机,超铁战机,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-neogeocd,银河快打.chd,银河快打.chd,Y - 银河快打,银河快打,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+neogeocd,银河快打.chd,银河快打.chd,Y - 银河快打,银河快打,Fight / Versus,1-2,1,2,"GameFAQs: Galaxy Fight, 2D fighting, local players 1–2; Arcade Italia identifies Fighter / Versus, up to 2 simultaneous. https://gamefaqs.gamespot.com/arcade/583735-galaxy-fight-universal-warriors/data https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=galaxyfg",格斗游戏|双人游戏,已外部核实,"外部核实：银河快打属于一对一对战格斗；本地同时支持1–2人。GameFAQs: Galaxy Fight, 2D fighting, local players 1–2; Arcade Italia identifies Fighter / Versus, up to 2 simultaneous. https://gamefaqs.gamespot.com/arcade/583735-galaxy-fight-universal-warriors/data https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=galaxyfg"
 neogeocd,霸王忍法帖.chd,霸王忍法帖.chd,B - 霸王忍法帖,霸王忍法帖,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 neogeocd,风云默示录.chd,风云默示录.chd,F - 风云默示录,风云默示录,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 neogeocd,饿狼传说 I.chd,饿狼传说 I.chd,E - 饿狼传说 I,饿狼传说 I,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -4756,7 +4756,7 @@ snes,SFC hack/南国少年.zip,南国少年.zip,N - 南国少年,南国少年,,,
 snes,SFC hack/卡通天蚕变.zip,卡通天蚕变.zip,K - 卡通天蚕变,卡通天蚕变,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 snes,SFC hack/原始人大进击.zip,原始人大进击.zip,Y - 原始人大进击,原始人大进击,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 snes,SFC hack/双截龙归来.zip,双截龙归来.zip,S - 双截龙归来(超级双截龙),双截龙归来(超级双截龙),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-snes,SFC hack/双截龙格斗.zip,双截龙格斗.zip,S - 双截龙格斗,双截龙格斗,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+snes,SFC hack/双截龙格斗.zip,双截龙格斗.zip,S - 双截龙格斗,双截龙格斗,Fighting / Versus,1-2,1,2,SNES original manual: VS Battle mode is for two players. https://www.videogamemanual.com/snes/Double%20Dragon%20V%20-%20The%20Shadow%20Falls%20%28USA%29.pdf,格斗游戏|双人游戏,已外部核实,外部核实：双截龙格斗（Double Dragon V: The Shadow Falls）属于一对一对战格斗；本地同时支持1–2人。SNES original manual: VS Battle mode is for two players. https://www.videogamemanual.com/snes/Double%20Dragon%20V%20-%20The%20Shadow%20Falls%20%28USA%29.pdf
 snes,SFC hack/变相怪杰.zip,变相怪杰.zip,B - 变相怪杰,变相怪杰,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 snes,SFC hack/古城救美.zip,古城救美.zip,G - 古城救美,古城救美,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 snes,SFC hack/史莱姆大冒险.zip,史莱姆大冒险.zip,S - 史莱姆大冒险,史莱姆大冒险,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
