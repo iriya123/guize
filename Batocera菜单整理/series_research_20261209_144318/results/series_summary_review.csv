@@ -32,7 +32,6 @@ series,game_count,platform_count,platforms
 俄罗斯方块系列,19,9,dreamcast;fbneo;mame;megadrive;n64;naomi;nds;nes;wii
 龙虎之拳系列,19,7,fbneo;mame;megadrive;neogeo;neogeocd;openbor;snes
 冒险岛系列,19,3,nes;pcengine;snes
-异形系列,19,6,fbneo;fds;mame;megadrive;nes;snes
 雷电系列,18,10,fbneo;mame;megadrive;n64;nes;pcengine;pcenginecd;ps2;psx;snes
 重装机兵系列,18,5,gba;nds;nes;ps2;snes
 蝙蝠侠系列,17,5,fbneo;megacd;megadrive;nes;snes
@@ -141,6 +140,7 @@ PC原人系列,5,3,gamecube;pcengine;pcenginecd
 海豚历险记系列,5,3,megacd;megadrive;sega32x
 火箭骑士系列,5,2,megadrive;snes
 钟楼系列,5,3,ps2;psx;snes
+异形系列,5,4,fbneo;megadrive;nes;snes
 恐龙战队系列,5,3,megadrive;nes;snes
 龙与地下城系列,4,2,cps2;fbneo
 吃豆人系列,4,4,gba;nes;ngpc;pcengine
