@@ -37,7 +37,7 @@ cps1,knights.zip,knights.zip,Y - 圆桌骑士,圆桌骑士,Beat'em Up,1-3,1,3,ht
 cps1,kod.zip,kod.zip,L - 龙王战士,龙王战士,Fight / 2.5D,1-3,1,3,https://www.left4rcade.com/games.html,双人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多3名玩家；多人分类仅在支持3人及以上同时游玩时加入。
 cps1,mbombrd.zip,mbombrd.zip,S - 摔角霸王-最终之战,摔角霸王-最终之战,Sports / Wrestling,1-4,1,4,"https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=mbombrd&lang=en；Arcade Italia MAME资料列最多4人同时游玩（solo, 2-4 concurrents）；Museum of the Game MAME machine data列4组玩家控制输入。该作属摔角运动，不归普通对战格斗。",双人游戏|多人游戏,已外部核实,"Arcade Italia MAME资料列最多4人同时游玩（solo, 2-4 concurrents）；Museum of the Game MAME machine data列4组玩家控制输入。该作属摔角运动，不归普通对战格斗。"
 cps1,megaman.zip,megaman.zip,L - 洛克人大战-力量之战,洛克人大战-力量之战,Fight / Co-op,1-2,1,2,,双人游戏,待核实,非明确对战格斗标签，不自动计入格斗游戏
-cps1,mercs.zip,mercs.zip,Z - 战场之狼,战场之狼,Shooter / Run and Gun,1-3,1,3,,双人游戏|多人游戏,初步识别,
+cps1,mercs.zip,mercs.zip,Z - 战场之狼,战场之狼,Shooter / Run and Gun,1-3,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=mercs&lang=en,双人游戏|多人游戏,已外部核实,Arcade Italia MAME资料明确最多3人同时游玩（3 concurrents），已按同时人数口径核实。
 cps1,msword.zip,msword.zip,M - 魔法之剑-英雄幻想,魔法之剑-英雄幻想,Platform / Fighter Scrolling,1-2,1,2,,双人游戏,初步识别,
 cps1,mtwins.zip,mtwins.zip,S - 双麒儿,双麒儿,Platform / Fighter Scrolling,1-2,1,2,,双人游戏,初步识别,
 cps1,nemo.zip,nemo.zip,M - 梦境冒险 / 尼莫,梦境冒险 / 尼莫,Platform / Fighter Scrolling,1-2,1,2,,双人游戏,初步识别,
@@ -62,14 +62,14 @@ cps1,wofhfh.zip,wofhfh.zip,S - 三国志：火凤凰 H,三国志：火凤凰 H,B
 cps1,wofj.zip,wofj.zip,S - 三国志：火凤凰 J,三国志：火凤凰 J,Beat'em Up,1-3,1,3,,双人游戏|多人游戏,初步识别,
 cps2,1944.zip,1944.zip,1 - 1944-空翻大师,1 - 1944-空翻大师,Shoot'em up / Vertical,1-2,1,2,,双人游戏,初步识别,
 cps2,19xx.zip,19xx.zip,1 - 19XX-命运否决战,1 - 19XX-命运否决战,Shoot'em up / Vertical,1-2,1,2,,双人游戏,初步识别,
-cps2,armwar.zip,armwar.zip,Z - 装甲战士 / 机甲战士,装甲战士 / 机甲战士,Beat'em Up,1-3,1,3,https://www.left4rcade.com/games.html,双人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多3名玩家；多人分类仅在支持3人及以上同时游玩时加入。
-cps2,avsp.zip,avsp.zip,Y - 异形对铁血战士,异形对铁血战士,Beat'em Up,1-3,1,3,,双人游戏|多人游戏,初步识别,
+cps2,armwar.zip,armwar.zip,Z - 装甲战士 / 机甲战士,装甲战士 / 机甲战士,Beat'em Up,1-3,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=armwar&lang=en,双人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多3名玩家；多人分类仅在支持3人及以上同时游玩时加入。；Arcade Italia MAME资料明确最多3人同时游玩（3 concurrents），已按同时人数口径核实。
+cps2,avsp.zip,avsp.zip,Y - 异形对铁血战士,异形对铁血战士,Beat'em Up,1-3,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=avsp&lang=en,双人游戏|多人游戏,已外部核实,Arcade Italia MAME资料明确最多3人同时游玩（3 concurrents），已按同时人数口径核实。
 cps2,avspirit.zip,avspirit.zip,,,,,,,,,待核实,缺少对应gamelist元数据；缺少玩家人数资料；缺少genre，游戏类型需核实
-cps2,batcir.zip,batcir.zip,Z - 战斗回路,战斗回路,Beat'em Up,1-4,1,4,https://www.left4rcade.com/games.html,双人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。
+cps2,batcir.zip,batcir.zip,Z - 战斗回路,战斗回路,Beat'em Up,1-4,1,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=batcir&lang=en,双人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。；Arcade Italia MAME资料明确最多4人同时游玩（4 concurrents），已按同时人数口径核实。
 cps2,choko.zip,choko.zip,Z - 长江,长江,Puzzle-Game / Equalize,1,1,1,,,初步识别,
 cps2,csclub.zip,csclub.zip,K - 卡普空运动俱乐部,卡普空运动俱乐部,Sports / Multisports,1-2,1,2,,双人游戏,初步识别,
 cps2,cybots.zip,cybots.zip,J - 机甲战士-全金属狂潮,机甲战士-全金属狂潮,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
-cps2,ddsom.zip,ddsom.zip,L - 龙与地下城2-暗黑秘影,龙与地下城2-暗黑秘影,Beat'em Up,1-4,1,4,https://www.left4rcade.com/games.html,双人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。
+cps2,ddsom.zip,ddsom.zip,L - 龙与地下城2-暗黑秘影,龙与地下城2-暗黑秘影,Beat'em Up,1-4,1,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=ddsom&lang=en,双人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。；Arcade Italia MAME资料明确最多4人同时游玩（4 concurrents），已按同时人数口径核实。
 cps2,ddtod.zip,ddtod.zip,L - 龙与地下城-毁灭之塔,龙与地下城-毁灭之塔,Beat'em Up,1-4,1,4,,双人游戏|多人游戏,初步识别,
 cps2,dimahoo.zip,dimahoo.zip,M - 魔法大作战,魔法大作战,Shoot'em up / Vertical,1-2,1,2,,双人游戏,初步识别,
 cps2,dstlk.zip,dstlk.zip,E - 恶魔战士-午夜战士,恶魔战士-午夜战士,Fight / Versus,1-2,1,2,,格斗游戏|双人游戏,初步识别,
@@ -2781,7 +2781,7 @@ model3,vf3.zip,vf3.zip,V - VR战士3,VR战士3,,,,,,,待核实,缺少玩家人�
 model3,von2.zip,von2.zip,D - 电脑战机2,电脑战机2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 model3,vs2.zip,vs2.zip,V - VR射手2,VR射手2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 model3,vs298.zip,vs298.zip,V - VR射手2(98版),VR射手2(98版),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mrboom,MrBoom.libretro,MrBoom.libretro,MrBoom,MrBoom,Action,8,8,8,,双人游戏|多人游戏,初步识别,
+mrboom,MrBoom.libretro,MrBoom.libretro,MrBoom,MrBoom,Action,8,8,8,https://docs.libretro.com/library/mr_boom/,双人游戏|多人游戏,已外部核实,Libretro官方核心文档明确：Mr.Boom最多支持8名玩家；游戏为Bomberman对战，最多8人同场参与。
 n64,007黄金眼.v64,007黄金眼.v64,0 - 007黄金眼,0 - 007黄金眼,Shooter / First-person,1-4,1,4,"GoldenEye 007 instruction booklet, Multiplayer Game: explicitly states up to four players; lists free-for-all and team scenarios. https://www.videogamemanual.com/n64/GoldenEye%20007%20%28USA%29.pdf",双人游戏|多人游戏,已外部核实,外部核实：最多4人同时本地游玩；依据见players_source。
 n64,1080度滑雪.n64,1080度滑雪.n64,1 - 1080度滑雪,1 - 1080度滑雪,Sports / Snowboarding,1-2,1,2,任天堂官方说明书2P VS章节：需要两个控制器，双方在分屏中同时进行比赛。 https://www.videogamemanual.com/n64/1080%20Snowboarding%20%28USA%29.pdf,双人游戏,已外部核实,最多2人同时本地游玩。
 n64,F1国际赛车大奖赛.n64,F1国际赛车大奖赛.n64,F - F1国际赛车大奖赛,F1国际赛车大奖赛,Racing / Formula One,1-2,1,2,游戏模式资料明确有2 Player split-screen racing；两名玩家同时进行分屏比赛。 https://gamefaqs.gamespot.com/n64/197275-f-1-world-grand-prix/faqs/13738,双人游戏,已外部核实,最多2人同时本地游玩。
