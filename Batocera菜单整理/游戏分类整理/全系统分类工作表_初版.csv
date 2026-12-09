@@ -219,13 +219,13 @@ fbneo,FBNEO ACT/hardhead.zip,hardhead.zip,T - 铁头小子1,铁头小子1,,,,,,,
 fbneo,FBNEO ACT/hcastle.zip,hcastle.zip,E - 恶魔城,恶魔城,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/hharry.zip,hharry.zip,D - 大工之源先生-部乱目町骚动记,大工之源先生-部乱目町骚动记,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/hook.zip,hook.zip,T - 铁钩船长,铁钩船长,,,1,4,外部资料核实：Museum of the Game：同时4人；MAME机器资料列出4组玩家控制,双人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME机器资料列出4组玩家控制
-fbneo,FBNEO ACT/hookj.zip,hookj.zip,T - 铁钩船长日版,铁钩船长日版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO ACT/hookj.zip,hookj.zip,T - 铁钩船长日版,铁钩船长日版,,,1,4,Museum of the Game MAME machine data: Hook Japan has 4 player controls; ROM Of hook.,双人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；外部核实：Museum of the Game MAME machine data: Hook Japan has 4 player controls; ROM Of hook.
 fbneo,FBNEO ACT/karatblz.zip,karatblz.zip,D - 斗神光辉,斗神光辉,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/karnov.zip,karnov.zip,K - 卡洛夫,卡洛夫,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/kbash.zip,kbash.zip,K - kbash,kbash,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/kengo.zip,kengo.zip,J - 剑豪,剑豪,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/knights.zip,knights.zip,Y - 圆桌骑士(世界版911127),圆桌骑士(世界版911127),,,1,3,Arcade Italia MAME machine data: up to 3 simultaneous players; 3 player controls,双人游戏|多人游戏,已外部核实,最大3人同时游玩；Arcade Italia MAME machine data: up to 3 simultaneous players; 3 player controls。
-fbneo,FBNEO ACT/knightsc.zip,knightsc.zip,Y - 圆桌骑士 中文版,圆桌骑士 中文版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO ACT/knightsc.zip,knightsc.zip,Y - 圆桌骑士 中文版,圆桌骑士 中文版,,,1,3,Knights of the Round same game/ROM variant; MAME parent machine data supports up to 3 simultaneous players. Chinese variant inherits the original player support.,双人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；外部核实：Knights of the Round same game/ROM variant; MAME parent machine data supports up to 3 simultaneous players. Chinese variant inherits the original player support.
 fbneo,FBNEO ACT/kod.zip,kod.zip,L - 龙王战士(世界版910805),龙王战士(世界版910805),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/kotm.zip,kotm.zip,G - 怪兽之王(第1套),怪兽之王(第1套),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/kotm2.zip,kotm2.zip,G - 怪兽之王2(NGM-039,怪兽之王2(NGM-039,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -267,7 +267,7 @@ fbneo,FBNEO ACT/orlegend.zip,orlegend.zip,X - 西游释厄传,西游释厄传,,,
 fbneo,FBNEO ACT/osman.zip,osman.zip,Q - 麒麟OS战警,麒麟OS战警,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/pow.zip,pow.zip,T - 脱狱-战俘,脱狱-战俘,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/pulirulaj.zip,pulirulaj.zip,P - 普利路拉传说 日版,普利路拉传说 日版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/punisher.7z,punisher.7z,The Punisher (World),The Punisher (World),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO ACT/punisher.7z,punisher.7z,The Punisher (World),The Punisher (World),,,1,2,Arcade Italia MAME machine data: The Punisher supports up to 2 concurrent players; this archive is the World set.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；外部核实：Arcade Italia MAME machine data: The Punisher supports up to 2 concurrent players; this archive is the World set.
 fbneo,FBNEO ACT/punisher.zip,punisher.zip,B - 飙风战警(惩罚者),飙风战警(惩罚者),,,1,2,外部资料核实：Museum of the Game（同时2人）,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多2人同时游玩。Museum of the Game：同时2人；MobyGames也列1-2人
 fbneo,FBNEO ACT/rastan.zip,rastan.zip,W - 王者之剑,王者之剑,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/recalh.zip,recalh.zip,M - 魔笛物语,魔笛物语,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -964,7 +964,7 @@ fbneo,FBNEO FTG/darkedge.zip,darkedge.zip,H - 黑暗边缘,黑暗边缘,,,,,,,�
 fbneo,FBNEO FTG/dbz.zip,dbz.zip,L - 龙珠,龙珠,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/dbz2.zip,dbz2.zip,L - 龙珠,龙珠,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/dbzvrvs.zip,dbzvrvs.zip,L - 龙珠Z VR大对决,龙珠Z VR大对决,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO FTG/dinorex.zip,dinorex.zip,K - 恐龙大格斗,恐龙大格斗,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO FTG/dinorex.zip,dinorex.zip,K - 恐龙大格斗,恐龙大格斗,,,1,2,"MAME machine data: Fighter / Versus; up to 2 concurrent players. MobyGames also classifies gameplay as fighting, offline players 1–2.",双人游戏|格斗游戏,已外部核实,"缺少玩家人数资料；缺少genre，游戏类型需核实；外部核实：MAME machine data: Fighter / Versus; up to 2 concurrent players. MobyGames also classifies gameplay as fighting, offline players 1–2."
 fbneo,FBNEO FTG/doubledr.zip,doubledr.zip,S - 双截龙格斗,双截龙格斗,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/dragonsh.zip,dragonsh.zip,L - 龙的天堂,龙的天堂,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/drgnmst.zip,drgnmst.zip,L - 龙圣,龙圣,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1177,7 +1177,7 @@ fbneo,FBNEO SPO/bladestl.zip,bladestl.zip,J - 金牌冰上曲棍球,金牌冰上
 fbneo,FBNEO SPO/blzntrnd.zip,blzntrnd.zip,S - 摔跤旋风,摔跤旋风,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO SPO/bottom9.zip,bottom9.zip,S - 世界棒球,世界棒球,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO SPO/bowlrama.zip,bowlrama.zip,B - 保龄之道,保龄之道,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO SPO/bssoccer.zip,bssoccer.zip,H - 后街足球,后街足球,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO SPO/bssoccer.zip,bssoccer.zip,H - 后街足球,后街足球,,,1,4,"MAME machine driver bssoccer reports 4 player control sets; Arcade Italia also says up to 4 concurrent. A separate title-level MOG page reports 2 simultaneous, so retained source-discrepancy note; machine driver/control data supports 4.",双人游戏|多人游戏,已外部核实,"缺少玩家人数资料；缺少genre，游戏类型需核实；外部核实：MAME machine driver bssoccer reports 4 player control sets; Arcade Italia also says up to 4 concurrent. A separate title-level MOG page reports 2 simultaneous, so retained source-discrepancy note; machine driver/control data supports 4."
 fbneo,FBNEO SPO/bstars.zip,bstars.zip,B - 棒球之星,棒球之星,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO SPO/bstars2.zip,bstars2.zip,B - 棒球之星2,棒球之星2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO SPO/bullfgt.zip,bullfgt.zip,D - 斗牛,斗牛,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -2137,7 +2137,7 @@ mame,wofch.zip,wofch.zip,T 吞食天地 II - 赤壁之战,T 吞食天地 II - �
 mame,wwfmania.zip,wwfmania.zip,W WWF 疯狂摔跤,W WWF 疯狂摔跤,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,wwfwfest.zip,wwfwfest.zip,W WWF 狂热摔跤,W WWF 狂热摔跤,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,xmen.zip,xmen.zip,X X-MEN,X X-MEN,,,1,4,MAME xmen.cpp identifies xmen parent as 4-player version; 6-player versions are separate xmen6p/xmen6pu sets,双人游戏|多人游戏,已外部核实,最大4人同时游玩；MAME xmen.cpp identifies xmen parent as 4-player version; 6-player versions are separate xmen6p/xmen6pu sets。
-mame,xmvsf.zip,xmvsf.zip,X X-MEN Vs. 街霸,X X-MEN Vs. 街霸,,,,,,街霸系列,待核实,缺少玩家人数资料
+mame,xmvsf.zip,xmvsf.zip,X X-MEN Vs. 街霸,X X-MEN Vs. 街霸,,,1,2,Arcade Italia MAME: Fighter / Versus; up to 2 concurrent players. Cross-over title; not auto-assigned to Street Fighter series.,街霸系列|双人游戏|格斗游戏,已外部核实,缺少玩家人数资料；外部核实：Arcade Italia MAME: Fighter / Versus; up to 2 concurrent players. Cross-over title; not auto-assigned to Street Fighter series.
 mame,xymg.zip,xymg.zip,X 幸运满贯,X 幸运满贯,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 megacd,光明力量.chd,光明力量.chd,G - 光明力量,光明力量,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 megacd,午夜出击.chd,午夜出击.chd,W - 午夜出击,午夜出击,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
