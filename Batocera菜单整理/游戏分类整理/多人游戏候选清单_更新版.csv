@@ -7,7 +7,7 @@ cps1,mbombrd.zip,mbombrd.zip,摔角霸王-最终之战,1,4,"https://adb.arcadeit
 cps1,mercs.zip,mercs.zip,战场之狼,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=mercs&lang=en,Shooter / Run and Gun,已外部核实,Arcade Italia MAME：3 concurrents，确认最多3人同时游玩。
 cps1,slammast.zip,slammast.zip,摔角霸王,1,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=slammast&lang=en；Arcade Italia/MAME machine data列4组玩家控制输入，最多4人同时游玩；该作属摔角运动，不归普通对战格斗。,Sports / Wrestling,已外部核实,Arcade Italia/MAME machine data列4组玩家控制输入，最多4人同时游玩；该作属摔角运动，不归普通对战格斗。
 cps1,wof.zip,wof.zip,三国志2：赤壁之战,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=wof&lang=en,Beat'em Up,已外部核实,Arcade Italia MAME：最多3人同时（2-3 concurrents）。
-cps1,wof3js.zip,wof3js.zip,,1,3,,,,
+cps1,wof3js.zip,wof3js.zip,三国志：三剑圣（1997 bootleg）,,,,Beat'em Up（父作类型，改版待确认）,待核实,已确认是wof父ROM的1997年bootleg《Three Sword Masters / San Jian Sheng》；缺少该改版同时玩家人数证据，不继承父版1–3人规格。
 cps1,wofch.zip,wofch.zip,三国志2：赤壁之战（CPS Changer版）,1,2,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=wofch&lang=en,Action,已外部核实,Arcade Italia MAME将CPS Changer家用版单独列为最多2人同时；不能沿用街机父版3人数据，移除多人游戏标签。
 cps1,wofhfh.zip,wofhfh.zip,火凤凰,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=wofhfh&lang=en,Beat'em Up,已外部核实,Arcade Italia MAME：该中国bootleg明确为wof的克隆，最多3人同时（2-3 concurrents）。
 cps1,wofj.zip,wofj.zip,三国志2：赤壁之战（日版）,1,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=wofj&lang=en,Beat'em Up,已外部核实,Arcade Italia MAME：最多3人同时（2-3 concurrents）；该日版为wof父ROM的官方克隆版本。
