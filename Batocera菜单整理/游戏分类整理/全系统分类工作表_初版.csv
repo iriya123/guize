@@ -10,19 +10,19 @@ system,rom_path,filename,original_name,clean_name,original_genre,players_origina
 3do,超级街头霸王 IIX.chd,超级街头霸王 IIX.chd,C - 超级街头霸王 IIX,超级街头霸王 IIX,,,,,,街霸系列,待核实,缺少玩家人数资料
 3do,鬼屋魔影2.chd,鬼屋魔影2.chd,G - 鬼屋魔影2,鬼屋魔影2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 atomiswave,awbios.zip,awbios.zip,,,,,,,,,待核实,缺少对应gamelist元数据；缺少玩家人数资料；缺少genre，游戏类型需核实
-atomiswave,demofist.zip,demofist.zip,P-破坏拳,破坏拳,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-atomiswave,dolphin.zip,dolphin.zip,L-蓝海豚,蓝海豚,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-atomiswave,fotns.zip,fotns.zip,B-新北斗神拳,新北斗神拳,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-atomiswave,ggisuka.zip,ggisuka.zip,Z-罪恶装备 Isuka,罪恶装备 Isuka,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-atomiswave,ggx15.zip,ggx15.zip,Z-罪恶装备 X 1.5 版,罪恶装备 X 1.5 版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-atomiswave,kofnw.zip,kofnw.zip,Q-拳皇 - 新浪,拳皇 - 新浪,,,,,,拳皇系列,待核实,缺少玩家人数资料
-atomiswave,kofxi.zip,kofxi.zip,Q-拳皇 XI,拳皇 XI,,,,,,拳皇系列,待核实,缺少玩家人数资料
+atomiswave,demofist.zip,demofist.zip,P-破坏拳,破坏拳,Beat'em Up,1-2,1,2,GameEdu Project Atomiswave: 2P; Atomiswave Archive identifies beat 'em up. https://video.gameedu.eu/platforms/atomiswave/,双人游戏,已外部核实,外部核实：GameEdu Project Atomiswave: 2P; Atomiswave Archive identifies beat 'em up. https://video.gameedu.eu/platforms/atomiswave/
+atomiswave,dolphin.zip,dolphin.zip,L-蓝海豚,蓝海豚,Run and gun,1-2,1,2,GameEdu Project Atomiswave: 2P; Atomiswave Archive identifies run and gun. https://video.gameedu.eu/platforms/atomiswave/,双人游戏,已外部核实,外部核实：GameEdu Project Atomiswave: 2P; Atomiswave Archive identifies run and gun. https://video.gameedu.eu/platforms/atomiswave/
+atomiswave,fotns.zip,fotns.zip,B-新北斗神拳,新北斗神拳,Fight,1-2,1,2,GameEdu Project Atomiswave: 2P / Fight. https://video.gameedu.eu/platforms/atomiswave/,格斗游戏|双人游戏,已外部核实,外部核实：GameEdu Project Atomiswave: 2P / Fight. https://video.gameedu.eu/platforms/atomiswave/
+atomiswave,ggisuka.zip,ggisuka.zip,Z-罪恶装备 Isuka,罪恶装备 Isuka,Fight,1-4,1,4,"Unofficial Atomiswave Archive: Fighting, 1–4 simultaneous local players; GameEdu also lists four-player fighting. https://atomiswave.info/games/guilty-gear-isuka/",格斗游戏|双人游戏|多人游戏,已外部核实,"外部核实：Unofficial Atomiswave Archive: Fighting, 1–4 simultaneous local players; GameEdu also lists four-player fighting. https://atomiswave.info/games/guilty-gear-isuka/"
+atomiswave,ggx15.zip,ggx15.zip,Z-罪恶装备 X 1.5 版,罪恶装备 X 1.5 版,Fight,1-2,1,2,GameEdu Project Atomiswave: 2P / Fight. https://video.gameedu.eu/platforms/atomiswave/,格斗游戏|双人游戏,已外部核实,外部核实：GameEdu Project Atomiswave: 2P / Fight. https://video.gameedu.eu/platforms/atomiswave/
+atomiswave,kofnw.zip,kofnw.zip,Q-拳皇 - 新浪,拳皇 - 新浪,Fight,1-2,1,2,GameEdu Project Atomiswave: 2P / Fight. https://video.gameedu.eu/platforms/atomiswave/,拳皇系列|双人游戏,已外部核实,外部核实：GameEdu Project Atomiswave: 2P / Fight. https://video.gameedu.eu/platforms/atomiswave/
+atomiswave,kofxi.zip,kofxi.zip,Q-拳皇 XI,拳皇 XI,Fight,1-2,1,2,GameEdu Project Atomiswave: 2P / Fight. https://video.gameedu.eu/platforms/atomiswave/,拳皇系列|双人游戏,已外部核实,外部核实：GameEdu Project Atomiswave: 2P / Fight. https://video.gameedu.eu/platforms/atomiswave/
 atomiswave,kov7sprt.zip,kov7sprt.zip,S-新·三国战纪 - 七星转生,新·三国战纪 - 七星转生,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；名称含拳皇但属于三国战纪改版，不计入拳皇系列
-atomiswave,mslug6.zip,mslug6.zip,H-合金弹头 6,合金弹头 6,,,1,2,Museum of the Game MAME machine data: Players Count 2; two separate player control sets.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Museum of the Game MAME machine data: Players Count 2; two separate player control sets.
-atomiswave,ngbc.zip,ngbc.zip,G-NeoGeo 格斗竞技场,NeoGeo 格斗竞技场,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-atomiswave,rumblef.zip,rumblef.zip,D-斗鱼,斗鱼,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-atomiswave,rumblef2.zip,rumblef2.zip,D-斗鱼 2,斗鱼 2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-atomiswave,samsptk.zip,samsptk.zip,S-侍魂 - 天下一剑客传,侍魂 - 天下一剑客传,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+atomiswave,mslug6.zip,mslug6.zip,H-合金弹头 6,合金弹头 6,Run and gun,1-2,1,2,GameEdu Project Atomiswave: 2P; Museum of the Game MAME machine data confirms two player control sets. https://video.gameedu.eu/platforms/atomiswave/,双人游戏,已外部核实,外部核实：GameEdu Project Atomiswave: 2P; Museum of the Game MAME machine data confirms two player control sets. https://video.gameedu.eu/platforms/atomiswave/
+atomiswave,ngbc.zip,ngbc.zip,G-NeoGeo 格斗竞技场,NeoGeo 格斗竞技场,Fight,1-2,1,2,GameEdu Project Atomiswave: 2P / Fight; Atomiswave Archive identifies it as a team fighter. https://video.gameedu.eu/platforms/atomiswave/,格斗游戏|双人游戏,已外部核实,外部核实：GameEdu Project Atomiswave: 2P / Fight; Atomiswave Archive identifies it as a team fighter. https://video.gameedu.eu/platforms/atomiswave/
+atomiswave,rumblef.zip,rumblef.zip,D-斗鱼,斗鱼,Fight,1-2,1,2,GameEdu Project Atomiswave: 2P / Fight. https://video.gameedu.eu/platforms/atomiswave/,格斗游戏|双人游戏,已外部核实,外部核实：GameEdu Project Atomiswave: 2P / Fight. https://video.gameedu.eu/platforms/atomiswave/
+atomiswave,rumblef2.zip,rumblef2.zip,D-斗鱼 2,斗鱼 2,Fight,1-2,1,2,GameEdu Project Atomiswave: 1–2P / Fight. https://video.gameedu.eu/platforms/atomiswave/,格斗游戏|双人游戏,已外部核实,外部核实：GameEdu Project Atomiswave: 1–2P / Fight. https://video.gameedu.eu/platforms/atomiswave/
+atomiswave,samsptk.zip,samsptk.zip,S-侍魂 - 天下一剑客传,侍魂 - 天下一剑客传,Fight,1-2,1,2,GameEdu Project Atomiswave: 2P / Fight. https://video.gameedu.eu/platforms/atomiswave/,格斗游戏|双人游戏,已外部核实,外部核实：GameEdu Project Atomiswave: 2P / Fight. https://video.gameedu.eu/platforms/atomiswave/
 cps1,1941.zip,1941.zip,1 - 1941-反击战,1 - 1941-反击战,Shoot'em up / Vertical,1-2,1,2,,双人游戏,初步识别,
 cps1,3wonders.zip,3wonders.zip,Q - 奇迹三世界,奇迹三世界,Platform,1-2,1,2,,双人游戏,初步识别,
 cps1,captcomm.zip,captcomm.zip,M - 名将,名将,Beat'em Up,1-4,1,4,,双人游戏|多人游戏,初步识别,
