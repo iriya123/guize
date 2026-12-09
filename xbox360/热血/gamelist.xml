@@ -206,8 +206,8 @@
 	</game>
 	<game>
 		<path>./FC hack/中国象棋Select切棋子版.zip</path>
-		<name>中国象棋Select切棋子版</name>
-		<desc>按Select键切换棋子（车马炮），每局只能切换一次棋子，切换棋子后点己方左侧棋子可改变全部棋子。</desc>
+		<name>中国象棋 Select切换棋子版</name>
+		<desc>修改说明（未实测）：Select切换棋子。按Select键切换棋子（车马炮），每局只能切换一次棋子，切换棋子后点己方左侧棋子可改变全部棋子。</desc>
 		<sortname>00662</sortname>
 		<image>./FC hack/media/中国象棋Select切棋子版/boxFront.jpg</image>
 		<video>./FC hack/media/中国象棋Select切棋子版/video.mp4</video>
@@ -1347,8 +1347,8 @@
 	</game>
 	<game>
 		<path>./FC hack/成龙之龙汉化版.zip</path>
-		<name>成龙之龙汉化版 血槽不减</name>
-		<desc>血槽不减、气功波不减、绝招不减，无敌效果会开局卡关头，改成透明无敌又无法放气功波，无奈放弃。</desc>
+		<name>成龙之龙 汉化版 多项不减版</name>
+		<desc>修改说明（未实测）：血槽、气功波、绝招不减。血槽不减、气功波不减、绝招不减，无敌效果会开局卡关头，改成透明无敌又无法放气功波，无奈放弃。</desc>
 		<sortname>00130</sortname>
 		<image>./FC hack/media/成龙之龙汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/成龙之龙汉化版/video.mp4</video>
@@ -1435,8 +1435,8 @@
 	</game>
 	<game>
 		<path>./FC hack/摩登原始人1汉化版.zip</path>
-		<name>摩登原始人1汉化版 全道具</name>
-		<desc>生命不减、血槽不减、硬币不减、全道具、无限跳，无敌状态无法呼叫助手，因此换成了血槽不减，遇敌僵直后退改为跳起。</desc>
+		<name>摩登原始人1 汉化版 多项不减无限跳版</name>
+		<desc>修改说明（未实测）：生命、血槽、硬币不减；全道具、无限跳。生命不减、血槽不减、硬币不减、全道具、无限跳，无敌状态无法呼叫助手，因此换成了血槽不减，遇敌僵直后退改为跳起。</desc>
 		<image>./FC hack/media/摩登原始人1汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/摩登原始人1汉化版/video.mp4</video>
 		<sortname>00369</sortname>
@@ -2189,8 +2189,8 @@
 	</game>
 	<game>
 		<path>./FC hack/绿色兵团改版.zip</path>
-		<name>绿色兵团改版</name>
-		<desc>2008年的hack版，地图关卡改变，难度加大，子弹无限。</desc>
+		<name>绿色兵团 地图改版无限弹版</name>
+		<desc>修改说明（未实测）：地图关卡改版、难度加大、子弹无限。2008年的hack版，地图关卡改变，难度加大，子弹无限。</desc>
 		<sortname>00762</sortname>
 		<image>./FC hack/media/绿色兵团改版/boxFront.jpg</image>
 		<video>./FC hack/media/绿色兵团改版/video.mp4</video>
@@ -2430,8 +2430,8 @@
 	</game>
 	<game>
 		<path>./FC hack/西游记1汉化版.zip</path>
-		<name>西游记1汉化版 全装备</name>
-		<desc>全装备、全宝物，初始全装备需要在佛祖那领取，血槽不减会卡关，透明无敌影响视觉体验，因此都放弃。</desc>
+		<name>西游记1 汉化版 全装备全宝物版</name>
+		<desc>修改说明（未实测）：全装备、全宝物。全装备、全宝物，初始全装备需要在佛祖那领取，血槽不减会卡关，透明无敌影响视觉体验，因此都放弃。</desc>
 		<image>./FC hack/media/西游记1汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/西游记1汉化版/video.mp4</video>
 		<sortname>00893</sortname>
@@ -2910,8 +2910,8 @@
 	</game>
 	<game>
 		<path>./FC hack/魔天童子可视化.zip</path>
-		<name>魔天童子可视化</name>
-		<desc>1、按B键自动增加续关次数，在开始演示游戏前按Start键开始游戏；2、按Selcect键开启音效测试，按下+Start键关闭音效测试；3、直接开启游戏内默认作弊快捷键，进游戏后直接按Select+八个方向按键开启相应作弊功能。</desc>
+		<name>魔天童子 可视化版</name>
+		<desc>修改说明（未实测）：快捷作弊菜单、按键作弊功能。1、按B键自动增加续关次数，在开始演示游戏前按Start键开始游戏；2、按Selcect键开启音效测试，按下+Start键关闭音效测试；3、直接开启游戏内默认作弊快捷键，进游戏后直接按Select+八个方向按键开启相应作弊功能。</desc>
 		<image>./FC hack/media/魔天童子可视化/boxFront.jpg</image>
 		<video>./FC hack/media/魔天童子可视化/video.mp4</video>
 		<sortname>00399</sortname>
