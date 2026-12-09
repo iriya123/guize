@@ -23,3 +23,13 @@ fbneo,FBNEO STG V/mercs.zip,mercs.zip,战场之狼II(世界版900302),3,https://
 fbneo,FBNEO STG V/mercsc.zip,mercsc.zip,mercsc,3,https://www.mobygames.com/game/11939/mercs/,Mercs同一街机游戏ROM变体；MobyGames Arcade规格：离线玩家1-3人
 fbneo,FBNEO STG/3wonders.zip,3wonders.zip,3 - 3wonders,2,https://www.arcade-museum.com/Videogame/3-wonders,Museum of the Game：同时2人、最多2人
 mame,3wonders.zip,3wonders.zip,S 三个奇迹,2,https://www.arcade-museum.com/Videogame/3-wonders,Museum of the Game：同时2人、最多2人
+fbneo,FBNEO ACT/armwar.zip,armwar.zip,机甲战士,3,https://www.arcade-museum.com/tech-center/machine/armwar,Museum of the Game MAME machine data (armwar: 3 player inputs); MobyGames Arcade offline players 1–3
+mame,armwar.zip,armwar.zip,机甲战士,3,https://www.arcade-museum.com/tech-center/machine/armwar,Museum of the Game MAME machine data (armwar: 3 player inputs); MobyGames Arcade offline players 1–3
+fbneo,FBNEO ACT/avsp.zip,avsp.zip,异形VS铁血战士,3,https://www.arcade-museum.com/Videogame/alien-vs-predator,Museum of the Game: 3 simultaneous players; joint co-op
+mame,avsp.zip,avsp.zip,异形VS铁血战士,3,https://www.arcade-museum.com/Videogame/alien-vs-predator,Museum of the Game: 3 simultaneous players; joint co-op
+fbneo,FBNEO ACT/batcir.zip,batcir.zip,战斗回路,4,https://www.arcade-museum.com/Videogame/battle-circuit,Museum of the Game: 4 simultaneous players; joint co-op
+mame,batcir.zip,batcir.zip,战斗回路,4,https://www.arcade-museum.com/Videogame/battle-circuit,Museum of the Game: 4 simultaneous players; joint co-op
+fbneo,FBNEO ACT/knights.zip,knights.zip,圆桌骑士,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=knights,Arcade Italia MAME machine data: up to 3 simultaneous players; 3 player controls
+mame,knights.zip,knights.zip,圆桌骑士,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=knights,Arcade Italia MAME machine data: up to 3 simultaneous players; 3 player controls
+fbneo,FBNEO ACT/xmen.zip,xmen.zip,X战警,4,https://github.com/mamedev/mame/blob/master/src/mame/konami/xmen.cpp,MAME xmen.cpp identifies xmen parent as 4-player version; 6-player versions are separate xmen6p/xmen6pu sets
+mame,xmen.zip,xmen.zip,X战警,4,https://github.com/mamedev/mame/blob/master/src/mame/konami/xmen.cpp,MAME xmen.cpp identifies xmen parent as 4-player version; 6-player versions are separate xmen6p/xmen6pu sets
