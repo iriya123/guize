@@ -115,3 +115,8 @@ naomi,toyfight.zip,toyfight.zip,玩具格斗（Toy Fighter）,2,https://adb.arca
 neogeo,lbowling.zip,lbowling.zip,保龄球联盟,2,https://www.arcade-museum.com/Videogame/league-bowling,外部核实：League Bowling最多4名参与者，但仅2人同时游玩；另2人轮流等待。按同时游玩口径记1–2人，只纳入“双人游戏”，不纳入“多人游戏”。Museum of the Game列Simultaneous Players=2、Maximum Players=4；MobyGames列Hot Seat及1–4人。
 cps1,mbombrd.zip,mbombrd.zip,摔角霸王-最终之战,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=mbombrd&lang=en,"Arcade Italia MAME资料列最多4人同时游玩（solo, 2-4 concurrents）；Museum of the Game MAME machine data列4组玩家控制输入。该作属摔角运动，不归普通对战格斗。"
 cps1,slammast.zip,slammast.zip,摔角霸王,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=slammast&lang=en,Arcade Italia/MAME machine data列4组玩家控制输入，最多4人同时游玩；该作属摔角运动，不归普通对战格斗。
+cps1,mercs.zip,mercs.zip,战场之狼,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=mercs&lang=en,"Arcade Italia MAME明确：Up to 3 players（solo, 2-3 concurrents），确认3人同时游玩。"
+cps2,armwar.zip,armwar.zip,装甲战士,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=armwar&lang=en,"Arcade Italia MAME明确：Up to 3 players（solo, 2-3 concurrents），确认3人同时游玩。"
+cps2,avsp.zip,avsp.zip,异形对铁血战士,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=avsp&lang=en,"Arcade Italia MAME明确：Up to 3 players（solo, 2-3 concurrents），确认3人同时游玩。"
+cps2,batcir.zip,batcir.zip,战斗回路,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=batcir&lang=en,"Arcade Italia MAME明确：Up to 4 players（solo, 2-4 concurrents），确认4人同时游玩。"
+cps2,ddsom.zip,ddsom.zip,龙与地下城2：暗黑秘影,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=ddsom&lang=en,"Arcade Italia MAME明确：Up to 4 players（solo, 2-4 concurrents），确认4人同时游玩。"
