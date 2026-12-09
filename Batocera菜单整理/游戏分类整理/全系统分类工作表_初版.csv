@@ -18,7 +18,7 @@ atomiswave,ggx15.zip,ggx15.zip,Z-罪恶装备 X 1.5 版,罪恶装备 X 1.5 版,,
 atomiswave,kofnw.zip,kofnw.zip,Q-拳皇 - 新浪,拳皇 - 新浪,,,,,,拳皇系列,待核实,缺少玩家人数资料
 atomiswave,kofxi.zip,kofxi.zip,Q-拳皇 XI,拳皇 XI,,,,,,拳皇系列,待核实,缺少玩家人数资料
 atomiswave,kov7sprt.zip,kov7sprt.zip,S-新·三国战纪 - 七星转生,新·三国战纪 - 七星转生,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；名称含拳皇但属于三国战纪改版，不计入拳皇系列
-atomiswave,mslug6.zip,mslug6.zip,H-合金弹头 6,合金弹头 6,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+atomiswave,mslug6.zip,mslug6.zip,H-合金弹头 6,合金弹头 6,,,1,2,Museum of the Game MAME machine data: Players Count 2; two separate player control sets.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Museum of the Game MAME machine data: Players Count 2; two separate player control sets.
 atomiswave,ngbc.zip,ngbc.zip,G-NeoGeo 格斗竞技场,NeoGeo 格斗竞技场,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 atomiswave,rumblef.zip,rumblef.zip,D-斗鱼,斗鱼,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 atomiswave,rumblef2.zip,rumblef2.zip,D-斗鱼 2,斗鱼 2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -251,7 +251,7 @@ fbneo,FBNEO ACT/mia.zip,mia.zip,L - 绿色兵团,绿色兵团,,,,,,,待核实,�
 fbneo,FBNEO ACT/mmaulers.zip,mmaulers.zip,J - 究极战队,究极战队,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/msword.zip,msword.zip,M - 魔法剑-英雄的幻想(世界版900725),魔法剑-英雄的幻想(世界版900725),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/mtwins.zip,mtwins.zip,S - 双麒儿(世界版900619),双麒儿(世界版900619),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/mugsmash.zip,mugsmash.zip,H - 火线追缉,火线追缉,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO ACT/mugsmash.zip,mugsmash.zip,H - 火线追缉,火线追缉,,,1,2,Museum of the Game MAME machine data: Players Count 2; two player control sets. ROM title is Mug Smashers; current metadata Chinese title appears inconsistent and flagged for name review.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Museum of the Game MAME machine data: Players Count 2; two player control sets. ROM title is Mug Smashers; current metadata Chinese title appears inconsistent and flagged for name review.
 fbneo,FBNEO ACT/mutnat.zip,mutnat.zip,W - 外星游龙-变异种族(NGM-014,外星游龙-变异种族(NGM-014,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/mwalk.zip,mwalk.zip,M - 迈克尔杰克逊,迈克尔杰克逊,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/nastar.zip,nastar.zip,W - 王者之剑,王者之剑,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1221,7 +1221,7 @@ fbneo,FBNEO SPO/inyourfa.zip,inyourfa.zip,Z - 正面冲突,正面冲突,,,,,,,�
 fbneo,FBNEO SPO/jitsupro.zip,jitsupro.zip,S - 实力职业棒球,实力职业棒球,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO SPO/krzybowl.zip,krzybowl.zip,J - 极上疯狂保龄球,极上疯狂保龄球,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO SPO/kyukaidk.zip,kyukaidk.zip,Q - 球界道中记,球界道中记,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO SPO/lbowling.zip,lbowling.zip,L - 联盟保龄球,联盟保龄球,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO SPO/lbowling.zip,lbowling.zip,L - 联盟保龄球,联盟保龄球,,,1,2,"Arcade Italia MAME machine data: up to 2 players concurrently; also offers 2–4 alternate/turn-taking mode, not 3–4 simultaneous.",双人游戏,已外部核实,"缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Arcade Italia MAME machine data: up to 2 players concurrently; also offers 2–4 alternate/turn-taking mode, not 3–4 simultaneous."
 fbneo,FBNEO SPO/machbrkr.zip,machbrkr.zip,C - 超能运动会,超能运动会,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO SPO/magicbal.zip,magicbal.zip,S - 神奇棒球赛,神奇棒球赛,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO SPO/mainevt.zip,mainevt.zip,Q - 拳击擂台,拳击擂台,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1331,7 +1331,7 @@ fbneo,FBNEO STG V/gundhara.zip,gundhara.zip,C - 铳弹岚,铳弹岚,,,,,,,待核
 fbneo,FBNEO STG V/gunsmoke.zip,gunsmoke.zip,H - 荒野大镖客,荒野大镖客,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG V/gwarj.zip,gwarj.zip,G - gwarj,gwarj,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG V/hbarrel.zip,hbarrel.zip,Z - 致命武器,致命武器,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO STG V/ikari.zip,ikari.zip,I - I ikari,I ikari,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO STG V/ikari.zip,ikari.zip,I - I ikari,I ikari,,,1,2,Museum of the Game MAME machine data: Players Count 2; two player control sets.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Museum of the Game MAME machine data: Players Count 2; two player control sets.
 fbneo,FBNEO STG V/ikari3.zip,ikari3.zip,N - 怒3 救援,怒3 救援,,,1,2,外部资料核实：Museum of the Game：同时2人、最多2人,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多2人同时游玩。Museum of the Game：同时2人、最多2人
 fbneo,FBNEO STG V/jackal.zip,jackal.zip,J - jackal,jackal,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG V/kikikai.zip,kikikai.zip,Q - 奇奇怪界,奇奇怪界,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1351,26 +1351,26 @@ fbneo,FBNEO STG V/tnk3.zip,tnk3.zip,T - tnk3,tnk3,,,,,,,待核实,缺少玩家�
 fbneo,FBNEO STG V/valkyrie.zip,valkyrie.zip,V - valkyrie,valkyrie,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG V/victroad.zip,victroad.zip,N - 怒号层圈,怒号层圈,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG hack/ms5plus.zip,ms5plus.zip,H - 合金弹头5加强版2,合金弹头5加强版2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO STG hack/mslug.zip,mslug.zip,H - 合金弹头,合金弹头,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO STG hack/mslug2.zip,mslug2.zip,H - 合金弹头2,合金弹头2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO STG hack/mslug3.zip,mslug3.zip,H - 合金弹头3,合金弹头3,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO STG hack/mslug.zip,mslug.zip,H - 合金弹头,合金弹头,,,1,2,同一官方 ROM set 的重复归档路径；Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug machine record.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：同一官方 ROM set 的重复归档路径；Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug machine record.
+fbneo,FBNEO STG hack/mslug2.zip,mslug2.zip,H - 合金弹头2,合金弹头2,,,1,2,同一官方 ROM set 的重复归档路径；Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug2 machine record.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：同一官方 ROM set 的重复归档路径；Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug2 machine record.
+fbneo,FBNEO STG hack/mslug3.zip,mslug3.zip,H - 合金弹头3,合金弹头3,,,1,2,同一官方 ROM set 的重复归档路径；Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug3 machine record.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：同一官方 ROM set 的重复归档路径；Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug3 machine record.
 fbneo,FBNEO STG hack/mslug3cq.zip,mslug3cq.zip,H - 合金弹头3 传奇版,合金弹头3 传奇版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG hack/mslug3h.zip,mslug3h.zip,H - 合金弹头3加强版,合金弹头3加强版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG hack/mslug3zcyya/mslug3g.zip,mslug3g.zip,M - mslug3g,mslug3g,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG hack/mslug3zcyyb/mslug3g.zip,mslug3g.zip,M - mslug3g,mslug3g,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO STG hack/mslug4.zip,mslug4.zip,H - 合金弹头4,合金弹头4,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO STG hack/mslug4.zip,mslug4.zip,H - 合金弹头4,合金弹头4,,,1,2,同一官方 ROM set 的重复归档路径；Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug4 machine record.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：同一官方 ROM set 的重复归档路径；Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug4 machine record.
 fbneo,FBNEO STG hack/mslug4lw.zip,mslug4lw.zip,M - mslug4lw,mslug4lw,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG hack/mslug4lwq.zip,mslug4lwq.zip,M - mslug4lwq,mslug4lwq,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG hack/mslug4q.zip,mslug4q.zip,H - 合金弹头4 最长一役,合金弹头4 最长一役,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG hack/mslug4wx/mslug4.zip,mslug4.zip,M - Metal Slug 4 (NGM-2630),Metal Slug 4 (NGM-2630),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO STG hack/mslug5.zip,mslug5.zip,H - 合金弹头5,合金弹头5,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO STG hack/mslug5.zip,mslug5.zip,H - 合金弹头5,合金弹头5,,,1,2,同一官方 ROM set 的重复归档路径；Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug5 machine record.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：同一官方 ROM set 的重复归档路径；Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug5 machine record.
 fbneo,FBNEO STG hack/mslug5d.zip,mslug5d.zip,H - 合金弹头5加强版1,合金弹头5加强版1,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG hack/mslug5es.zip,mslug5es.zip,H - 合金弹头5 最长一役,合金弹头5 最长一役,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG hack/mslug5ex.zip,mslug5ex.zip,H - 合金弹头5扩展版,合金弹头5扩展版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG hack/mslug5sg.zip,mslug5sg.zip,H - 合金弹头5 石龟版,合金弹头5 石龟版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG hack/mslug5x.zip,mslug5x.zip,H - 合金弹头5X 最终版,合金弹头5X 最终版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG hack/mslug5zh.zip,mslug5zh.zip,H - 合金弹头5 载具版,合金弹头5 载具版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO STG hack/mslugx.zip,mslugx.zip,H - 合金弹头X,合金弹头X,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO STG hack/mslugx.zip,mslugx.zip,H - 合金弹头X,合金弹头X,,,1,2,同一官方 ROM set 的重复归档路径；Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslugx machine record.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：同一官方 ROM set 的重复归档路径；Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslugx machine record.
 fbneo,FBNEO STG hack/mslugxsc.zip,mslugxsc.zip,H - 合金弹头X 传奇版,合金弹头X 传奇版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG/3wonders.zip,3wonders.zip,3 - 3wonders,3 - 3wonders,,,1,2,外部资料核实：Museum of the Game：同时2人、最多2人,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多2人同时游玩。Museum of the Game：同时2人、最多2人
 fbneo,FBNEO STG/actfancr.zip,actfancr.zip,Z - 战斗机器,战斗机器,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1437,13 +1437,13 @@ fbneo,FBNEO STG/midres.zip,midres.zip,W - 午夜攻击,午夜攻击,,,,,,,待核
 fbneo,FBNEO STG/mirninja.zip,mirninja.zip,W - 未来忍者,未来忍者,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG/mmaze.zip,mmaze.zip,A - 爱丽丝冒险世界,爱丽丝冒险世界,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG/moomesa.zip,moomesa.zip,M - 蒙美萨的牛仔们,蒙美萨的牛仔们,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO STG/mslug.zip,mslug.zip,H - 合金弹头,合金弹头,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO STG/mslug2.zip,mslug2.zip,H - 合金弹头2,合金弹头2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO STG/mslug3.zip,mslug3.zip,H - 合金弹头3,合金弹头3,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO STG/mslug3b6.zip,mslug3b6.zip,H - 合金弹头6(3代hack),合金弹头6(3代hack),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO STG/mslug4.zip,mslug4.zip,H - 合金弹头4,合金弹头4,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO STG/mslug5.zip,mslug5.zip,H - 合金弹头5,合金弹头5,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO STG/mslugx.zip,mslugx.zip,H - 合金弹头X,合金弹头X,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO STG/mslug.zip,mslug.zip,H - 合金弹头,合金弹头,,,1,2,Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug machine record.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug machine record.
+fbneo,FBNEO STG/mslug2.zip,mslug2.zip,H - 合金弹头2,合金弹头2,,,1,2,Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug2 machine record.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug2 machine record.
+fbneo,FBNEO STG/mslug3.zip,mslug3.zip,H - 合金弹头3,合金弹头3,,,1,2,Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug3 machine record.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug3 machine record.
+fbneo,FBNEO STG/mslug3b6.zip,mslug3b6.zip,H - 合金弹头6(3代hack),合金弹头6(3代hack),,,1,2,Arcade Italia MAME machine data: up to 2 players (2 concurrent); identified as Metal Slug 6 bootleg of Metal Slug 3.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Arcade Italia MAME machine data: up to 2 players (2 concurrent); identified as Metal Slug 6 bootleg of Metal Slug 3.
+fbneo,FBNEO STG/mslug4.zip,mslug4.zip,H - 合金弹头4,合金弹头4,,,1,2,Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug4 machine record.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug4 machine record.
+fbneo,FBNEO STG/mslug5.zip,mslug5.zip,H - 合金弹头5,合金弹头5,,,1,2,Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug5 machine record.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug5 machine record.
+fbneo,FBNEO STG/mslugx.zip,mslugx.zip,H - 合金弹头X,合金弹头X,,,1,2,Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslugx machine record.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslugx machine record.
 fbneo,FBNEO STG/mystwarr.zip,mystwarr.zip,N - 怒之忍者,怒之忍者,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG/nam1975.zip,nam1975.zip,Y - 越战1975(NGM-001,越战1975(NGM-001,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG/narc.zip,narc.zip,D - 毒品搜查官,毒品搜查官,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1469,7 +1469,7 @@ fbneo,FBNEO STG/sharrier.zip,sharrier.zip,S - 时空哈利,时空哈利,,,,,,,�
 fbneo,FBNEO STG/shdancer.zip,shdancer.zip,Y - 影舞者,影舞者,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG/shocktr2.zip,shocktr2.zip,T - 突击骑兵2,突击骑兵2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG/shocktro.zip,shocktro.zip,T - 突击骑兵1,突击骑兵1,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO STG/smashtv.zip,smashtv.zip,D - 电视斗士,电视斗士,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO STG/smashtv.zip,smashtv.zip,D - 电视斗士,电视斗士,,,1,2,Museum of the Game MAME machine data: Players Count 2; two dual-joystick player control sets.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Museum of the Game MAME machine data: Players Count 2; two dual-joystick player control sets.
 fbneo,FBNEO STG/sparkman.zip,sparkman.zip,S - 闪电人,闪电人,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG/spinlbrk.zip,spinlbrk.zip,S - 时空英雄,时空英雄,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG/spy.zip,spy.zip,S - S.P.Y特别计划,S.P.Y特别计划,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -2010,7 +2010,7 @@ mame,kovshp.zip,kovshp.zip,S 三国战纪-乱世枭雄,S 三国战纪-乱世枭�
 mame,landmakr.zip,landmakr.zip,F 方城战略物语,F 方城战略物语,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,lastblad.zip,lastblad.zip,Y 月华剑士,Y 月华剑士,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,lastbld2.zip,lastbld2.zip,Y 月华剑士2,Y 月华剑士2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,lbowling.zip,lbowling.zip,B 爆笑保龄球,B 爆笑保龄球,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+mame,lbowling.zip,lbowling.zip,B 爆笑保龄球,B 爆笑保龄球,,,1,2,"Arcade Italia MAME machine data: up to 2 players concurrently; also offers 2–4 alternate/turn-taking mode, not 3–4 simultaneous.",双人游戏,已外部核实,"缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Arcade Italia MAME machine data: up to 2 players concurrently; also offers 2–4 alternate/turn-taking mode, not 3–4 simultaneous."
 mame,lhb2.zip,lhb2.zip,L 龙虎榜2,L 龙虎榜2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,lightbr.zip,lightbr.zip,G 光明使者,G 光明使者,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,lwings.zip,lwings.zip,Y 翼人传说,Y 翼人传说,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -2027,12 +2027,12 @@ mame,mk2.zip,mk2.zip,Z 真人快打2,Z 真人快打2,,,,,,,待核实,缺少玩�
 mame,mrdrillr.zip,mrdrillr.zip,Z 钻地先生,Z 钻地先生,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,msh.zip,msh.zip,C 超级漫画英雄,C 超级漫画英雄,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,mshvsf.zip,mshvsf.zip,C 超级漫画英雄 Vs. 街霸,C 超级漫画英雄 Vs. 街霸,,,,,,街霸系列,待核实,缺少玩家人数资料
-mame,mslug.zip,mslug.zip,H 合金弹头,H 合金弹头,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,mslug2.zip,mslug2.zip,H 合金弹头 2,H 合金弹头 2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,mslug3.zip,mslug3.zip,H 合金弹头 3,H 合金弹头 3,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,mslug4.zip,mslug4.zip,H 合金弹头 4,H 合金弹头 4,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,mslug5.zip,mslug5.zip,H 合金弹头 5,H 合金弹头 5,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,mslugx.zip,mslugx.zip,H 合金弹头 X,H 合金弹头 X,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+mame,mslug.zip,mslug.zip,H 合金弹头,H 合金弹头,,,1,2,Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug machine record.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug machine record.
+mame,mslug2.zip,mslug2.zip,H 合金弹头 2,H 合金弹头 2,,,1,2,Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug2 machine record.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug2 machine record.
+mame,mslug3.zip,mslug3.zip,H 合金弹头 3,H 合金弹头 3,,,1,2,Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug3 machine record.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug3 machine record.
+mame,mslug4.zip,mslug4.zip,H 合金弹头 4,H 合金弹头 4,,,1,2,Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug4 machine record.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug4 machine record.
+mame,mslug5.zip,mslug5.zip,H 合金弹头 5,H 合金弹头 5,,,1,2,Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug5 machine record.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug5 machine record.
+mame,mslugx.zip,mslugx.zip,H 合金弹头 X,H 合金弹头 X,,,1,2,Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslugx machine record.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslugx machine record.
 mame,mtlchamp.zip,mtlchamp.zip,W 武术冠军,W 武术冠军,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,mysticri.zip,mysticri.zip,M 魔法警备队,M 魔法警备队,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,mystwarr.zip,mystwarr.zip,N 怒之忍者,N 怒之忍者,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -2885,7 +2885,7 @@ naomi,mbaa.zip,mbaa.zip,Y - 月姬格斗 逝血之战再临,月姬格斗 逝血�
 naomi,meltyb.zip,meltyb.zip,Y - 月姬格斗 战斗的装饰乐曲B2版,月姬格斗 战斗的装饰乐曲B2版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 naomi,meltybld.zip,meltybld.zip,Y - 月姬格斗 战斗的装饰乐曲A版,月姬格斗 战斗的装饰乐曲A版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 naomi,monkeyba.zip,monkeyba.zip,H - 猴子球,猴子球,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-naomi,mslug6.zip,mslug6.zip,H - 合金弹头6,合金弹头6,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+naomi,mslug6.zip,mslug6.zip,H - 合金弹头6,合金弹头6,,,1,2,Arcade Italia MAME machine data: up to 2 players (2 concurrent).,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Arcade Italia MAME machine data: up to 2 players (2 concurrent).
 naomi,mvsc2.zip,mvsc2.zip,M - 漫画英雄对卡普空2,漫画英雄对卡普空2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 naomi,naomi.zip,naomi.zip,,,,,,,,,待核实,缺少对应gamelist元数据；缺少玩家人数资料；缺少genre，游戏类型需核实
 naomi,naomi2.zip,naomi2.zip,,,,,,,,,待核实,缺少对应gamelist元数据；缺少玩家人数资料；缺少genre，游戏类型需核实
