@@ -1,0 +1,29 @@
+system,rom_path,filename,game_name,previous_categories,corrected_categories,review_reason
+atomiswave,kov7sprt.zip,kov7sprt.zip,新·三国战纪 - 七星转生,,,名称含拳皇但属于三国战纪改版，不计入拳皇系列
+dreamcast,DC/Capcom vs SNK 2 街霸对拳皇2.chd,Capcom vs SNK 2 街霸对拳皇2.chd,Capcom vs SNK 2 街霸对拳皇2,街霸系列|拳皇系列,,跨系列联名作品：不计入街霸/拳皇系列，作为格斗游戏候选处理
+dreamcast,DC/Capcom vs SNK 千禧合集.chd,Capcom vs SNK 千禧合集.chd,Capcom vs SNK 千禧合集,,,跨系列联名作品：不计入街霸/拳皇系列，作为格斗游戏候选处理
+fbneo,FBNEO ACT/burningf.zip,burningf.zip,热血快打,热血系列,,含“热血”字样但不是国夫/热血系列，已排除
+fbneo,FBNEO ACT/kovlsqho.zip,kovlsqho.zip,三国战纪1 乱世拳皇特别版,拳皇系列,,名称含拳皇但属于三国战纪改版，不计入拳皇系列
+fbneo,FBNEO FTG hack/aodk.zip,aodk.zip,热血进行曲,热血系列,,含“热血”字样但不是国夫/热血系列，已排除
+fbneo,FBNEO FTG/aodk.zip,aodk.zip,热血进行曲,热血系列,,含“热血”字样但不是国夫/热血系列，已排除
+fbneo,FBNEO FTG/brival.zip,brival.zip,热血对决,热血系列,,含“热血”字样但不是国夫/热血系列，已排除
+fbneo,FBNEO STG/bloodbro.zip,bloodbro.zip,热血兄弟,热血系列,,含“热血”字样但不是国夫/热血系列，已排除
+mame,bloodbro.zip,bloodbro.zip,R 热血兄弟,热血系列,,含“热血”字样但不是国夫/热血系列，已排除
+mame,kov.zip,kov.zip,S 三国战纪,,,名称含拳皇但属于三国战纪改版，不计入拳皇系列
+mame,kov2.zip,kov2.zip,S 三国战纪2,,,名称含拳皇但属于三国战纪改版，不计入拳皇系列
+mame,kov2p.zip,kov2p.zip,S 三国战纪2-群雄争霸,,,名称含拳皇但属于三国战纪改版，不计入拳皇系列
+mame,kov3.zip,kov3.zip,S 三国战纪3,,,名称含拳皇但属于三国战纪改版，不计入拳皇系列
+mame,kovplus.zip,kovplus.zip,S 三国战纪-正宗Plus,,,名称含拳皇但属于三国战纪改版，不计入拳皇系列
+mame,kovsh.zip,kovsh.zip,S 三国战纪-风云再起,,,名称含拳皇但属于三国战纪改版，不计入拳皇系列
+mame,kovshp.zip,kovshp.zip,S 三国战纪-乱世枭雄,,,名称含拳皇但属于三国战纪改版，不计入拳皇系列
+n64,耀西的故事.z64,耀西的故事.z64,耀西的故事,马里奥系列,马里奥系列,耀西衍生作品，暂并入马里奥系列
+naomi,kov7sprt.zip,kov7sprt.zip,新三国战纪 七星转生,,,名称含拳皇但属于三国战纪改版，不计入拳皇系列
+neogeo,aodk.zip,aodk.zip,痛快进行曲,格斗游戏|双人游戏,格斗游戏|双人游戏,含“热血”字样但不是国夫/热血系列，已排除
+neogeo,burningf.zip,burningf.zip,热血快打,热血系列|双人游戏,双人游戏,含“热血”字样但不是国夫/热血系列，已排除
+neogeo,svc.zip,svc.zip,SNK对街头霸王,街霸系列|双人游戏,格斗游戏|双人游戏,跨系列联名作品：不计入街霸/拳皇系列，作为格斗游戏候选处理
+neogeo,svcpcb.zip,svcpcb.zip,SNK对街头霸王-PCB版,街霸系列|双人游戏,格斗游戏|双人游戏,跨系列联名作品：不计入街霸/拳皇系列，作为格斗游戏候选处理
+nes,FC/耀西的饼干.zip,耀西的饼干.zip,耀西的饼干,马里奥系列,马里奥系列,耀西衍生作品，暂并入马里奥系列
+psx,PS1 hack/Capcom VS SNK PRO2000 HACK.chd,Capcom VS SNK PRO2000 HACK.chd,Capcom VS SNK PRO2000 HACK,,,跨系列联名作品：不计入街霸/拳皇系列，作为格斗游戏候选处理
+psx,PS1 hack/热血亲子 HACK.chd,热血亲子 HACK.chd,热血亲子 HACK,热血系列,,含“热血”字样但不是国夫/热血系列，已排除
+snes,SFC hack/热血大陆.zip,热血大陆.zip,热血大陆,热血系列,,含“热血”字样但不是国夫/热血系列，已排除
+snes,SFC/耀西岛.zip,耀西岛.zip,耀西岛,马里奥系列,马里奥系列,耀西衍生作品，暂并入马里奥系列
