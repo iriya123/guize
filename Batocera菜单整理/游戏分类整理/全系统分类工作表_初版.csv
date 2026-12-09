@@ -298,7 +298,7 @@ fbneo,FBNEO ACT/theglad.zip,theglad.zip,S - 神剑伏魔录,神剑伏魔录,,,,,
 fbneo,FBNEO ACT/theroes.zip,theroes.zip,P - 霹雳英雄 (征战者改版),霹雳英雄 (征战者改版),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/tigeroad.zip,tigeroad.zip,H - 虎之道,虎之道,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/tmnt.zip,tmnt.zip,R - 忍者神龟1,忍者神龟1,,,1,4,外部资料核实：Museum of the Game（同时4人）,双人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine资料确认4组玩家控制
-fbneo,FBNEO ACT/tmnt2.zip,tmnt2.zip,R - 忍者神龟2,忍者神龟2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO ACT/tmnt2.zip,tmnt2.zip,R - 忍者神龟2,忍者神龟2,,,1,4,Museum of the Game: Turtles in Time 4 simultaneous players; MAME machine tmnt2 has 4 player controls,双人游戏|多人游戏,已外部核实,最多4人同时游玩；Museum of the Game: Turtles in Time 4 simultaneous players; MAME machine tmnt2 has 4 player controls。
 fbneo,FBNEO ACT/toki.zip,toki.zip,J - JUJU传说,JUJU传说,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/tophuntr.zip,tophuntr.zip,D - 顶尖猎人-罗迪与凯茜(NGM-046),顶尖猎人-罗迪与凯茜(NGM-046),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/triothep.zip,triothep.zip,W - 勿忘我,勿忘我,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1231,8 +1231,8 @@ fbneo,FBNEO SPO/majtitle.zip,majtitle.zip,Z - 主题高尔夫,主题高尔夫,,,
 fbneo,FBNEO SPO/maniach.zip,maniach.zip,F - 疯狂摔跤 2,疯狂摔跤 2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO SPO/mvp.zip,mvp.zip,M - MVP棒球,MVP棒球,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO SPO/nbahangt.zip,nbahangt.zip,N - NBA篮球 1996,NBA篮球 1996,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO SPO/nbajam.zip,nbajam.zip,L - 篮球,篮球,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO SPO/nbajamte.zip,nbajamte.zip,N - NBA嘉年华锦标赛,NBA嘉年华锦标赛,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO SPO/nbajam.zip,nbajam.zip,L - 篮球,篮球,,,1,4,Museum of the Game: NBA Jam supports 4 simultaneous players,双人游戏|多人游戏,已外部核实,最多4人同时游玩；Museum of the Game: NBA Jam supports 4 simultaneous players。
+fbneo,FBNEO SPO/nbajamte.zip,nbajamte.zip,N - NBA嘉年华锦标赛,NBA嘉年华锦标赛,,,1,4,Museum of the Game MAME machine data: 4 player inputs; MobyGames confirms up to 4 human players,双人游戏|多人游戏,已外部核实,最多4人同时游玩；Museum of the Game MAME machine data: 4 player inputs; MobyGames confirms up to 4 human players。
 fbneo,FBNEO SPO/nbamht.zip,nbamht.zip,N - NBA极限滞空,NBA极限滞空,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO SPO/neocup98.zip,neocup98.zip,9 - 98机皇杯-胜利之路,9 - 98机皇杯-胜利之路,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO SPO/numanath.zip,numanath.zip,C - 超能运动会,超能运动会,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -2123,7 +2123,7 @@ mame,tengaij.zip,tengaij.zip,Z 战国之刃,Z 战国之刃,,,,,,,待核实,缺�
 mame,tenkai.zip,tenkai.zip,T 天开眼,T 天开眼,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,tetrisp2.zip,tetrisp2.zip,E 俄罗斯方块PLUS 2,E 俄罗斯方块PLUS 2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,tgm2.zip,tgm2.zip,E 俄罗斯方块2,E 俄罗斯方块2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,tmnt2.zip,tmnt2.zip,R 忍者神龟2,R 忍者神龟2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+mame,tmnt2.zip,tmnt2.zip,R 忍者神龟2,R 忍者神龟2,,,1,4,Museum of the Game: Turtles in Time 4 simultaneous players; MAME machine tmnt2 has 4 player controls,双人游戏|多人游戏,已外部核实,最多4人同时游玩；Museum of the Game: Turtles in Time 4 simultaneous players; MAME machine tmnt2 has 4 player controls。
 mame,tps.zip,tps.zip,,,,,,,,,待核实,缺少对应gamelist元数据；缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,tumblep.zip,tumblep.zip,Z 捉鬼大师,Z 捉鬼大师,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,uccops.zip,uccops.zip,B 暴力刑警,B 暴力刑警,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
