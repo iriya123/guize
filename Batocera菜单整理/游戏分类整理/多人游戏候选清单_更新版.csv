@@ -29,9 +29,9 @@ fbneo,FBNEO ACT/vendetta.zip,vendetta.zip,,1,4,,,,缺少玩家人数资料；缺
 fbneo,FBNEO STG V/mercs.zip,mercs.zip,,1,3,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多3人同时游玩。MobyGames Arcade规格：离线玩家1-3人
 fbneo,FBNEO STG V/mercsc.zip,mercsc.zip,,1,3,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多3人同时游玩。Mercs同一街机游戏ROM变体；MobyGames Arcade规格：离线玩家1-3人
 fbneo,名将 全屏攻击版/captcomm/captcomm.zip,captcomm.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine data确认4个玩家输入
-fds,Big Challenge! Go! Go! Bowling (Japan).zip,Big Challenge! Go! Go! Bowling (Japan).zip,,1,4,,,,
-fds,Exciting Billiard (Japan).zip,Exciting Billiard (Japan).zip,,1,4,,,,
-fds,Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan).zip,Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan).zip,,1,3,,,,
+fds,Big Challenge! Go! Go! Bowling (Japan).zip,Big Challenge! Go! Go! Bowling (Japan).zip,,1,1,https://www.gavas.jp/products/detail.php?product_id=4575,Sports / Bowling,已外部核实（轮流游玩，不纳入双人/多人）,外部核实：4人Party模式为保龄球轮流投球，属于轮流/热座游玩；不是3人以上同时操作。按同时游玩口径记1人，不纳入双人/多人。来源：PicoPico大百科说明最大4人、4人Party模式。
+fds,Exciting Billiard (Japan).zip,Exciting Billiard (Japan).zip,,1,1,https://www.mobygames.com/game/61314/exciting-billiards/,Sports / Pool,已外部核实（Hot Seat，不纳入双人/多人）,外部核实：MobyGames将多人选项标为Hot Seat，支持1–4人轮流，不代表4人同时游玩；按同时游玩口径记1人，不纳入双人/多人。来源：MobyGames Exciting Billiards规格。
+fds,Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan).zip,Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan).zip,,1,3,https://www.arcade-history.com/game/48226/moero-twinbee-cinnamon-hakase-o-sukue-model-kds-tin,Shooter,已外部核实（3人同时）,Famicom Disk System日版支持3人同时操作：TwinBee、WinBee、GwinBee；第三人连接Famicom扩展接口。美版NES删去3人模式，不能把美版限制套用于日版FDS。
 fds,Professional Mahjong Gokuu (Japan).zip,Professional Mahjong Gokuu (Japan).zip,,1,4,,,,
 mame,bucky.zip,bucky.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME Arcade Italia亦列最多4人同时
 mame,captcomm.zip,captcomm.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine data确认4个玩家输入
@@ -39,7 +39,7 @@ mame,dino.zip,dino.zip,,1,3,,,,缺少玩家人数资料；缺少genre，游戏�
 mame,ga2.zip,ga2.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MobyGames列Arcade离线1-4人
 mame,hook.zip,hook.zip,,1,4,,,,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME机器资料列出4组玩家控制
 mrboom,MrBoom.libretro,MrBoom.libretro,,8,8,,,,
-neogeo,lbowling.zip,lbowling.zip,,1,4,,,,
+neogeo,lbowling.zip,lbowling.zip,,1,2,https://www.arcade-museum.com/Videogame/league-bowling,Sports / Bowling,已外部核实（2人同时，最多4人轮流）,外部核实：League Bowling最多4名参与者，但仅2人同时游玩；另2人轮流等待。按同时游玩口径记1–2人，只纳入“双人游戏”，不纳入“多人游戏”。Museum of the Game列Simultaneous Players=2、Maximum Players=4；MobyGames列Hot Seat及1–4人。
 prboom,doom1_shareware.wad,doom1_shareware.wad,,1,4,,,,
 prboom,prboom.wad,prboom.wad,,1,4,,,,
 fbneo,FBNEO ACT/armwar.zip,armwar.zip,机甲战士,1,3,Museum of the Game MAME machine data: 3 player inputs; MobyGames Arcade offline players 1–3,Beat'em Up,已外部核实,已核实最多3人同时游玩；Museum of the Game MAME machine data: 3 player inputs; MobyGames Arcade offline players 1–3。
