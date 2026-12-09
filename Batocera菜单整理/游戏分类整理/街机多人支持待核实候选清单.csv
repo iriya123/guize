@@ -1,14 +1,14 @@
 system,rom_path,filename,metadata_name,genre,status,note
-fbneo,FBNEO STG hack/mslug3cq.zip,mslug3cq.zip,H - 合金弹头3 传奇版,,待核实,FBNeo自定义合金弹头改版；父 ROM 通常支持2人，但改版可能更改游戏逻辑，目前没有逐个确认P2加入/双人合作仍可用的可靠证据。暂不继承原版人数，不计入双人/多人，待逐款实际验证。
-fbneo,FBNEO STG hack/mslug3zcyya/mslug3g.zip,mslug3g.zip,M - mslug3g,,待核实,FBNeo自定义合金弹头改版；父 ROM 通常支持2人，但改版可能更改游戏逻辑，目前没有逐个确认P2加入/双人合作仍可用的可靠证据。暂不继承原版人数，不计入双人/多人，待逐款实际验证。
-fbneo,FBNEO STG hack/mslug3zcyyb/mslug3g.zip,mslug3g.zip,M - mslug3g,,待核实,FBNeo自定义合金弹头改版；父 ROM 通常支持2人，但改版可能更改游戏逻辑，目前没有逐个确认P2加入/双人合作仍可用的可靠证据。暂不继承原版人数，不计入双人/多人，待逐款实际验证。
-fbneo,FBNEO STG hack/mslug4lw.zip,mslug4lw.zip,M - mslug4lw,,待核实,FBNeo自定义合金弹头改版；父 ROM 通常支持2人，但改版可能更改游戏逻辑，目前没有逐个确认P2加入/双人合作仍可用的可靠证据。暂不继承原版人数，不计入双人/多人，待逐款实际验证。
-fbneo,FBNEO STG hack/mslug4lwq.zip,mslug4lwq.zip,M - mslug4lwq,,待核实,FBNeo自定义合金弹头改版；父 ROM 通常支持2人，但改版可能更改游戏逻辑，目前没有逐个确认P2加入/双人合作仍可用的可靠证据。暂不继承原版人数，不计入双人/多人，待逐款实际验证。
-fbneo,FBNEO STG hack/mslug4q.zip,mslug4q.zip,H - 合金弹头4 最长一役,,待核实,FBNeo自定义合金弹头改版；父 ROM 通常支持2人，但改版可能更改游戏逻辑，目前没有逐个确认P2加入/双人合作仍可用的可靠证据。暂不继承原版人数，不计入双人/多人，待逐款实际验证。
-fbneo,FBNEO STG hack/mslug5d.zip,mslug5d.zip,H - 合金弹头5加强版1,,待核实,FBNeo自定义合金弹头改版；父 ROM 通常支持2人，但改版可能更改游戏逻辑，目前没有逐个确认P2加入/双人合作仍可用的可靠证据。暂不继承原版人数，不计入双人/多人，待逐款实际验证。
-fbneo,FBNEO STG hack/mslug5es.zip,mslug5es.zip,H - 合金弹头5 最长一役,,待核实,FBNeo自定义合金弹头改版；父 ROM 通常支持2人，但改版可能更改游戏逻辑，目前没有逐个确认P2加入/双人合作仍可用的可靠证据。暂不继承原版人数，不计入双人/多人，待逐款实际验证。
-fbneo,FBNEO STG hack/mslug5ex.zip,mslug5ex.zip,H - 合金弹头5扩展版,,待核实,FBNeo自定义合金弹头改版；父 ROM 通常支持2人，但改版可能更改游戏逻辑，目前没有逐个确认P2加入/双人合作仍可用的可靠证据。暂不继承原版人数，不计入双人/多人，待逐款实际验证。
-fbneo,FBNEO STG hack/mslug5sg.zip,mslug5sg.zip,H - 合金弹头5 石龟版,,待核实,FBNeo自定义合金弹头改版；父 ROM 通常支持2人，但改版可能更改游戏逻辑，目前没有逐个确认P2加入/双人合作仍可用的可靠证据。暂不继承原版人数，不计入双人/多人，待逐款实际验证。
-fbneo,FBNEO STG hack/mslug5x.zip,mslug5x.zip,H - 合金弹头5X 最终版,,待核实,FBNeo自定义合金弹头改版；父 ROM 通常支持2人，但改版可能更改游戏逻辑，目前没有逐个确认P2加入/双人合作仍可用的可靠证据。暂不继承原版人数，不计入双人/多人，待逐款实际验证。
-fbneo,FBNEO STG hack/mslug5zh.zip,mslug5zh.zip,H - 合金弹头5 载具版,,待核实,FBNeo自定义合金弹头改版；父 ROM 通常支持2人，但改版可能更改游戏逻辑，目前没有逐个确认P2加入/双人合作仍可用的可靠证据。暂不继承原版人数，不计入双人/多人，待逐款实际验证。
-fbneo,FBNEO STG hack/mslugxsc.zip,mslugxsc.zip,H - 合金弹头X 传奇版,,待核实,FBNeo自定义合金弹头改版；父 ROM 通常支持2人，但改版可能更改游戏逻辑，目前没有逐个确认P2加入/双人合作仍可用的可靠证据。暂不继承原版人数，不计入双人/多人，待逐款实际验证。
+fbneo,FBNEO STG hack/mslug3cq.zip,mslug3cq.zip,H - 合金弹头3 传奇版,,待核实,"FBNeo条目确认：Metal Slug 3 (Legend, Hack)，cloneof/romof均为mslug3（来源：https://data.spludlow.co.uk/fbneo/neogeo/mslug3cq）。该资料只确认改版身份与父ROM，不证明P2仍可加入；未逐款实测，继续待核，不计入双人/多人。"
+fbneo,FBNEO STG hack/mslug3zcyya/mslug3g.zip,mslug3g.zip,M - mslug3g,,待核实,"FBNeo条目确认：Metal Slug 3 (Multifunction, Hack)，cloneof/romof均为mslug3（来源：https://data.spludlow.co.uk/fbneo/arcade/mslug3g）。该资料只确认改版身份与父ROM，不证明P2仍可加入；两个不同目录均须分别实测，继续待核。"
+fbneo,FBNEO STG hack/mslug3zcyyb/mslug3g.zip,mslug3g.zip,M - mslug3g,,待核实,"FBNeo条目确认：Metal Slug 3 (Multifunction, Hack)，cloneof/romof均为mslug3（来源：https://data.spludlow.co.uk/fbneo/arcade/mslug3g）。该资料只确认改版身份与父ROM，不证明P2仍可加入；两个不同目录均须分别实测，继续待核。"
+fbneo,FBNEO STG hack/mslug4lw.zip,mslug4lw.zip,M - mslug4lw,,待核实,"FBNeo条目确认：Metal Slug 4 (Last Bullet Remix, Hack)，cloneof/romof均为mslug4（来源：https://data.spludlow.co.uk/fbneo/arcade/mslug4lw）。仅能确认改版身份与父ROM，不能据此推断双人；继续待核。"
+fbneo,FBNEO STG hack/mslug4lwq.zip,mslug4lwq.zip,M - mslug4lwq,,待核实,"FBNeo/Fightcade相关资料可见该ROM名，但未找到能确认P2加入/合作功能的可靠资料。仍按自定义改版处理，不继承原版人数，继续待核。"
+fbneo,FBNEO STG hack/mslug4q.zip,mslug4q.zip,H - 合金弹头4 最长一役,,待核实,"FBNeo条目确认：Metal Slug 4 (The Longest Battle, Hack)，cloneof/romof均为mslug4（来源：https://data.spludlow.co.uk/fbneo/neogeo/mslug4q）。该资料只确认改版身份与父ROM，不证明P2仍可加入；继续待核。"
+fbneo,FBNEO STG hack/mslug5d.zip,mslug5d.zip,H - 合金弹头5加强版1,,待核实,"检索到的公开资料未能把本ROM名与明确P2功能对应；按用户清单中的自定义合金弹头5改版处理。父ROM通常支持2人不等于此改版已验证，继续待核。"
+fbneo,FBNEO STG hack/mslug5es.zip,mslug5es.zip,H - 合金弹头5 最长一役,,待核实,"FBNeo条目确认：Metal Slug 5 (The Longest Battle, Hack)，cloneof/romof均为mslug5（来源：https://data.spludlow.co.uk/fbneo/neogeo/mslug5es）。资料只确认改版身份与父ROM，不证明P2仍可加入；继续待核。"
+fbneo,FBNEO STG hack/mslug5ex.zip,mslug5ex.zip,H - 合金弹头5扩展版,,待核实,"FBNeo条目确认：Metal Slug 5 (Extend v1.2, Hack)，cloneof/romof均为mslug5（来源：https://data.spludlow.co.uk/fbneo/arcade/mslug5ex）。资料只确认改版身份与父ROM，不证明P2仍可加入；继续待核。"
+fbneo,FBNEO STG hack/mslug5sg.zip,mslug5sg.zip,H - 合金弹头5 石龟版,,待核实,"FBNeo条目确认：Metal Slug 5 (Stone Turtle, Hack)，cloneof/romof均为mslug5（来源：https://data.spludlow.co.uk/fbneo/neogeo/mslug5sg）。资料只确认改版身份与父ROM，不证明P2仍可加入；继续待核。"
+fbneo,FBNEO STG hack/mslug5x.zip,mslug5x.zip,H - 合金弹头5X 最终版,,待核实,"公开ROM清单将其识别为 Metal Slug 5 (X, Hack)，父ROM为mslug5（来源：https://nummacway.github.io/gb300-sf2000-tool/DataFrog_SF2000_GB300v2_NeoGeoROMFaker_SupportList.html）。该清单不提供同时玩家数，不能据此计入双人/多人。"
+fbneo,FBNEO STG hack/mslug5zh.zip,mslug5zh.zip,H - 合金弹头5 载具版,,待核实,"公开ROM清单将其识别为 Metal Slug 5 (Vehicle Summon, Hack)，父ROM为mslug5（来源：https://nummacway.github.io/gb300-sf2000-tool/DataFrog_SF2000_GB300v2_NeoGeoROMFaker_SupportList.html）。该清单不提供同时玩家数，不能据此计入双人/多人。"
+fbneo,FBNEO STG hack/mslugxsc.zip,mslugxsc.zip,H - 合金弹头X 传奇版,,待核实,"FBNeo条目确认：Metal Slug X (Survival, Hack)，cloneof/romof均为mslugx（来源：https://data.spludlow.co.uk/fbneo/neogeo/mslugxsc）。该资料只确认改版身份与父ROM，不证明P2仍可加入；继续待核。"
