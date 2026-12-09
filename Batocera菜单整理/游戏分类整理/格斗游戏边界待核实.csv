@@ -1,0 +1,10 @@
+system,rom_path,filename,game_name,genre,players,review_note
+cps1,kod.zip,kod.zip,龙王战士,Fight / 2.5D,1-3,合作/横版动作标签，不直接认定为对战格斗
+cps1,megaman.zip,megaman.zip,洛克人大战-力量之战,Fight / Co-op,1-2,合作/横版动作标签，不直接认定为对战格斗
+cps2,megaman2.zip,megaman2.zip,洛克人2-力量对决,Fight / Co-op,1-2,合作/横版动作标签，不直接认定为对战格斗
+cps2,mmancp2u.zip,mmancp2u.zip,洛克人大战-力量之战,Fight,1-2,类型字段过于宽泛，待核实是否对战格斗
+cps2,ringdest.zip,ringdest.zip,超级摔角霸王2-连环爆裂,Fight,1-2,类型字段过于宽泛，待核实是否对战格斗
+cps2,xmvsf.zip,xmvsf.zip,X战警对街头霸王,Fight,1-2,类型字段过于宽泛，待核实是否对战格斗
+cps3,warzard.zip,warzard.zip,赤色大地,Fight / Co-op,1-2,合作/横版动作标签，不直接认定为对战格斗
+fds,Karate Champ (Japan).zip,Karate Champ (Japan).zip,空手道冠军[KSDGJ],Fight,1-2,类型字段过于宽泛，待核实是否对战格斗
+neogeo,dragonsh.zip,dragonsh.zip,龙之天堂,Fight,,类型字段过于宽泛，待核实是否对战格斗
