@@ -81,9 +81,9 @@ cps2,megaman2.zip,megaman2.zip,L - 洛克人2-力量对决,洛克人2-力量对�
 cps2,mmancp2u.zip,mmancp2u.zip,L - 洛克人大战-力量之战,洛克人大战-力量之战,Fight,1-2,1,2,,双人游戏,待核实,genre仅标为Fight，需核实是否对战格斗
 cps2,mmatrix.zip,mmatrix.zip,H - 火星任务-超固体射击,火星任务-超固体射击,Shoot'em up / Vertical,1-2,1,2,,双人游戏,初步识别,
 cps2,mpang.zip,mpang.zip,C - 超强魔法泡泡,超强魔法泡泡,Puzzle-Game,1-2,1,2,,双人游戏,初步识别,
-cps2,msh.zip,msh.zip,C - 超级漫画英雄,超级漫画英雄,Fight / Versus,1-2,1,2,,格斗游戏|双人游戏,初步识别,
+cps2,msh.zip,msh.zip,C - 超级漫画英雄,超级漫画英雄,Fighting,1-2,1,2,https://github.com/tmcleroy/cps2recomp/blob/main/games/msh/PROGRESS.md,格斗游戏|双人游戏,已外部核实,街机资料将该作品归为Fighter/Fighter-versus，最多2名玩家同时对战；跨系列联动作品不自动归入街霸/拳皇系列。
 cps2,mshvsf.zip,mshvsf.zip,C - 超级漫画英雄对街头霸王,超级漫画英雄对街头霸王,Fight / Versus,1-2,1,2,Museum of the Game MAME machine data: Fighter / Versus; 2 player controls. https://www.arcade-museum.com/tech-center/machine/mshvsf,格斗游戏|双人游戏,已外部核实,跨系列联名作品：不计入街霸/拳皇系列；如属对战格斗则归入格斗游戏；外部核实：Museum of the Game MAME machine data: Fighter / Versus; 2 player controls. https://www.arcade-museum.com/tech-center/machine/mshvsf
-cps2,mvsc.zip,mvsc.zip,C - 超级漫画英雄对卡普空-超级英雄的碰撞,超级漫画英雄对卡普空-超级英雄的碰撞,Fight / Versus,1-2,1,2,,格斗游戏|双人游戏,初步识别,
+cps2,mvsc.zip,mvsc.zip,C - 超级漫画英雄对卡普空-超级英雄的碰撞,超级漫画英雄对卡普空-超级英雄的碰撞,Fighting,1-2,1,2,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=mvsc,格斗游戏|双人游戏,已外部核实,街机资料将该作品归为Fighter/Fighter-versus，最多2名玩家同时对战；跨系列联动作品不自动归入街霸/拳皇系列。
 cps2,nwarr.zip,nwarr.zip,X - 吸血鬼猎人-恶魔的复仇,吸血鬼猎人-恶魔的复仇,Fight / Versus,1-2,1,2,,格斗游戏|双人游戏,初步识别,
 cps2,progear.zip,progear.zip,N - 逆转之岚,逆转之岚,Shoot'em up / Horizontal,1-2,1,2,,双人游戏,初步识别,
 cps2,pzloop2.zip,pzloop2.zip,Z - 智力循环2,智力循环2,Puzzle-Game / Throw,1-2,1,2,,双人游戏,初步识别,
@@ -93,7 +93,7 @@ cps2,sfa.zip,sfa.zip,S - 少年街霸-斗士的梦想,少年街霸-斗士的梦�
 cps2,sfa2.zip,sfa2.zip,S - 少年街霸2,少年街霸2,Fight / Versus,1-2,1,2,,街霸系列|双人游戏,初步识别,
 cps2,sfa3.zip,sfa3.zip,S - 少年街霸3,少年街霸3,Fight / Versus,1-2,1,2,,街霸系列|双人游戏,初步识别,
 cps2,sfz2al.zip,sfz2al.zip,S - 少年街霸Zero2,少年街霸Zero2,Fight / Versus,1-2,1,2,,街霸系列|双人游戏,初步识别,
-cps2,sgemf.zip,sgemf.zip,C - 超级口袋战士,超级口袋战士,Fight / Versus,1-2,1,2,,格斗游戏|双人游戏,初步识别,
+cps2,sgemf.zip,sgemf.zip,C - 超级口袋战士,超级口袋战士,Fighting,1-2,1,2,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=sgemf,格斗游戏|双人游戏,已外部核实,街机资料将该作品归为Fighter/Fighter-versus，最多2名玩家同时对战；跨系列联动作品不自动归入街霸/拳皇系列。
 cps2,spf2t.zip,spf2t.zip,C - 超级方块战士2,超级方块战士2,Puzzle-Game / Fall,1-2,1,2,,双人游戏,初步识别,
 cps2,ssf2.zip,ssf2.zip,C - 超级街头霸王2-新的挑战者,超级街头霸王2-新的挑战者,Fight / Versus,1-2,1,2,,街霸系列|双人游戏,初步识别,
 cps2,ssf2t.zip,ssf2t.zip,C - 超级街头霸王2加强版,超级街头霸王2加强版,Fight / Versus,1-2,1,2,,街霸系列|双人游戏,初步识别,
@@ -101,7 +101,7 @@ cps2,ssf2xj.zip,ssf2xj.zip,,,,,,,,,待核实,缺少对应gamelist元数据；缺
 cps2,vhunt2.zip,vhunt2.zip,X - 吸血鬼猎人2-恶魔的复仇,吸血鬼猎人2-恶魔的复仇,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
 cps2,vsav.zip,vsav.zip,E - 恶魔战士-恶魔救世主,恶魔战士-恶魔救世主,Fight / Versus,1-2,1,2,,格斗游戏|双人游戏,初步识别,
 cps2,vsav2.zip,vsav2.zip,E - 恶魔战士2-恶魔救世主,恶魔战士2-恶魔救世主,Fight / Versus,1-2,1,2,,格斗游戏|双人游戏,初步识别,
-cps2,xmcota.zip,xmcota.zip,X - X战警-磁场原子人,X战警-磁场原子人,Fight / Versus,1-2,1,2,,格斗游戏|双人游戏,初步识别,
+cps2,xmcota.zip,xmcota.zip,X - X战警-磁场原子人,X战警-磁场原子人,Fighting,1-2,1,2,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=xmcotaj,格斗游戏|双人游戏,已外部核实,街机资料将该作品归为Fighter/Fighter-versus，最多2名玩家同时对战；跨系列联动作品不自动归入街霸/拳皇系列。
 cps2,xmvsf.zip,xmvsf.zip,X - X战警对街头霸王,X战警对街头霸王,Fight,1-2,1,2,Arcade Italia MAME machine data: Fighter / Versus; up to 2 concurrent players. https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=xmvsfu&lang=en,双人游戏|格斗游戏,已外部核实,跨系列联名作品：不计入街霸/拳皇系列；如属对战格斗则归入格斗游戏；genre仅标为Fight，需核实是否对战格斗；外部核实：Arcade Italia MAME machine data: Fighter / Versus; up to 2 concurrent players. https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=xmvsfu&lang=en
 cps3,jojo.zip,jojo.zip,Q - 乔乔奇妙冒险,乔乔奇妙冒险,Fight / Versus,1-2,1,2,,格斗游戏|双人游戏,初步识别,
 cps3,jojoba.zip,jojoba.zip,Q - 乔乔奇妙冒险-未来的遗产,乔乔奇妙冒险-未来的遗产,Fight / Versus,1-2,1,2,,格斗游戏|双人游戏,初步识别,
@@ -865,9 +865,9 @@ fbneo,FBNEO FTG hack/lastblad.zip,lastblad.zip,Y - 月华剑士I,月华剑士I,F
 fbneo,FBNEO FTG hack/lastbld2.zip,lastbld2.zip,Y - 月华剑士2,月华剑士2,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
 fbneo,FBNEO FTG hack/martmast.zip,martmast.zip,X - 形意拳,形意拳,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG hack/matrim.zip,matrim.zip,X - 新豪血寺一族(斗婚),新豪血寺一族(斗婚),Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
-fbneo,FBNEO FTG hack/msh.zip,msh.zip,M - 漫画英雄(欧版),漫画英雄(欧版),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO FTG hack/msh.zip,msh.zip,M - 漫画英雄(欧版),漫画英雄(欧版),Fighting,1-2,1,2,https://github.com/tmcleroy/cps2recomp/blob/main/games/msh/PROGRESS.md,格斗游戏|双人游戏,已外部核实,街机资料将该作品归为Fighter/Fighter-versus，最多2名玩家同时对战；跨系列联动作品不自动归入街霸/拳皇系列。
 fbneo,FBNEO FTG hack/mshvsf.zip,mshvsf.zip,M - 漫画英雄,漫画英雄,,,1,2,Museum of the Game MAME machine data: Fighter / Versus; 2 player controls. https://www.arcade-museum.com/tech-center/machine/mshvsf,双人游戏|格斗游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；外部核实：Museum of the Game MAME machine data: Fighter / Versus; 2 player controls. https://www.arcade-museum.com/tech-center/machine/mshvsf
-fbneo,FBNEO FTG hack/mvsc.zip,mvsc.zip,M - 漫画英雄VS卡普空,漫画英雄VS卡普空,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO FTG hack/mvsc.zip,mvsc.zip,M - 漫画英雄VS卡普空,漫画英雄VS卡普空,Fighting,1-2,1,2,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=mvsc,格斗游戏|双人游戏,已外部核实,街机资料将该作品归为Fighter/Fighter-versus，最多2名玩家同时对战；跨系列联动作品不自动归入街霸/拳皇系列。
 fbneo,FBNEO FTG hack/mvscu.zip,mvscu.zip,C - 超级漫画英雄对卡普空 加强版,超级漫画英雄对卡普空 加强版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG hack/ninjamas.zip,ninjamas.zip,B - 霸王忍法帖,霸王忍法帖,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG hack/nwarr.zip,nwarr.zip,E - 恶魔猎人-恶魔的复仇(欧版950316),恶魔猎人-恶魔的复仇(欧版950316),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -920,7 +920,7 @@ fbneo,FBNEO FTG hack/sfiiin.zip,sfiiin.zip,J - 街头霸王III-新的世界,街�
 fbneo,FBNEO FTG hack/sfz2al.zip,sfz2al.zip,S - 少年街霸Z2 简化版,少年街霸Z2 简化版,,,,,,街霸系列,待核实,缺少玩家人数资料
 fbneo,FBNEO FTG hack/sfz2alj.zip,sfz2alj.zip,S - 少年街霸Z2 降龙 简化版,少年街霸Z2 降龙 简化版,,,,,,街霸系列,待核实,缺少玩家人数资料
 fbneo,FBNEO FTG hack/sfzj.zip,sfzj.zip,S - 少年街霸Z1 降龙 简化版,少年街霸Z1 降龙 简化版,,,,,,街霸系列,待核实,缺少玩家人数资料
-fbneo,FBNEO FTG hack/sgemf.zip,sgemf.zip,C - 超级口袋战士(美版),超级口袋战士(美版),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO FTG hack/sgemf.zip,sgemf.zip,C - 超级口袋战士(美版),超级口袋战士(美版),Fighting,1-2,1,2,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=sgemf,格斗游戏|双人游戏,已外部核实,街机资料将该作品归为Fighter/Fighter-versus，最多2名玩家同时对战；跨系列联动作品不自动归入街霸/拳皇系列。
 fbneo,FBNEO FTG hack/shogwarr.zip,shogwarr.zip,M - 幕府快打,幕府快打,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG hack/slammast.zip,slammast.zip,S - 摔跤霸王,摔跤霸王,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG hack/ssf2.zip,ssf2.zip,C - 超级街头霸王II,超级街头霸王II,,,,,,街霸系列,待核实,缺少玩家人数资料
@@ -936,7 +936,7 @@ fbneo,FBNEO FTG hack/wakuwak7.zip,wakuwak7.zip,H - 火热火热7,火热火热7,F
 fbneo,FBNEO FTG hack/wh1.zip,wh1.zip,S - 世界英雄,世界英雄,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG hack/wh2.zip,wh2.zip,S - 世界英雄2,世界英雄2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG hack/whp.zip,whp.zip,S - 世界英雄 完美版,世界英雄 完美版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO FTG hack/xmcota.zip,xmcota.zip,X - X战警 磁场原子人,X战警 磁场原子人,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO FTG hack/xmcota.zip,xmcota.zip,X - X战警 磁场原子人,X战警 磁场原子人,Fighting,1-2,1,2,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=xmcotaj,格斗游戏|双人游戏,已外部核实,街机资料将该作品归为Fighter/Fighter-versus，最多2名玩家同时对战；跨系列联动作品不自动归入街霸/拳皇系列。
 fbneo,FBNEO FTG hack/xmvsf.zip,xmvsf.zip,X - X战警VS街头霸王(欧版),X战警VS街头霸王(欧版),,,1,2,Arcade Italia MAME machine data: Fighter / Versus; up to 2 concurrent players. https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=xmvsfu&lang=en,双人游戏|格斗游戏,已外部核实,缺少玩家人数资料；外部核实：Arcade Italia MAME machine data: Fighter / Versus; up to 2 concurrent players. https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=xmvsfu&lang=en
 fbneo,FBNEO FTG/3countb.zip,3countb.zip,H - 火线摔跤,火线摔跤,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/aliencha.zip,aliencha.zip,X - 星宿会战,星宿会战,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1027,11 +1027,11 @@ fbneo,FBNEO FTG/mk.zip,mk.zip,Z - 真人快打,真人快打,Fighting,1-2,1,2,htt
 fbneo,FBNEO FTG/mk2.zip,mk2.zip,Z - 真人快打,真人快打,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
 fbneo,FBNEO FTG/mk3.zip,mk3.zip,Z - 真人快打3,真人快打3,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
 fbneo,FBNEO FTG/msgundam.zip,msgundam.zip,J - 机动战士高达,机动战士高达,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO FTG/msh.zip,msh.zip,M - 漫画英雄(欧版),漫画英雄(欧版),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO FTG/msh.zip,msh.zip,M - 漫画英雄(欧版),漫画英雄(欧版),Fighting,1-2,1,2,https://github.com/tmcleroy/cps2recomp/blob/main/games/msh/PROGRESS.md,格斗游戏|双人游戏,已外部核实,街机资料将该作品归为Fighter/Fighter-versus，最多2名玩家同时对战；跨系列联动作品不自动归入街霸/拳皇系列。
 fbneo,FBNEO FTG/mshvsf.zip,mshvsf.zip,M - 漫画英雄,漫画英雄,,,1,2,Museum of the Game MAME machine data: Fighter / Versus; 2 player controls. https://www.arcade-museum.com/tech-center/machine/mshvsf,双人游戏|格斗游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；外部核实：Museum of the Game MAME machine data: Fighter / Versus; 2 player controls. https://www.arcade-museum.com/tech-center/machine/mshvsf
 fbneo,FBNEO FTG/mtlchamp.zip,mtlchamp.zip,W - 武术冠军,武术冠军,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/mutantf.zip,mutantf.zip,Y - 异种角斗士,异种角斗士,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
-fbneo,FBNEO FTG/mvsc.zip,mvsc.zip,M - 漫画英雄VS卡普空,漫画英雄VS卡普空,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO FTG/mvsc.zip,mvsc.zip,M - 漫画英雄VS卡普空,漫画英雄VS卡普空,Fighting,1-2,1,2,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=mvsc,格斗游戏|双人游戏,已外部核实,街机资料将该作品归为Fighter/Fighter-versus，最多2名玩家同时对战；跨系列联动作品不自动归入街霸/拳皇系列。
 fbneo,FBNEO FTG/mwarr.zip,mwarr.zip,S - 世纪战士,世纪战士,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/ninjamas.zip,ninjamas.zip,B - 霸王忍法帖,霸王忍法帖,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/nwarr.zip,nwarr.zip,E - 恶魔猎人-恶魔的复仇(欧版950316),恶魔猎人-恶魔的复仇(欧版950316),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1075,7 +1075,7 @@ fbneo,FBNEO FTG/sfiii3ws.zip,sfiii3ws.zip,J - 街头霸王3 3.0 宽屏版,街头
 fbneo,FBNEO FTG/sftm.zip,sftm.zip,J - 街头霸王 电影版,街头霸王 电影版,,,,,,街霸系列,待核实,缺少玩家人数资料
 fbneo,FBNEO FTG/sfz3mix.zip,sfz3mix.zip,S - 少年街霸Z3 MIX,少年街霸Z3 MIX,,,,,,街霸系列,待核实,缺少玩家人数资料
 fbneo,FBNEO FTG/sfzch.zip,sfzch.zip,S - 少年街霸Z1,少年街霸Z1,,,,,,街霸系列,待核实,缺少玩家人数资料
-fbneo,FBNEO FTG/sgemf.zip,sgemf.zip,C - 超级口袋战士(美版),超级口袋战士(美版),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO FTG/sgemf.zip,sgemf.zip,C - 超级口袋战士(美版),超级口袋战士(美版),Fighting,1-2,1,2,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=sgemf,格斗游戏|双人游戏,已外部核实,街机资料将该作品归为Fighter/Fighter-versus，最多2名玩家同时对战；跨系列联动作品不自动归入街霸/拳皇系列。
 fbneo,FBNEO FTG/shogwarr.zip,shogwarr.zip,M - 幕府快打,幕府快打,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/slammast.zip,slammast.zip,S - 摔跤霸王,摔跤霸王,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/solfigtr.zip,solfigtr.zip,C - 沉默战士,沉默战士,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1106,7 +1106,7 @@ fbneo,FBNEO FTG/wh2j.zip,wh2j.zip,S - 世界英雄2喷射版,世界英雄2喷射
 fbneo,FBNEO FTG/whp.zip,whp.zip,S - 世界英雄 完美版,世界英雄 完美版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/wwfmania.zip,wwfmania.zip,W - wwfmania,wwfmania,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/wwfwfest.zip,wwfwfest.zip,K - 狂热摔角,狂热摔角,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO FTG/xmcota.zip,xmcota.zip,X - X战警 磁场原子人,X战警 磁场原子人,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO FTG/xmcota.zip,xmcota.zip,X - X战警 磁场原子人,X战警 磁场原子人,Fighting,1-2,1,2,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=xmcotaj,格斗游戏|双人游戏,已外部核实,街机资料将该作品归为Fighter/Fighter-versus，最多2名玩家同时对战；跨系列联动作品不自动归入街霸/拳皇系列。
 fbneo,FBNEO FTG/xmvsf.zip,xmvsf.zip,X - X战警VS街头霸王(欧版),X战警VS街头霸王(欧版),,,1,2,Arcade Italia MAME machine data: Fighter / Versus; up to 2 concurrent players. https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=xmvsfu&lang=en,双人游戏|格斗游戏,已外部核实,缺少玩家人数资料；外部核实：Arcade Italia MAME machine data: Fighter / Versus; up to 2 concurrent players. https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=xmvsfu&lang=en
 fbneo,FBNEO FTG/yiear.zip,yiear.zip,G - 功夫小子,功夫小子,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO RAC/abcop.zip,abcop.zip,F - 飞空骑警,飞空骑警,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -2025,7 +2025,7 @@ mame,metmqstr.zip,metmqstr.zip,Y 隐忍,Y 隐忍,,,,,,,待核实,缺少玩家人
 mame,mjchuuka.zip,mjchuuka.zip,M 麻将中华儿女 (中国版),M 麻将中华儿女 (中国版),,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,mk2.zip,mk2.zip,Z 真人快打2,Z 真人快打2,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
 mame,mrdrillr.zip,mrdrillr.zip,Z 钻地先生,Z 钻地先生,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,msh.zip,msh.zip,C 超级漫画英雄,C 超级漫画英雄,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+mame,msh.zip,msh.zip,C 超级漫画英雄,C 超级漫画英雄,Fighting,1-2,1,2,https://github.com/tmcleroy/cps2recomp/blob/main/games/msh/PROGRESS.md,格斗游戏|双人游戏,已外部核实,街机资料将该作品归为Fighter/Fighter-versus，最多2名玩家同时对战；跨系列联动作品不自动归入街霸/拳皇系列。
 mame,mshvsf.zip,mshvsf.zip,C 超级漫画英雄 Vs. 街霸,C 超级漫画英雄 Vs. 街霸,,,1,2,Museum of the Game MAME machine data: Fighter / Versus; 2 player controls. https://www.arcade-museum.com/tech-center/machine/mshvsf,双人游戏|格斗游戏,已外部核实,缺少玩家人数资料；外部核实：Museum of the Game MAME machine data: Fighter / Versus; 2 player controls. https://www.arcade-museum.com/tech-center/machine/mshvsf
 mame,mslug.zip,mslug.zip,H 合金弹头,H 合金弹头,,,1,2,Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug machine record.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug machine record.
 mame,mslug2.zip,mslug2.zip,H 合金弹头 2,H 合金弹头 2,,,1,2,Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug2 machine record.,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Arcade Italia MAME machine data: up to 2 players (2 concurrent); Neo Geo MVS title. mslug2 machine record.
@@ -2092,7 +2092,7 @@ mame,sfa3.zip,sfa3.zip,J 街霸 ALPHA 3,J 街霸 ALPHA 3,,,,,,街霸系列,待�
 mame,sfiii2n.zip,sfiii2n.zip,J 街头霸王3-二度冲击,J 街头霸王3-二度冲击,,,,,,街霸系列,待核实,缺少玩家人数资料
 mame,sfiii3n.zip,sfiii3n.zip,J 街头霸王3-三度冲击,J 街头霸王3-三度冲击,,,,,,街霸系列,待核实,缺少玩家人数资料
 mame,sfiiin.zip,sfiiin.zip,J 街头霸王3-新世界,J 街头霸王3-新世界,,,,,,街霸系列,待核实,缺少玩家人数资料
-mame,sgemf.zip,sgemf.zip,K 口袋战士,K 口袋战士,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+mame,sgemf.zip,sgemf.zip,K 口袋战士,K 口袋战士,Fighting,1-2,1,2,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=sgemf,格斗游戏|双人游戏,已外部核实,街机资料将该作品归为Fighter/Fighter-versus，最多2名玩家同时对战；跨系列联动作品不自动归入街霸/拳皇系列。
 mame,shadfrce.zip,shadfrce.zip,B 变身忍者,B 变身忍者,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,shocktr2.zip,shocktr2.zip,T 突击骑兵2,T 突击骑兵2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,shocktro.zip,shocktro.zip,T 突击骑兵,T 突击骑兵,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
