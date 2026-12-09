@@ -2,3 +2,7 @@ system,rom_path,filename,game_name,max_simultaneous_players,source_url,verificat
 n64,任天堂明星大乱斗.z64,任天堂明星大乱斗.z64,任天堂明星大乱斗,4,https://www.nintendo.com/en-gb/Games/Nintendo-64/Super-Smash-Bros-269756/,任天堂官方游戏页面：明确说明2–4名玩家可在同一画面同时对战；游戏定位为格斗锦标赛作品。
 n64,马里奥派对64.v64,马里奥派对64.v64,马里奥派对,4,https://www.nintendo.com/en-gb/Games/Nintendo-64/Mario-Party-269569.html,任天堂官方游戏页面：Multiplayer mode为Simultaneous，Players为1–4。
 n64,马里奥赛车64.z64,马里奥赛车64.z64,马里奥赛车64,4,https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_MarioKart64_EN.pdf,任天堂官方说明书：VS模式支持2、3或4人同时比赛；必须连接对应数量控制器。
+n64,迪迪刚赛车.n64,迪迪刚赛车.n64,迪迪刚赛车,4,https://www.nintendo.com/en-gb/Games/Nintendo-64/Diddy-Kong-Racing-269448.html,任天堂官方页面：多人模式标记为同时游玩，1–4人；Versus模式支持2–4名玩家。
+n64,马里奥医生64.z64,马里奥医生64.z64,马里奥医生64,4,https://www.videogamemanual.com/n64/Dr.%20Mario%2064%20%28USA%29.pdf,游戏说明书：多人模式最多4人，列出4P Vs.与Team Battle。
+n64,炸弹人64.n64,炸弹人64.n64,炸弹人64,4,https://www.world-of-nintendo.com/manuals/nintendo_64/bomberman_64.shtml,N64说明书：Battle模式最多4人，支持Single Battle和Team Battle。
+n64,炸弹人64 二次冲击.n64,炸弹人64 二次冲击.n64,炸弹人64 二次冲击,4,https://emulation64.fr/pdf/N64%20-%20Bomberman%2064%20-%20The%20Second%20Attack%20%28Anglais%29.pdf,说明书：Battle Mode可与1至3名真人对手同场对战，最多4人。
