@@ -53,8 +53,8 @@
 	</game>
 	<game>
 		<path>./FC hack/MD超级忍2.zip</path>
-		<name>MD超级忍2</name>
-		<desc>MD超级忍2移植版，HP无限</desc>
+		<name>MD超级忍2 锁血版</name>
+		<desc>修改说明（未实测）：锁血。MD超级忍2移植版，HP无限</desc>
 		<image>./FC hack/media/MD超级忍2/boxFront.jpg</image>
 		<video>./FC hack/media/MD超级忍2/video.mp4</video>
 		<sortname>00766</sortname>
@@ -703,8 +703,8 @@
 	</game>
 	<game>
 		<path>./FC hack/圣斗士星矢-黄金传说完结篇.zip</path>
-		<name>圣斗士星矢 黄金传说完结篇 双值不减</name>
-		<desc>HP及MP999不减，↑+选择键可浮空</desc>
+		<name>圣斗士星矢 黄金传说完结篇 双值不减版</name>
+		<desc>修改说明（未实测）：双值不减。HP及MP999不减，↑+选择键可浮空</desc>
 		<image>./FC hack/media/圣斗士星矢-黄金传说完结篇/boxFront.jpg</image>
 		<video>./FC hack/media/圣斗士星矢-黄金传说完结篇/video.mp4</video>
 		<sortname>00480</sortname>
@@ -775,16 +775,16 @@
 	</game>
 	<game>
 		<path>./FC hack/壮志凌云.zip</path>
-		<name>壮志凌云 导弹不减</name>
-		<desc>导弹不减，命数自增</desc>
+		<name>壮志凌云 导弹不减版</name>
+		<desc>修改说明（未实测）：导弹不减。导弹不减，命数自增</desc>
 		<image>./FC hack/media/壮志凌云/boxFront.jpg</image>
 		<video>./FC hack/media/壮志凌云/video.mp4</video>
 		<sortname>00682</sortname>
 	</game>
 	<game>
 		<path>./FC hack/外星战将换人.zip</path>
-		<name>外星战将换人</name>
-		<desc>选择键换人</desc>
+		<name>外星战将 换人版</name>
+		<desc>修改说明（未实测）：换人。选择键换人</desc>
 		<image>./FC hack/media/外星战将换人/boxFront.jpg</image>
 		<video>./FC hack/media/外星战将换人/video.mp4</video>
 		<sortname>00574</sortname>
@@ -839,8 +839,8 @@
 	</game>
 	<game>
 		<path>./FC hack/大蜜蜂无限命汉化版.zip</path>
-		<name>大蜜蜂 汉化版 无限命</name>
-		<desc>不是无敌，但是无限命版，适合反复挑战。</desc>
+		<name>大蜜蜂 汉化版 无限命版</name>
+		<desc>修改说明（未实测）：无限命（非无敌）。不是无敌，但是无限命版，适合反复挑战。</desc>
 		<image>./FC hack/media/大蜜蜂无限命汉化版/boxFront.jpg</image>
 		<video>./FC hack/media/大蜜蜂无限命汉化版/video.mp4</video>
 		<sortname>00177</sortname>
@@ -951,8 +951,8 @@
 	</game>
 	<game>
 		<path>./FC hack/小蜜蜂无限命.zip</path>
-		<name>小蜜蜂无限命</name>
-		<desc>不是无敌，但是无限命版，适合反复挑战。</desc>
+		<name>小蜜蜂 无限命版</name>
+		<desc>修改说明（未实测）：无限命（非无敌）。不是无敌，但是无限命版，适合反复挑战。</desc>
 		<image>./FC hack/media/小蜜蜂无限命/boxFront.jpg</image>
 		<video>./FC hack/media/小蜜蜂无限命/video.mp4</video>
 		<sortname>00591</sortname>
@@ -2262,8 +2262,8 @@
 	</game>
 	<game>
 		<path>./FC hack/脱狱1换枪.zip</path>
-		<name>脱狱1换枪 99人</name>
-		<desc>按选择键变武器，人数99，不是无敌，但主角移动速度大幅提高。</desc>
+		<name>脱狱1 换枪99人版</name>
+		<desc>修改说明（未实测）：换枪99人。按选择键变武器，人数99，不是无敌，但主角移动速度大幅提高。</desc>
 		<image>./FC hack/media/脱狱1换枪/boxFront.jpg</image>
 		<video>./FC hack/media/脱狱1换枪/video.mp4</video>
 		<sortname>00557</sortname>
@@ -2302,8 +2302,8 @@
 	</game>
 	<game>
 		<path>./FC hack/花式撞球无限杆.zip</path>
-		<name>花式撞球无限杆</name>
-		<desc>无限杆</desc>
+		<name>花式撞球 无限杆版</name>
+		<desc>修改说明（未实测）：无限杆。无限杆</desc>
 		<image>./FC hack/media/花式撞球无限杆/boxFront.jpg</image>
 		<video>./FC hack/media/花式撞球无限杆/video.mp4</video>
 		<sortname>00066</sortname>
@@ -2318,8 +2318,8 @@
 	</game>
 	<game>
 		<path>./FC hack/花式撞球随意摆球.zip</path>
-		<name>花式撞球随意摆球</name>
-		<desc>按住选择键可任意摆球</desc>
+		<name>花式撞球 随意摆球版</name>
+		<desc>修改说明（未实测）：随意摆球。按住选择键可任意摆球</desc>
 		<image>./FC hack/media/花式撞球随意摆球/boxFront.jpg</image>
 		<video>./FC hack/media/花式撞球随意摆球/video.mp4</video>
 		<sortname>00065</sortname>
@@ -2604,8 +2604,8 @@
 	</game>
 	<game>
 		<path>./FC hack/踢王无限.zip</path>
-		<name>踢王 无限魔法</name>
-		<desc>无限道具魔法</desc>
+		<name>踢王 无限魔法版</name>
+		<desc>修改说明（未实测）：无限魔法。无限道具魔法</desc>
 		<image>./FC hack/media/踢王无限/boxFront.jpg</image>
 		<video>./FC hack/media/踢王无限/video.mp4</video>
 		<sortname>00552</sortname>
@@ -2628,8 +2628,8 @@
 	</game>
 	<game>
 		<path>./FC hack/追击HQ.zip</path>
-		<name>追击HQ 时间不减</name>
-		<desc>时间不减加速次数不减</desc>
+		<name>追击HQ 时间不减版</name>
+		<desc>修改说明（未实测）：时间不减。时间不减加速次数不减</desc>
 		<image>./FC hack/media/追击HQ/boxFront.jpg</image>
 		<video>./FC hack/media/追击HQ/video.mp4</video>
 		<sortname>00665</sortname>
@@ -2652,8 +2652,8 @@
 	</game>
 	<game>
 		<path>./FC hack/重装机兵superhack.zip</path>
-		<name>重装机兵superhack</name>
-		<desc>网友改版，地图改动非常大。游戏加入了很多新要素，难度也比较高，值得一玩。</desc>
+		<name>重装机兵 地图改版</name>
+		<desc>修改说明（未实测）：地图改版。网友改版，地图改动非常大。游戏加入了很多新要素，难度也比较高，值得一玩。</desc>
 		<image>./FC hack/media/重装机兵superhack/boxFront.jpg</image>
 		<video>./FC hack/media/重装机兵superhack/video.mp4</video>
 		<sortname>00923</sortname>
@@ -3030,16 +3030,16 @@
 	</game>
 	<game>
 		<path>./FC hack/龙牙变龙.zip</path>
-		<name>龙牙变龙 无限变龙</name>
-		<desc>无限变龙，不要吃其他武器就能永久保留变龙的剑。</desc>
+		<name>龙牙变龙 无限变龙版</name>
+		<desc>修改说明（未实测）：无限变龙。无限变龙，不要吃其他武器就能永久保留变龙的剑。</desc>
 		<image>./FC hack/media/龙牙变龙/boxFront.jpg</image>
 		<video>./FC hack/media/龙牙变龙/video.mp4</video>
 		<sortname>00351</sortname>
 	</game>
 	<game>
 		<path>./FC hack/龙珠Z2.zip</path>
-		<name>龙珠Z2 攻防最大</name>
-		<desc>卡牌攻防最大，训练随意选牌，牌字通用，布尔玛丹迪无限制，BT不减，移动最大。</desc>
+		<name>龙珠Z2 攻防最大版</name>
+		<desc>修改说明（未实测）：攻防最大。卡牌攻防最大，训练随意选牌，牌字通用，布尔玛丹迪无限制，BT不减，移动最大。</desc>
 		<image>./FC hack/media/龙珠Z2/boxFront.jpg</image>
 		<video>./FC hack/media/龙珠Z2/video.mp4</video>
 		<sortname>00085</sortname>
@@ -7445,8 +7445,8 @@
 	</game>
 	<game>
 		<path>./FC hack/赤色要塞士兵.zip</path>
-		<name>赤色要塞士兵 直升机弹</name>
-		<desc>控制士兵版，子弹变成直升机，攻击力超快，炸弹速度很快，玩起来很爽。</desc>
+		<name>赤色要塞士兵 直升机弹版</name>
+		<desc>修改说明（未实测）：直升机弹。控制士兵版，子弹变成直升机，攻击力超快，炸弹速度很快，玩起来很爽。</desc>
 		<sortname>00137</sortname>
 		<image>./FC hack/media/赤色要塞士兵/boxFront.jpg</image>
 		<video>./FC hack/media/赤色要塞士兵/video.mp4</video>
