@@ -169,13 +169,13 @@ fbneo,FBNEO ACT/bjourney.zip,bjourney.zip,L - 蓝色之旅-拉吉少年,蓝色�
 fbneo,FBNEO ACT/blktiger.zip,blktiger.zip,A - 暗黑之虎,暗黑之虎,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/bmaster.zip,bmaster.zip,D - 刀锋领主,刀锋领主,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/btoads.zip,btoads.zip,R - 忍者蛙,忍者蛙,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/bucky.zip,bucky.zip,Y - 宇宙野兔,宇宙野兔,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO ACT/bucky.zip,bucky.zip,Y - 宇宙野兔,宇宙野兔,,1-4,1,4,双人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME Arcade Italia亦列最多4人同时
 fbneo,FBNEO ACT/burningf.zip,burningf.zip,R - 热血快打,热血快打,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；含“热血”字样但不是国夫君系列，已排除
 fbneo,FBNEO ACT/bygone.zip,bygone.zip,D - 弹弹环,弹弹环,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/cadash.zip,cadash.zip,K - 卡达叙传说,卡达叙传说,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/captaven.zip,captaven.zip,M - 美国队长与复仇者联盟,美国队长与复仇者联盟,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/captcomm.zip,captcomm.zip,M - 名将(世界版911202),名将(世界版911202),,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/captcommc.zip,captcommc.zip,M - 名将 中文版,名将 中文版,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO ACT/captcomm.zip,captcomm.zip,M - 名将(世界版911202),名将(世界版911202),,1-4,1,4,双人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine data确认4个玩家输入
+fbneo,FBNEO ACT/captcommc.zip,captcommc.zip,M - 名将 中文版,名将 中文版,,1-4,1,4,双人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。名将中文版本，基于同一Captain Commando游戏/ROM变体；沿用原作4人支持
 fbneo,FBNEO ACT/cbuster.zip,cbuster.zip,B - 暴力克星,暴力克星,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/chinagat.zip,chinagat.zip,Z - 中华门(美版),中华门(美版),,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/crimfght.zip,crimfght.zip,Z - 罪恶战士,罪恶战士,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -191,7 +191,7 @@ fbneo,FBNEO ACT/ddsom.zip,ddsom.zip,L - 龙与地下城-暗黑秘影(欧版96061
 fbneo,FBNEO ACT/ddtod.zip,ddtod.zip,L - 龙与地下城-毁灭之塔(欧版940412),龙与地下城-毁灭之塔(欧版940412),,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/ddux.zip,ddux.zip,G - 怪鸭冒险记,怪鸭冒险记,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/denjinmk.zip,denjinmk.zip,D - 电精1,电精1,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/dino.zip,dino.zip,K - 恐龙新世纪,恐龙新世纪,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO ACT/dino.zip,dino.zip,K - 恐龙新世纪,恐龙新世纪,,1-3,1,3,双人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多3人同时游玩。MobyGames：Arcade离线玩家1-3，支持合作；GameFAQs说明可设为2或3人
 fbneo,FBNEO ACT/djboy.zip,djboy.zip,D - DJ男孩,DJ男孩,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/drgnunit.zip,drgnunit.zip,M - 魔城龙魂,魔城龙魂,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/dungeonm.zip,dungeonm.zip,G - 光明使者,光明使者,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -268,7 +268,7 @@ fbneo,FBNEO ACT/osman.zip,osman.zip,Q - 麒麟OS战警,麒麟OS战警,,,,,,待�
 fbneo,FBNEO ACT/pow.zip,pow.zip,T - 脱狱-战俘,脱狱-战俘,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/pulirulaj.zip,pulirulaj.zip,P - 普利路拉传说 日版,普利路拉传说 日版,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/punisher.7z,punisher.7z,The Punisher (World),The Punisher (World),,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/punisher.zip,punisher.zip,B - 飙风战警(惩罚者),飙风战警(惩罚者),,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO ACT/punisher.zip,punisher.zip,B - 飙风战警(惩罚者),飙风战警(惩罚者),,1-2,1,2,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多2人同时游玩。Museum of the Game：同时2人；MobyGames也列1-2人
 fbneo,FBNEO ACT/rastan.zip,rastan.zip,W - 王者之剑,王者之剑,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/recalh.zip,recalh.zip,M - 魔笛物语,魔笛物语,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/renegade.zip,renegade.zip,R - 热血硬派,热血硬派,,,,,热血系列,待核实,缺少玩家人数资料
@@ -285,7 +285,7 @@ fbneo,FBNEO ACT/shadfrce.zip,shadfrce.zip,B - 变身忍者,变身忍者,,,,,,待
 fbneo,FBNEO ACT/shinobi.zip,shinobi.zip,C - 超级忍,超级忍,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/silentd.zip,silentd.zip,C - 沉默之龙,沉默之龙,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/silkroad.zip,silkroad.zip,S - 丝绸之路传说,丝绸之路传说,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/simpsons.zip,simpsons.zip,X - 辛普森一家,辛普森一家,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO ACT/simpsons.zip,simpsons.zip,X - 辛普森一家,辛普森一家,,1-4,1,4,双人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；不同改装柜存在2人版本，本条按标准4人版记录
 fbneo,FBNEO ACT/sonic.zip,sonic.zip,S - 索尼克闯关,索尼克闯关,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/spidman.zip,spidman.zip,Z - 蜘蛛侠,蜘蛛侠,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/spinmast.zip,spinmast.zip,Q - 强尼大冒险,强尼大冒险,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -297,7 +297,7 @@ fbneo,FBNEO ACT/syvalion.zip,syvalion.zip,H - 黄金龙战记,黄金龙战记,,,
 fbneo,FBNEO ACT/theglad.zip,theglad.zip,S - 神剑伏魔录,神剑伏魔录,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/theroes.zip,theroes.zip,P - 霹雳英雄 (征战者改版),霹雳英雄 (征战者改版),,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/tigeroad.zip,tigeroad.zip,H - 虎之道,虎之道,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/tmnt.zip,tmnt.zip,R - 忍者神龟1,忍者神龟1,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO ACT/tmnt.zip,tmnt.zip,R - 忍者神龟1,忍者神龟1,,1-4,1,4,双人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine资料确认4组玩家控制
 fbneo,FBNEO ACT/tmnt2.zip,tmnt2.zip,R - 忍者神龟2,忍者神龟2,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/toki.zip,toki.zip,J - JUJU传说,JUJU传说,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/tophuntr.zip,tophuntr.zip,D - 顶尖猎人-罗迪与凯茜(NGM-046),顶尖猎人-罗迪与凯茜(NGM-046),,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1502,7 +1502,7 @@ fbneo,nmk004.zip,nmk004.zip,,,,,,,,待核实,缺少对应gamelist元数据；缺
 fbneo,pgm.zip,pgm.zip,,,,,,,,待核实,缺少对应gamelist元数据；缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,skns.zip,skns.zip,,,,,,,,待核实,缺少对应gamelist元数据；缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,ym2608.zip,ym2608.zip,,,,,,,,待核实,缺少对应gamelist元数据；缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,名将 全屏攻击版/captcomm/captcomm.zip,captcomm.zip,Captain Commando (World),Captain Commando (World),,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,名将 全屏攻击版/captcomm/captcomm.zip,captcomm.zip,Captain Commando (World),Captain Commando (World),,1-4,1,4,双人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine data确认4个玩家输入
 fbneo,吞食天地2 多功能加强版/wofj/wofj.zip,wofj.zip,Tenchi wo Kurau II - Sekiheki no Tatakai (Japan),Tenchi wo Kurau II - Sekiheki no Tatakai (Japan),,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fds,Adian no Tsue (Japan).zip,Adian no Tsue (Japan).zip,Y - 亚迪安之杖[YDAZZ],亚迪安之杖[YDAZZ],Adventure,1,1,1,,初步识别,
 fds,Ai Senshi Nicol (Japan) [b].zip,Ai Senshi Nicol (Japan) [b].zip,A - 爱战士[AZS],爱战士[AZS],Shooter,1,1,1,,初步识别,
@@ -1917,11 +1917,11 @@ mame,bloodwar.zip,bloodwar.zip,D 大江户格斗,D 大江户格斗,,,,,,待核�
 mame,blswhstl.zip,blswhstl.zip,C 出击兵蜂,C 出击兵蜂,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,bnzabros.zip,bnzabros.zip,L 龙凤神偷,L 龙凤神偷,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,breakers.zip,breakers.zip,B 爆裂者,B 爆裂者,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,bucky.zip,bucky.zip,W 外星战将,W 外星战将,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+mame,bucky.zip,bucky.zip,W 外星战将,W 外星战将,,1-4,1,4,双人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME Arcade Italia亦列最多4人同时
 mame,cafetime.zip,cafetime.zip,M 麻将咖啡时间,M 麻将咖啡时间,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,calibr50.zip,calibr50.zip,K 口径50,K 口径50,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,captaven.zip,captaven.zip,S 上尉密令,S 上尉密令,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,captcomm.zip,captcomm.zip,M 名将,M 名将,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+mame,captcomm.zip,captcomm.zip,M 名将,M 名将,,1-4,1,4,双人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多4人同时游玩。Museum of the Game：同时4人；MAME machine data确认4个玩家输入
 mame,cbasebal.zip,cbasebal.zip,C Capcom 棒球,C Capcom 棒球,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,charlien.zip,charlien.zip,H 糊涂忍者,H 糊涂忍者,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,chukatai.zip,chukatai.zip,Z 中华大仙,Z 中华大仙,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1945,7 +1945,7 @@ mame,decocass.zip,decocass.zip,,,,,,,,待核实,缺少对应gamelist元数据；
 mame,denjinmk.zip,denjinmk.zip,D 电精,D 电精,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,desertwr.zip,desertwr.zip,H 海湾战争,H 海湾战争,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,dietgo.zip,dietgo.zip,L 乐乐小子,L 乐乐小子,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,dino.zip,dino.zip,K 恐龙快打,K 恐龙快打,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+mame,dino.zip,dino.zip,K 恐龙快打,K 恐龙快打,,1-3,1,3,双人游戏|多人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多3人同时游玩。MobyGames：Arcade离线玩家1-3，支持合作；GameFAQs说明可设为2或3人
 mame,dogyuun.zip,dogyuun.zip,L 雷射战机,L 雷射战机,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,dragnblz.zip,dragnblz.zip,L 龙之光辉,L 龙之光辉,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,dspirit.zip,dspirit.zip,L 龙魂,L 龙魂,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -2055,7 +2055,7 @@ mame,plegends.zip,plegends.zip,H 豪血寺外传-最强传说,H 豪血寺外传-
 mame,pow.zip,pow.zip,T 脱狱,T 脱狱,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,powerins.zip,powerins.zip,H 豪血寺一族,H 豪血寺一族,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,prehisle.zip,prehisle.zip,Y 原始岛,Y 原始岛,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,punisher.zip,punisher.zip,C 惩罚者,C 惩罚者,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+mame,punisher.zip,punisher.zip,C 惩罚者,C 惩罚者,,1-2,1,2,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；玩家人数经外部资料核实：最多2人同时游玩。Museum of the Game：同时2人；MobyGames也列1-2人
 mame,puzzloopa.zip,puzzloopa.zip,M 谜球回路,M 谜球回路,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,pwrinst2j.zip,pwrinst2j.zip,H 豪血寺一族2,H 豪血寺一族2,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,pzloop2.zip,pzloop2.zip,M 谜球回路2,M 谜球回路2,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
