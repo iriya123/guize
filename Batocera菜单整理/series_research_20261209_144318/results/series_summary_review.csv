@@ -44,7 +44,6 @@ X战警系列,16,6,cps2;fbneo;mame;megadrive;sega32x;snes
 实况足球系列,15,4,ps2;psp;psx;snes
 豪血寺一族系列,15,5,fbneo;mame;megadrive;neogeo;snes
 194X系列,14,6,cps1;cps2;fbneo;mame;nes;pcengine
-忍系列,14,6,fbneo;gba;megadrive;nes;ps2;snes
 蜘蛛侠系列,13,8,fbneo;gamecube;gba;megacd;megadrive;nes;sega32x;snes
 忍者龙剑传系列,13,5,megadrive;nds;nes;pcengine;snes
 首领蜂系列,13,4,fbneo;mame;ps2;saturn
@@ -62,6 +61,7 @@ X战警系列,16,6,cps2;fbneo;mame;megadrive;sega32x;snes
 游戏王系列,12,2,gba;nds
 伊苏系列,12,5,megadrive;nds;nes;pcenginecd;snes
 真人快打系列,12,7,fbneo;gba;mame;megadrive;openbor;sega32x;snes
+忍系列,12,5,fbneo;gba;megadrive;nes;ps2
 打击者1945系列,11,4,fbneo;mame;neogeo;nes
 月华剑士系列,11,6,dreamcast;fbneo;mame;neogeocd;ngpc;ps2
 梦幻模拟战系列,11,4,megadrive;psx;saturn;snes
@@ -247,7 +247,6 @@ VR射手系列,3,2,model2;model3
 山脊赛车系列,3,3,n64;nds;psx
 北欧女神系列,3,3,nds;ps2;psx
 时间飞船系列,3,1,psx
-大挑战系列,3,1,fds
 忍者君系列,3,2,nes;snes
 八超人系列,2,2,fbneo;neogeo
 星际争霸系列,2,2,fbneo;n64
