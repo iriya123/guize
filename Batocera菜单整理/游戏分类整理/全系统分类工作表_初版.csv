@@ -945,7 +945,7 @@ fbneo,FBNEO FTG/aof.zip,aof.zip,L - 龙虎之拳,龙虎之拳,Fighting,1-2,1,2,h
 fbneo,FBNEO FTG/aof2.zip,aof2.zip,L - 龙虎之拳2,龙虎之拳2,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
 fbneo,FBNEO FTG/aof3.zip,aof3.zip,L - 龙虎之拳3,龙虎之拳3,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
 fbneo,FBNEO FTG/asurabld.zip,asurabld.zip,X - 血剑王朝-魔刃降临,血剑王朝-魔刃降临,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
-fbneo,FBNEO FTG/asurabus.zip,asurabus.zip,X - 血剑王朝2-永恒的战士,血剑王朝2-永恒的战士,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO FTG/asurabus.zip,asurabus.zip,X - 血剑王朝2-永恒的战士,血剑王朝2-永恒的战士,,1-2,1,2,Arcade Italia：Fighter / Versus；最多2人同时游玩。 https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=asurabus,格斗游戏|双人游戏,已外部核实,外部核实：Arcade Italia：1对1格斗，最多2人同时游玩。 https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=asurabus
 fbneo,FBNEO FTG/avengrgs.zip,avengrgs.zip,Y - 银河复仇者,银河复仇者,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/bbbxing.zip,bbbxing.zip,S - 世界拳击挑战,世界拳击挑战,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/bestbest.zip,bestbest.zip,Q - 强中强,强中强,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -981,7 +981,7 @@ fbneo,FBNEO FTG/galaxyfg.zip,galaxyfg.zip,Y - 银河快打-星系格斗,银河�
 fbneo,FBNEO FTG/garou.zip,garou.zip,E - 饿狼-狼之烙印(NGM-2530),饿狼-狼之烙印(NGM-2530),Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
 fbneo,FBNEO FTG/godzilla.zip,godzilla.zip,G - 哥斯拉,哥斯拉,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/gowcaizr.zip,gowcaizr.zip,C - 超人学园钢帝王,超人学园钢帝王,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO FTG/gundamex.zip,gundamex.zip,J - 机动战士高达EX复仇,机动战士高达EX复仇,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO FTG/gundamex.zip,gundamex.zip,J - 机动战士高达EX复仇,机动战士高达EX复仇,,1-2,1,2,Arcade Italia：Fighter / Versus；最多2人同时游玩。 https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=gundamex,格斗游戏|双人游戏,已外部核实,外部核实：Arcade Italia：Fighter / Versus，最多2人同时游玩。 https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=gundamex
 fbneo,FBNEO FTG/hippodrm.zip,hippodrm.zip,J - 竞技场,竞技场,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/hsf2.zip,hsf2.zip,Z - 终极街头霸王II-十五周年纪念版(美版2K040202),终极街头霸王II-十五周年纪念版(美版2K040202),,,,,,街霸系列,待核实,缺少玩家人数资料
 fbneo,FBNEO FTG/hsf2pp.zip,hsf2pp.zip,Z - 终极街头霸王2 Plus Plus,终极街头霸王2 Plus Plus,,,,,,街霸系列,待核实,缺少玩家人数资料
@@ -1056,8 +1056,8 @@ fbneo,FBNEO FTG/samsho3.zip,samsho3.zip,S - 侍魂III-斩红郎无双剑,侍魂I
 fbneo,FBNEO FTG/samsho4.zip,samsho4.zip,S - 侍魂IV-天草降临,侍魂IV-天草降临,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
 fbneo,FBNEO FTG/samsho5.zip,samsho5.zip,S - 侍魂V-侍魂,侍魂V-侍魂,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
 fbneo,FBNEO FTG/savagere.zip,savagere.zip,F - 风云默示录-格斗创世,风云默示录-格斗创世,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
-fbneo,FBNEO FTG/schmeisr.zip,schmeisr.zip,G - 格斗机器人,格斗机器人,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO FTG/sdfight.zip,sdfight.zip,S - SD斗士,SD斗士,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO FTG/schmeisr.zip,schmeisr.zip,G - 格斗机器人,格斗机器人,,1-2,1,2,Arcade Italia：Fighter / Versus；最多2人同时游玩。 https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=schmeisr,格斗游戏|双人游戏,已外部核实,外部核实：Arcade Italia：Fighter / Versus，最多2人同时游玩。 https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=schmeisr
+fbneo,FBNEO FTG/sdfight.zip,sdfight.zip,S - SD斗士,SD斗士,,1-2,1,2,Arcade Italia：Fighter / Versus；最多2人同时游玩。 https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=sdfight,格斗游戏|双人游戏,已外部核实,外部核实：Arcade Italia：Fighter / Versus，最多2人同时游玩。 https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=sdfight
 fbneo,FBNEO FTG/sf.zip,sf.zip,J - 街头霸王,街头霸王,,,,,,街霸系列,待核实,缺少玩家人数资料
 fbneo,FBNEO FTG/sf2.zip,sf2.zip,J - 街头霸王II-天下斗士,街头霸王II-天下斗士,,,,,,街霸系列,待核实,缺少玩家人数资料
 fbneo,FBNEO FTG/sf2ce.zip,sf2ce.zip,J - 街头霸王II-四大天王,街头霸王II-四大天王,,,,,,街霸系列,待核实,缺少玩家人数资料
@@ -1078,7 +1078,7 @@ fbneo,FBNEO FTG/sfzch.zip,sfzch.zip,S - 少年街霸Z1,少年街霸Z1,,,,,,街�
 fbneo,FBNEO FTG/sgemf.zip,sgemf.zip,C - 超级口袋战士(美版),超级口袋战士(美版),Fighting,1-2,1,2,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=sgemf,格斗游戏|双人游戏,已外部核实,街机资料将该作品归为Fighter/Fighter-versus，最多2名玩家同时对战；跨系列联动作品不自动归入街霸/拳皇系列。
 fbneo,FBNEO FTG/shogwarr.zip,shogwarr.zip,M - 幕府快打,幕府快打,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/slammast.zip,slammast.zip,S - 摔跤霸王,摔跤霸王,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO FTG/solfigtr.zip,solfigtr.zip,C - 沉默战士,沉默战士,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO FTG/solfigtr.zip,solfigtr.zip,C - 沉默战士,沉默战士,,1-2,1,2,Arcade Italia：Fighter / Versus；最多2人同时游玩。 https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=solfigtr,格斗游戏|双人游戏,已外部核实,外部核实：Arcade Italia：Fighter / Versus，最多2人同时游玩；与 Violence Fight 同系列。 https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=solfigtr
 fbneo,FBNEO FTG/spnchout.zip,spnchout.zip,C - 超级拳无虚发,超级拳无虚发,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/ssf2.zip,ssf2.zip,C - 超级街头霸王II,超级街头霸王II,,,,,,街霸系列,待核实,缺少玩家人数资料
 fbneo,FBNEO FTG/ssf2t.zip,ssf2t.zip,C - 超级街头霸王2 Turbo,超级街头霸王2 Turbo,,,,,,街霸系列,待核实,缺少玩家人数资料
@@ -1087,7 +1087,7 @@ fbneo,FBNEO FTG/ssoldier.zip,ssoldier.zip,W - 完美战士,完美战士,,,,,,,�
 fbneo,FBNEO FTG/survarts.zip,survarts.zip,S - 死亡艺术,死亡艺术,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/svc.zip,svc.zip,X - 新街头霸王,新街头霸王,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,双人游戏|格斗游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
 fbneo,FBNEO FTG/svg.zip,svg.zip,S - 圣魔世纪,圣魔世纪,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO FTG/taotaido.zip,taotaido.zip,S - 苏婆诃格斗-太鸥体道,苏婆诃格斗-太鸥体道,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO FTG/taotaido.zip,taotaido.zip,S - 苏婆诃格斗-太鸥体道,苏婆诃格斗-太鸥体道,,1-2,1,2,Arcade Italia：Fighter / Versus；最多2人同时游玩。 https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=taotaido,格斗游戏|双人游戏,已外部核实,外部核实：Arcade Italia：Fighter / Versus，资料明确有双人合作功能，最多2人同时游玩。 https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=taotaido
 fbneo,FBNEO FTG/tattass.zip,tattass.zip,W - 纹身刺客,纹身刺客,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/teot.zip,teot.zip,T - 台风之眼 极超豪拳,台风之眼 极超豪拳,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/timekill.zip,timekill.zip,S - 时空杀手,时空杀手,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1096,7 +1096,7 @@ fbneo,FBNEO FTG/trstar.zip,trstar.zip,Q - 拳击格斗,拳击格斗,,,,,,,待核
 fbneo,FBNEO FTG/ultraman.zip,ultraman.zip,A - 奥特曼,奥特曼,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/umk3.zip,umk3.zip,Z - 终极真人快打3,终极真人快打3,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
 fbneo,FBNEO FTG/vhunt2.zip,vhunt2.zip,X - 吸血鬼猎人2,吸血鬼猎人2,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
-fbneo,FBNEO FTG/viofight.zip,viofight.zip,B - 暴力格斗,暴力格斗,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+fbneo,FBNEO FTG/viofight.zip,viofight.zip,B - 暴力格斗,暴力格斗,,1-2,1,2,Arcade Italia：Fighter / Versus；最多2人同时游玩。 https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=viofight,格斗游戏|双人游戏,已外部核实,外部核实：Arcade Italia：Fighter / Versus，最多2人同时游玩。 https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=viofight
 fbneo,FBNEO FTG/vsav.zip,vsav.zip,E - 恶魔救世主,恶魔救世主,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,Left4Arcade街机游戏目录按ROM短名列出该格斗作品及2 players；街霸、拳皇系列另按专属系列标签处理。
 fbneo,FBNEO FTG/vsav2.zip,vsav2.zip,E - 恶魔救世主2,恶魔救世主2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/wakuwak7.zip,wakuwak7.zip,H - 火热火热7,火热火热7,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
@@ -1902,7 +1902,7 @@ mame,arabfgt.zip,arabfgt.zip,A 阿拉丁传奇,A 阿拉丁传奇,,,,,,,待核实
 mame,area88.zip,area88.zip,Z 战区88,Z 战区88,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,armwar.zip,armwar.zip,J 机甲战士,J 机甲战士,,1-3,1,3,https://www.left4rcade.com/games.html,双人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多3名玩家；多人分类仅在支持3人及以上同时游玩时加入。
 mame,asurabld.zip,asurabld.zip,X 血剑王朝-魔刃降临,X 血剑王朝-魔刃降临,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
-mame,asurabus.zip,asurabus.zip,X 血剑王朝2-永恒的战士,X 血剑王朝2-永恒的战士,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+mame,asurabus.zip,asurabus.zip,X 血剑王朝2-永恒的战士,X 血剑王朝2-永恒的战士,,1-2,1,2,Arcade Italia：Fighter / Versus；最多2人同时游玩。 https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=asurabus,格斗游戏|双人游戏,已外部核实,外部核实：Arcade Italia：1对1格斗，最多2人同时游玩。 https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=asurabus
 mame,athena.zip,athena.zip,Y 雅典娜,Y 雅典娜,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,avsp.zip,avsp.zip,Y 异型对战铁血战士,Y 异型对战铁血战士,,,1,3,Museum of the Game: 3 simultaneous players; joint co-op,双人游戏|多人游戏,已外部核实,最大3人同时游玩；Museum of the Game: 3 simultaneous players; joint co-op。
 mame,batcir.zip,batcir.zip,Z 战斗回路,Z 战斗回路,,1-4,1,4,https://www.left4rcade.com/games.html,双人游戏|多人游戏,已外部核实,Left4Arcade街机目录按ROM短名列出该作品，最多4名玩家；多人分类仅在支持3人及以上同时游玩时加入。
@@ -2882,7 +2882,7 @@ naomi,kov7sprt.zip,kov7sprt.zip,X - 新三国战纪 七星转生,新三国战纪
 naomi,kurucham.zip,kurucham.zip,G - 咕噜咕噜变色龙,咕噜咕噜变色龙,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 naomi,mamonoro.zip,mamonoro.zip,B - 被诅咒的守君,被诅咒的守君,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 naomi,mbaa.zip,mbaa.zip,Y - 月姬格斗 逝血之战再临,月姬格斗 逝血之战再临,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-naomi,meltyb.zip,meltyb.zip,Y - 月姬格斗 战斗的装饰乐曲B2版,月姬格斗 战斗的装饰乐曲B2版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+naomi,meltyb.zip,meltyb.zip,Y - 月姬格斗 战斗的装饰乐曲B2版,月姬格斗 战斗的装饰乐曲B2版,,1-2,1,2,Arcade Italia：Fighter / Versus；最多2人同时游玩。 https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=meltyb,格斗游戏|双人游戏,已外部核实,外部核实：Arcade Italia：Melty Blood系列对战格斗，最多2人同时游玩。 https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=meltyb
 naomi,meltybld.zip,meltybld.zip,Y - 月姬格斗 战斗的装饰乐曲A版,月姬格斗 战斗的装饰乐曲A版,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 naomi,monkeyba.zip,monkeyba.zip,H - 猴子球,猴子球,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 naomi,mslug6.zip,mslug6.zip,H - 合金弹头6,合金弹头6,,,1,2,Arcade Italia MAME machine data: up to 2 players (2 concurrent).,双人游戏,已外部核实,缺少玩家人数资料；缺少genre，游戏类型需核实；人数证据：Arcade Italia MAME machine data: up to 2 players (2 concurrent).
@@ -2905,7 +2905,7 @@ naomi,slasho.zip,slasho.zip,H - 豪斩,豪斩,,,,,,,待核实,缺少玩家人数
 naomi,sprtjam.zip,sprtjam.zip,T - 体育嘉年华,体育嘉年华,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 naomi,sushibar.zip,sushibar.zip,S - 寿司方块,寿司方块,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 naomi,tetkiwam.zip,tetkiwam.zip,E - 俄罗斯方块,俄罗斯方块,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-naomi,toyfight.zip,toyfight.zip,W - 玩具格斗,玩具格斗,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
+naomi,toyfight.zip,toyfight.zip,W - 玩具格斗,玩具格斗,,1-2,1,2,Arcade Italia：Fighter / Versus；最多2人同时游玩。 https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=toyfight,格斗游戏|双人游戏,已外部核实,外部核实：Arcade Italia：Fighter / Versus，最多2人同时游玩。 https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=toyfight
 naomi,trgheart.zip,trgheart.zip,T - trgheart,trgheart,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 naomi,trizeal.zip,trizeal.zip,R - 热爱射击,热爱射击,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 naomi,undefeat.zip,undefeat.zip,T - 天翔铁骑,天翔铁骑,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
