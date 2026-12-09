@@ -44,6 +44,7 @@ X战警系列,16,6,cps2;fbneo;mame;megadrive;sega32x;snes
 实况足球系列,15,4,ps2;psp;psx;snes
 豪血寺一族系列,15,5,fbneo;mame;megadrive;neogeo;snes
 194X系列,14,6,cps1;cps2;fbneo;mame;nes;pcengine
+忍系列,14,6,fbneo;gba;megadrive;nes;ps2;snes
 蜘蛛侠系列,13,8,fbneo;gamecube;gba;megacd;megadrive;nes;sega32x;snes
 忍者龙剑传系列,13,5,megadrive;nds;nes;pcengine;snes
 首领蜂系列,13,4,fbneo;mame;ps2;saturn
@@ -128,6 +129,7 @@ VR战士系列,9,7,dreamcast;megadrive;model2;model3;naomi;saturn;sega32x
 灌篮高手系列,6,4,mame;megadrive;saturn;snes
 浪漫沙加系列,6,1,snes
 冲破火网系列,6,5,fbneo;megadrive;pcengine;ps2;sega32x
+彩虹岛系列,6,5,fbneo;megadrive;nds;nes;pcenginecd
 幽游白书系列,5,3,3do;megadrive;snes
 恐龙快打系列,5,5,cps1;fbneo;mame;megadrive;openbor
 雷曼系列,5,3,dreamcast;gba;n64
@@ -153,7 +155,6 @@ PC原人系列,5,3,gamecube;pcengine;pcenginecd
 荣誉勋章系列,5,3,gba;psx;wii
 天诛系列,5,4,nds;ps2;psx;wii
 SNK vs. Capcom系列,5,1,ngpc
-忍系列,5,1,ps2
 龙与地下城系列,4,2,cps2;fbneo
 吃豆人系列,4,4,gba;nes;ngpc;pcengine
 寂静岭系列,4,3,gba;ps2;psx
@@ -190,6 +191,7 @@ SNK vs. Capcom系列,5,1,ngpc
 最终罗曼史系列,4,1,mame
 七宝奇谋系列,4,1,nes
 小双侠系列,4,2,psx;wii
+魔神英雄传系列,4,3,nes;pcengine;psx
 漫威对卡普空系列,3,3,cps2;fbneo;naomi
 暗黑破坏神系列,3,2,devilutionx;psx
 DC超人系列,3,2,fbneo;snes
@@ -245,6 +247,8 @@ VR射手系列,3,2,model2;model3
 山脊赛车系列,3,3,n64;nds;psx
 北欧女神系列,3,3,nds;ps2;psx
 时间飞船系列,3,1,psx
+大挑战系列,3,1,fds
+忍者君系列,3,2,nes;snes
 八超人系列,2,2,fbneo;neogeo
 星际争霸系列,2,2,fbneo;n64
 超人学园钢帝王系列,2,2,fbneo;neogeo
@@ -314,6 +318,12 @@ VR特警系列,2,1,model2
 武藏传系列,2,1,psx
 太阁立志传系列,2,2,saturn;snes
 Wii运动系列,2,1,wii
+Punch-Out系列,2,2,fbneo;snes
+美少女花札俱乐部系列,2,1,fds
+黄昏旅馆系列,2,1,nds
+迷失深蓝系列,2,1,nds
+月华的剑士系列,2,1,neogeo
+魔境传说系列,2,1,pcengine
 NBA 2K系列,1,1,dreamcast
 变形金刚系列,1,1,fds
 侦探神宫寺三郎系列,1,1,gba
@@ -377,3 +387,8 @@ JOJO的奇妙冒险系列,1,1,snes
 异度之刃系列,1,1,wii
 咒怨系列,1,1,wii
 有氧拳击系列,1,1,wii
+地下城探险家系列,1,1,megacd
+女武神系列,1,1,pcengine
+Go!Go!恶魔少年系列,1,1,snes
+暗影狂奔系列,1,1,snes
+追击HQ系列,1,1,snes
