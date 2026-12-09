@@ -34,9 +34,9 @@ cps1,ffight.zip,ffight.zip,K - 快打旋风,快打旋风,Beat'em Up,1-2,1,2,双�
 cps1,forgottn.zip,forgottn.zip,S - 失落的世界,失落的世界,Shoot'em up / Horizontal,1-2,1,2,双人游戏,初步识别,
 cps1,ghouls.zip,ghouls.zip,D - 大魔界村,大魔界村,Platform / Fighter Scrolling,1-2,1,2,双人游戏,初步识别,
 cps1,knights.zip,knights.zip,Y - 圆桌骑士,圆桌骑士,Beat'em Up,1-3,1,3,双人游戏|多人游戏,初步识别,
-cps1,kod.zip,kod.zip,L - 龙王战士,龙王战士,Fight / 2.5D,1-3,1,3,双人游戏|多人游戏,待核实,非明确Versus标签，不自动计入格斗游戏
+cps1,kod.zip,kod.zip,L - 龙王战士,龙王战士,Fight / 2.5D,1-3,1,3,双人游戏|多人游戏,待核实,非明确对战格斗标签，不自动计入格斗游戏
 cps1,mbombrd.zip,mbombrd.zip,S - 摔角霸王-最终之战,摔角霸王-最终之战,Sports / Wrestling,1-4,1,4,双人游戏|多人游戏,初步识别,
-cps1,megaman.zip,megaman.zip,L - 洛克人大战-力量之战,洛克人大战-力量之战,Fight / Co-op,1-2,1,2,双人游戏,待核实,非明确Versus标签，不自动计入格斗游戏
+cps1,megaman.zip,megaman.zip,L - 洛克人大战-力量之战,洛克人大战-力量之战,Fight / Co-op,1-2,1,2,双人游戏,待核实,非明确对战格斗标签，不自动计入格斗游戏
 cps1,mercs.zip,mercs.zip,Z - 战场之狼,战场之狼,Shooter / Run and Gun,1-3,1,3,双人游戏|多人游戏,初步识别,
 cps1,msword.zip,msword.zip,M - 魔法之剑-英雄幻想,魔法之剑-英雄幻想,Platform / Fighter Scrolling,1-2,1,2,双人游戏,初步识别,
 cps1,mtwins.zip,mtwins.zip,S - 双麒儿,双麒儿,Platform / Fighter Scrolling,1-2,1,2,双人游戏,初步识别,
@@ -49,7 +49,7 @@ cps1,qtono2j.zip,qtono2j.zip,X - 信长的野望2,信长的野望2,Quiz / Japane
 cps1,sf2.zip,sf2.zip,J - 街头霸王2-天下斗士 / 8人街霸,街头霸王2-天下斗士 / 8人街霸,Fight / Versus,1-2,1,2,街霸系列|双人游戏,初步识别,
 cps1,sf2ce.zip,sf2ce.zip,J - 街头霸王-12人街霸,街头霸王-12人街霸,Fight / Versus,1-2,1,2,街霸系列|双人游戏,初步识别,
 cps1,sf2hf.zip,sf2hf.zip,J - 街头霸王-12人街霸超级战斗,街头霸王-12人街霸超级战斗,Fight / Versus,1-2,1,2,街霸系列|双人游戏,初步识别,
-cps1,sfzch.zip,sfzch.zip,S - 少年街霸Zero,少年街霸Zero,Fight / 2D,1-2,1,2,街霸系列|双人游戏,初步识别,
+cps1,sfzch.zip,sfzch.zip,S - 少年街霸Zero,少年街霸Zero,Fight / 2D,1-2,1,2,街霸系列|双人游戏,待核实,非明确对战格斗标签，不自动计入格斗游戏
 cps1,slammast.zip,slammast.zip,S - 摔角霸王,摔角霸王,Sports / Wrestling,1-4,1,4,双人游戏|多人游戏,初步识别,
 cps1,strider.zip,strider.zip,C - 出击飞龙,出击飞龙,Platform / Fighter Scrolling,1-2,1,2,双人游戏,初步识别,
 cps1,unsquad.zip,unsquad.zip,Z - 战区88,战区88,Shoot'em up / Horizontal,1-2,1,2,双人游戏,初步识别,
@@ -77,12 +77,12 @@ cps2,ecofghtr.zip,ecofghtr.zip,E - ECO战士 / 环保战士,ECO战士 / 环保�
 cps2,gigawing.zip,gigawing.zip,L - 雷鸟之翼,雷鸟之翼,Shoot'em up / Vertical,1-2,1,2,双人游戏,初步识别,
 cps2,hsf2.zip,hsf2.zip,C - 超级街头霸王2-15周年纪念版,超级街头霸王2-15周年纪念版,Fight / Versus,1-2,1,2,街霸系列|双人游戏,初步识别,
 cps2,jyangoku.zip,jyangoku.zip,Q - 雀国志-霸王的采牌,雀国志-霸王的采牌,Asiatic board game / Mahjong,1,1,1,,初步识别,
-cps2,megaman2.zip,megaman2.zip,L - 洛克人2-力量对决,洛克人2-力量对决,Fight / Co-op,1-2,1,2,双人游戏,待核实,非明确Versus标签，不自动计入格斗游戏
+cps2,megaman2.zip,megaman2.zip,L - 洛克人2-力量对决,洛克人2-力量对决,Fight / Co-op,1-2,1,2,双人游戏,待核实,非明确对战格斗标签，不自动计入格斗游戏
 cps2,mmancp2u.zip,mmancp2u.zip,L - 洛克人大战-力量之战,洛克人大战-力量之战,Fight,1-2,1,2,双人游戏,待核实,genre仅标为Fight，需核实是否对战格斗
 cps2,mmatrix.zip,mmatrix.zip,H - 火星任务-超固体射击,火星任务-超固体射击,Shoot'em up / Vertical,1-2,1,2,双人游戏,初步识别,
 cps2,mpang.zip,mpang.zip,C - 超强魔法泡泡,超强魔法泡泡,Puzzle-Game,1-2,1,2,双人游戏,初步识别,
 cps2,msh.zip,msh.zip,C - 超级漫画英雄,超级漫画英雄,Fight / Versus,1-2,1,2,格斗游戏|双人游戏,初步识别,
-cps2,mshvsf.zip,mshvsf.zip,C - 超级漫画英雄对街头霸王,超级漫画英雄对街头霸王,Fight / Versus,1-2,1,2,街霸系列|双人游戏,初步识别,
+cps2,mshvsf.zip,mshvsf.zip,C - 超级漫画英雄对街头霸王,超级漫画英雄对街头霸王,Fight / Versus,1-2,1,2,格斗游戏|双人游戏,待核实,跨系列联名作品：不计入街霸/拳皇系列；如属对战格斗则归入格斗游戏
 cps2,mvsc.zip,mvsc.zip,C - 超级漫画英雄对卡普空-超级英雄的碰撞,超级漫画英雄对卡普空-超级英雄的碰撞,Fight / Versus,1-2,1,2,格斗游戏|双人游戏,初步识别,
 cps2,nwarr.zip,nwarr.zip,X - 吸血鬼猎人-恶魔的复仇,吸血鬼猎人-恶魔的复仇,Fight / Versus,1-2,1,2,格斗游戏|双人游戏,初步识别,
 cps2,progear.zip,progear.zip,N - 逆转之岚,逆转之岚,Shoot'em up / Horizontal,1-2,1,2,双人游戏,初步识别,
@@ -102,15 +102,15 @@ cps2,vhunt2.zip,vhunt2.zip,X - 吸血鬼猎人2-恶魔的复仇,吸血鬼猎人2
 cps2,vsav.zip,vsav.zip,E - 恶魔战士-恶魔救世主,恶魔战士-恶魔救世主,Fight / Versus,1-2,1,2,格斗游戏|双人游戏,初步识别,
 cps2,vsav2.zip,vsav2.zip,E - 恶魔战士2-恶魔救世主,恶魔战士2-恶魔救世主,Fight / Versus,1-2,1,2,格斗游戏|双人游戏,初步识别,
 cps2,xmcota.zip,xmcota.zip,X - X战警-磁场原子人,X战警-磁场原子人,Fight / Versus,1-2,1,2,格斗游戏|双人游戏,初步识别,
-cps2,xmvsf.zip,xmvsf.zip,X - X战警对街头霸王,X战警对街头霸王,Fight,1-2,1,2,街霸系列|双人游戏,待核实,genre仅标为Fight，需核实是否对战格斗
+cps2,xmvsf.zip,xmvsf.zip,X - X战警对街头霸王,X战警对街头霸王,Fight,1-2,1,2,双人游戏,待核实,跨系列联名作品：不计入街霸/拳皇系列；如属对战格斗则归入格斗游戏；genre仅标为Fight，需核实是否对战格斗
 cps3,jojo.zip,jojo.zip,Q - 乔乔奇妙冒险,乔乔奇妙冒险,Fight / Versus,1-2,1,2,格斗游戏|双人游戏,初步识别,
 cps3,jojoba.zip,jojoba.zip,Q - 乔乔奇妙冒险-未来的遗产,乔乔奇妙冒险-未来的遗产,Fight / Versus,1-2,1,2,格斗游戏|双人游戏,初步识别,
 cps3,sfiii.zip,sfiii.zip,J - 街头霸王3-新纪元,街头霸王3-新纪元,Fight / Versus,1-2,1,2,街霸系列|双人游戏,初步识别,
 cps3,sfiii2.zip,sfiii2.zip,J - 街头霸王3-二度冲击,街头霸王3-二度冲击,Fight / Versus,1-2,1,2,街霸系列|双人游戏,初步识别,
 cps3,sfiii3.zip,sfiii3.zip,J - 街头霸王3-三度冲击 为未来而战,街头霸王3-三度冲击 为未来而战,Fight / Versus,1-2,1,2,街霸系列|双人游戏,初步识别,
-cps3,warzard.zip,warzard.zip,C - 赤色大地,赤色大地,Fight / Co-op,1-2,1,2,双人游戏,待核实,非明确Versus标签，不自动计入格斗游戏
-dreamcast,DC/Capcom vs SNK 2 街霸对拳皇2.chd,Capcom vs SNK 2 街霸对拳皇2.chd,C - Capcom vs SNK 2 街霸对拳皇2,Capcom vs SNK 2 街霸对拳皇2,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；跨系列联名作品：不计入街霸/拳皇系列，作为格斗游戏候选处理
-dreamcast,DC/Capcom vs SNK 千禧合集.chd,Capcom vs SNK 千禧合集.chd,C - Capcom vs SNK 千禧合集,Capcom vs SNK 千禧合集,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；跨系列联名作品：不计入街霸/拳皇系列，作为格斗游戏候选处理
+cps3,warzard.zip,warzard.zip,C - 赤色大地,赤色大地,Fight / Co-op,1-2,1,2,双人游戏,待核实,非明确对战格斗标签，不自动计入格斗游戏
+dreamcast,DC/Capcom vs SNK 2 街霸对拳皇2.chd,Capcom vs SNK 2 街霸对拳皇2.chd,C - Capcom vs SNK 2 街霸对拳皇2,Capcom vs SNK 2 街霸对拳皇2,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；跨系列联名作品：不计入街霸/拳皇系列；如属对战格斗则归入格斗游戏
+dreamcast,DC/Capcom vs SNK 千禧合集.chd,Capcom vs SNK 千禧合集.chd,C - Capcom vs SNK 千禧合集,Capcom vs SNK 千禧合集,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；跨系列联名作品：不计入街霸/拳皇系列；如属对战格斗则归入格斗游戏
 dreamcast,DC/Capcom格斗合集.chd,Capcom格斗合集.chd,C - Capcom格斗合集,Capcom格斗合集,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 dreamcast,DC/Marvel vs Capcom 2 超级漫画英雄对卡普空2.chd,Marvel vs Capcom 2 超级漫画英雄对卡普空2.chd,C - 超级漫画英雄VS卡普空2,超级漫画英雄VS卡普空2,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 dreamcast,DC/NBA 2k2.chd,NBA 2k2.chd,N - NBA 2k2,NBA 2k2,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -170,7 +170,7 @@ fbneo,FBNEO ACT/blktiger.zip,blktiger.zip,A - 暗黑之虎,暗黑之虎,,,,,,待
 fbneo,FBNEO ACT/bmaster.zip,bmaster.zip,D - 刀锋领主,刀锋领主,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/btoads.zip,btoads.zip,R - 忍者蛙,忍者蛙,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/bucky.zip,bucky.zip,Y - 宇宙野兔,宇宙野兔,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO ACT/burningf.zip,burningf.zip,R - 热血快打,热血快打,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；含“热血”字样但不是国夫/热血系列，已排除
+fbneo,FBNEO ACT/burningf.zip,burningf.zip,R - 热血快打,热血快打,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；含“热血”字样但不是国夫君系列，已排除
 fbneo,FBNEO ACT/bygone.zip,bygone.zip,D - 弹弹环,弹弹环,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/cadash.zip,cadash.zip,K - 卡达叙传说,卡达叙传说,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO ACT/captaven.zip,captaven.zip,M - 美国队长与复仇者联盟,美国队长与复仇者联盟,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -789,7 +789,7 @@ fbneo,FBNEO FLY/xmultipl.zip,xmultipl.zip,Z - 再生战机,再生战机,,,,,,待
 fbneo,FBNEO FLY/zedblade.zip,zedblade.zip,Z - 作战名,作战名,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FLY/zerowing.zip,zerowing.zip,L - 零式战机,零式战机,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG hack/aliencha.zip,aliencha.zip,X - 星宿会战,星宿会战,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO FTG hack/aodk.zip,aodk.zip,R - 热血进行曲,热血进行曲,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；含“热血”字样但不是国夫/热血系列，已排除
+fbneo,FBNEO FTG hack/aodk.zip,aodk.zip,R - 热血进行曲,热血进行曲,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；含“热血”字样但不是国夫君系列，已排除
 fbneo,FBNEO FTG hack/aof.zip,aof.zip,L - 龙虎之拳,龙虎之拳,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG hack/aof2.zip,aof2.zip,L - 龙虎之拳2,龙虎之拳2,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG hack/aof3.zip,aof3.zip,L - 龙虎之拳3,龙虎之拳3,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -940,7 +940,7 @@ fbneo,FBNEO FTG hack/xmcota.zip,xmcota.zip,X - X战警 磁场原子人,X战警 �
 fbneo,FBNEO FTG hack/xmvsf.zip,xmvsf.zip,X - X战警VS街头霸王(欧版),X战警VS街头霸王(欧版),,,,,街霸系列,待核实,缺少玩家人数资料
 fbneo,FBNEO FTG/3countb.zip,3countb.zip,H - 火线摔跤,火线摔跤,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/aliencha.zip,aliencha.zip,X - 星宿会战,星宿会战,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO FTG/aodk.zip,aodk.zip,R - 热血进行曲,热血进行曲,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；含“热血”字样但不是国夫/热血系列，已排除
+fbneo,FBNEO FTG/aodk.zip,aodk.zip,R - 热血进行曲,热血进行曲,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；含“热血”字样但不是国夫君系列，已排除
 fbneo,FBNEO FTG/aof.zip,aof.zip,L - 龙虎之拳,龙虎之拳,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/aof2.zip,aof2.zip,L - 龙虎之拳2,龙虎之拳2,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/aof3.zip,aof3.zip,L - 龙虎之拳3,龙虎之拳3,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -953,7 +953,7 @@ fbneo,FBNEO FTG/blandia.zip,blandia.zip,K - 快打布兰达,快打布兰达,,,,,
 fbneo,FBNEO FTG/bloodstm.zip,bloodstm.zip,X - 血腥风暴,血腥风暴,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/breakers.zip,breakers.zip,B - 爆裂人(末日英雄),爆裂人(末日英雄),,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/breakrev.zip,breakrev.zip,B - 爆烈人,爆烈人,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO FTG/brival.zip,brival.zip,R - 热血对决,热血对决,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；含“热血”字样但不是国夫/热血系列，已排除
+fbneo,FBNEO FTG/brival.zip,brival.zip,R - 热血对决,热血对决,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；含“热血”字样但不是国夫君系列，已排除
 fbneo,FBNEO FTG/btlkroad.zip,btlkroad.zip,Z - 战斗之路,战斗之路,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/commandw.zip,commandw.zip,C - 超级战斗棋,超级战斗棋,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO FTG/cutefght.zip,cutefght.zip,K - 可爱战士,可爱战士,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1386,7 +1386,7 @@ fbneo,FBNEO STG/bankp.zip,bankp.zip,Y - 银行惊魂记,银行惊魂记,,,,,,待
 fbneo,FBNEO STG/bayroute.zip,bayroute.zip,H - 海湾战争,海湾战争,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG/biomtoy.zip,biomtoy.zip,S - 生化玩具兵,生化玩具兵,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG/bionicc.zip,bionicc.zip,X - 希特勒复活,希特勒复活,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-fbneo,FBNEO STG/bloodbro.zip,bloodbro.zip,R - 热血兄弟,热血兄弟,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；含“热血”字样但不是国夫/热血系列，已排除
+fbneo,FBNEO STG/bloodbro.zip,bloodbro.zip,R - 热血兄弟,热血兄弟,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；含“热血”字样但不是国夫君系列，已排除
 fbneo,FBNEO STG/bonzeadv.zip,bonzeadv.zip,D - 地狱小和尚,地狱小和尚,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG/bshark.zip,bshark.zip,L - 猎鲨行动,猎鲨行动,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fbneo,FBNEO STG/burnforc.zip,burnforc.zip,R - 燃烧之魂,燃烧之魂,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1538,7 +1538,7 @@ fds,Comic Sakka Series Touma Senki #4 - Tenkuu Ryuumaou Fukkatsu (Japan) (Unl).z
 fds,Comic Sakka Series Touma Senki #5 - Youjuu Rudo no Chousen (Japan) (Unl).zip,Comic Sakka Series Touma Senki #5 - Youjuu Rudo no Chousen (Japan) (Unl).zip,M - 漫画家系列作品#5：妖兽鲁多的挑战[MHJXLZP],漫画家系列作品#5：妖兽鲁多的挑战[MHJXLZP],Casino / Cards,1,1,1,,初步识别,
 fds,Deep Dungeon - Madou Senki (Japan) [b].zip,Deep Dungeon - Madou Senki (Japan) [b].zip,S - 深入地下城：魔洞战记[SRDXC],深入地下城：魔洞战记[SRDXC],Role playing games,1,1,1,,初步识别,
 fds,Deep Dungeon II - Yuushi no Monshou (Japan) (v1.0).zip,Deep Dungeon II - Yuushi no Monshou (Japan) (v1.0).zip,S - 深入地下城2：勇士的纹章[SRDXC],深入地下城2：勇士的纹章[SRDXC],Role playing games,1,1,1,,初步识别,
-fds,Dirty Pair - Project Eden (Japan) [b].zip,Dirty Pair - Project Eden (Japan) [b].zip,G - 搞怪拍档[GGPD],搞怪拍档[GGPD],,1-2,1,2,双人游戏,待核实,缺少genre，游戏类型需核实
+fds,Dirty Pair - Project Eden (Japan) [b].zip,Dirty Pair - Project Eden (Japan) [b].zip,G - 搞怪拍档[GGPD],搞怪拍档[GGPD],,1-2,1,2,双人游戏,初步识别,
 fds,Disk Hacker - Version 1.0 (Japan) (Unl).zip,Disk Hacker - Version 1.0 (Japan) (Unl).zip,Z - ZZZ(notgame):Disk Keeper,ZZZ(notgame):Disk Keeper,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fds,Disk Hacker - Version 1.2 (Japan) (Unl).zip,Disk Hacker - Version 1.2 (Japan) (Unl).zip,Z - ZZZ(notgame):Disk Keeper,ZZZ(notgame):Disk Keeper,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fds,Disk Hacker - Version 1.3 (Japan) (Unl).zip,Disk Hacker - Version 1.3 (Japan) (Unl).zip,Z - ZZZ(notgame):Disk Keeper,ZZZ(notgame):Disk Keeper,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -1585,7 +1585,7 @@ fds,Idol Hotline - Nakayama Miho no Tokimeki High School (Japan).zip,Idol Hotlin
 fds,Jingorou (Japan) (Unl).zip,Jingorou (Japan) (Unl).zip,S - 甚五郎[SWL],甚五郎[SWL],Various,1,1,1,,初步识别,
 fds,Kalin no Tsurugi (Japan) [b].zip,Kalin no Tsurugi (Japan) [b].zip,J - 加林剑[JLJ],加林剑[JLJ],Role playing games,1,1,1,,初步识别,
 fds,Kamen Rider Black - Taiketsu Shadow Moon (Japan).zip,Kamen Rider Black - Taiketsu Shadow Moon (Japan).zip,J - 假面黑骑士：对决影月[JMHQS],假面黑骑士：对决影月[JMHQS],Action,1,1,1,,初步识别,
-fds,Karate Champ (Japan).zip,Karate Champ (Japan).zip,K - 空手道冠军[KSDGJ],空手道冠军[KSDGJ],Fight,1-2,1,2,格斗游戏|双人游戏,待核实,genre仅标为Fight，需核实是否对战格斗
+fds,Karate Champ (Japan).zip,Karate Champ (Japan).zip,K - 空手道冠军[KSDGJ],空手道冠军[KSDGJ],Fight,1-2,1,2,格斗游戏|双人游戏,初步识别,
 fds,Kick Challenger Air Foot - Yasai no Kuni no Ashi Senshi (Japan).zip,Kick Challenger Air Foot - Yasai no Kuni no Ashi Senshi (Japan).zip,F - 番茄勇士[FQYS],番茄勇士[FQYS],,1,1,1,,待核实,缺少genre，游戏类型需核实
 fds,Kieta Princess (Japan).zip,Kieta Princess (Japan).zip,X - 消失的公主[XSDGZ],消失的公主[XSDGZ],Adventure,1,1,1,,初步识别,
 fds,Kind Gal's (Japan) (Unl).zip,Kind Gal's (Japan) (Unl).zip,S - 善良的女孩[SLDNH],善良的女孩[SLDNH],Adventure,1,1,1,,初步识别,
@@ -1657,7 +1657,7 @@ fds,Ultraman Club - Chikyuu Dakkan Sakusen (Japan) (v1.1).zip,Ultraman Club - Ch
 fds,Vs. Excitebike (Japan).zip,Vs. Excitebike (Japan).zip,Y - 越野机车[YYJC],越野机车[YYJC],"Race, Driving / Motorcycle",1-2,1,2,双人游戏,初步识别,
 fds,Wakusei Aton Gaiden (Japan) (National Tax Agency Demo).zip,Wakusei Aton Gaiden (Japan) (National Tax Agency Demo).zip,H - 惑星阿托恩外传[HXATEWZ],惑星阿托恩外传[HXATEWZ],Shooter,1-2,1,2,双人游戏,初步识别,
 fds,Yume Koujou Doki Doki Panic (Japan) [b].zip,Yume Koujou Doki Doki Panic (Japan) [b].zip,M - 梦工场[MGC],梦工场[MGC],Platform,1,1,1,,初步识别,
-fds,Yuu Maze (Japan).zip,Yuu Maze (Japan).zip,Y - 游戏迷宫[YXMG],游戏迷宫[YXMG],,1-2,1,2,双人游戏,待核实,缺少genre，游戏类型需核实
+fds,Yuu Maze (Japan).zip,Yuu Maze (Japan).zip,Y - 游戏迷宫[YXMG],游戏迷宫[YXMG],,1-2,1,2,双人游戏,初步识别,
 fds,Zatsugaku Olympic Quiz - Watanabe Wataru Hen (Japan) (Unl).zip,Zatsugaku Olympic Quiz - Watanabe Wataru Hen (Japan) (Unl).zip,Z - 杂学奥林匹克一代-渡边湖月篇[ZXALPK],杂学奥林匹克一代-渡边湖月篇[ZXALPK],Quiz,1,1,1,,初步识别,
 fds,Zatsugaku Olympic Quiz Part II (Japan) (Unl).zip,Zatsugaku Olympic Quiz Part II (Japan) (Unl).zip,Z - 杂学奥林匹克二代[ZXALPK],杂学奥林匹克二代[ZXALPK],Quiz,1,1,1,,初步识别,
 fds,Zelda no Densetsu - The Hyrule Fantasy (Japan) (v1.1).zip,Zelda no Densetsu - The Hyrule Fantasy (Japan) (v1.1).zip,S - 塞尔达传说-东方传说[SEDCS],塞尔达传说-东方传说[SEDCS],Adventure,1,1,1,,初步识别,
@@ -1912,7 +1912,7 @@ mame,bgaregga.zip,bgaregga.zip,K 空战之路,K 空战之路,,,,,,待核实,缺�
 mame,biomtoy.zip,biomtoy.zip,S 生化玩具兵,S 生化玩具兵,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,bittboy.zip,bittboy.zip,F BittBoy_Mini_FC_300_in_1,F BittBoy_Mini_FC_300_in_1,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,blktiger.zip,blktiger.zip,H 暗黑之虎,H 暗黑之虎,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-mame,bloodbro.zip,bloodbro.zip,R 热血兄弟,R 热血兄弟,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；含“热血”字样但不是国夫/热血系列，已排除
+mame,bloodbro.zip,bloodbro.zip,R 热血兄弟,R 热血兄弟,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；含“热血”字样但不是国夫君系列，已排除
 mame,bloodwar.zip,bloodwar.zip,D 大江户格斗,D 大江户格斗,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,blswhstl.zip,blswhstl.zip,C 出击兵蜂,C 出击兵蜂,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 mame,bnzabros.zip,bnzabros.zip,L 龙凤神偷,L 龙凤神偷,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -3059,10 +3059,10 @@ nds,龙珠2 突击！红缎带军.nds,龙珠2 突击！红缎带军.nds,L - 龙�
 nds,龙珠改 究极武斗传.nds,龙珠改 究极武斗传.nds,L - 龙珠改 究极武斗传,龙珠改 究极武斗传,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 nds,龙珠改 赛亚人来袭.nds,龙珠改 赛亚人来袭.nds,L - 龙珠改 赛亚人来袭,龙珠改 赛亚人来袭,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 neogeo,2020bb.zip,2020bb.zip,2 - 2020超级棒球,2 - 2020超级棒球,Sports / Baseball,1-2,1,2,双人游戏,初步识别,
-neogeo,3countb.zip,3countb.zip,S - 三回合较量,三回合较量,Fight / 2D,1-2,1,2,格斗游戏|双人游戏,初步识别,
+neogeo,3countb.zip,3countb.zip,S - 三回合较量,三回合较量,Fight / 2D,1-2,1,2,双人游戏,待核实,非明确对战格斗标签，不自动计入格斗游戏
 neogeo,alpham2.zip,alpham2.zip,A - 阿尔法任务2,阿尔法任务2,Shoot'em up / Vertical,1-2,1,2,双人游戏,初步识别,
 neogeo,androdun.zip,androdun.zip,Y - 勇者之击,勇者之击,Shoot'em up / Horizontal,1-2,1,2,双人游戏,初步识别,
-neogeo,aodk.zip,aodk.zip,T - 痛快进行曲,痛快进行曲,Fight / Versus,1-2,1,2,格斗游戏|双人游戏,待核实,含“热血”字样但不是国夫/热血系列，已排除
+neogeo,aodk.zip,aodk.zip,T - 痛快进行曲,痛快进行曲,Fight / Versus,1-2,1,2,格斗游戏|双人游戏,待核实,含“热血”字样但不是国夫君系列，已排除
 neogeo,aof.zip,aof.zip,L - 龙虎之拳,龙虎之拳,Fight / Versus,1-2,1,2,格斗游戏|双人游戏,初步识别,
 neogeo,aof2.zip,aof2.zip,L - 龙虎之拳2,龙虎之拳2,Fight / Versus,1-2,1,2,格斗游戏|双人游戏,初步识别,
 neogeo,aof3.zip,aof3.zip,L - 龙虎之拳3-斗士的征程,龙虎之拳3-斗士的征程,Fight / Versus,1-2,1,2,格斗游戏|双人游戏,初步识别,
@@ -3075,7 +3075,7 @@ neogeo,breakers.zip,breakers.zip,B - 爆裂者,爆裂者,Fight / Versus,1-2,1,2,
 neogeo,breakrev.zip,breakrev.zip,B - 爆裂者复仇,爆裂者复仇,Fight / Versus,1-2,1,2,格斗游戏|双人游戏,初步识别,
 neogeo,bstars.zip,bstars.zip,Z - 职业棒球明星,职业棒球明星,Sports / Baseball,1-2,1,2,双人游戏,初步识别,
 neogeo,bstars2.zip,bstars2.zip,B - 棒球明星2,棒球明星2,Sports / Baseball,1-2,1,2,双人游戏,初步识别,
-neogeo,burningf.zip,burningf.zip,R - 热血快打,热血快打,Beat'em Up,1-2,1,2,双人游戏,待核实,含“热血”字样但不是国夫/热血系列，已排除
+neogeo,burningf.zip,burningf.zip,R - 热血快打,热血快打,Beat'em Up,1-2,1,2,双人游戏,待核实,含“热血”字样但不是国夫君系列，已排除
 neogeo,crsword.zip,crsword.zip,S - 圣十字剑,圣十字剑,Adventure,1-2,1,2,双人游戏,初步识别,
 neogeo,ctomaday.zip,ctomaday.zip,F - 番茄超人,番茄超人,Shoot'em up / Vertical,1-2,1,2,双人游戏,初步识别,
 neogeo,cyberlip.zip,cyberlip.zip,Z - 战斗边缘,战斗边缘,Platform / Shooter Scrolling,1-2,1,2,双人游戏,初步识别,
@@ -3124,7 +3124,7 @@ neogeo,kotm2.zip,kotm2.zip,G - 怪兽之王2-下一个目标,怪兽之王2-下�
 neogeo,lastblad.zip,lastblad.zip,Y - 月华的剑士,月华的剑士,Fight / Versus,1-2,1,2,格斗游戏|双人游戏,初步识别,
 neogeo,lastbld2.zip,lastbld2.zip,Y - 月华的剑士2,月华的剑士2,Fight / Versus,1-2,1,2,格斗游戏|双人游戏,初步识别,
 neogeo,lbowling.zip,lbowling.zip,B - 保龄球联盟,保龄球联盟,Sports / Bowling,1-4,1,4,双人游戏|多人游戏,初步识别,
-neogeo,legendos.zip,legendos.zip,Q - 拳手乔的成功传说,拳手乔的成功传说,Fight / 2D,1-2,1,2,格斗游戏|双人游戏,初步识别,
+neogeo,legendos.zip,legendos.zip,Q - 拳手乔的成功传说,拳手乔的成功传说,Fight / 2D,1-2,1,2,双人游戏,待核实,非明确对战格斗标签，不自动计入格斗游戏
 neogeo,lresort.zip,lresort.zip,Z - 终极手段,终极手段,Shoot'em up / Horizontal,1-2,1,2,双人游戏,初步识别,
 neogeo,magdrop2.zip,magdrop2.zip,M - 魔法汽泡2,魔法汽泡2,Puzzle-Game / Throw,1-2,1,2,双人游戏,初步识别,
 neogeo,magdrop3.zip,magdrop3.zip,M - 魔法汽泡3,魔法汽泡3,Puzzle-Game / Throw,1-2,1,2,双人游戏,初步识别,
@@ -3187,8 +3187,8 @@ neogeo,savagere.zip,savagere.zip,F - 风云默示录,风云默示录,Fight / Ver
 neogeo,sbp.zip,sbp.zip,C - 超级泡泡,超级泡泡,Puzzle-Game / Throw,1-2,1,2,双人游戏,初步识别,
 neogeo,sdodgeb.zip,sdodgeb.zip,C - 超级躲避球,超级躲避球,Sports / Dodgeball,1-2,1,2,双人游戏,初步识别,
 neogeo,sengoku.zip,sengoku.zip,Z - 战国传承,战国传承,Fight / Versus,1-2,1,2,格斗游戏|双人游戏,初步识别,
-neogeo,sengoku2.zip,sengoku2.zip,Z - 战国传承2,战国传承2,Fight / 2D,1-2,1,2,格斗游戏|双人游戏,初步识别,
-neogeo,sengoku3.zip,sengoku3.zip,Z - 战国传承3,战国传承3,Fight / 2D,1-2,1,2,格斗游戏|双人游戏,初步识别,
+neogeo,sengoku2.zip,sengoku2.zip,Z - 战国传承2,战国传承2,Fight / 2D,1-2,1,2,双人游戏,待核实,非明确对战格斗标签，不自动计入格斗游戏
+neogeo,sengoku3.zip,sengoku3.zip,Z - 战国传承3,战国传承3,Fight / 2D,1-2,1,2,双人游戏,待核实,非明确对战格斗标签，不自动计入格斗游戏
 neogeo,shocktr2.zip,shocktr2.zip,T - 突击奇兵2,突击奇兵2,Shooter / Run and Gun,1-2,1,2,双人游戏,初步识别,
 neogeo,shocktro.zip,shocktro.zip,T - 突击奇兵,突击奇兵,Shooter / Run and Gun,1-2,1,2,双人游戏,初步识别,
 neogeo,socbrawl.zip,socbrawl.zip,J - 机器人足球大赛,机器人足球大赛,Sports / Soccer,1-2,1,2,双人游戏,初步识别,
@@ -3203,8 +3203,8 @@ neogeo,stakwin.zip,stakwin.zip,S - 赛马冠军,赛马冠军,Sports with Animals
 neogeo,stakwin2.zip,stakwin2.zip,S - 赛马冠军2,赛马冠军2,Sports with Animals / Horses race,1-2,1,2,双人游戏,初步识别,
 neogeo,strhoop.zip,strhoop.zip,J - 街头篮球,街头篮球,Sports / Basketball,1-2,1,2,双人游戏,初步识别,
 neogeo,superspy.zip,superspy.zip,C - 超级间谍,超级间谍,Beat'em Up,1,1,1,,初步识别,
-neogeo,svc.zip,svc.zip,S - SNK对街头霸王,SNK对街头霸王,Fight / Versus,1-2,1,2,格斗游戏|双人游戏,待核实,跨系列联名作品：不计入街霸/拳皇系列，作为格斗游戏候选处理
-neogeo,svcpcb.zip,svcpcb.zip,S - SNK对街头霸王-PCB版,SNK对街头霸王-PCB版,Fight / Versus,1-2,1,2,格斗游戏|双人游戏,待核实,跨系列联名作品：不计入街霸/拳皇系列，作为格斗游戏候选处理
+neogeo,svc.zip,svc.zip,S - SNK对街头霸王,SNK对街头霸王,Fight / Versus,1-2,1,2,格斗游戏|双人游戏,待核实,跨系列联名作品：不计入街霸/拳皇系列；如属对战格斗则归入格斗游戏
+neogeo,svcpcb.zip,svcpcb.zip,S - SNK对街头霸王-PCB版,SNK对街头霸王-PCB版,Fight / Versus,1-2,1,2,格斗游戏|双人游戏,待核实,跨系列联名作品：不计入街霸/拳皇系列；如属对战格斗则归入格斗游戏
 neogeo,tophuntr.zip,tophuntr.zip,D - 顶尖猎人,顶尖猎人,Platform / Fighter Scrolling,1-2,1,2,双人游戏,初步识别,
 neogeo,totc.zip,totc.zip,J - 加勒比的财宝,加勒比的财宝,Puzzle-Game,1-2,1,2,双人游戏,初步识别,
 neogeo,tpgolf.zip,tpgolf.zip,D - 顶级高尔夫球,顶级高尔夫球,Sports / Golf,1-2,1,2,双人游戏,初步识别,
@@ -4538,7 +4538,7 @@ psp,炸弹人 汉化版.iso,炸弹人 汉化版.iso,Z 炸弹人,Z 炸弹人,,,,,
 psp,真三国无双 联合突袭1 汉化版.iso,真三国无双 联合突袭1 汉化版.iso,Z 真三国无双 联合突袭1,Z 真三国无双 联合突袭1,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 psp,真三国无双 联合突袭2 汉化版.iso,真三国无双 联合突袭2 汉化版.iso,Z 真三国无双 联合突袭2,Z 真三国无双 联合突袭2,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 psp,铁拳5 英文版.iso,铁拳5 英文版.iso,T 铁拳5,T 铁拳5,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-psx,PS1 hack/Capcom VS SNK PRO2000 HACK.chd,Capcom VS SNK PRO2000 HACK.chd,C - Capcom VS SNK PRO2000 HACK,Capcom VS SNK PRO2000 HACK,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；跨系列联名作品：不计入街霸/拳皇系列，作为格斗游戏候选处理
+psx,PS1 hack/Capcom VS SNK PRO2000 HACK.chd,Capcom VS SNK PRO2000 HACK.chd,C - Capcom VS SNK PRO2000 HACK,Capcom VS SNK PRO2000 HACK,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；跨系列联名作品：不计入街霸/拳皇系列；如属对战格斗则归入格斗游戏
 psx,PS1 hack/三国志2 赤壁之战 HACK.chd,三国志2 赤壁之战 HACK.chd,S - 三国志2 赤壁之战 HACK,三国志2 赤壁之战 HACK,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 psx,PS1 hack/三国志2 霸王的大陆 HACK.chd,三国志2 霸王的大陆 HACK.chd,S - 三国志2 霸王的大陆 HACK,三国志2 霸王的大陆 HACK,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 psx,PS1 hack/侍魂新章 剑客异闻录 HACK.chd,侍魂新章 剑客异闻录 HACK.chd,S - 侍魂新章 剑客异闻录 HACK,侍魂新章 剑客异闻录 HACK,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -4568,7 +4568,7 @@ psx,PS1 hack/洛克人X5 HACK.chd,洛克人X5 HACK.chd,L - 洛克人X5 HACK,洛�
 psx,PS1 hack/洛克人X6 HACK.chd,洛克人X6 HACK.chd,L - 洛克人X6 HACK,洛克人X6 HACK,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 psx,PS1 hack/洛克人传奇合集 HACK.chd,洛克人传奇合集 HACK.chd,L - 洛克人传奇合集 HACK,洛克人传奇合集 HACK,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 psx,PS1 hack/热力公园 HACK.chd,热力公园 HACK.chd,R - 热力公园 HACK,热力公园 HACK,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-psx,PS1 hack/热血亲子 HACK.chd,热血亲子 HACK.chd,R - 热血亲子 HACK,热血亲子 HACK,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；含“热血”字样但不是国夫/热血系列，已排除
+psx,PS1 hack/热血亲子 HACK.chd,热血亲子 HACK.chd,R - 热血亲子 HACK,热血亲子 HACK,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；含“热血”字样但不是国夫君系列，已排除
 psx,PS1 hack/独臂擎天 HACK.chd,独臂擎天 HACK.chd,D - 独臂擎天 HACK,独臂擎天 HACK,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 psx,PS1 hack/生化危机1 重制版 HACK.chd,生化危机1 重制版 HACK.chd,S - 生化危机1 重制版 HACK,生化危机1 重制版 HACK,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 psx,PS1 hack/生化危机3 导剪版 HACK.chd,生化危机3 导剪版 HACK.chd,S - 生化危机3 导剪版 HACK,生化危机3 导剪版 HACK,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
@@ -4930,7 +4930,7 @@ snes,SFC hack/灭火英雄.zip,灭火英雄.zip,M - 灭火英雄,灭火英雄,,,
 snes,SFC hack/灵魂与剑.zip,灵魂与剑.zip,L - 灵魂与剑,灵魂与剑,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 snes,SFC hack/炸弹动物大会.zip,炸弹动物大会.zip,Z - 炸弹动物大会,炸弹动物大会,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 snes,SFC hack/炼金术士.zip,炼金术士.zip,L - 炼金术士,炼金术士,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-snes,SFC hack/热血大陆.zip,热血大陆.zip,R - 热血大陆,热血大陆,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；含“热血”字样但不是国夫/热血系列，已排除
+snes,SFC hack/热血大陆.zip,热血大陆.zip,R - 热血大陆,热血大陆,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实；含“热血”字样但不是国夫君系列，已排除
 snes,SFC hack/牧场物语.zip,牧场物语.zip,M - 牧场物语,牧场物语,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 snes,SFC hack/特鲁尼克大冒险.zip,特鲁尼克大冒险.zip,T - 特鲁尼克大冒险,特鲁尼克大冒险,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 snes,SFC hack/狂野特攻队.zip,狂野特攻队.zip,K - 狂野特攻队,狂野特攻队,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
