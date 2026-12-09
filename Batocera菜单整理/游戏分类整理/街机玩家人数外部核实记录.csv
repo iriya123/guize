@@ -120,3 +120,7 @@ cps2,armwar.zip,armwar.zip,装甲战士,3,https://adb.arcadeitalia.net/dettaglio
 cps2,avsp.zip,avsp.zip,异形对铁血战士,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=avsp&lang=en,"Arcade Italia MAME明确：Up to 3 players（solo, 2-3 concurrents），确认3人同时游玩。"
 cps2,batcir.zip,batcir.zip,战斗回路,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=batcir&lang=en,"Arcade Italia MAME明确：Up to 4 players（solo, 2-4 concurrents），确认4人同时游玩。"
 cps2,ddsom.zip,ddsom.zip,龙与地下城2：暗黑秘影,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=ddsom&lang=en,"Arcade Italia MAME明确：Up to 4 players（solo, 2-4 concurrents），确认4人同时游玩。"
+cps1,wof.zip,wof.zip,三国志2：赤壁之战（世界版）,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=wof&lang=en,Arcade Italia MAME：最多3人同时（2-3 concurrents）。
+cps1,wofj.zip,wofj.zip,三国志2：赤壁之战（日版）,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=wofj&lang=en,Arcade Italia MAME：最多3人同时（2-3 concurrents）；该日版为wof父ROM的官方克隆版本。
+cps1,wofhfh.zip,wofhfh.zip,火凤凰,3,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=wofhfh&lang=en,Arcade Italia MAME：该中国bootleg明确为wof的克隆，最多3人同时（2-3 concurrents）。
+cps2,ddtod.zip,ddtod.zip,龙与地下城：毁灭之塔,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=ddtod&lang=en,Arcade Italia MAME：最多4人同时（2-4 concurrents）。
