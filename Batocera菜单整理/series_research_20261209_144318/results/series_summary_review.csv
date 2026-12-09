@@ -127,7 +127,6 @@ VR战士系列,9,7,dreamcast;megadrive;model2;model3;naomi;saturn;sega32x
 怪兽之王系列,6,3,fbneo;neogeo;snes
 灌篮高手系列,6,4,mame;megadrive;saturn;snes
 浪漫沙加系列,6,1,snes
-惩罚者系列,6,5,cps1;fbneo;mame;megadrive;nes
 冲破火网系列,6,5,fbneo;megadrive;pcengine;ps2;sega32x
 幽游白书系列,5,3,3do;megadrive;snes
 恐龙快打系列,5,5,cps1;fbneo;mame;megadrive;openbor
@@ -149,7 +148,6 @@ PC原人系列,5,3,gamecube;pcengine;pcenginecd
 异形系列,5,4,fbneo;megadrive;nes;snes
 恐龙战队系列,5,3,megadrive;nes;snes
 斗鱼系列,5,3,atomiswave;naomi;ps2
-失落的世界系列,5,4,cps1;fbneo;megadrive;pcenginecd
 上海系列,5,5,fbneo;gba;nes;ngpc;snes
 任天堂明星大乱斗系列,5,5,gamecube;n64;nds;ps2;wii
 荣誉勋章系列,5,3,gba;psx;wii
@@ -184,7 +182,6 @@ SNK vs. Capcom系列,5,1,ngpc
 魔装机神系列,4,2,psx;snes
 乱马系列,4,1,snes
 钓鱼太郎系列,4,1,snes
-龙王战士系列,4,4,cps1;fbneo;mame;snes
 雷鸟之翼系列,4,4,cps2;fbneo;mame;naomi
 口袋战士系列,4,2,cps2;fbneo
 梦游美国系列,4,3,dreamcast;model2;model3
@@ -239,7 +236,6 @@ GT赛车系列,3,3,ps2;psp;psx
 大力水手系列,3,2,nes;snes
 零式赛车系列,3,2,n64;snes
 魔神转生系列,3,1,snes
-战斗回路系列,3,3,cps2;fbneo;mame
 私立正义学园系列,3,2,dreamcast;naomi
 水上摩托系列,3,3,gamecube;model2;n64
 CT特种部队系列,3,1,gba
@@ -296,9 +292,6 @@ VR特警系列,2,1,model2
 天使之诗系列,2,1,snes
 四狂神传说系列,2,1,snes
 美少女梦工场系列,2,2,nds;snes
-星际之刃系列,2,2,3do;megacd
-NEOGEO格斗竞技场系列,2,2,atomiswave;naomi
-双麒儿系列,2,2,cps1;fbneo
 弹幕装甲系列,2,2,dreamcast;naomi
 刀魂系列,2,2,dreamcast;psx
 组合机器人系列,2,2,gamecube;n64
@@ -306,10 +299,8 @@ NEOGEO格斗竞技场系列,2,2,atomiswave;naomi
 瓦力欧系列,2,1,gamecube
 怪物牧场系列,2,1,gba
 徽章战士系列,2,1,gba
-守护英雄系列,2,2,gba;saturn
 麻将革命系列,2,1,mame
 世界摔角联盟系列,2,2,megadrive;sega32x
-光之继承者系列,2,2,megadrive;saturn
 零式枪手系列,2,2,model2;naomi
 纳米漂移系列,2,1,nds
 异色代码系列,2,2,nds;wii
@@ -356,17 +347,13 @@ VR网球系列,1,1,dreamcast
 赛马大亨系列,1,1,snes
 闪灵悍将系列,1,1,snes
 大贝兽物语系列,1,1,snes
-魔法宝石方块系列,1,1,cps1
 金庸群侠传系列,1,1,dos
 电神魔傀系列,1,1,fbneo
 Capcom vs. SNK系列,1,1,gamecube
-光与蛋系列,1,1,gamecube
-大玉系列,1,1,gamecube
 小小机器人系列,1,1,gamecube
 冰河世纪系列,1,1,gba
 后院运动系列,1,1,gba
 Z.O.E.系列,1,1,gba
-喷射力量系列,1,1,n64
 完美黑暗系列,1,1,n64
 迪迪刚赛车系列,1,1,n64
 猴子球系列,1,1,naomi
@@ -378,7 +365,6 @@ Z.O.E.系列,1,1,gba
 圣洁传说系列,1,1,nds
 希曼系列,1,1,openbor
 决战系列,1,1,ps2
-神之手系列,1,1,ps2
 超级战队系列,1,1,psx
 镰鼬之夜系列,1,1,psx
 奇异世界系列,1,1,psx
