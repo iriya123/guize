@@ -103,7 +103,7 @@ cps2,vsav.zip,vsav.zip,E - 恶魔战士-恶魔救世主,恶魔战士-恶魔救�
 cps2,vsav2.zip,vsav2.zip,E - 恶魔战士2-恶魔救世主,恶魔战士2-恶魔救世主,Fight / Versus,1-2,1,2,,格斗游戏|双人游戏,初步识别,
 cps2,xmcota.zip,xmcota.zip,X - X战警-磁场原子人,X战警-磁场原子人,Fighting,1-2,1,2,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=xmcotaj,格斗游戏|双人游戏,已外部核实,街机资料将该作品归为Fighter/Fighter-versus，最多2名玩家同时对战；跨系列联动作品不自动归入街霸/拳皇系列。
 cps2,xmvsf.zip,xmvsf.zip,X - X战警对街头霸王,X战警对街头霸王,Fight,1-2,1,2,Arcade Italia MAME machine data: Fighter / Versus; up to 2 concurrent players. https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=xmvsfu&lang=en,双人游戏|格斗游戏,已外部核实,跨系列联名作品：不计入街霸/拳皇系列；如属对战格斗则归入格斗游戏；genre仅标为Fight，需核实是否对战格斗；外部核实：Arcade Italia MAME machine data: Fighter / Versus; up to 2 concurrent players. https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=xmvsfu&lang=en
-cps3,jojo.zip,jojo.zip,Q - 乔乔奇妙冒险,乔乔奇妙冒险,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏|格斗游戏,已外部核实,Left4Arcade街机游戏目录按ROM短名列出该格斗作品及2 players；街霸、拳皇系列另按专属系列标签处理。
+cps3,jojo.zip,jojo.zip,Q - 乔乔奇妙冒险,乔乔奇妙冒险,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,Left4Arcade街机游戏目录按ROM短名列出该格斗作品及2 players；街霸、拳皇系列另按专属系列标签处理。
 cps3,jojoba.zip,jojoba.zip,Q - 乔乔奇妙冒险-未来的遗产,乔乔奇妙冒险-未来的遗产,Fight / Versus,1-2,1,2,,格斗游戏|双人游戏,初步识别,
 cps3,sfiii.zip,sfiii.zip,J - 街头霸王3-新纪元,街头霸王3-新纪元,Fight / Versus,1-2,1,2,,街霸系列|双人游戏,初步识别,
 cps3,sfiii2.zip,sfiii2.zip,J - 街头霸王3-二度冲击,街头霸王3-二度冲击,Fight / Versus,1-2,1,2,,街霸系列|双人游戏,初步识别,
@@ -3171,7 +3171,7 @@ neogeo,quizdais.zip,quizdais.zip,W - 问答大搜查线-最后倒计时,问答�
 neogeo,quizkof.zip,quizkof.zip,Q - 拳皇问答,拳皇问答,Quiz / Japanese,1-2,1,2,,拳皇系列|双人游戏,初步识别,
 neogeo,ragnagrd.zip,ragnagrd.zip,S - 神凰拳,神凰拳,Fight / Versus,1-2,1,2,,格斗游戏|双人游戏,初步识别,
 neogeo,rbff1.zip,rbff1.zip,Z - 真饿狼传说,真饿狼传说,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
-neogeo,rbff2.zip,rbff2.zip,Z - 真饿狼传说2-新来者,真饿狼传说2-新来者,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏|格斗游戏,已外部核实,Left4Arcade街机游戏目录按ROM短名列出该格斗作品及2 players；街霸、拳皇系列另按专属系列标签处理。
+neogeo,rbff2.zip,rbff2.zip,Z - 真饿狼传说2-新来者,真饿狼传说2-新来者,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,Left4Arcade街机游戏目录按ROM短名列出该格斗作品及2 players；街霸、拳皇系列另按专属系列标签处理。
 neogeo,rbffspec.zip,rbffspec.zip,Z - 真饿狼传说特别版,真饿狼传说特别版,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
 neogeo,ridhero.zip,ridhero.zip,M - 摩托英豪,摩托英豪,"Race, Driving / Motorcycle Race, 3rd Pers.",1-2,1,2,,双人游戏,初步识别,
 neogeo,roboarmy.zip,roboarmy.zip,J - 机甲部队,机甲部队,Beat'em Up,1-2,1,2,,双人游戏,初步识别,
@@ -3215,10 +3215,10 @@ neogeo,tws96.zip,tws96.zip,T - Temco 世界杯足球96,Temco 世界杯足球96,S
 neogeo,viewpoin.zip,viewpoin.zip,S - 视觉战机,视觉战机,Shoot'em up / Diagonal,1-2,1,2,,双人游戏,初步识别,
 neogeo,vliner.zip,vliner.zip,S - 水果机,水果机,Casino / Slot machine,1,1,1,,,初步识别,
 neogeo,wakuwak7.zip,wakuwak7.zip,H - 火热火热7,火热火热7,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
-neogeo,wh1.zip,wh1.zip,S - 世界英雄,世界英雄,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏|格斗游戏,已外部核实,Left4Arcade街机游戏目录按ROM短名列出该格斗作品及2 players；街霸、拳皇系列另按专属系列标签处理。
-neogeo,wh2.zip,wh2.zip,S - 世界英雄2,世界英雄2,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏|格斗游戏,已外部核实,Left4Arcade街机游戏目录按ROM短名列出该格斗作品及2 players；街霸、拳皇系列另按专属系列标签处理。
-neogeo,wh2j.zip,wh2j.zip,S - 世界英雄2喷射版,世界英雄2喷射版,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏|格斗游戏,已外部核实,Left4Arcade街机游戏目录按ROM短名列出该格斗作品及2 players；街霸、拳皇系列另按专属系列标签处理。
-neogeo,whp.zip,whp.zip,S - 世界英雄完美版,世界英雄完美版,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏|格斗游戏,已外部核实,Left4Arcade街机游戏目录按ROM短名列出该格斗作品及2 players；街霸、拳皇系列另按专属系列标签处理。
+neogeo,wh1.zip,wh1.zip,S - 世界英雄,世界英雄,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,Left4Arcade街机游戏目录按ROM短名列出该格斗作品及2 players；街霸、拳皇系列另按专属系列标签处理。
+neogeo,wh2.zip,wh2.zip,S - 世界英雄2,世界英雄2,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,Left4Arcade街机游戏目录按ROM短名列出该格斗作品及2 players；街霸、拳皇系列另按专属系列标签处理。
+neogeo,wh2j.zip,wh2j.zip,S - 世界英雄2喷射版,世界英雄2喷射版,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,Left4Arcade街机游戏目录按ROM短名列出该格斗作品及2 players；街霸、拳皇系列另按专属系列标签处理。
+neogeo,whp.zip,whp.zip,S - 世界英雄完美版,世界英雄完美版,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,Left4Arcade街机游戏目录按ROM短名列出该格斗作品及2 players；街霸、拳皇系列另按专属系列标签处理。
 neogeo,wjammers.zip,wjammers.zip,K - 狂野碰球,狂野碰球,Sports,1-2,1,2,,双人游戏,初步识别,
 neogeo,zedblade.zip,zedblade.zip,D - 刀锋战机,刀锋战机,Shoot'em up / Horizontal,1-2,1,2,,双人游戏,初步识别,
 neogeo,zintrckb.zip,zintrckb.zip,J - 决战平推方块,决战平推方块,Puzzle-Game / Throw,1-2,1,2,,双人游戏,初步识别,
