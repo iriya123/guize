@@ -1513,7 +1513,7 @@ fds,All Night Nippon Super Mario Brothers (Japan) (Promotion Card).zip,All Night
 fds,Apple Town Monogatari - Little Computer People (Japan).zip,Apple Town Monogatari - Little Computer People (Japan).zip,P - 苹果镇物语-小电脑人[PGZWY],苹果镇物语-小电脑人[PGZWY],Simulation,1,1,1,,,初步识别,
 fds,Armana no Kiseki (Japan).zip,Armana no Kiseki (Japan).zip,Q - 奇迹之石[QJZS],奇迹之石[QJZS],,1,1,1,,,待核实,缺少genre，游戏类型需核实
 fds,Aspic - Majaou no Noroi (Japan).zip,Aspic - Majaou no Noroi (Japan).zip,M - 魔蛇王之咒[MSWZZ],魔蛇王之咒[MSWZZ],Role playing games,1,1,1,,,初步识别,
-fds,Big Challenge! Go! Go! Bowling (Japan).zip,Big Challenge! Go! Go! Bowling (Japan).zip,D - 大挑战GoGo保龄球[DTZBLQ],大挑战GoGo保龄球[DTZBLQ],Sports / Bowling,1-4,1,4,,双人游戏|多人游戏,初步识别,
+fds,Big Challenge! Go! Go! Bowling (Japan).zip,Big Challenge! Go! Go! Bowling (Japan).zip,D - 大挑战GoGo保龄球[DTZBLQ],大挑战GoGo保龄球[DTZBLQ],Sports / Bowling,1-4,1,1,https://www.gavas.jp/products/detail.php?product_id=4575；外部核实：4人Party模式为保龄球轮流投球，属于轮流/热座游玩；不是3人以上同时操作。按同时游玩口径记1人，不纳入双人/多人。来源：PicoPico大百科说明最大4人、4人Party模式。,,已外部核实,外部核实：4人Party模式为保龄球轮流投球，属于轮流/热座游玩；不是3人以上同时操作。按同时游玩口径记1人，不纳入双人/多人。来源：PicoPico大百科说明最大4人、4人Party模式。
 fds,Big Challenge! Gun Fighter (Japan).zip,Big Challenge! Gun Fighter (Japan).zip,D - 大挑战！神枪手[DTZSQS],大挑战！神枪手[DTZSQS],Shooter,1,1,1,,,初步识别,
 fds,Big Challenge! Juudou Senshuken (Japan).zip,Big Challenge! Juudou Senshuken (Japan).zip,R - 柔道选手权大挑战[RDXSQDTZ],柔道选手权大挑战[RDXSQDTZ],Fight / Versus,1-2,1,2,,格斗游戏|双人游戏,初步识别,
 fds,Bio Miracle Bokutte Upa (Japan).zip,Bio Miracle Bokutte Upa (Japan).zip,C - 超级宝宝乌帕[CJXSWP],超级宝宝乌帕[CJXSWP],Platform,1,1,1,,,初步识别,
@@ -1555,7 +1555,7 @@ fds,Emi-chan no Moero Yakyuuken! (Japan) (Unl).zip,Emi-chan no Moero Yakyuuken! 
 fds,Esper Dream (Japan) (v1.0) [b].zip,Esper Dream (Japan) (v1.0) [b].zip,X - 小超人[XCR],小超人[XCR],Role playing games,1,1,1,,,初步识别,
 fds,Exciting Baseball (Japan).zip,Exciting Baseball (Japan).zip,C - 刺激棒球[CJBQ],刺激棒球[CJBQ],Sports / Baseball,2,2,2,,双人游戏,初步识别,
 fds,Exciting Basket (Japan).zip,Exciting Basket (Japan).zip,C - 刺激篮球[CJLQ],刺激篮球[CJLQ],Sports / Basketball,1-2,1,2,,双人游戏,初步识别,
-fds,Exciting Billiard (Japan).zip,Exciting Billiard (Japan).zip,C - 刺激桌球[CJZQ],刺激桌球[CJZQ],Sports / Pool,1-4,1,4,,双人游戏|多人游戏,初步识别,
+fds,Exciting Billiard (Japan).zip,Exciting Billiard (Japan).zip,C - 刺激桌球[CJZQ],刺激桌球[CJZQ],Sports / Pool,1-4,1,1,https://www.mobygames.com/game/61314/exciting-billiards/；外部核实：MobyGames将多人选项标为Hot Seat，支持1–4人轮流，不代表4人同时游玩；按同时游玩口径记1人，不纳入双人/多人。来源：MobyGames Exciting Billiards规格。,,已外部核实,外部核实：MobyGames将多人选项标为Hot Seat，支持1–4人轮流，不代表4人同时游玩；按同时游玩口径记1人，不纳入双人/多人。来源：MobyGames Exciting Billiards规格。
 fds,Exciting Soccer - Konami Cup (Japan) [b].zip,Exciting Soccer - Konami Cup (Japan) [b].zip,C - 刺激足球-科乐美杯[CJZQ],刺激足球-科乐美杯[CJZQ],Sports / Soccer,1-2,1,2,,双人游戏,初步识别,
 fds,FMC Disk Card Checker Ver 1.3 (Japan) (v1.2) (Developer Card).zip,FMC Disk Card Checker Ver 1.3 (Japan) (v1.2) (Developer Card).zip,Z - ZZZ(notgame):Fmc Disk Card Checker Ver 1.3,ZZZ(notgame):Fmc Disk Card Checker Ver 1.3,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 fds,Fairy Pinball - Yousei Tachi no Pinball (Japan) (Unl).zip,Fairy Pinball - Yousei Tachi no Pinball (Japan) (Unl).zip,Y - 妖精弹珠台[YJTZT],妖精弹珠台[YJTZT],Adult,1,1,1,,,初步识别,
@@ -3123,7 +3123,7 @@ neogeo,kotm.zip,kotm.zip,G - 怪兽之王,怪兽之王,Beat'em Up,1-2,1,2,,双�
 neogeo,kotm2.zip,kotm2.zip,G - 怪兽之王2-下一个目标,怪兽之王2-下一个目标,Beat'em Up,1-2,1,2,,双人游戏,初步识别,
 neogeo,lastblad.zip,lastblad.zip,Y - 月华的剑士,月华的剑士,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
 neogeo,lastbld2.zip,lastbld2.zip,Y - 月华的剑士2,月华的剑士2,Fighting,1-2,1,2,https://www.left4rcade.com/games.html,格斗游戏|双人游戏,已外部核实,左4Arcade街机格斗游戏目录将该ROM标为Fighting，并列出2 players；按1–2人本地对战记录。街霸与拳皇系列另用其专属系列标签，不计入本格斗分类。
-neogeo,lbowling.zip,lbowling.zip,B - 保龄球联盟,保龄球联盟,Sports / Bowling,1-4,1,4,,双人游戏|多人游戏,初步识别,
+neogeo,lbowling.zip,lbowling.zip,B - 保龄球联盟,保龄球联盟,Sports / Bowling,1-4,1,2,https://www.arcade-museum.com/Videogame/league-bowling；外部核实：League Bowling最多4名参与者，但仅2人同时游玩；另2人轮流等待。按同时游玩口径记1–2人，只纳入“双人游戏”，不纳入“多人游戏”。Museum of the Game列Simultaneous Players=2、Maximum Players=4；MobyGames列Hot Seat及1–4人。,双人游戏,已外部核实,外部核实：League Bowling最多4名参与者，但仅2人同时游玩；另2人轮流等待。按同时游玩口径记1–2人，只纳入“双人游戏”，不纳入“多人游戏”。Museum of the Game列Simultaneous Players=2、Maximum Players=4；MobyGames列Hot Seat及1–4人。
 neogeo,legendos.zip,legendos.zip,Q - 拳手乔的成功传说,拳手乔的成功传说,Fight / 2D,1-2,1,2,,双人游戏,待核实,非明确对战格斗标签，不自动计入格斗游戏
 neogeo,lresort.zip,lresort.zip,Z - 终极手段,终极手段,Shoot'em up / Horizontal,1-2,1,2,,双人游戏,初步识别,
 neogeo,magdrop2.zip,magdrop2.zip,M - 魔法汽泡2,魔法汽泡2,Puzzle-Game / Throw,1-2,1,2,,双人游戏,初步识别,
