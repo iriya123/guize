@@ -4446,8 +4446,8 @@ pcenginecd,魔法泡泡.chd,魔法泡泡.chd,M - 魔法泡泡,魔法泡泡,,,,,,
 pcenginecd,魔洞历险 2.chd,魔洞历险 2.chd,M - 魔洞历险 2,魔洞历险 2,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 pcenginecd,魔鬼气球.chd,魔鬼气球.chd,M - 魔鬼气球,魔鬼气球,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 pcenginecd,麻将之剑 公主探险外传.chd,麻将之剑 公主探险外传.chd,M - 麻将之剑 公主探险外传,麻将之剑 公主探险外传,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
-prboom,doom1_shareware.wad,doom1_shareware.wad,Doom,Doom,Shooter / 1st person,1-4,1,4,,双人游戏|多人游戏,初步识别,
-prboom,prboom.wad,prboom.wad,Doom,Doom,Shooter / 1st person,1-4,1,4,,双人游戏|多人游戏,初步识别,
+prboom,doom1_shareware.wad,doom1_shareware.wad,Doom,Doom,Shooter / 1st person,1,1,1,https://docs.libretro.com/library/prboom/；https://forums.libretro.com/t/prboom-questions/15516,,已外部核实,Libretro官方PrBoom核心文档未列本地多人功能；Libretro核心开发者在官方论坛明确回复PrBoom目前不支持任何多人模式。该WAD为Doom shareware游戏内容，按单人游戏记录。
+prboom,prboom.wad,prboom.wad,Doom,Doom,Shooter / 1st person,,,,https://docs.libretro.com/library/prboom/,,已外部核实,此文件是Libretro PrBoom核心所需的数据资源WAD（data ROM），不是独立可玩的游戏；官方文档说明PrBoom核心需要该文件作为系统资源。保留在ROM库存中，但不计入玩家人数或游戏分类。
 ps2,Golden Axe.chd,Golden Axe.chd,,,,,,,,,待核实,缺少对应gamelist元数据；缺少玩家人数资料；缺少genre，游戏类型需核实
 ps2,Neogeo 真竞技场 HACK.chd,Neogeo 真竞技场 HACK.chd,N - Neogeo 真竞技场 HACK,Neogeo 真竞技场 HACK,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
 ps2,PS2《三国志9PK》@燚汉化版V1.18 繁体.chd,PS2《三国志9PK》@燚汉化版V1.18 繁体.chd,P - PS2《三国志9PK》@燚汉化版V1.18 繁体,PS2《三国志9PK》@燚汉化版V1.18 繁体,,,,,,,待核实,缺少玩家人数资料；缺少genre，游戏类型需核实
