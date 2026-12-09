@@ -1,0 +1,4 @@
+system,rom_path,filename,game_name,max_simultaneous_players,source_url,verification_basis
+n64,任天堂明星大乱斗.z64,任天堂明星大乱斗.z64,任天堂明星大乱斗,4,https://www.nintendo.com/en-gb/Games/Nintendo-64/Super-Smash-Bros-269756/,任天堂官方游戏页面：明确说明2–4名玩家可在同一画面同时对战；游戏定位为格斗锦标赛作品。
+n64,马里奥派对64.v64,马里奥派对64.v64,马里奥派对,4,https://www.nintendo.com/en-gb/Games/Nintendo-64/Mario-Party-269569.html,任天堂官方游戏页面：Multiplayer mode为Simultaneous，Players为1–4。
+n64,马里奥赛车64.z64,马里奥赛车64.z64,马里奥赛车64,4,https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_MarioKart64_EN.pdf,任天堂官方说明书：VS模式支持2、3或4人同时比赛；必须连接对应数量控制器。
