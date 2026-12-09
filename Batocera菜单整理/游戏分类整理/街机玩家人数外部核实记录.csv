@@ -113,3 +113,5 @@ fbneo,FBNEO FTG/viofight.zip,viofight.zip,暴力格斗（Violence Fight）,2,htt
 naomi,meltyb.zip,meltyb.zip,月姬格斗：Act Cadenza B2,2,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=meltyb,Arcade Italia：Melty Blood系列对战格斗，最多2人同时游玩。
 naomi,toyfight.zip,toyfight.zip,玩具格斗（Toy Fighter）,2,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=toyfight,Arcade Italia：Fighter / Versus，最多2人同时游玩。
 neogeo,lbowling.zip,lbowling.zip,保龄球联盟,2,https://www.arcade-museum.com/Videogame/league-bowling,外部核实：League Bowling最多4名参与者，但仅2人同时游玩；另2人轮流等待。按同时游玩口径记1–2人，只纳入“双人游戏”，不纳入“多人游戏”。Museum of the Game列Simultaneous Players=2、Maximum Players=4；MobyGames列Hot Seat及1–4人。
+cps1,mbombrd.zip,mbombrd.zip,摔角霸王-最终之战,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=mbombrd&lang=en,"Arcade Italia MAME资料列最多4人同时游玩（solo, 2-4 concurrents）；Museum of the Game MAME machine data列4组玩家控制输入。该作属摔角运动，不归普通对战格斗。"
+cps1,slammast.zip,slammast.zip,摔角霸王,4,https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=slammast&lang=en,Arcade Italia/MAME machine data列4组玩家控制输入，最多4人同时游玩；该作属摔角运动，不归普通对战格斗。
