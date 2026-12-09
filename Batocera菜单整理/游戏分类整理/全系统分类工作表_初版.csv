@@ -1605,7 +1605,7 @@ fds,Mahjong Goraku - Bishoujo Meijinsen (Japan) (Unl).zip,Mahjong Goraku - Bisho
 fds,Meikyuu Jiin Dababa (Japan).zip,Meikyuu Jiin Dababa (Japan).zip,M - 迷宫寺院[MGSY],迷宫寺院[MGSY],,1,1,1,,,待核实,缺少genre，游戏类型需核实
 fds,Metroid (Japan) (v1.2) [b].zip,Metroid (Japan) (v1.2) [b].zip,M - 密特罗德[MTLD],密特罗德[MTLD],Adventure,1,1,1,,,初步识别,
 fds,Michael English Daibouken (Japan) (Sample).zip,Michael English Daibouken (Japan) (Sample).zip,X - 小猫英语大冒险[XMYYDMX],小猫英语大冒险[XMYYDMX],Puzzle-Game,1,1,1,,,初步识别,
-fds,Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan).zip,Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan).zip,B - 兵蜂2:拯救辛纳蒙博士[BF2],兵蜂2:拯救辛纳蒙博士[BF2],Shooter,1-3,1,3,,双人游戏|多人游戏,初步识别,
+fds,Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan).zip,Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan).zip,B - 兵蜂2:拯救辛纳蒙博士[BF2],兵蜂2:拯救辛纳蒙博士[BF2],Shooter,1-3,1,3,https://www.arcade-history.com/game/48226/moero-twinbee-cinnamon-hakase-o-sukue-model-kds-tin；https://gamefaqs.gamespot.com/famicomds/578333-moero-twinbee-cinnamon-hakase-o-sukue/data,双人游戏|多人游戏,已外部核实,外部核实：Famicom Disk System日版支持3人同时操作（TwinBee、WinBee、GwinBee），第三人通过Famicom扩展接口加入。美版NES删去三人模式，不能将美版限制套用到日版FDS。
 fds,"Monitor Puzzle Kineko, The - Kinetic Connection (Japan).zip","Monitor Puzzle Kineko, The - Kinetic Connection (Japan).zip",D - 动力连接[DLLJ],动力连接[DLLJ],Puzzle-Game,1,1,1,,,初步识别,
 fds,Monty on the Run - Monty no Doki Doki Dai Dassou (Japan) [b].zip,Monty on the Run - Monty no Doki Doki Dai Dassou (Japan) [b].zip,D - 大脱走[DTZ],大脱走[DTZ],Platform,1,1,1,,,初步识别,
 fds,Namida no Soukoban Special (Japan).zip,Namida no Soukoban Special (Japan).zip,C - 仓库番[CKF],仓库番[CKF],Puzzle-Game,1,1,1,,,初步识别,
