@@ -1,0 +1,10 @@
+===== NES CONFIG =====
+===== RETROARCH PROCESSES =====
+1727 openbox --config-file /etc/openbox/rc.xml --startup emulationstation-standalone
+1777 /bin/bash /usr/bin/emulationstation-standalone
+25350 dbus-run-session -- emulationstation --no-startup-game --exit-on-reboot-required --windowed
+25357 emulationstation --no-startup-game --exit-on-reboot-required --windowed
+28562 /usr/bin/retroarch -L /usr/lib/libretro/fceumm_libretro.so --config /userdata/system/configs/retroarch/retroarchcustom.cfg --set-shader /usr/share/batocera/shaders/interpolation/sharp-bilinear-simple.glslp --verbose /userdata/roms/nes/FC/快打旋风SD.zip
+===== RETROARCH CONFIG FILES =====
+/userdata/system/configs/retroarch/cores/retroarch-core-options.cfg
+/userdata/system/configs/retroarch/retroarchcustom.cfg

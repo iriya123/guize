@@ -1,0 +1,51 @@
+===== DATE =====
+2026年 12月 13日 星期日 06:25:50 CET
+===== OS =====
+NAME=Batocera.linux
+PRETTY_NAME="Batocera.linux 44"
+VERSION=44
+ID=buildroot
+VERSION_ID=2026.05-git
+HOME_URL="https://batocera.org/"
+DOCUMENTATION_URL="https://wiki.batocera.org/"
+BUG_REPORT_URL="https://github.com/batocera-linux/batocera.linux/issues"
+===== KERNEL =====
+Linux BATOCERA 7.2.8 #1 SMP PREEMPT_DYNAMIC Mon Nov 16 13:01:17 CET 2026 x86_64 GNU/Linux
+===== BATOCERA VERSION =====
+Model: Aspire_E1_431
+System: Linux 7.2.8
+Architecture: x86_64
+CPU Model: Intel(R) Core(TM) i5-2450M CPU @ 2.50GHz
+CPU Cores: 2 / CPU Threads: 4
+CPU Max Frequency: 3100 MHz
+CPU Features: sse4_1
+Hardware compatible with x64-v3 : NO
+CPU Temperature: 45°C (113°F)
+Available Memory: 2374/3755 MB
+Display Server: xorg
+Display Compositor: openbox
+Display Output: LVDS-1
+Display Resolution: 1366x768
+Display Refresh Rate: 60.00Hz
+Data Partition Format: ext4
+Data Partition Available Space: 183G
+Network IP Address: 192.168.60.176
+===== RUNNING PROCESSES =====
+  PID TTY      STAT   TIME COMMAND
+ 1617 tty2     S<sl+   1:09 /usr/bin/X :0 -auth /userdata/system/.serverauth.1583
+ 2199 tty4     Ss+    0:00 /bin/bash /usr/bin/batocera-mixer
+ 2200 tty5     Ss+    0:00 /sbin/getty 38400 tty5
+ 2206 tty4     S+     0:00 /usr/bin/alsamixer -c0
+ 2209 tty3     Ss+    0:00 -bash
+ 5528 pts/0    Ss     0:00 -bash
+30175 pts/0    S+     0:00 bash /userdata/system/collect_controller_audit.sh
+30328 pts/0    R+     0:00 ps w
+===== INSTALLED RELEVANT PACKAGES =====
+/usr/bin/retroarch
+RetroArch - Frontend for libretro
+Version: 1.22.2 Nov 16 2026
+Compiler: GCC (14.3.0) 64-bit
+/usr/bin/evmapy
+/usr/bin/evtest
+/usr/bin/sdl2-jstest
+/usr/bin/batocera-es-swissknife
