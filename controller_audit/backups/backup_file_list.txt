@@ -1,9 +1,0 @@
-/userdata/system/backup/HDMI_AUDIO_SWITCH.bak
-/userdata/system/backup/hotkeys.keys.20261213_061303.bak
-/userdata/system/backup/es_input.cfg.20261213_061222.bak
-/userdata/system/backup/es_input.cfg.20261213_053842.bak
-/userdata/system/backup/hotkeys.keys.20261213_053842.bak
-/userdata/system/backup/before_restore/es_input.cfg
-/userdata/system/backup/before_restore/hotkeys.keys
-/userdata/system/backup/hotkeys.keys.20261213_061222.bak
-/userdata/system/backup/es_input.cfg.20261213_061303.bak
