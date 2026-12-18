@@ -1,6 +1,0 @@
-StartupOnGameList=true
-CollectionSystemsAuto=2players,all,favorites
-HiddenSystems=odcommander;xbox360
-SortSystems=alpha
-StartupSystem=all
-ThemeSet=es-theme-carbon
